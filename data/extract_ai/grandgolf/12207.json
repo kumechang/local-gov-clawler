@@ -1,0 +1,81 @@
+{
+  "municipality_code": "12207",
+  "municipality_name": "松戸市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/shingikai/sportssingikai.files/shiryo04-4-1.pdf",
+      "title": "スポーツ施設の資料",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/setsubi_sport/ground-golf.html",
+      "title": "グラウンド・ゴルフ、ゲートボール場(松戸市)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/yagiri.html",
+      "title": "矢切・東部「健康松戸21応援団」",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": ""
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "古ヶ崎スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "古ヶ崎スポーツ広場 S37 61 〇 グラウンドゴルフ",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/shingikai/sportssingikai.files/shiryo04-4-1.pdf",
+      "confidence": "medium",
+      "note": "スポーツ施設の一覧表(昭和37年)の記述"
+    },
+    {
+      "facility_name": "千駄堀スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "松戸市のグラウンド・ゴルフ、ゲートボール場として掲載(2016年更新のページ。詳細は抜粋に無い)",
+      "gg_evidence": "千駄堀スポーツ広場",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/setsubi_sport/ground-golf.html",
+      "confidence": "low",
+      "note": ""
+    },
+    {
+      "facility_name": "和名ケ谷スポーツセンター",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "松戸市のグラウンド・ゴルフ、ゲートボール場として掲載(2016年更新のページ。詳細は抜粋に無い)",
+      "gg_evidence": "和名ケ谷スポーツセンター",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/setsubi_sport/ground-golf.html",
+      "confidence": "low",
+      "note": ""
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グランドゴルフ友の会(松戸市矢切・東部)",
+      "org_kind": "サークル",
+      "activity_place": "いちご公園、美野里公園、二十世紀公園運動場等",
+      "activity_schedule": "毎週月・水・金曜日",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グランドゴルフ友の会",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/yagiri.html",
+      "confidence": "high",
+      "note": "健康松戸21応援団。連絡先は個人のため省略"
+    }
+  ],
+  "unsure": []
+}

@@ -1,0 +1,59 @@
+{
+  "municipality_code": "22130",
+  "municipality_name": "浜松市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/documents/164026/mikkabiground_price_list.pdf",
+      "title": "三ヶ日運動場料金表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/koen-kan/shiteikanri/r6yotei/ensyuu.html",
+      "title": "令和8年度遠州灘海浜公園主な行事",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": ""
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "三ヶ日運動場(グラウンド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドで軟式野球・ソフトボール・サッカー・グラウンド・ゴルフ・レクリエーション等が可能(OCR文字に崩れあり)",
+      "gg_evidence": "サッカー、グラウンド・ゴルフ、レ クリエーションなど",
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/documents/164026/mikkabiground_price_list.pdf",
+      "confidence": "low",
+      "note": ""
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第19回健康福祉祭グラウンド・ゴルフ大会(遠州灘海浜公園)",
+      "event_kind": "大会",
+      "date_text": "4月2日 9:00〜15:00",
+      "date_start": "2026-04-02",
+      "date_end": "2026-04-02",
+      "fiscal_year": 2026,
+      "period": "期間内",
+      "venue": "遠州灘海浜公園 自由広場全面",
+      "organizer": "浜松市グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4月2日 | 自由広場全面 | 9時 | 15時 | 第19回健康福祉祭グラウンド・ゴルフ大会 | 浜松市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/koen-kan/shiteikanri/r6yotei/ensyuu.html",
+      "confidence": "high",
+      "note": "令和8年度遠州灘海浜公園主な行事"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}
