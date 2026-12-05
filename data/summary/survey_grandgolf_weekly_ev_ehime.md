@@ -1,14 +1,13 @@
 # ワード調査サマリ (keyword: grandgolf)
 
 - 対象: 20自治体
-- 調査できた: 19
+- 調査できた: 20
 - ワードがあった: 7 (35.0%)
 - ワードのあったページの種類(自治体数、題名で判断): event 6、facility 4、organization 1、other 3
 - 本文・題名・リンクには無く、PDFのリンク文言だけにあった: 0
-- 平均取得ページ数: 118.9
+- 平均取得ページ数: 123.0
 - 上限(max_pages)に達した: 0
 
 ## outcome別
 
-- no_seed: 1
-- surveyed: 19
+- surveyed: 20
