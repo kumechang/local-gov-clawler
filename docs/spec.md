@@ -108,7 +108,7 @@ GitHub Actions: `crawl` ワークフローを手動実行(`.github/workflows/cra
 - `localgov-crawler redecide`: 保存済みの結果から判定だけをやり直す(サイトには接続しない)
 
 ## ワード調査(D-106/D-107)
-`localgov-crawler survey --from-route <ハブ判定のroute> --keywords config/keywords/<名前>.json --route <実行ラベル>`。入口(確定ページ・上位候補・ナビのスポーツ/イベント)から同じサイトを2階層まで、取得は1自治体200ページまで。結果は `data/survey/<keyword>/<route>/<都道府県>/<自治体>.json`(1行JSON)。主な項目: `found`(ワードがあったか)、`hit_roles`、`pages[]`(url・role・hit・snippets)、`nav_hits`、`pdf_link_hits`、`outcome`(surveyed / no_seed / no_url / fetch_failed)。集計は `survey-summary`(`data/summary/survey_<keyword>_<route>.{csv,md}`)。
+`localgov-crawler survey --from-route <ハブ判定のroute> --keywords config/keywords/<名前>.json --route <実行ラベル>`。入口(確定ページ・上位候補・ナビのスポーツ/イベント)から同じサイトを2階層まで、取得は1自治体200ページまで。結果は `data/survey/<keyword>/<route>/<都道府県>/<自治体>.json`(1行JSON)。主な項目: `found`(ワードがあったか)、`hit_roles`、`pages[]`(url・role・hit・snippets)、`nav_hits`、`pdf_link_hits`、`outcome`(surveyed / no_seed / no_url / fetch_failed)。集計は `survey-summary`(`data/summary/survey_<keyword>_<route>.{csv,md}`)。**リクエストの記録(`requests`)は調査のJSONに入れず**(`_requests/` に別に書くが `.gitignore`。実行のartifactのみ)、取得ルールの遵守は `survey-compliance` が `data/summary/compliance/<keyword>/<route>.json` に集計する(D-179)。`survey-merge` は、内容(時刻・所要時間などを除く)が変わっていないファイルを上書きしないので、`run.finished_at`・本文の `fetched_at`・`surveyed_at` は『内容が最後に変わった(または初めて見つかった)時刻』を指す。`robots_unreachable` の自治体は、シャードの最後にもう一度試す(`--late-retry-wait`、D-177)。
 
 ## 全国の週次バッチ(D-154)
 

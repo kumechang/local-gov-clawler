@@ -174,7 +174,10 @@ jobs:
           ROUTE: ${{ inputs.route }}
         run: |
           mkdir -p data/survey
-          cp -r collected/. data/survey/
+          # 内容が変わっていないファイルは上書きしない(毎週すべてが書き換わってリポジトリが太るのを防ぐ。D-179)。リクエストの記録(_requests)は入れない
+          localgov-crawler survey-merge --src collected --dst data/survey
+          # 取得ルールの遵守は、リクエストの記録から実行ごとに集計して残す
+          localgov-crawler survey-compliance --collected collected --keyword "$KEYWORD" --route "$ROUTE"
           localgov-crawler survey-summary --keyword "$KEYWORD" --route "$ROUTE" >> "$GITHUB_STEP_SUMMARY"
       - name: commit results
         if: ${{ inputs.commit_results }}

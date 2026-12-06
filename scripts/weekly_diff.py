@@ -4,6 +4,8 @@
 """
 import argparse
 import csv
+import datetime
+import re
 import sys
 from pathlib import Path
 
@@ -19,6 +21,47 @@ TARGETS = [
     ("grandgolf_events_detail.csv", "イベントの詳細", ("municipality_code", "event_name", "date_start")),
     ("grandgolf_pdfs.csv", "ワードのあったPDF", ("municipality_code", "pdf_url")),
 ]
+
+
+# ページの年度の目安(D-180)。題名・URL・抜粋・開催日から読み取る。終わった年度のページが下げられて『無くなった』のか、今年度のページが消えたのかを区別するため
+_WAREKI = re.compile(r"令和\s*(元|\d{1,2})\s*年度?|[RＲ]\s*(\d{1,2})\s*年度")
+_SEIREKI = re.compile(r"(20[12]\d)\s*年度?")
+HINT_KEYS = ("page_title", "title", "event_name", "page_url", "pdf_url", "matched_text", "date_text", "date_start", "evidence")
+
+
+def year_hint(row: dict) -> int | None:
+    """行から読み取れる年度(西暦の4桁)。書いてあるうち一番新しいもの。無ければ None。月が分かる開催日(YYYY-MM-DD)は年度に直す。"""
+    cands: list[int] = []
+    for k in HINT_KEYS:
+        v = row.get(k, "") or ""
+        m = re.fullmatch(r"(20[12]\d)-(\d\d)-\d\d", v)
+        if m:
+            cands.append(int(m.group(1)) if int(m.group(2)) >= 4 else int(m.group(1)) - 1)
+            continue
+        for g in _WAREKI.finditer(v):
+            n = g.group(1) or g.group(2)
+            cands.append(2018 + (1 if n == "元" else int(n)))
+        cands += [int(g.group(1)) for g in _SEIREKI.finditer(v)]
+    return max(cands) if cands else None
+
+
+def current_fiscal_year(today: datetime.date | None = None) -> int:
+    t = today or datetime.date.today()
+    return t.year if t.month >= 4 else t.year - 1
+
+
+def hint_counts(rows: list[dict], fy: int) -> tuple[int, int, int]:
+    """(今年度以降, 前年度以前, 不明)の行数。"""
+    now = old = unk = 0
+    for r in rows:
+        h = year_hint(r)
+        if h is None:
+            unk += 1
+        elif h >= fy:
+            now += 1
+        else:
+            old += 1
+    return now, old, unk
 
 
 def read(path: Path) -> list[dict]:
@@ -61,10 +104,10 @@ def consolidate(rows_by_target: list[tuple[str, str, list[dict], list[dict]]], o
             for r in rs:
                 first = lambda keys: next((r[k] for k in keys if r.get(k)), "")
                 rows.append({"区分": kind, "項目": label, "都道府県": r.get("prefecture", ""), "自治体コード": r.get("municipality_code", ""), "自治体名": r.get("municipality_name", ""),
-                             "名称": first(NAME_KEYS), "URL": first(URL_KEYS), "日付・住所": r.get("date_start", "") or r.get("address", ""), "根拠・抜粋": first(NOTE_KEYS)[:150]})
+                             "名称": first(NAME_KEYS), "URL": first(URL_KEYS), "日付・住所": r.get("date_start", "") or r.get("address", ""), "根拠・抜粋": first(NOTE_KEYS)[:150], "年度の目安": year_hint(r) or ""})
     out_dir.mkdir(parents=True, exist_ok=True)
     with open(out_dir / "grandgolf_diff_all.csv", "w", encoding="utf-8-sig", newline="") as f:
-        w = csv.DictWriter(f, fieldnames=["区分", "項目", "都道府県", "自治体コード", "自治体名", "名称", "URL", "日付・住所", "根拠・抜粋"])
+        w = csv.DictWriter(f, fieldnames=["区分", "項目", "都道府県", "自治体コード", "自治体名", "名称", "URL", "日付・住所", "根拠・抜粋", "年度の目安"])
         w.writeheader()
         w.writerows(rows)
     return len(rows)
@@ -102,6 +145,13 @@ def build(prev_dir: Path, new_dir: Path, out_dir: Path) -> str:
         lines.append("  - 新しく: " + "、".join(names.get(c, c) for c in gained[:30]) + (" ほか" if len(gained) > 30 else ""))
     if lost:
         lines.append("  - 無くなった: " + "、".join(names.get(c, c) for c in lost[:30]) + (" ほか" if len(lost) > 30 else ""))
+    fy = current_fiscal_year()
+    ev_added = [r for _, label, a, _ in collected if "イベント" in label for r in a]
+    ev_removed = [r for _, label, _, rm in collected if "イベント" in label for r in rm]
+    na, oa, ua = hint_counts(ev_added, fy)
+    nr, orr, ur = hint_counts(ev_removed, fy)
+    lines += ["", f"- イベントのページ・詳細の年度の目安(今年度={fy}年度。題名・URL・抜粋・開催日から読み取り): 新しい {len(ev_added)}件(今年度以降 {na}・前年度以前 {oa}・不明 {ua})、無くなった {len(ev_removed)}件(今年度以降 {nr}・前年度以前 {orr}・不明 {ur})",
+              "  - 『無くなった』が前年度以前に偏っていれば、終わった大会のページが下げられた季節的な変化。今年度以降が多ければ、サイト側の変化や取り損ないを疑う"]
     lines += ["", f"新しい行・無くなった行のCSVは `{out_dir}/` にある。", ""]
     return "\n".join(lines)
 

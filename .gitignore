@@ -9,3 +9,5 @@ data/raw/
 # 結果JSONから再生成できるSQLite
 *.sqlite
 *.db
+# 調査のリクエストの記録(時刻つき。毎回変わるので入れない。実行のartifactにだけ残す。D-179)
+data/survey/*/*/_requests/

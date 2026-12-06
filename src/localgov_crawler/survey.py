@@ -160,6 +160,7 @@ class SurveyConfig:
     read_pdf: bool = False  # スポーツ関連のページから出るPDFを読む(D-144)
     ocr_pdf: bool = False  # 画像だけのPDFをOCRで読む(D-149。read_pdf が前提)
     robots_retry_wait: float = 20.0  # robots.txt に届かなかったときの、やり直しまでの待ち(秒)
+    late_retry: bool = False  # 実行の最後の『やり直しの回』(robots.txt に届かなかった自治体だけ、しばらく待ってもう一度。D-177)
     save_text: bool = False  # ワードがあったHTMLページの本文(文字に起こしたもの)を保存する(D-164)
     follow_external: bool = False  # スポーツ関連のページからリンクされた外部サイト(協会・指定管理者など)を少しだけ見る(D-161)
     max_external_pages: int = 12  # 1自治体あたり、外部サイトで取得するページ数の上限
@@ -550,6 +551,11 @@ def _pdf_priority(text: str, url: str, spec: KeywordSpec) -> int:
     return 1 if PDF_WORTHY.search(t) else 2
 
 
+def needs_late_retry(res: dict) -> bool:
+    """実行の最後にもう一度試す対象か。robots.txt に届かなかった自治体だけ(D-177)。ページを1つも取得していないので、規則(1ホスト1秒・不許可は取得しない)は何も変わらない。"""
+    return res.get("outcome") == "fetch_failed" and res.get("failure_class") == "robots_unreachable" and not res.get("late_retried")
+
+
 def survey_municipality(m: Municipality, result: dict | None, fetcher: Fetcher, spec: KeywordSpec, cfg: SurveyConfig) -> dict:
     started = _now()
     out: dict = {
@@ -557,7 +563,7 @@ def survey_municipality(m: Municipality, result: dict | None, fetcher: Fetcher, 
         "keyword": spec.name,
         "municipality": {"code": m.code, "name": m.name, "prefecture": m.prefecture_name, "scope": m.scope, "official_url": m.url},
         "run": {"route": cfg.route, "crawler_version": __version__, "started_at": started, "finished_at": "", "max_pages": cfg.max_pages, "max_event_pages": cfg.max_event_pages, "seed_depth": cfg.seed_depth, "compact": True},
-        "outcome": "", "failure_class": "", "found": False, "pdf_link_found": False, "hit_roles": [], "hit_kinds": [], "seeds": [], "pages": [], "nav_hits": [], "pdf_link_hits": [], "requests": [],
+        "outcome": "", "failure_class": "", "late_retried": cfg.late_retry, "found": False, "pdf_link_found": False, "hit_roles": [], "hit_kinds": [], "seeds": [], "pages": [], "nav_hits": [], "pdf_link_hits": [], "requests": [],
     }
     ctx = _Ctx(fetcher, cfg.pipeline_config())
     try:
@@ -901,12 +907,24 @@ def _drop_boilerplate(pages: list[dict], fetched: int) -> None:
             p["hit"], p["boilerplate"] = False, True
 
 
+REQUESTS_DIR = "_requests"
+# 実行のたびに必ず変わる項目(D-179)。リポジトリに入れるファイルからは外し、変わったかどうかの比べからも除く
+VOLATILE_RUN_KEYS = ("started_at", "finished_at", "request_count", "crawler_version", "headless")
+
+
 def write_survey(root: Path, survey: dict, prefecture_code: str) -> Path:
     base = Path(root) / survey["keyword"] / survey["run"]["route"]
     path = base / prefecture_code / f"{survey['municipality']['code']}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
-    body = {k: v for k, v in survey.items() if k not in ("pdf_texts", "page_texts")}
+    body = {k: v for k, v in survey.items() if k not in ("pdf_texts", "page_texts", "requests")}
     path.write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
+    if "requests" in survey:
+        # リクエストの記録(時刻・所要時間つき)は毎回変わり、結果の約4割を占める。リポジトリには入れず(.gitignore)、実行のartifactにだけ残す(D-179)。
+        # 取得ルールの遵守の計測(compliance)は、この記録から実行ごとに集計して data/summary/compliance/ に残す
+        rpath = base / REQUESTS_DIR / prefecture_code / f"{survey['municipality']['code']}.json"
+        rpath.parent.mkdir(parents=True, exist_ok=True)
+        rec = {"municipality": survey["municipality"], "robots_skipped": survey.get("robots_skipped", 0), "run": survey["run"], "requests": survey["requests"]}
+        rpath.write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     if "pdf_texts" in survey:
         # ワードのあったPDFの本文は、別のファイル(<route>/_pdftext/<県>/<自治体>.json)に保存する。毎回上書きするので、無くなったPDFは消える
         tpath = base / PDF_TEXT_DIR / prefecture_code / f"{survey['municipality']['code']}.json"
@@ -924,6 +942,61 @@ def write_survey(root: Path, survey: dict, prefecture_code: str) -> Path:
 
 PDF_TEXT_DIR = "_pdftext"
 PAGE_TEXT_DIR = "_pagetext"
+
+
+def stable_view(path: Path, obj):
+    """実行のたびに必ず変わる項目(時刻・所要時間など)を除いた、比べるための見かけ(D-179)。"""
+    if not isinstance(obj, dict):
+        return obj
+    kind = path.parent.parent.name  # <route>/<_pdftext|_pagetext|県コード>/<県>/<自治体>.json
+    view = dict(obj)
+    if kind in (PDF_TEXT_DIR, PAGE_TEXT_DIR):
+        view.pop("surveyed_at", None)
+        for key in ("pdfs", "pages"):
+            if key in view:
+                view[key] = [{k: v for k, v in p.items() if k != "fetched_at"} for p in view[key]]
+        return view
+    view.pop("requests", None)
+    if isinstance(view.get("run"), dict):
+        view["run"] = {k: v for k, v in view["run"].items() if k not in VOLATILE_RUN_KEYS}
+    return view
+
+
+def merge_survey_tree(src: Path, dst: Path) -> dict:
+    """実行結果の木(src)を data/survey(dst)に重ねる。内容が(時刻などを除いて)変わっていないファイルは上書きしない。
+    毎週すべてのファイルが書き換わってリポジトリが太るのを防ぐ(D-179)。リクエストの記録(_requests)は入れない。"""
+    import shutil
+    src, dst = Path(src), Path(dst)
+    n = {"copied": 0, "unchanged": 0, "new": 0, "skipped_requests": 0}
+    for f in sorted(p for p in src.rglob("*") if p.is_file()):
+        rel = f.relative_to(src)
+        if REQUESTS_DIR in rel.parts:
+            n["skipped_requests"] += 1
+            continue
+        target = dst / rel
+        if target.exists() and f.suffix == ".json":
+            try:
+                if stable_view(f, json.loads(f.read_text(encoding="utf-8"))) == stable_view(target, json.loads(target.read_text(encoding="utf-8"))):
+                    n["unchanged"] += 1
+                    continue
+            except (OSError, ValueError):
+                pass
+        n["new" if not target.exists() else "copied"] += 1
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(f, target)
+    return n
+
+
+def merge_compliance(parts: list[dict]) -> dict:
+    """compliance() の結果(route・シャードごと)を足し合わせる。"""
+    out = {"requests": 0, "timed_pairs": 0, "interval_violations": 0, "worst_gap": None, "reservation_fetched": 0, "robots_skipped": 0, "untimed_requests": 0}
+    for c in parts:
+        for k in ("requests", "timed_pairs", "interval_violations", "reservation_fetched", "robots_skipped", "untimed_requests"):
+            out[k] += c.get(k, 0)
+        w = c.get("worst_gap")
+        if w and (out["worst_gap"] is None or w[0] < out["worst_gap"][0]):
+            out["worst_gap"] = w
+    return out
 
 
 def load_page_texts(root: Path, keyword: str, route: str) -> list[dict]:

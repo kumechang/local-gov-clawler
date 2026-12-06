@@ -5,6 +5,8 @@
 検査: 根拠(evidence)が本文にそのまま存在するか / pdf_url が空でなく保存した本文にあるか / 自治体コードがあるか /
 日付の形式と period の整合 / 個人の連絡先らしきもの(携帯電話・メール)。問題があれば一覧にして、終了コード1を返す。
 """
+from __future__ import annotations
+
 import argparse
 import datetime
 import json
@@ -26,8 +28,20 @@ def norm(t: str) -> str:
     return re.sub(r"\s+", "", unicodedata.normalize("NFKC", t or ""))
 
 
-def load_texts(root: Path, keyword: str, routes: list[str], code: str) -> dict[str, str]:
-    """自治体コードの保存した本文(PDFとHTMLページ)を、URL → 本文(正規化済み)で返す。"""
+def load_snapshot(snapshot_dir: Path | None, code: str) -> dict[str, str]:
+    """AI抽出の根拠の周辺の本文(週次で本文が上書きされても残す。D-178)。URL → 周辺の本文をつないだもの(正規化済み)。"""
+    if not snapshot_dir or not code:
+        return {}
+    f = Path(snapshot_dir) / f"{code}.json"
+    if not f.exists():
+        return {}
+    d = json.loads(f.read_text(encoding="utf-8"))
+    return {url: norm(" ".join(x.get("excerpts", []))) for url, x in d.get("documents", {}).items()}
+
+
+def load_texts(root: Path, keyword: str, routes: list[str], code: str, snapshot_dir: Path | None = None) -> dict[str, str]:
+    """自治体コードの保存した本文(PDFとHTMLページ)を、URL → 本文(正規化済み)で返す。
+    週次で上書きされて無くなった本文は、根拠の周辺を残したスナップショットで補う(あれば。D-178)。"""
     from localgov_crawler import survey as sv
     out: dict[str, str] = {}
     for route in routes:
@@ -39,6 +53,9 @@ def load_texts(root: Path, keyword: str, routes: list[str], code: str) -> dict[s
             if r["municipality"]["code"] == code:
                 for p in r["pages"]:
                     out.setdefault(p["url"], norm(p["text"]))
+    for url, snap in load_snapshot(snapshot_dir, code).items():
+        # 今の本文に根拠が無くなっていても、スナップショットにあれば確認できる(つなげて持つ)
+        out[url] = (out.get(url, "") + " " + snap) if url in out else snap
     return out
 
 
@@ -95,10 +112,12 @@ def main() -> int:
     ap.add_argument("--routes-file")
     ap.add_argument("--routes", nargs="+")
     ap.add_argument("--surveys", default=str(ROOT / "data/survey"))
+    ap.add_argument("--evidence-dir", help="根拠の周辺の本文のスナップショット(既定: data/extract_ai/<keyword>_evidence)")
     a = ap.parse_args()
     routes = json.loads(Path(a.routes_file).read_text(encoding="utf-8"))["routes"] if a.routes_file else a.routes
     doc = json.loads(Path(a.result).read_text(encoding="utf-8"))
-    texts = load_texts(Path(a.surveys), a.keyword, routes, doc.get("municipality_code", ""))
+    snap = Path(a.evidence_dir) if a.evidence_dir else ROOT / "data" / "extract_ai" / f"{a.keyword}_evidence"
+    texts = load_texts(Path(a.surveys), a.keyword, routes, doc.get("municipality_code", ""), snap)
     problems = validate(doc, texts)
     n = sum(len(doc.get(k, [])) for k in EVIDENCE_FIELDS)
     print(f"行 {n}件(施設{len(doc.get('facilities', []))}・イベント{len(doc.get('events', []))}・団体{len(doc.get('organizations', []))})、問題 {len(problems)}件")

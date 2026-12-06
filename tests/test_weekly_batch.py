@@ -180,3 +180,33 @@ def test_discovery_options_flow_from_config_to_cli():
     assert batch["follow_external"] == "${{ matrix.follow_external }}" and batch["facility_max_pdfs"] == "${{ matrix.facility_max_pdfs }}"
     survey = (ROOT / ".github/workflows/survey.yml").read_text(encoding="utf-8")
     assert "--follow-external" in survey and '--max-pdfs "${MAX_PDFS:-20}"' in survey
+
+
+def test_compliance_summary_files_are_added_up_by_the_report(tmp_path):
+    """取得ルールの遵守は、routeごとの集計ファイル(D-179)を足し合わせてレポートに出す。リクエストの記録が無くても出せる。"""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("weekly_report_mod", ROOT / "scripts" / "weekly_report.py")
+    wr = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(wr)
+    d = tmp_path / "data/summary/compliance/grandgolf"
+    d.mkdir(parents=True)
+    (d / "weekly_pdf_aichi.json").write_text(json.dumps({"requests": 10, "timed_pairs": 6, "interval_violations": 0, "worst_gap": None, "reservation_fetched": 0, "robots_skipped": 2, "untimed_requests": 1, "surveyed_on": "2026-12-12"}), encoding="utf-8")
+    (d / "weekly_ev_aichi.json").write_text(json.dumps({"requests": 5, "timed_pairs": 3, "interval_violations": 0, "worst_gap": None, "reservation_fetched": 0, "robots_skipped": 1, "untimed_requests": 0, "surveyed_on": "2026-12-12"}), encoding="utf-8")
+    c, days = wr.load_compliance(tmp_path, "grandgolf", ["weekly_pdf_aichi", "weekly_ev_aichi"], [])
+    assert c["requests"] == 15 and c["timed_pairs"] == 9 and c["robots_skipped"] == 3 and days == "2026-12-12"
+    text = "\n".join(wr.compliance_section(c, days))
+    assert "計測日: 2026-12-12" in text and "**0** / 9組" in text
+
+
+def test_weekly_diff_year_hint():
+    """ページの年度の目安(D-180): 令和・西暦・R表記・開催日(4月始まりの年度)から読み取り、書いてあるうち一番新しいものを返す。"""
+    import datetime
+    d = load("weekly_diff")
+    assert d.year_hint({"page_title": "令和7年度 第33回市民グラウンド・ゴルフ大会"}) == 2025
+    assert d.year_hint({"page_title": "R8年度施設利用予約状況", "page_url": "https://x.jp/2025/a.html"}) == 2026
+    assert d.year_hint({"event_name": "春季大会", "date_start": "2026-02-22"}) == 2025  # 2月は前年度
+    assert d.year_hint({"date_start": "2026-10-11"}) == 2026
+    assert d.year_hint({"page_title": "令和元年度 大会"}) == 2019
+    assert d.year_hint({"page_title": "お知らせ"}) is None
+    assert d.current_fiscal_year(datetime.date(2026, 12, 6)) == 2026 and d.current_fiscal_year(datetime.date(2027, 3, 31)) == 2026
+    assert d.hint_counts([{"page_title": "令和8年度"}, {"page_title": "令和6年度"}, {"page_title": "x"}], 2026) == (1, 1, 1)

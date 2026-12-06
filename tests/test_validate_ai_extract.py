@@ -70,3 +70,35 @@ def test_build_ai_extract_csv(tmp_path):
     assert "イベント,11239,坂戸市,x" in allcsv and (tmp_path / "out" / "grandgolf_ai_documents.csv").exists()
     text = (tmp_path / "out" / "grandgolf_ai_events.csv").read_text(encoding="utf-8-sig")
     assert "11239,坂戸市,x" in text and "2026-04-29" in text
+
+
+# --- 根拠の周辺の本文のスナップショット(D-178) ---
+spec2 = importlib.util.spec_from_file_location("snapshot_ai_evidence", ROOT / "scripts" / "snapshot_ai_evidence.py")
+snap = importlib.util.module_from_spec(spec2)
+spec2.loader.exec_module(snap)
+
+LONG = "前置き。" * 200 + "第1多目的運動場 ★8 グラウンド・ゴルフ体験\n令和8年4月29日(水)8:30~正午" + "後ろ。" * 200
+
+
+def test_excerpt_keeps_only_the_window_around_the_evidence():
+    ex = snap.excerpt(LONG, "グラウンド・ゴルフ体験 令和8年4月29日(水)8:30~正午", window=20)
+    assert ex is not None and "グラウンド・ゴルフ体験" in ex and len(ex) < 120
+    assert snap.excerpt(LONG, "本文に無い文", window=20) is None
+
+
+def test_merge_excerpts_does_not_duplicate_overlapping_ranges():
+    assert snap.merge_excerpts(["abc"], "abcdef") == ["abcdef"]
+    assert snap.merge_excerpts(["abcdef"], "abc") == ["abcdef"]
+    assert snap.merge_excerpts(["abc"], "xyz") == ["abc", "xyz"]
+
+
+def test_snapshot_lets_validation_pass_after_the_text_is_overwritten(tmp_path):
+    d = doc(evidence="グラウンド・ゴルフ体験 令和8年4月29日(水)8:30~正午")
+    s = snap.snapshot_one(d, {URL: [LONG]}, None, "2026-12-06", window=30)
+    assert URL in s["documents"] and s["documents"][URL]["excerpts"]
+    (tmp_path / "11239.json").write_text(json.dumps(s, ensure_ascii=False), encoding="utf-8")
+    # 本文が週次で上書きされて無くなったとする(survey側の本文は空)
+    texts = mod.load_texts(tmp_path / "nosurvey", "grandgolf", [], "11239", tmp_path)
+    assert URL in texts and mod.validate(d, texts) == []
+    # 根拠が本文に無ければ、スナップショットにも無い
+    assert snap.snapshot_one(doc(evidence="本文に無い"), {URL: [LONG]}, s, "2026-12-07")["documents"][URL]["excerpts"] == s["documents"][URL]["excerpts"]

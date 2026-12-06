@@ -133,3 +133,12 @@ JSONだけを返す(前後に説明を書かない)。形式:
 
 愛知・福井・埼玉の保存済みPDF(88件)で試し、各種類(施設・イベント・団体)から数行ずつを、
 URL付きでユーザーに確認してもらってから、全国に広げる。
+
+## 行を書いたあとの手順(D-178)
+
+保存した本文は週次で上書きされ、ワードが無くなった自治体の本文は消える。行を書いたら、**本文が上書きされる前に**、根拠の周辺を残す。
+
+1. `python3 scripts/validate_ai_extract.py result.json --keyword grandgolf --routes-file config/survey_sets/weekly_facility.json`(検査0件)
+2. `python3 scripts/snapshot_ai_evidence.py --keyword grandgolf`(根拠の前後300文字を `data/extract_ai/grandgolf_evidence/` に残す。既にあるものは消さない)
+3. 表のJSONとスナップショットを一緒にコミットする。過去の本文は `--surveys 新しい順に複数` で、過去のコミットから取り出した本文も渡せる。
+
