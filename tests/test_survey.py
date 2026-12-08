@@ -638,3 +638,78 @@ def test_save_text_is_wired_to_weekly_surveys():
     assert "--save-text" in survey and "SAVE_TEXT" in survey
     batch = (root / ".github/workflows/weekly-batch.yml").read_text(encoding="utf-8")
     assert batch.count("page-index") == 2
+
+
+def test_late_retry_second_round_and_candidates():
+    """実行の最後のやり直しの回(D-177): robots.txt に届かなかった自治体だけが対象で、やり直しの回で届けば調査できる。"""
+    import dataclasses
+    import httpx
+    from localgov_crawler.fetcher import Fetcher
+    state = {"n": 0}
+
+    def handler(request):
+        if request.url.path == "/robots.txt":
+            state["n"] += 1
+            return httpx.Response(503) if state["n"] <= 4 else httpx.Response(404)  # 最初の回(再試行を含む4回)は不通、やり直しの回で届く
+        return httpx.Response(200, headers={"content-type": HTML}, content="<html><title>スポーツ</title><body><main>グランドゴルフ場あり</main></body></html>".encode())
+
+    r = result(cands=[("スポーツ", "https://www.city.example.jp/sports/")])
+    cfg = sv.SurveyConfig(retry_wait=0, robots_retry_wait=0)
+    first = sv.survey_municipality(M, r, Fetcher(min_interval=0, transport=httpx.MockTransport(handler)), SPEC, cfg)
+    assert first["failure_class"] == "robots_unreachable" and not first["pages"] and sv.needs_late_retry(first)
+    second = sv.survey_municipality(M, r, Fetcher(min_interval=0, transport=httpx.MockTransport(handler)), SPEC, dataclasses.replace(cfg, late_retry=True))
+    assert second["outcome"] == "surveyed" and second["found"] and second["late_retried"] and not sv.needs_late_retry(second)
+    # 他の失敗や、やり直し済みのものは対象にしない
+    assert not sv.needs_late_retry({"outcome": "fetch_failed", "failure_class": "top_fetch_http_403"})
+    assert not sv.needs_late_retry({"outcome": "fetch_failed", "failure_class": "robots_unreachable", "late_retried": True})
+
+
+# --- 毎週のリポジトリの増加を抑える(D-179) ---
+def _survey_dict(finished="2026-12-05T10:00:00Z", reqs=None, hit=True):
+    return {"keyword": "grandgolf", "municipality": {"code": "23100", "name": "名古屋市", "prefecture": "愛知県", "scope": "municipality", "official_url": "https://x.jp/"},
+            "run": {"route": "weekly_pdf_aichi", "crawler_version": "1", "started_at": finished, "finished_at": finished, "request_count": 2, "compact": True},
+            "outcome": "surveyed", "found": hit, "pages": [{"url": "https://x.jp/a", "hit": hit, "role": "listing"}], "robots_skipped": 1,
+            "requests": reqs if reqs is not None else [{"url": "https://x.jp/robots.txt", "t": 1000.5, "elapsed_ms": 10}, {"url": "https://x.jp/a", "t": 1001.6, "elapsed_ms": 12}],
+            "pdf_texts": [{"url": "https://x.jp/a.pdf", "text": "グラウンド・ゴルフ", "fetched_at": finished}], "page_texts": [{"url": "https://x.jp/a", "text": "本文", "fetched_at": finished}]}
+
+
+def test_write_survey_keeps_requests_out_of_the_committed_file(tmp_path):
+    s = _survey_dict()
+    p = sv.write_survey(tmp_path, s, "23")
+    body = json.loads(p.read_text(encoding="utf-8"))
+    assert "requests" not in body and body["robots_skipped"] == 1
+    side = json.loads((tmp_path / "grandgolf" / "weekly_pdf_aichi" / sv.REQUESTS_DIR / "23" / "23100.json").read_text(encoding="utf-8"))
+    assert len(side["requests"]) == 2 and side["municipality"]["code"] == "23100"
+    assert sv.compliance([side])["timed_pairs"] == 1  # 取得ルールの計測は、リクエストの記録から行える
+
+
+def test_merge_survey_tree_skips_unchanged_files_and_request_logs(tmp_path):
+    import shutil
+    old = tmp_path / "data"
+    sv.write_survey(old, _survey_dict("2026-11-28T10:00:00Z"), "23")
+    new = tmp_path / "collected"
+    sv.write_survey(new, _survey_dict("2026-12-05T11:11:11Z", reqs=[{"url": "https://x.jp/a", "t": 2000.0}]), "23")
+    n = sv.merge_survey_tree(new, old)
+    # 時刻・リクエストの記録だけが違うので、どれも上書きしない
+    assert n["copied"] == 0 and n["new"] == 0 and n["unchanged"] >= 3 and n["skipped_requests"] == 1
+    kept = json.loads((old / "grandgolf" / "weekly_pdf_aichi" / "23" / "23100.json").read_text(encoding="utf-8"))
+    assert kept["run"]["finished_at"] == "2026-11-28T10:00:00Z"
+    side = json.loads((old / "grandgolf" / "weekly_pdf_aichi" / sv.REQUESTS_DIR / "23" / "23100.json").read_text(encoding="utf-8"))
+    assert side["requests"][0]["t"] == 1000.5  # 新しいリクエストの記録(t=2000.0)は重ねない
+    # 内容が変われば上書きする(本文も、ページの結果も)
+    shutil.rmtree(new)
+    changed = _survey_dict("2026-12-12T09:00:00Z", hit=False)
+    changed["pdf_texts"][0]["text"] = "内容が変わった"
+    sv.write_survey(new, changed, "23")
+    n = sv.merge_survey_tree(new, old)
+    assert n["copied"] >= 2
+    assert json.loads((old / "grandgolf" / "weekly_pdf_aichi" / "23" / "23100.json").read_text(encoding="utf-8"))["found"] is False
+    txt = json.loads((old / "grandgolf" / "weekly_pdf_aichi" / sv.PDF_TEXT_DIR / "23" / "23100.json").read_text(encoding="utf-8"))
+    assert txt["pdfs"][0]["text"] == "内容が変わった"
+
+
+def test_merge_compliance_adds_up_routes():
+    a = {"requests": 10, "timed_pairs": 5, "interval_violations": 0, "worst_gap": [1.0, "1", "a.jp"], "reservation_fetched": 0, "robots_skipped": 1, "untimed_requests": 2}
+    b = {"requests": 4, "timed_pairs": 2, "interval_violations": 1, "worst_gap": [0.5, "2", "b.jp"], "reservation_fetched": 1, "robots_skipped": 0, "untimed_requests": 0}
+    c = sv.merge_compliance([a, b])
+    assert c["requests"] == 14 and c["timed_pairs"] == 7 and c["interval_violations"] == 1 and c["worst_gap"][0] == 0.5 and c["reservation_fetched"] == 1 and c["robots_skipped"] == 1

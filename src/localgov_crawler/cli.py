@@ -3,10 +3,13 @@ from __future__ import annotations
 
 import argparse
 import csv
+import dataclasses
+import datetime
 import json
 import os
 import sys
 import threading
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -191,8 +194,9 @@ def cmd_survey(args) -> int:
     out = Path(args.out)
     lock = threading.Lock()
     counter = [0]
+    late: list = []  # robots.txt に届かなかった自治体(実行の最後にもう一度試す。D-177)
 
-    def work(group):
+    def work(group, cfg=cfg):
         f = Fetcher(user_agent=build_user_agent(contact), proxy=proxy, min_interval=args.interval, max_bytes=8_000_000 if args.read_pdf else 5_000_000)
         hl = None
         try:
@@ -210,6 +214,8 @@ def cmd_survey(args) -> int:
                 sv.write_survey(out, res, m.prefecture_code)
                 with lock:
                     counter[0] += 1
+                    if sv.needs_late_retry(res):
+                        late.append(m)
                     print(f"[{counter[0]}/{len(sel)}] {m.code} {m.name}: {res['outcome']} found={res['found']} pages={res.get('pages_fetched', 0)} {res['failure_class']}".strip(), flush=True)
         finally:
             f.close()
@@ -219,6 +225,15 @@ def cmd_survey(args) -> int:
     with ThreadPoolExecutor(max_workers=args.workers) as ex:
         for fut in as_completed([ex.submit(work, g) for g in group_by_host(sel)]):
             fut.result()
+    if late and args.late_retry_wait >= 0:
+        # 一時的に不通だったかもしれない自治体だけ、しばらく待って最後にもう一度試す(D-177)。待つのは1回だけ。それでも届かなければ取得しない
+        print(f"やり直しの回: robots.txt に届かなかった {len(late)} 自治体を {args.late_retry_wait:.0f} 秒待ってからもう一度試す", flush=True)
+        time.sleep(args.late_retry_wait)
+        retry_cfg = dataclasses.replace(cfg, late_retry=True)
+        todo, late[:] = list(late), []
+        with ThreadPoolExecutor(max_workers=args.workers) as ex:
+            for fut in as_completed([ex.submit(work, g, retry_cfg) for g in group_by_host(todo)]):
+                fut.result()
     return 0
 
 
@@ -236,6 +251,32 @@ def cmd_survey_summary(args) -> int:
     text = sv.summary_markdown(rows, args.keyword)
     (out / f"{stem}.md").write_text(text, encoding="utf-8")
     print(text)
+    return 0
+
+
+def cmd_survey_merge(args) -> int:
+    """実行結果の木を data/survey に重ねる。内容が変わっていないファイルは上書きしない(D-179)。"""
+    from . import survey as sv
+    n = sv.merge_survey_tree(Path(args.src), Path(args.dst))
+    print(f"重ねた: 新規 {n['new']}、更新 {n['copied']}、変わらず(上書きしない) {n['unchanged']}、リクエスト記録(入れない) {n['skipped_requests']}")
+    return 0
+
+
+def cmd_survey_compliance(args) -> int:
+    """リクエストの記録(_requests)から、取得ルールの遵守を集計して data/summary/compliance/<keyword>/<route>.json に書く(D-179)。"""
+    from . import survey as sv
+    base = Path(args.collected) / args.keyword / args.route / sv.REQUESTS_DIR
+    recs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(base.glob("*/*.json"))]
+    if not recs:
+        print(f"compliance {args.route}: リクエストの記録が無いので集計しない(前回の集計をそのまま残す)")
+        return 0
+    c = sv.compliance(recs)
+    c["surveyed_on"] = datetime.date.today().isoformat()
+    c["municipalities"] = len(recs)
+    out = Path(args.out) / args.keyword
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"{args.route}.json").write_text(json.dumps(c, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"compliance {args.route}: 自治体{len(recs)}、リクエスト{c['requests']}、間隔違反 {c['interval_violations']}/{c['timed_pairs']}、予約・ログインらしいURL {c['reservation_fetched']}")
     return 0
 
 
@@ -587,7 +628,17 @@ def main(argv: list[str] | None = None) -> int:
     sp.add_argument("--ocr-pdf", action="store_true", help="画像だけのPDFをOCRで読む(D-149。--read-pdf が前提。tesseract か rapidocr が必要)")
     sp.add_argument("--read-pdf", action="store_true", help="スポーツ関連のページから出るPDFを読む(D-144。要 pypdfium2 か pypdf)")
     sp.add_argument("--event-focus", action="store_true", help="イベント専用の探索(D-141): イベント・お知らせ・カレンダーを入口にし、イベントのページを優先する")
+    sp.add_argument("--late-retry-wait", type=float, default=180.0, help="実行の最後に、robots.txt に届かなかった自治体だけをもう一度試すまでの待ち(秒。D-177)。負の値でやり直さない")
     sp.set_defaults(fn=cmd_survey)
+
+    sp = sub.add_parser("survey-merge")
+    sp.add_argument("--src", default="collected"); sp.add_argument("--dst", default="data/survey")
+    sp.set_defaults(fn=cmd_survey_merge)
+
+    sp = sub.add_parser("survey-compliance")
+    sp.add_argument("--collected", default="collected"); sp.add_argument("--keyword", required=True); sp.add_argument("--route", required=True)
+    sp.add_argument("--out", default="data/summary/compliance")
+    sp.set_defaults(fn=cmd_survey_compliance)
 
     sp = sub.add_parser("survey-summary")
     sp.add_argument("--surveys", default="data/survey"); sp.add_argument("--keyword", required=True); sp.add_argument("--route", required=True)

@@ -32,6 +32,9 @@ def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int)
     ext_pages = [p for s_ in surveys for p in s_["pages"] if p.get("role") == "external"]
     ext_munis = {s_["municipality"]["code"] for s_ in surveys if s_.get("external_found")}
     retried = sum(1 for s_ in surveys if s_.get("robots_retried"))
+    late_tried = [s_ for s_ in surveys if s_.get("late_retried")]  # 実行の最後のやり直しの回(D-177)
+    late_ok = sum(1 for s_ in late_tried if s_.get("outcome") == "surveyed")
+    robots_failed = sum(1 for s_ in surveys if s_.get("failure_class") == "robots_unreachable")
     seed_modes = Counter(s_.get("seed_mode", "") for s_ in surveys if s_.get("seed_mode") not in ("normal", "", None))
     lines = [f"### {title}", "", f"- 結果がある自治体: {len(rows)} / 対象 {n_target}", f"- 調査できた: {len(surveyed)} ({(len(surveyed) / n_target if n_target else 0):.1%})",
              f"- ワードがあった自治体: {len(found)}", f"- 上限で止まった: {len(capped_all)} ({(len(capped_all) / len(surveyed) if surveyed else 0):.2%})(うち max_pages {len(capped)}、max_requests {stopped.get('max_requests', 0)})", f"- PDFのページ: {pdf_pages}(うちOCRで読んだ {ocr_pages})"]
@@ -39,6 +42,10 @@ def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int)
         lines.append(f"- 外部サイトのページ: {len(ext_pages)}({len({p['external_host'] for p in ext_pages})}ホスト)、外部サイトにワードがあった自治体: {len(ext_munis)}")
     if retried:
         lines.append(f"- ロボットファイルをやり直して届いた自治体: {retried}")
+    if late_tried:
+        lines.append(f"- 最後のやり直しの回(ロボットファイルに届かなかった自治体): 試した {len(late_tried)}、届いて調べられた {late_ok}、それでも届かない {len(late_tried) - late_ok}")
+    elif robots_failed:
+        lines.append(f"- ロボットファイルに届かず調べられなかった自治体: {robots_failed}")
     if seed_modes:
         lines.append("- 入口の作り直し: " + "、".join(f"{k} {v}" for k, v in seed_modes.most_common()))
     if outcomes:
@@ -46,11 +53,28 @@ def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int)
     return lines + [""]
 
 
-def compliance_section(surveys: list[dict]) -> list[str]:
+def load_compliance(root: Path, keyword: str, route_names: list[str], surveys: list[dict]) -> tuple[dict, str]:
+    """取得ルールの遵守の集計。routeごとの集計(data/summary/compliance/<keyword>/<route>.json、D-179)を足し合わせる。
+    集計が無いrouteは、調査の結果にリクエストの記録が残っていればそこから数える(古い形式)。(集計, 計測日の範囲)を返す。"""
     from localgov_crawler import survey as sv
-    c = sv.compliance(surveys)
+    parts, days, rest = [], [], []
+    for r in route_names:
+        f = root / "data/summary/compliance" / keyword / f"{r}.json"
+        if f.exists():
+            d = json.loads(f.read_text(encoding="utf-8"))
+            parts.append(d)
+            days.append(d.get("surveyed_on", ""))
+        else:
+            rest.append(r)
+    if rest:
+        parts.append(sv.compliance([s for s in surveys if s["run"]["route"] in set(rest)]))
+    days = sorted(x for x in days if x)
+    return sv.merge_compliance(parts), (f"{days[0]}〜{days[-1]}" if days and days[0] != days[-1] else (days[0] if days else ""))
+
+
+def compliance_section(c: dict, days: str = "") -> list[str]:
     timed = c["requests"] - c["untimed_requests"]
-    lines = ["### 取得ルールの遵守", "", f"- リクエスト {c['requests']}(うち送信時刻を記録 {timed})", f"- 同じホストへの連続リクエストの間隔が1秒未満(0.95秒未満): **{c['interval_violations']}** / {c['timed_pairs']}組"
+    lines = ["### 取得ルールの遵守", ""] + ([f"- 計測日: {days}"] if days else []) + [f"- リクエスト {c['requests']}(うち送信時刻を記録 {timed})", f"- 同じホストへの連続リクエストの間隔が1秒未満(0.95秒未満): **{c['interval_violations']}** / {c['timed_pairs']}組"
              + (f"(最小 {c['worst_gap'][0]}秒 自治体{c['worst_gap'][1]} {c['worst_gap'][2]})" if c["worst_gap"] else ""),
              f"- 予約・ログインらしいURLの取得: **{c['reservation_fetched']}**", f"- robots.txt の不許可で飛ばした回数: {c['robots_skipped']}"]
     if c["untimed_requests"]:
@@ -76,7 +100,7 @@ def build(cfg: dict, week: str, root: Path = ROOT) -> str:
     pdf_hit = {s_["municipality"]["code"] for s_ in fac if any(p.get("role") == "pdf" and p.get("hit") for p in s_["pages"])}
     non_pdf = {s_["municipality"]["code"] for s_ in fac + evs if s_.get("nav_hits") or any(p.get("hit") and p.get("role") != "pdf" for p in s_["pages"])}
     lines += [f"- どちらかでワードがあった自治体(重複なし): {len(both)}", f"- 外部サイトだけで見つかった自治体(上の数に含まない): {len(ext_only)}", f"- PDFだけで見つかった自治体(上の数に含む): {len(pdf_hit - non_pdf)}", ""]
-    lines += compliance_section(fac + evs)
+    lines += compliance_section(*load_compliance(root, keyword, routes(cfg, "facility") + routes(cfg, "event"), fac + evs))
     drows = [row for r in routes(cfg, "detail") for rec in ex.load_extracts(root / "data/extract", keyword, r) for row in ex.detail_rows(rec)]
     erows = [row for r in routes(cfg, "detail") for rec in evm.load_events(root / "data/events", keyword, r) for row in evm.event_rows(rec)]
     lines += ["## 施設の詳細", "", f"- 行数: {len(drows)}({len({r['municipality_code'] for r in drows})}自治体)", f"- 住所あり: {sum(1 for r in drows if r['address'])}、電話あり: {sum(1 for r in drows if r['phone'])}", "",
