@@ -1,14 +1,14 @@
 ﻿municipality_code,municipality_name,prefecture,outcome,found,pdf_link_found,hit_pages,hit_kinds,hit_roles,pages_fetched,stopped,nav_hits,pdf_link_hits,first_hit_url,first_hit_role,first_hit_kind,first_hit_title,first_hit_snippet
-47201,那覇市,沖縄県,surveyed,False,False,0,,,222,exhausted,0,0,,,,,
-47205,宜野湾市,沖縄県,surveyed,False,False,0,,,60,exhausted,0,0,,,,,
+47201,那覇市,沖縄県,surveyed,False,False,0,,,240,exhausted,0,0,,,,,
+47205,宜野湾市,沖縄県,surveyed,False,False,0,,,61,exhausted,0,0,,,,,
 47207,石垣市,沖縄県,surveyed,False,False,0,,,30,exhausted,0,0,,,,,
-47208,浦添市,沖縄県,surveyed,True,False,2,event|facility,event|facility,287,exhausted,0,0,https://www.city.urasoe.lg.jp/doc/2025030500083/,facility,facility,浦添ふ頭南緑地(A)多目的広場の優先利用について | 浦添市,【多目的広場B】少年野球、サッカー、ソフトボール、グラウンドゴルフ等
+47208,浦添市,沖縄県,surveyed,True,False,2,event|facility,event|facility,288,exhausted,0,0,https://www.city.urasoe.lg.jp/doc/2025030500083/,facility,facility,浦添ふ頭南緑地(A)多目的広場の優先利用について | 浦添市,【多目的広場B】少年野球、サッカー、ソフトボール、グラウンドゴルフ等
 47209,名護市,沖縄県,surveyed,False,False,0,,,147,exhausted,0,0,,,,,
-47210,糸満市,沖縄県,surveyed,False,False,0,,,242,exhausted,0,0,,,,,
-47211,沖縄市,沖縄県,surveyed,True,False,2,organization|other,event,435,exhausted,0,0,https://www.city.okinawa.okinawa.jp/k030/sportsbunka/sports/sportssuishin/164.html,event,organization,スポーツ推進委員を募集しています! | 沖縄市役所,カローリングや5色綱引き等の新しい種目やグラウンドゴルフの様な定着している種目、昔懐かしい種目もニュースポーツに含ま
-47212,豊見城市,沖縄県,surveyed,False,False,0,,,70,exhausted,0,0,,,,,
-47213,うるま市,沖縄県,surveyed,False,False,0,,,203,exhausted,0,0,,,,,
-47214,宮古島市,沖縄県,surveyed,False,False,0,,,85,exhausted,0,0,,,,,
+47210,糸満市,沖縄県,surveyed,False,False,0,,,249,exhausted,0,0,,,,,
+47211,沖縄市,沖縄県,surveyed,True,False,2,organization|other,event,429,exhausted,0,0,https://www.city.okinawa.okinawa.jp/k030/sportsbunka/sports/sportssuishin/164.html,event,organization,スポーツ推進委員を募集しています! | 沖縄市役所,カローリングや5色綱引き等の新しい種目やグラウンドゴルフの様な定着している種目、昔懐かしい種目もニュースポーツに含ま
+47212,豊見城市,沖縄県,surveyed,False,False,0,,,67,exhausted,0,0,,,,,
+47213,うるま市,沖縄県,surveyed,False,False,0,,,184,exhausted,0,0,,,,,
+47214,宮古島市,沖縄県,surveyed,False,False,0,,,83,exhausted,0,0,,,,,
 47215,南城市,沖縄県,no_seed,False,False,0,,,0,,0,0,,,,,
 47301,国頭村,沖縄県,surveyed,False,False,0,,,135,exhausted,0,0,,,,,
 47302,大宜味村,沖縄県,surveyed,False,False,0,,,22,exhausted,0,0,,,,,
@@ -24,19 +24,19 @@
 47326,北谷町,沖縄県,surveyed,True,False,1,event,event,277,exhausted,0,0,https://www.chatan.jp/kosodate/kyouiku/sports/taikai_event/shaktai220.html,event,event,令和8年度「第47回北谷町民運動会」開催しました! 北谷町公式ホームページ,菓子取り競争や小学生リレー、少年団体リレーに加え、北谷音頭やグラウンドゴルフリレーではおじいちゃん・おばあちゃんの元気な姿が見られました
 47327,北中城村,沖縄県,surveyed,False,False,0,,,54,exhausted,0,0,,,,,
 47328,中城村,沖縄県,surveyed,False,False,0,,,51,exhausted,0,0,,,,,
-47329,西原町,沖縄県,surveyed,False,False,0,,,136,exhausted,0,0,,,,,
-47348,与那原町,沖縄県,surveyed,True,False,1,other,event,85,exhausted,0,0,https://www.town.yonabaru.okinawa.jp/soshiki/17/11222.html,event,other,令和8年度御万人すりてぃクリーン・グリーン・グレイシャス(CGG)運動 - 与那原町ホームページ,ーム、カレーパーティー、餅つき大会、クリスマス会、花の植栽、グランドゴルフ大会など)。
-47350,南風原町,沖縄県,surveyed,True,False,3,event|other,event,300,exhausted,0,0,https://www.town.haebaru.lg.jp/soshiki/17/3358.html,event,event,第23回南風原町シニアスポーツ大会結果報告! - 南風原町ホームページ(教育総務課),27年5月15日(金曜日)午前9時より黄金森公園陸上競技場(グランドゴルフ)、花・水・緑の大回廊公園(ペタンク)にて第23回南風原町シ
+47329,西原町,沖縄県,surveyed,False,False,0,,,137,exhausted,0,0,,,,,
+47348,与那原町,沖縄県,surveyed,True,False,1,other,event,86,exhausted,0,0,https://www.town.yonabaru.okinawa.jp/soshiki/17/11222.html,event,other,令和8年度御万人すりてぃクリーン・グリーン・グレイシャス(CGG)運動 - 与那原町ホームページ,ーム、カレーパーティー、餅つき大会、クリスマス会、花の植栽、グランドゴルフ大会など)。
+47350,南風原町,沖縄県,surveyed,True,False,3,event|other,event,301,exhausted,0,0,https://www.town.haebaru.lg.jp/soshiki/17/3358.html,event,event,第23回南風原町シニアスポーツ大会結果報告! - 南風原町ホームページ(教育総務課),27年5月15日(金曜日)午前9時より黄金森公園陸上競技場(グランドゴルフ)、花・水・緑の大回廊公園(ペタンク)にて第23回南風原町シ
 47353,渡嘉敷村,沖縄県,surveyed,False,False,0,,,14,exhausted,0,0,,,,,
 47354,座間味村,沖縄県,surveyed,False,False,0,,,49,exhausted,0,0,,,,,
 47355,粟国村,沖縄県,surveyed,False,False,0,,,12,exhausted,0,0,,,,,
 47356,渡名喜村,沖縄県,surveyed,False,False,0,,,16,exhausted,0,0,,,,,
-47357,南大東村,沖縄県,surveyed,True,False,1,facility,event,79,exhausted,0,0,https://www.vill.minamidaito.okinawa.jp/page/567.html,event,facility,ふれあい広場 - 南大東村ホームページ(総務課),り、産業祭り・納涼祭りのイベント会場、豊年祭の演芸会場の他、グラウンドゴルフなど村民の憩いの場として利用されています。
+47357,南大東村,沖縄県,surveyed,True,False,1,facility,event,80,exhausted,0,0,https://www.vill.minamidaito.okinawa.jp/page/567.html,event,facility,ふれあい広場 - 南大東村ホームページ(総務課),り、産業祭り・納涼祭りのイベント会場、豊年祭の演芸会場の他、グラウンドゴルフなど村民の憩いの場として利用されています。
 47358,北大東村,沖縄県,surveyed,True,False,1,facility,listing,9,exhausted,0,0,https://vill.kitadaito.okinawa.jp/mokuteki/shisetsu/sougoundoukouen.html,listing,facility,総合運動公園 | 北大東村,グラウンドゴルフ場
 47359,伊平屋村,沖縄県,surveyed,False,False,0,,,51,exhausted,0,0,,,,,
 47360,伊是名村,沖縄県,surveyed,False,False,0,,,4,exhausted,0,0,,,,,
-47361,久米島町,沖縄県,surveyed,False,False,0,,,208,exhausted,0,0,,,,,
-47362,八重瀬町,沖縄県,surveyed,False,False,0,,,163,exhausted,0,0,,,,,
+47361,久米島町,沖縄県,surveyed,False,False,0,,,210,exhausted,0,0,,,,,
+47362,八重瀬町,沖縄県,surveyed,False,False,0,,,162,exhausted,0,0,,,,,
 47375,多良間村,沖縄県,surveyed,False,False,0,,,9,exhausted,0,0,,,,,
 47381,竹富町,沖縄県,surveyed,False,False,0,,,34,exhausted,0,0,,,,,
 47382,与那国町,沖縄県,surveyed,False,False,0,,,53,exhausted,0,0,,,,,
