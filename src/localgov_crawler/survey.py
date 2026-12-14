@@ -723,6 +723,8 @@ def _survey(m: Municipality, result: dict | None, ctx: _Ctx, spec: KeywordSpec, 
         robots = ctx.load_robots(m.url)
         if robots.unreachable:
             out["outcome"], out["failure_class"] = "fetch_failed", "robots_unreachable"
+            # 届かなかった原因(tls・dns・timeout・http_5xx など)。週次レポートで内訳を出す(D-183)
+            out["robots_error"] = next((q.get("error_class") or f"http_{q.get('status')}" for q in reversed(ctx.log) if q.get("url", "").endswith("/robots.txt")), "")
             return
         out["robots_retried"] = True
     site_host = base_host(m.url)
@@ -908,6 +910,19 @@ def _drop_boilerplate(pages: list[dict], fetched: int) -> None:
 
 
 REQUESTS_DIR = "_requests"
+
+
+def page_stats(pages: list[dict]) -> dict:
+    """取得したページの数の要約(D-182)。レポートが、ワードが無かったページの記録なしで数えられるようにする。"""
+    ext = [p for p in pages if p.get("role") == "external"]
+    pdf = [p for p in pages if p.get("role") == "pdf"]
+    return {"fetched": len(pages), "pdf_pages": len(pdf), "ocr_pages": sum(1 for p in pdf if p.get("ocr")), "external_pages": len(ext),
+            "external_hosts": sorted({p.get("external_host", "") for p in ext if p.get("external_host")})}
+
+
+def stats_of(s: dict) -> dict:
+    """調査の結果から page_stats を得る。新しい形式なら書いてある要約、古い形式(全ページの記録つき)なら数え直す。"""
+    return s["page_stats"] if "page_stats" in s else page_stats(s.get("pages", []))
 # 実行のたびに必ず変わる項目(D-179)。リポジトリに入れるファイルからは外し、変わったかどうかの比べからも除く
 VOLATILE_RUN_KEYS = ("started_at", "finished_at", "request_count", "crawler_version", "headless")
 
@@ -917,13 +932,20 @@ def write_survey(root: Path, survey: dict, prefecture_code: str) -> Path:
     path = base / prefecture_code / f"{survey['municipality']['code']}.json"
     path.parent.mkdir(parents=True, exist_ok=True)
     body = {k: v for k, v in survey.items() if k not in ("pdf_texts", "page_texts", "requests")}
+    all_pages = survey.get("pages", [])
+    if "page_stats" not in survey:
+        # ワードが無かったページの記録(取得したページの大半。内容が毎週のように変わる)は、リポジトリに入れない(D-182)。
+        # 入れるのは、ワードがあったページと、数の要約(page_stats)だけ。全ページの記録は実行のartifactにだけ残す
+        body["pages"] = [p for p in all_pages if p.get("hit") or p.get("ext_hit")]
+        body["page_stats"] = page_stats(all_pages)
     path.write_text(json.dumps(body, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     if "requests" in survey:
         # リクエストの記録(時刻・所要時間つき)は毎回変わり、結果の約4割を占める。リポジトリには入れず(.gitignore)、実行のartifactにだけ残す(D-179)。
         # 取得ルールの遵守の計測(compliance)は、この記録から実行ごとに集計して data/summary/compliance/ に残す
         rpath = base / REQUESTS_DIR / prefecture_code / f"{survey['municipality']['code']}.json"
         rpath.parent.mkdir(parents=True, exist_ok=True)
-        rec = {"municipality": survey["municipality"], "robots_skipped": survey.get("robots_skipped", 0), "run": survey["run"], "requests": survey["requests"]}
+        rec = {"municipality": survey["municipality"], "robots_skipped": survey.get("robots_skipped", 0), "run": survey["run"], "requests": survey["requests"],
+               "pages_all": [p for p in all_pages if not (p.get("hit") or p.get("ext_hit"))]}
         rpath.write_text(json.dumps(rec, ensure_ascii=False, separators=(",", ":"), sort_keys=True) + "\n", encoding="utf-8")
     if "pdf_texts" in survey:
         # ワードのあったPDFの本文は、別のファイル(<route>/_pdftext/<県>/<自治体>.json)に保存する。毎回上書きするので、無くなったPDFは消える
@@ -959,6 +981,11 @@ def stable_view(path: Path, obj):
     view.pop("requests", None)
     if isinstance(view.get("run"), dict):
         view["run"] = {k: v for k, v in view["run"].items() if k not in VOLATILE_RUN_KEYS}
+    if "pages" in view:
+        # 古い形式(全ページの記録つき)と新しい形式(ワードがあったページと要約だけ)を同じ見かけにそろえる。ページの本文の長さ(サイドバーの新着などで毎週変わる)は比べない(D-182)
+        if "page_stats" not in view:
+            view["page_stats"] = page_stats(view["pages"])
+        view["pages"] = [{k: v for k, v in p.items() if k != "text_len"} for p in view["pages"] if p.get("hit") or p.get("ext_hit")]
     return view
 
 

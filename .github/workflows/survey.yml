@@ -118,7 +118,15 @@ jobs:
           sudo apt-get install -y -q tesseract-ocr tesseract-ocr-jpn
           pip install "rapidocr>=3" onnxruntime
       - name: install chromium (JS描画のサイト用)
-        run: python -m playwright install --with-deps chromium
+        run: |
+          # 実行環境のapt(特にMicrosoftのリポジトリ)が一時的に失敗しても止まらないようにする(D-183)。Microsoftのリポジトリはchromiumに不要
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources || true
+          for i in 1 2 3; do
+            python -m playwright install --with-deps chromium && exit 0
+            echo "chromium のインストールに失敗($i/3)。待って再試行する" >&2
+            sleep $((i * 20))
+          done
+          exit 1
       - name: survey
         env:
           PREFECTURE: ${{ inputs.prefecture }}

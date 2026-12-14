@@ -713,3 +713,55 @@ def test_merge_compliance_adds_up_routes():
     b = {"requests": 4, "timed_pairs": 2, "interval_violations": 1, "worst_gap": [0.5, "2", "b.jp"], "reservation_fetched": 1, "robots_skipped": 0, "untimed_requests": 0}
     c = sv.merge_compliance([a, b])
     assert c["requests"] == 14 and c["timed_pairs"] == 7 and c["interval_violations"] == 1 and c["worst_gap"][0] == 0.5 and c["reservation_fetched"] == 1 and c["robots_skipped"] == 1
+
+
+# --- 調査の本体の縮小(D-182) ---
+def _pages():
+    return [{"url": "https://x.jp/hit", "hit": True, "role": "listing", "text_len": 100, "snippets": ["グラウンドゴルフ"]},
+            {"url": "https://x.jp/n1", "hit": False, "role": "listing", "text_len": 200},
+            {"url": "https://y.jp/e1", "hit": False, "role": "external", "external_host": "y.jp", "text_len": 50},
+            {"url": "https://z.jp/e2", "hit": True, "ext_hit": True, "role": "external", "external_host": "z.jp", "text_len": 60},
+            {"url": "https://x.jp/a.pdf", "hit": False, "role": "pdf", "ocr": True, "text_len": 10},
+            {"url": "https://x.jp/b.pdf", "hit": False, "role": "pdf", "ocr": False, "text_len": 10}]
+
+
+def test_write_survey_keeps_only_hit_pages_and_stats(tmp_path):
+    s = _survey_dict()
+    s["pages"] = _pages()
+    p = sv.write_survey(tmp_path, s, "23")
+    body = json.loads(p.read_text(encoding="utf-8"))
+    assert [q["url"] for q in body["pages"]] == ["https://x.jp/hit", "https://z.jp/e2"]
+    assert body["page_stats"] == {"fetched": 6, "pdf_pages": 2, "ocr_pages": 1, "external_pages": 2, "external_hosts": ["y.jp", "z.jp"]}
+    side = json.loads((tmp_path / "grandgolf" / "weekly_pdf_aichi" / sv.REQUESTS_DIR / "23" / "23100.json").read_text(encoding="utf-8"))
+    assert len(side["pages_all"]) == 4 and all(not q.get("hit") for q in side["pages_all"])
+    # レポートの数え方: 新しい形式は要約、古い形式(全ページの記録)は数え直しで同じ値になる
+    assert sv.stats_of(body) == sv.stats_of({"pages": _pages()})
+    assert len(s["pages"]) == 6  # 書き出しは、呼び出し元の結果を変えない
+
+
+def test_stable_view_treats_old_full_pages_and_new_hit_only_pages_as_the_same(tmp_path):
+    old = _survey_dict()
+    old["pages"] = _pages()
+    new = _survey_dict("2026-12-12T00:00:00Z")
+    new["pages"] = [dict(q, text_len=q["text_len"] + 7) for q in _pages()]  # サイドバーの新着などで本文の長さだけが変わった
+    sv.write_survey(tmp_path / "old", old, "23")
+    # 古い形式のファイルを再現する(全ページの記録つき、page_statsなし)
+    po = tmp_path / "old" / "grandgolf" / "weekly_pdf_aichi" / "23" / "23100.json"
+    d = json.loads(po.read_text(encoding="utf-8"))
+    d["pages"], _ = _pages(), d.pop("page_stats")
+    po.write_text(json.dumps(d, ensure_ascii=False), encoding="utf-8")
+    sv.write_survey(tmp_path / "new", new, "23")
+    n = sv.merge_survey_tree(tmp_path / "new", tmp_path / "old")
+    assert n["copied"] == 0 and n["unchanged"] >= 1  # 時刻・本文の長さだけが違うので、古い形式のファイルを上書きしない
+    # ワードがあったページの顔ぶれが変われば上書きする
+    new2 = _survey_dict("2026-12-19T00:00:00Z")
+    new2["pages"] = _pages()[:1] + _pages()[2:]
+    import shutil
+    shutil.rmtree(tmp_path / "new")
+    sv.write_survey(tmp_path / "new", new2, "23")
+    assert sv.merge_survey_tree(tmp_path / "new", tmp_path / "old")["copied"] >= 1
+
+
+def test_robots_error_is_recorded_when_unreachable():
+    out = sv.survey_municipality(M, result(cands=[("スポーツ", "https://www.city.example.jp/sports/")]), make_fetcher({"/robots.txt": (503, "text/plain", "")}), SPEC, sv.SurveyConfig(retry_wait=0, robots_retry_wait=0))
+    assert out["failure_class"] == "robots_unreachable" and out["robots_error"]
