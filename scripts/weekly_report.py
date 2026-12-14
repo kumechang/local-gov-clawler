@@ -27,9 +27,11 @@ def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int)
     capped_all = [r for r in surveyed if r["stopped"] in ("max_pages", "max_requests")]
     outcomes = Counter(r["outcome"] for r in rows if r["outcome"] != "surveyed")
     stopped = Counter(r["stopped"] for r in surveyed)
-    pdf_pages = sum(1 for s in surveys for p in s["pages"] if p.get("role") == "pdf")
-    ocr_pages = sum(1 for s in surveys for p in s["pages"] if p.get("role") == "pdf" and p.get("ocr"))
-    ext_pages = [p for s_ in surveys for p in s_["pages"] if p.get("role") == "external"]
+    stats = [sv.stats_of(s_) for s_ in surveys]  # 新しい形式は要約(page_stats)、古い形式は数え直す(D-182)
+    pdf_pages = sum(x["pdf_pages"] for x in stats)
+    ocr_pages = sum(x["ocr_pages"] for x in stats)
+    ext_n = sum(x["external_pages"] for x in stats)
+    ext_hosts = {h for x in stats for h in x["external_hosts"]}
     ext_munis = {s_["municipality"]["code"] for s_ in surveys if s_.get("external_found")}
     retried = sum(1 for s_ in surveys if s_.get("robots_retried"))
     late_tried = [s_ for s_ in surveys if s_.get("late_retried")]  # 実行の最後のやり直しの回(D-177)
@@ -38,14 +40,17 @@ def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int)
     seed_modes = Counter(s_.get("seed_mode", "") for s_ in surveys if s_.get("seed_mode") not in ("normal", "", None))
     lines = [f"### {title}", "", f"- 結果がある自治体: {len(rows)} / 対象 {n_target}", f"- 調査できた: {len(surveyed)} ({(len(surveyed) / n_target if n_target else 0):.1%})",
              f"- ワードがあった自治体: {len(found)}", f"- 上限で止まった: {len(capped_all)} ({(len(capped_all) / len(surveyed) if surveyed else 0):.2%})(うち max_pages {len(capped)}、max_requests {stopped.get('max_requests', 0)})", f"- PDFのページ: {pdf_pages}(うちOCRで読んだ {ocr_pages})"]
-    if ext_pages:
-        lines.append(f"- 外部サイトのページ: {len(ext_pages)}({len({p['external_host'] for p in ext_pages})}ホスト)、外部サイトにワードがあった自治体: {len(ext_munis)}")
+    if ext_n:
+        lines.append(f"- 外部サイトのページ: {ext_n}({len(ext_hosts)}ホスト)、外部サイトにワードがあった自治体: {len(ext_munis)}")
     if retried:
         lines.append(f"- ロボットファイルをやり直して届いた自治体: {retried}")
     if late_tried:
         lines.append(f"- 最後のやり直しの回(ロボットファイルに届かなかった自治体): 試した {len(late_tried)}、届いて調べられた {late_ok}、それでも届かない {len(late_tried) - late_ok}")
     elif robots_failed:
         lines.append(f"- ロボットファイルに届かず調べられなかった自治体: {robots_failed}")
+    rerr = Counter(s_.get("robots_error") or "不明" for s_ in surveys if s_.get("failure_class") == "robots_unreachable")
+    if rerr:
+        lines.append("- ロボットファイルに届かなかった原因の内訳: " + "、".join(f"{k} {v}" for k, v in rerr.most_common()))
     if seed_modes:
         lines.append("- 入口の作り直し: " + "、".join(f"{k} {v}" for k, v in seed_modes.most_common()))
     if outcomes:

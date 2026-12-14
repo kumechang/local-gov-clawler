@@ -58,7 +58,7 @@ def test_plan_all_and_filters(tmp_path, monkeypatch):
 def test_workflows_are_wired():
     wf = {n: yaml.safe_load((ROOT / f".github/workflows/{n}.yml").read_text(encoding="utf-8")) for n in ("weekly-batch", "weekly-prefecture", "extract")}
     on = wf["weekly-batch"].get("on") or wf["weekly-batch"].get(True)
-    assert on["schedule"] == [{"cron": "23 20 * * 5"}]  # 金曜20:23 UTC = 土曜05:23 JST
+    assert on["schedule"] == [{"cron": "37 11 * * 5"}]  # 金曜11:37 UTC = 金曜20:37 JST(D-183)
     assert "workflow_dispatch" in on
     pref = wf["weekly-batch"]["jobs"]["prefecture"]
     assert pref["uses"] == "./.github/workflows/weekly-prefecture.yml" and pref["strategy"]["max-parallel"] == 12 and pref["strategy"]["fail-fast"] is False
@@ -210,3 +210,10 @@ def test_weekly_diff_year_hint():
     assert d.year_hint({"page_title": "お知らせ"}) is None
     assert d.current_fiscal_year(datetime.date(2026, 12, 6)) == 2026 and d.current_fiscal_year(datetime.date(2027, 3, 31)) == 2026
     assert d.hint_counts([{"page_title": "令和8年度"}, {"page_title": "令和6年度"}, {"page_title": "x"}], 2026) == (1, 1, 1)
+
+
+def test_chromium_install_retries_and_skips_microsoft_repo():
+    """実行環境のaptの一時的な失敗でジョブが落ちないようにする(D-183)。"""
+    for name in ("survey", "extract", "events"):
+        wf = (ROOT / ".github/workflows" / f"{name}.yml").read_text(encoding="utf-8")
+        assert "for i in 1 2 3" in wf and "playwright install --with-deps chromium && exit 0" in wf and "microsoft" in wf
