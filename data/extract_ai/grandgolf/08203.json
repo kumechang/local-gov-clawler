@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1603778318_doc_47_0.pdf",
+      "title": "【市町村別】リーダーバンク登録指導者一覧",
+      "relevant": false,
+      "skip_reason": "個人名の指導者名簿(GG指導者は個人。施設・日時・団体なし)",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1603778318_doc_47_1.pdf",
+      "title": "【種目別】リーダーバンク登録指導者一覧",
+      "relevant": false,
+      "skip_reason": "個人名の指導者名簿(GG指導者は個人。施設・日時・団体なし)",
+      "doc_kind": "名簿"
     }
   ],
   "facilities": [

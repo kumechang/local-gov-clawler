@@ -1,0 +1,29 @@
+{
+  "municipality_code": "11224",
+  "municipality_name": "戸田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toda.saitama.jp/uploaded/attachment/69537.pdf",
+      "title": "会議資料(スポーツ実態調査の調査票)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "アンケート調査票の選択肢にグラウンドゴルフの語があるだけ"
+    },
+    {
+      "pdf_url": "https://www.city.toda.saitama.jp/uploaded/attachment/72549.pdf",
+      "title": "会議資料(陸上競技場の整備検討)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "会議資料。団体の要望にグラウンドゴルフ協会の名が出るだけで場所・日時なし"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toda.saitama.jp/uploaded/attachment/72549.pdf",
+      "note": "戸田市グラウンドゴルフ協会が陸上競技場への要望を出した旨の記載のみ。活動場所・日時が無いため団体の行にしない"
+    }
+  ]
+}

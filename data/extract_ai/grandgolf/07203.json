@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/76678.html",
+      "title": "「する・みる・支える・知る」スポーツ教育推進事業",
+      "relevant": false,
+      "skip_reason": "令和5年度(2023年)の実績で期間外。行徳小学校のGG体験(11月9・10日)のみ、会場は学校",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/site/kokokara-koriyama/56351.html",
+      "title": "スポーツ用具の貸出",
+      "relevant": false,
+      "skip_reason": "GG用具などの貸出案内のみで、施設・大会・団体の記載なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

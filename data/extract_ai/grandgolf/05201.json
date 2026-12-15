@@ -8,6 +8,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/451/itiranr2.pdf",
+      "title": "秋田市体育施設別貸出用具一覧表",
+      "relevant": false,
+      "skip_reason": "備品(貸出用具)台帳で2020年現在。施設別の対応も表が崩れて確定不可",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006397.html",
+      "title": "施設案内 CNAアリーナ★あきた(市立体育館)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006400.html",
+      "title": "施設案内 スミケンアリーナ(茨島体育館)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/sports/1022720/1002204.html",
+      "title": "ニュースポーツ",
+      "relevant": false,
+      "skip_reason": "競技の紹介文のみで場所・日時なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/sports/1032222/1002403.html",
+      "title": "はずむスポーツ都市宣言",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://akitasports.com/sportsclub/",
+      "title": "総合型地域スポーツクラブ情報(秋田県スポーツステーション)",
+      "relevant": false,
+      "skip_reason": "県内の総合型クラブ一覧で、グラウンドゴルフの団体・場所が確定できない(表が崩れている)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -22,9 +64,47 @@
       "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/016/213/r8okugai.pdf",
       "confidence": "medium",
       "note": "屋外体育施設オープン予定一覧。施設の正式名称は抜粋に無い"
+    },
+    {
+      "facility_name": "CNAアリーナ★あきた(市立体育館)サブアリーナ",
+      "address": "秋田市八橋本町六丁目12-20",
+      "phone": "018-866-2600",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "グラウンドゴルフは12月から3月に限り利用可。室内用のボールおよび保護シートが必要。利用時間9時から21時、公共施設予約システム・団体登録あり",
+      "gg_evidence": "グラウンドゴルフ、ゲートボールで利用する場合は、室内用のボールおよび保護シートが必要です。",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006397.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "スミケンアリーナ(茨島体育館)",
+      "address": "秋田市茨島一丁目4-71",
+      "phone": "018-865-1417",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "体育館の半面(A面・B面)で12月から3月のみグラウンドゴルフ利用可。室内用のボールおよび保護シートが必要。利用時間9時から21時、団体登録あり",
+      "gg_evidence": "グラウンドゴルフで利用する場合は、室内用のボールおよび保護シートが必要です。",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006400.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "秋田太平山公園グラウンド・ゴルフ場グリーンパル",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "平成29年(2017年)のチャリティーグラウンド・ゴルフ大会の会場として記載(現況は本文から不明)",
+      "gg_evidence": "会場 秋田太平山公園グラウンド・ゴルフ場グリーンパル",
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/sports/1032222/1002403.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/sports/1032222/1002403.html",
+      "note": "チャリティーグラウンド・ゴルフ大会は平成29年7月5日(2017年、期間外)のため行にしていない。施設はグラウンド・ゴルフ場の名前がついているため施設行のみ残した"
+    }
+  ]
 }

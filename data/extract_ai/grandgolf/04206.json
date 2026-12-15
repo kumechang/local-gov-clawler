@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/26346.pdf",
+      "title": "ニュースポーツルールブック",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -43,7 +50,33 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "市民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "毎年6月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "白石市教育委員会教育部生涯学習課スポーツ振興係",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "白石市教育委員会教育部生涯学習課スポーツ振興係",
+      "contact_phone": "0224-22-1343",
+      "evidence": "毎年6月に市民グラウンドゴルフ大会を開催しています。",
+      "pdf_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/26346.pdf",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shiroishi.miyagi.jp/uploaded/attachment/26346.pdf",
+      "note": "ルールブックの一節で『毎年6月』とだけ書かれ、年・日・会場・主催は不明。主催・連絡先はルールブック発行元(生涯学習課スポーツ振興係)で、大会の主催と断定できないため organizer は推定を含む。"
+    }
+  ]
 }

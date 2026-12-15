@@ -15,6 +15,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/supo-tukyoukaidayori8.pdf",
+      "title": "いすみ市スポーツ協会だより(第8号)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/supokyoudayori.pdf",
+      "title": "いすみ市スポーツ協会だより(第6号)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の号。同じ団体は最新の第8号で行にした",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/202305243.pdf",
+      "title": "いすみ市体育協会だより(第5号)",
+      "relevant": false,
+      "skip_reason": "過去(2023年以前)の号。同じ団体は最新の第8号で行にした",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/taikyoudayori4.pdf",
+      "title": "いすみ市体育協会だより(第4号)",
+      "relevant": false,
+      "skip_reason": "過去(2022年以前)の号。同じ団体は最新の第8号で行にした",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -53,7 +81,23 @@
       "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/20230524.pdf",
       "confidence": "high",
       "note": "いすみ市スポーツ協会の加盟団体(2023年5月現在)"
+    },
+    {
+      "org_name": "グラウンドゴルフ協会(いすみ市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "いすみ市岬運動場",
+      "activity_schedule": "練習会 原則毎月第2・第4水曜日 13:00~15:30、親善大会等 8:00~12:00",
+      "contact_dept": "いすみ市スポーツ協会事務局",
+      "contact_phone": "0470-62-2811",
+      "evidence": "56名の会員は、和気藹々いつも笑顔で「グラウンドゴルフ」を楽しんでいます。",
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/supo-tukyoukaidayori8.pdf",
+      "confidence": "medium"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/supo-tukyoukaidayori8.pdf",
+      "note": "段組みが崩れており、『場所:いすみ市岬運動場/日時:練習会…』は紹介文(グラウンドゴルフ)の直前に並ぶ。会員数・親善大会の記述が一致するため団体の場所・日として採用したが、レイアウト上の対応は推定(medium)。"
+    }
+  ]
 }

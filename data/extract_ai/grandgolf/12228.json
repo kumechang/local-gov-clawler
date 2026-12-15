@@ -1,0 +1,17 @@
+{
+  "municipality_code": "12228",
+  "municipality_name": "四街道市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yotsukaido.chiba.jp/miryoku/smile/matsuri/yogukashidashi.html",
+      "title": "スポーツ用具の貸し出し 四街道市",
+      "relevant": false,
+      "skip_reason": "用具貸出の備品一覧のみ。施設・大会・団体の記述なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://murayama-sports.com/",
+      "title": "一般財団法人 村山市スポーツ協会 村山市スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://murayama-spokyou.com/",
+      "title": "一般財団法人 村山市スポーツ協会 村山市スポーツ施設",
+      "relevant": true,
+      "skip_reason": "S1と同内容(別ドメイン)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://murayama-spokyou.com/gym",
+      "title": "sun+Rosetta Murayama[村山市民体育館]",
+      "relevant": false,
+      "skip_reason": "村山市民体育館の案内。GGは施設一覧の種目名に出るだけで、この施設自体はGGの会場ではない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -53,9 +74,36 @@
       "pdf_url": "https://murayama-spokyou.com/facility",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "金谷運動広場",
+      "address": "村山市大字櫤山1340番地1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "9:00-21:30 使用期間 4月~11月。種目: テニス・野球・ソフトボール・サッカー・グランドゴルフ",
+      "gg_evidence": "■サッカー ■グランドゴルフ",
+      "pdf_url": "https://murayama-sports.com/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "最上川右岸グランドゴルフ場",
+      "address": "村山市大字河島元塩川字ウラ地内",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "使用期間 4月~11月",
+      "gg_evidence": "最上川右岸グランドゴルフ場",
+      "pdf_url": "https://murayama-sports.com/",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://murayama-sports.com/",
+      "note": "イベント情報にGGの行事は無い(陸上教室・ウォーキング体操教室のみ)。施設の問い合わせ先・料金はこの抜粋に無い"
+    }
+  ]
 }

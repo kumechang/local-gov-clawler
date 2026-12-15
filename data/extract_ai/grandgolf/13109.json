@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
+      "title": "公園運動施設利用ガイドブック (PDF 1.7 MB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/261/20230329100836_10.pdf",
+      "title": "公園運動施設利用ガイドブック (PDF 1.7 MB)",
+      "relevant": true,
+      "skip_reason": "同内容の旧版(令和6年版の記載)。行は代表URLに集約",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/256/hpg000006487_2.pdf",
+      "title": "公園運動施設利用ガイドブック (PDF 1.5 MB)",
+      "relevant": true,
+      "skip_reason": "同内容の別版。行は代表URLに集約",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +43,47 @@
       "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/245/20251212144353_10.pdf",
       "confidence": "medium",
       "note": "公園運動施設利用ガイドブックの一覧表(利用できる種目の○)"
+    },
+    {
+      "facility_name": "しながわ区民公園 こども野球場・こどもサッカー場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公園運動施設予約センター",
+      "inquiry_phone": "5791-3553",
+      "usage_note": "1面2時間 グラウンド・ゴルフ 区内1,500円/区外3,000円(区民公園のこども野球場・こどもサッカー場、子供の森公園、鮫洲運動公園の表に並ぶ料金表記)。利用時間 9時-11時/11時-13時/13時-15時/15時-17時。大人利用は抽選後の空き予約。予約は予約センター5791-3553。高齢者福祉団体は団体登録制度あり。 区民公園はこども野球場2面(GG1面)とこどもサッカー場1面(GG1面)の両方に記載。",
+      "gg_evidence": "(グラウンド・ゴルフ1面)",
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "子供の森公園 こども野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公園運動施設予約センター",
+      "inquiry_phone": "5791-3553",
+      "usage_note": "1面2時間 グラウンド・ゴルフ 区内1,500円/区外3,000円(区民公園のこども野球場・こどもサッカー場、子供の森公園、鮫洲運動公園の表に並ぶ料金表記)。利用時間 9時-11時/11時-13時/13時-15時/15時-17時。大人利用は抽選後の空き予約。予約は予約センター5791-3553。高齢者福祉団体は団体登録制度あり。",
+      "gg_evidence": "(グラウンド・ゴルフ1面)",
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "鮫洲運動公園 こども野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公園運動施設予約センター",
+      "inquiry_phone": "5791-3553",
+      "usage_note": "1面2時間 グラウンド・ゴルフ 区内1,500円/区外3,000円(区民公園のこども野球場・こどもサッカー場、子供の森公園、鮫洲運動公園の表に並ぶ料金表記)。利用時間 9時-11時/11時-13時/13時-15時/15時-17時。大人利用は抽選後の空き予約。予約は予約センター5791-3553。高齢者福祉団体は団体登録制度あり。 使用日の7日前まで予約申込可(7日を過ぎると一般開放)。",
+      "gg_evidence": "鮫洲運動公園 ― ― ○ ― ○ グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
+      "note": "施設案内MAPの住所・電話が施設名と対応できないため address/phone は空。品川南ふ頭公園の行の近くに『グラウンド・ゴルフ』の語があるが、野球場の記載のみで対応が確定できないため行にしていない。ガイドブックの版(令和6年度版)の有効期間は本文から不明。"
+    }
+  ]
 }

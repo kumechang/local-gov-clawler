@@ -22,6 +22,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/sendabori_sports.files/riyouru-ru_R8.11.1.pdf",
+      "title": "千駄堀多目的スポーツ広場 利用ルール(令和8年11月1日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "title": "松戸市スポーツ施設整備方針(概要版)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/sendabori_sports.html",
+      "title": "千駄堀多目的スポーツ広場|松戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/sougousportclub.html",
+      "title": "総合型地域スポーツクラブ|松戸市",
+      "relevant": false,
+      "skip_reason": "総合型クラブの種目の一つとして言及、2020年更新・平成30年時点で、GGの活動場所・日時が確定できない",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -60,6 +88,61 @@
       "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/setsubi_sport/ground-golf.html",
       "confidence": "low",
       "note": ""
+    },
+    {
+      "facility_name": "千駄堀多目的スポーツ広場",
+      "address": "21世紀の森と広場の西側に隣接し、JR武蔵野線を挟んだ両側に位置します。",
+      "phone": "047-703-8508",
+      "inquiry_dept": "文化スポーツ部 スポーツ振興課 スポーツ施設担当室",
+      "inquiry_phone": "047-703-8508",
+      "usage_note": "B・C・D面とE面でグラウンド・ゴルフが可能(E面はグラウンド・ゴルフ)。使用料無料。利用団体登録をした団体のみ事前予約で利用(個人利用不可)、E面は予約対象外で問い合わせ。グラウンド・ゴルフの道具等の備品は一切なし。",
+      "gg_evidence": "B・C・D面 グラウンド・ゴルフ、少年野球、ソフトボール、ターゲットバードゴルフ 等",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/sendabori_sports.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "古ヶ崎スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ施設整備方針(2023年4月現在)の施設一覧「その他」区分の備考にグラウンドゴルフ",
+      "gg_evidence": "2 古ヶ崎スポーツ広場 S37 61 〇 グラウンドゴルフ",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "六高台スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ施設整備方針(2023年4月現在)の施設一覧「その他」区分の備考にグラウンドゴルフ、ゲートボール等",
+      "gg_evidence": "5 六高台スポーツ広場 H3 32 〇 グラウンドゴルフ、ゲートボール等",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "六実スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ施設整備方針(2023年4月現在)の施設一覧「その他」区分の備考にグラウンドゴルフ、野球、テニスコート",
+      "gg_evidence": "6 六実スポーツ広場 - - 〇 グラウンドゴルフ、野球、テニスコート",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "市民交流会館",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ施設整備方針(2023年4月現在)の施設一覧「その他」区分の備考にグラウンドゴルフ。体育館区分の同名施設(H28)とは別行",
+      "gg_evidence": "1 市民交流会館 S56 42 〇 グラウンドゴルフ",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "confidence": "low"
     }
   ],
   "events": [],
@@ -77,5 +160,14 @@
       "note": "健康松戸21応援団。連絡先は個人のため省略"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
+      "note": "施設一覧の表は列が崩れており、古ヶ崎・六高台・六実・市民交流会館は同じ行の備考にグラウンドゴルフとあるものだけ採った(所在地・連絡先は無し)。千駄堀の行は折返しで切れているため根拠に使わず、HTMLページの記述を採った。"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/sougousportclub.html",
+      "note": "総合型クラブ(すぽ・かる小金原、矢切スポーツクラブ)の種目にグラウンド・ゴルフがあるが、GGの活動場所・日時が確定できず、更新が2020年のため行にしない。連絡先は個人名のため省略。"
+    }
+  ]
 }

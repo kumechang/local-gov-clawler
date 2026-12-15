@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.takahagi.ibaraki.jp/kankou/spot/shisetsu/page000110.html",
+      "title": "さくら宇宙公園 | 高萩市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "さくら宇宙公園(高萩市衛星通信記念公園)",
+      "address": "高萩市大字石滝608番地の1",
+      "phone": "",
+      "inquiry_dept": "生涯現役推進課 生涯現役推進G",
+      "inquiry_phone": "0293-23-1125",
+      "usage_note": "グラウンドゴルフは、20名以上の団体でご利用いただく場合には申請をお願いします。",
+      "gg_evidence": "1周800メートルのジョギングコースやグラウンドゴルフ、お散歩や花見などでご利用いただくことができます。",
+      "pdf_url": "https://www.city.takahagi.ibaraki.jp/kankou/spot/shisetsu/page000110.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第46回高萩市民総合スポーツ大会 グラウンド・ゴルフ大会",

@@ -29,6 +29,62 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/index.html",
+      "title": "スポーツ施設|山形市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/index.html",
+      "title": "グラウンド・ゴルフ場|山形市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/index.html",
+      "title": "スポーツに関するお知らせ|山形市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "お知らせの見出し一覧のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1017742.html",
+      "title": "コンフォートヤマガタグラウンド・ゴルフ場の年間パスポート受付開始について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1001940.html",
+      "title": "山形市グラウンド・ゴルフ場ネーミングライツパートナーの決定について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1001955.html",
+      "title": "「山形市グラウンド・ゴルフ場の施設命名権に関する協定」を締結しました",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1001975.html",
+      "title": "株式会社オフィスコンフォートM様より子供用グラウンド・ゴルフクラブが寄贈されました。",
+      "relevant": false,
+      "skip_reason": "過去(2020年)の寄贈式の報告で、行事の案内ではない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/kenkofukushi/iryou/1006672/1010026/1011614.html",
+      "title": "【SUKSK×グラウンドゴルフ】",
+      "relevant": false,
+      "skip_reason": "健康ポイント事業の説明(2023年)。施設は既出の施設行で扱う",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -79,6 +135,28 @@
       "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/1002017.html",
       "confidence": "high",
       "note": "令和元年7月に『山形市グラウンド・ゴルフ場』から名称変更"
+    },
+    {
+      "facility_name": "コンフォート ヤマガタ グラウンド・ゴルフ場(山形市グラウンド・ゴルフ場)",
+      "address": "山形市樋越51-1(クラブハウス)",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ部スポーツ課",
+      "inquiry_phone": "023-641-1212(代表)",
+      "usage_note": "年間パスポート おとな7,000円・高校生以下3,500円(令和8年度、4月1日から引換)。令和8年度の供用開始日は4月1日予定(天候等で延期あり)",
+      "gg_evidence": "場 所 : コンフォート ヤマガタ グラウンド・ゴルフ場クラブハウス(山形市樋越51-1)",
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1017742.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南石関グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "南石関グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/index.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -105,5 +183,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/index.html",
+      "note": "南石関グラウンド・ゴルフ場は名称のみで所在地・料金・問い合わせ先が本文に無い"
+    }
+  ]
 }

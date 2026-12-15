@@ -1,0 +1,63 @@
+{
+  "municipality_code": "13104",
+  "municipality_name": "新宿区",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shinjuku.lg.jp/content/000440878.pdf",
+      "title": "スポーツ推進委員リーフレット",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "大久保スポーツ広場",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "大久保小学校・戸山小学校(校庭)",
+      "organizer": "大久保地区のスポーツ推進委員",
+      "target": "健康増進を目的とする地域の方々",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "校庭ではグラウンドゴルフ・サッカー・フットサル・タグ",
+      "pdf_url": "https://www.city.shinjuku.lg.jp/content/000440878.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "落合第一地区スポーツ交流会",
+      "event_kind": "交流会",
+      "date_text": "毎月第1・第3土曜日の午前中",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "落合中学校",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "主な種目は、グラウンドゴルフ・テニス・バドミントン・卓球・ボッチャ",
+      "pdf_url": "https://www.city.shinjuku.lg.jp/content/000440878.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shinjuku.lg.jp/content/000440878.pdf",
+      "note": "リーフレットの発行年が不明(委員任期は令和6~7年度)のため、2件とも date_start は空・period は日付不明。OCRで文字が崩れており、委員名簿(個人名と種目)は団体情報ではないため行にしていない。"
+    }
+  ]
+}

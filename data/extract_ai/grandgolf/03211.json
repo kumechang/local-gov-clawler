@@ -1,0 +1,74 @@
+{
+  "municipality_code": "03211",
+  "municipality_name": "釜石市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
+      "title": "令和8年12月 甲子地区生活応援センターだより",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2017031300069/",
+      "title": "ニュースポーツ紹介 | 釜石市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具貸出の紹介のみ。場所・日時・団体なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "釜石市球技場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "サッカーグラウンドに8ホールを設営して大会を実施",
+      "gg_evidence": "11月13日(金)に第13回甲子公民館長杯グラウンドゴルフ大会が釜石市球技場で行われ、",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第13回甲子公民館長杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月13日(金)",
+      "date_start": "2026-11-13",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石市球技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "11月13日(金)に第13回甲子公民館長杯グラウンドゴルフ大会が釜石市球技場で行われ、",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "甲子グラウンドゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "大会運営にご協力いただいた甲子グラウンドゴルフクラブの皆さんに感謝申し上げます。",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
+      "note": "発行年は『令和8年12月発行』から2026年と補い、11月13日(金)の曜日が合うことを確認。甲子グラウンドゴルフクラブの活動場所・日は本文に無い。主催は本文に明記なし(公民館長杯)で空欄。"
+    }
+  ]
+}

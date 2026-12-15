@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "title": "安中地域スポーツ施設-グラウンド- - 安中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2391.html",
+      "title": "安中地域スポーツ施設-グラウンド紹介- - 安中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -65,9 +79,69 @@
       "pdf_url": "https://www.city.annaka.lg.jp/page/2397.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "多目的グラウンド",
+      "address": "群馬県安中市安中1531-1",
+      "phone": "",
+      "inquiry_dept": "みりょく創出部スポーツ課スポーツ施設係",
+      "inquiry_phone": "027-382-2500",
+      "usage_note": "利用時間 09時00分~21時00分 休業日 第1・3月曜/年末年始/臨時休業(祝日を除く)",
+      "gg_evidence": "対象競技 サッカー(少年・大人) グラウンドゴルフ など",
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ひさよし緑地グラウンド",
+      "address": "群馬県安中市中宿240-1",
+      "phone": "",
+      "inquiry_dept": "みりょく創出部スポーツ課スポーツ施設係",
+      "inquiry_phone": "027-382-2500",
+      "usage_note": "利用時間 07時30分~17時30分 休業日 年末年始/臨時休業",
+      "gg_evidence": "対象競技 軟式野球(少年・大人) ソフトボール グラウンドゴルフ など",
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東横野グラウンド",
+      "address": "群馬県安中市鷺宮3100",
+      "phone": "",
+      "inquiry_dept": "みりょく創出部スポーツ課スポーツ施設係",
+      "inquiry_phone": "027-382-2500",
+      "usage_note": "利用時間 07時30分~17時30分 休業日 年末年始/臨時休業",
+      "gg_evidence": "東横野グラウンド | 利用時間 07時30分~17時30分 休業日 年末年始/臨時休業 対象競技 軟式野球/グラウンドゴルフ",
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ふるや広場",
+      "address": "群馬県安中市古屋920",
+      "phone": "",
+      "inquiry_dept": "みりょく創出部スポーツ課スポーツ施設係",
+      "inquiry_phone": "027-382-2500",
+      "usage_note": "利用時間 07時30分~17時30分 休業日 年末年始/臨時休業",
+      "gg_evidence": "ふるや広場 | 利用時間 07時30分~17時30分 休業日 年末年始/臨時休業 対象競技 グラウンドゴルフ など",
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "板鼻スポーツ広場",
+      "address": "群馬県安中市板鼻1287-1",
+      "phone": "",
+      "inquiry_dept": "みりょく創出部スポーツ課スポーツ施設係",
+      "inquiry_phone": "027-382-2500",
+      "usage_note": "利用時間 07時30分~17時30分 休業日 年末年始/臨時休業",
+      "gg_evidence": "板鼻スポーツ広場 | 利用時間 07時30分~17時30分 休業日 年末年始/臨時休業 対象競技 グラウンドゴルフ など",
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2390.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.annaka.lg.jp/page/2391.html",
+      "note": "碓東緑地 野球場: 旧ページ(2023年更新)は「軟式野球/グラウンドゴルフ」、新ページ(2025年更新)の碓東緑地野球場は「軟式野球(少年)/ソフトボール」でGGの記載なし。食い違うため行にしない。"
+    }
+  ]
 }

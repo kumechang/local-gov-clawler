@@ -1,0 +1,43 @@
+{
+  "municipality_code": "08443",
+  "municipality_name": "阿見町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ami.lg.jp/cmsfiles/contents/0000017/17025/amisportsrun2026.pdf",
+      "title": "あみスポーツフェスタ2026",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "あみスポーツフェスタ2026 グラウンドゴルフ ホールインワンチャレンジ",
+      "event_kind": "体験会",
+      "date_text": "12月6日(日)",
+      "date_start": "2026-12-06",
+      "date_end": "2026-12-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "阿見町総合運動公園",
+      "organizer": "阿見町/阿見町教育委員会/あみスポーツフェスタ実行委員会",
+      "target": "全年齢",
+      "fee": "",
+      "entry": "各イベント会場で当日受付しています。事前申込が必要なイベントはありません。",
+      "deadline": "",
+      "contact_dept": "阿見町教育委員会生涯学習課 スポーツ振興第一係",
+      "contact_phone": "029-888-2526",
+      "evidence": "1 人3球でグラウンドゴルフのホールインワンを目指そう!",
+      "pdf_url": "https://www.town.ami.lg.jp/cmsfiles/contents/0000017/17025/amisportsrun2026.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.ami.lg.jp/cmsfiles/contents/0000017/17025/amisportsrun2026.pdf",
+      "note": "GGブースが総合運動公園内のどの場所(多目的広場の可能性)かは、崩れた会場図・タイムスケジュールから確定できないため、venueは公園名のみ。定員300名、スポーツフェスタは11:00~14:00(別ブースの記述と混ざるため列には入れていない)"
+    }
+  ]
+}

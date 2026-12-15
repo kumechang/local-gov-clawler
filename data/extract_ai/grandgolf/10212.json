@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/002/649/1002649_000.pdf",
+      "title": "みどり市スポーツ推進計画(中間見直し)",
+      "relevant": false,
+      "skip_reason": "計画(稼働率・統廃合の記述で、施設の利用案内ではない。施設は施設ページから取る)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.midori.gunma.jp/shisetsu/1001688/1003758.html",
+      "title": "笠懸グラウンド(チームアールグラウンド) |群馬県みどり市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.midori.gunma.jp/shisetsu/1001673/1003763.html",
+      "title": "社会体育施設の利用申込と利用料 |群馬県みどり市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://midoricity-sports.jp/pub/event.html",
+      "title": "行事予定|みどり市スポーツ協会|群馬県みどり市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -34,9 +62,66 @@
       "pdf_url": "https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/003/762/syakai.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "笠懸グラウンドゴルフ場(あすかホールグラウンドゴルフ場)",
+      "address": "",
+      "phone": "0277-46-9068",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0277-46-9068",
+      "usage_note": "3コース24ホール。利用時間は制限なし(グラウンドゴルフ場)。利用登録・利用許可が必要。予約は窓口・電話・体育施設予約システム",
+      "gg_evidence": "笠懸グラウンドゴルフ場(あすかホールグラウンドゴルフ場) 利用区分 全面 施設概要 3コース、24ホール",
+      "pdf_url": "https://www.city.midori.gunma.jp/shisetsu/1001688/1003758.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "初心者G・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "5月19日・20日・21日(3回)",
+      "date_start": "2026-05-19",
+      "date_end": "2026-05-21",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "5月19日・20日・21日(3回) | 初心者G・ゴルフ教室 | グラウンド・ゴルフ協会",
+      "pdf_url": "https://midoricity-sports.jp/pub/event.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "市民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月31日(予備日:11月1日)",
+      "date_start": "2026-10-31",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "グラウンド・ゴルフ協会(市委託事業)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "10月31日(予備日:11月1日) | 市民グラウンドゴルフ大会 | グラウンド・ゴルフ協会",
+      "pdf_url": "https://midoricity-sports.jp/pub/event.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://midoricity-sports.jp/pub/event.html",
+      "note": "行事予定は「2026年度 行事予定」の見出しで、年なしの月日は2026年として補った。会場はどの行にも書かれていない。グラウンド・ゴルフ協会は備考欄に名前が出るだけで、活動場所・日が無いので団体行にしない。"
+    }
+  ]
 }

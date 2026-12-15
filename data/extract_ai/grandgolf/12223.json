@@ -1,0 +1,67 @@
+{
+  "municipality_code": "12223",
+  "municipality_name": "鴨川市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kamogawa.lg.jp/site/mayor/16340.html",
+      "title": "市長杯争奪グラウンド・ゴルフ大会が開催! - 鴨川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "鴨川市大川面運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "ふれあいセンター福祉課 地域ささえあい係",
+      "inquiry_phone": "04-7093-7112",
+      "usage_note": "第5回市長杯争奪グラウンド・ゴルフ大会の会場(2022年7月7日)",
+      "gg_evidence": "第5回市長杯争奪グラウンド・ゴルフ大会が、令和4年7月7日、鴨川市大川面運動広場において",
+      "pdf_url": "https://www.city.kamogawa.lg.jp/site/mayor/16340.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第5回市長杯争奪グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和4年7月7日",
+      "date_start": "2022-07-07",
+      "date_end": "",
+      "fiscal_year": "2022",
+      "period": "期間外",
+      "venue": "鴨川市大川面運動広場",
+      "organizer": "鴨川市グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "ふれあいセンター福祉課 地域ささえあい係",
+      "contact_phone": "04-7093-7112",
+      "evidence": "第5回市長杯争奪グラウンド・ゴルフ大会が、令和4年7月7日、鴨川市大川面運動広場において",
+      "pdf_url": "https://www.city.kamogawa.lg.jp/site/mayor/16340.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "鴨川市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "週3回の練習、月1回の月例大会",
+      "contact_dept": "ふれあいセンター福祉課 地域ささえあい係",
+      "contact_phone": "04-7093-7112",
+      "evidence": "鴨川市グラウンド・ゴルフ協会も週3回の練習と、月1回の月例大会を開催しています。",
+      "pdf_url": "https://www.city.kamogawa.lg.jp/site/mayor/16340.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kamogawa.lg.jp/site/mayor/16340.html",
+      "note": "成績欄の個人名(優勝者等)・協会会長名は個人名のため載せていない。記事は2022年のため大会は期間外。"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "municipality_code": "05202",
+  "municipality_name": "能代市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.noshiro.lg.jp/up/files/www/kurashi/kenko/kenko-zukuri/H27shuukeikekka.pdf",
+      "title": "平成27年度能代市市民健康意識調査(平成28年3月)",
+      "relevant": false,
+      "skip_reason": "2016年の健康意識調査。自由回答に『グランドゴルフ』が出るだけ(過去資料)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

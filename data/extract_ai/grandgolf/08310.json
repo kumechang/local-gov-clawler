@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.shirosato.lg.jp/section.php?code=50",
+      "title": "各課紹介 | 城里町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "七会町民センター「アツマーレ」グラウンド",
+      "address": "〒311-4402 城里町小勝2268-3",
+      "phone": "0296-88-3111",
+      "inquiry_dept": "七会町民センター「アツマーレ」",
+      "inquiry_phone": "0296-88-3111",
+      "usage_note": "グラウンドゴルフ無料開放あり(日程は個別のお知らせ)",
+      "gg_evidence": "アツマーレグラウンドゴルフ無料開放日程変更のお知らせ(2020年4月13日掲載)",
+      "pdf_url": "https://www.town.shirosato.lg.jp/section.php?code=50",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンドゴルフ無料開放日(アツマーレ)",
@@ -35,5 +54,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.shirosato.lg.jp/section.php?code=50",
+      "note": "開放日程はリンク先のお知らせにあり、このページの本文には無い。住所・電話は七会町民センターのもの"
+    }
+  ]
 }

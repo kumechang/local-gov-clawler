@@ -1,0 +1,51 @@
+{
+  "municipality_code": "11369",
+  "municipality_name": "東秩父村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html",
+      "title": "体育施設利用案内 - 東秩父村役場ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "安戸グラウンド",
+      "address": "東秩父村大字安戸386番地",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局",
+      "inquiry_phone": "0493-82-1230",
+      "usage_note": "利用時間 午前8時00分~午後6時00分。使用にあたっては予約・申請が必要",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "坂本グラウンド",
+      "address": "東秩父村大字坂本1550番地",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局",
+      "inquiry_phone": "0493-82-1230",
+      "usage_note": "利用時間 午前8時00分~午後6時00分。使用にあたっては予約・申請が必要",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ふれあい広場",
+      "address": "東秩父村大字御堂549番地",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局",
+      "inquiry_phone": "0493-82-1230",
+      "usage_note": "利用時間 午前8時00分~午後6時00分。使用にあたっては予約・申請が必要",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

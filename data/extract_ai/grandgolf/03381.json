@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/moushikomisho.pdf",
+      "title": "参加申込書(グラウンド・ゴルフ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/",
+      "title": "令和8年度金ケ崎町スポーツ大会の開催について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -32,8 +46,33 @@
       "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/gurandogoruhu.pdf",
       "confidence": "high",
       "note": "会場は開催要項(別PDF)に『街地区生涯教育センタ-』とあるが、1文字が欠けているため空。申込締切は6月26日(金)"
+    },
+    {
+      "event_name": "金ケ崎町スポーツ大会グラウンド・ゴルフ交流大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "町民在住または在勤者",
+      "fee": "500円",
+      "entry": "参加申込書(用具の借用の有無を記入)",
+      "deadline": "6月26日(金)",
+      "contact_dept": "中央生涯教育センター",
+      "contact_phone": "0197-44-3123",
+      "evidence": "金ケ崎町スポーツ大会グラウンド・ゴルフ交流大会",
+      "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/moushikomisho.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/",
+      "note": "開催日・会場は『大会要項(グランド・ゴルフ)』PDFにあるが、今回の入力には含まれず確定できない。締切6月26日(金)は令和8年(2026)で曜日が合う。対象は開催案内ページ冒頭の『町民在住または在勤者』(スポーツ大会全体)、お問い合わせ先は同ページの中央生涯教育センター。"
+    }
+  ]
 }

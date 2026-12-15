@@ -8,6 +8,62 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/sportssisetushokai/files/01/groundgolf_04.pdf",
+      "title": "グラウンドゴルフ場使用許可申請書 (49KB)",
+      "relevant": false,
+      "skip_reason": "様式(申請書)。施設情報は施設ページから取る",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R6_05.pdf",
+      "title": "5月カレンダー (217KB)",
+      "relevant": false,
+      "skip_reason": "過去(令和6年=2024年)のカレンダー",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/SUPOKYOcalender_R6.pdf",
+      "title": "各種大会・教室等開催要項(4月時点) (4309KB)",
+      "relevant": false,
+      "skip_reason": "過去(令和6年度=2024年度)の開催要項",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R5_05.pdf",
+      "title": "5月カレンダー (102KB)",
+      "relevant": false,
+      "skip_reason": "過去(令和5年=2023年)のカレンダー",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R5.pdf",
+      "title": "各種大会・教室等開催要項(4月",
+      "relevant": false,
+      "skip_reason": "過去(令和5年度=2023年度)の開催要項",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R4_05.pdf",
+      "title": "5月カレンダー (98KB)",
+      "relevant": false,
+      "skip_reason": "過去(令和4年=2022年)のカレンダー",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/sportssisetushokai/2017-0309-1343-1.html",
+      "title": "総合運動公園内のスポーツ施設|教育・文化・スポーツ |群馬県昭和村公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/2017-0323-1529-1.html",
+      "title": "各スポーツ施設・照明施設の料金表|教育・文化・スポーツ |群馬県昭和村公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -22,6 +78,17 @@
       "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R08_kyositsutaikai.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "昭和村総合運動公園 グラウンドゴルフ場",
+      "address": "昭和村大字糸井5895番地",
+      "phone": "0278-24-5120",
+      "inquiry_dept": "昭和村教育委員会事務局 社会教育係",
+      "inquiry_phone": "0278-24-5120",
+      "usage_note": "16ホール(砂・常設コース)。1人 1日300円・年間5,000円。村民は50円・年間1,000円(料金表ページ)。使用許可申請書が必要",
+      "gg_evidence": "グラウンドゴルフ場(1人)料金表 300円 | 5,000円 施設内容 16ホール(砂 常設コース)",
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/sportssisetushokai/2017-0309-1343-1.html",
+      "confidence": "high"
     }
   ],
   "events": [

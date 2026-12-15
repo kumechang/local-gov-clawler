@@ -1,0 +1,34 @@
+{
+  "municipality_code": "02387",
+  "municipality_name": "中泊町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/material/files/group/14/20201224-164932.pdf",
+      "title": "西北五圏域スポーツ施設一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大高山総合公園(多目的広場・芝生広場)",
+      "address": "鰺ヶ沢町大字舞戸町字西松島304-2",
+      "phone": "0173-72-7002",
+      "inquiry_dept": "大高山総合公園 管理棟",
+      "inquiry_phone": "0173-72-7002",
+      "usage_note": "使用時間 8時~19時(OCR読み)",
+      "gg_evidence": "グラウンドゴルフ等 | 8時<19時",
+      "pdf_url": "https://www.town.nakadomari.lg.jp/material/files/group/14/20201224-164932.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/material/files/group/14/20201224-164932.pdf",
+      "note": "OCRで表が崩れ、『グラウンドゴルフ』列の○と各施設の対応が確定できない(大高山総合公園以外は行にしていない)。一覧は西北五圏域全体で中泊町の施設は含まれていない。住所は『鰺ヶ沢町』をOCR誤字から補正"
+    }
+  ]
+}

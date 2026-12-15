@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html",
+      "title": "健康づくりのための運動自主グループのご案内(花見川区)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.chiba.jp/midori/hokenfukushi/kenko/undogroup.html",
+      "title": "健康づくりのための運動自主グループの紹介(緑区)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://www.city.chiba.jp/shimin/seikatsubunka/sports/nakatasupo-tusennta-.html",
+      "title": "中田スポーツセンター(球技場・多目的運動場・野球場・庭球場・グラウンドゴルフ場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +43,81 @@
       "pdf_url": "https://www.city.chiba.jp/shimin/seikatsubunka/sports/nakatasupo-tusennta-.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "中田スポーツセンター グラウンドゴルフ場",
+      "address": "若葉区中田町1200-1",
+      "phone": "043-228-2415",
+      "inquiry_dept": "市民局生活文化スポーツ部スポーツ振興課",
+      "inquiry_phone": "043-245-5966",
+      "usage_note": "使用時間9時~17時、休館日は年末年始(12月29日~1月3日)。個人使用は予約なし(当日受付・2時間単位)、専用使用は予約制(抽選予約・随時予約)。指定管理者はスポーツクラブNAS(株)。利用可能競技はグラウンドゴルフ、ターゲットゴルフ。球技場でもグラウンドゴルフが可能。",
+      "gg_evidence": "中田スポーツセンター(球技場・多目的運動場・野球場・庭球場・グラウンドゴルフ場)",
+      "pdf_url": "http://www.city.chiba.jp/shimin/seikatsubunka/sports/nakatasupo-tusennta-.html",
+      "confidence": "high"
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "みすみ朝顔会",
+      "org_kind": "その他",
+      "activity_place": "みすみ公園",
+      "activity_schedule": "毎日 6時30分~7時45分 12月25日~3月1日除く",
+      "contact_dept": "花見川区保健福祉センター健康課",
+      "contact_phone": "043-275-6295",
+      "evidence": "みすみ朝顔会 | みすみ公園 | ラジオ体操・グランドゴルフ・ウォーキング",
+      "pdf_url": "https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "ハッスル会",
+      "org_kind": "その他",
+      "activity_place": "千種第2公園(雨天、猛暑の場合は千種台ハイツ自治会館)",
+      "activity_schedule": "毎週土 9時30分~",
+      "contact_dept": "花見川区保健福祉センター健康課",
+      "contact_phone": "043-275-6295",
+      "evidence": "ハッスル会 | 千種第2公園 雨天、猛暑の場合は 千種台ハイツ自治会館 | ラジオ体操、グラウンドゴルフ、練功、健康体操",
+      "pdf_url": "https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "花見川団地住宅自治会むつみ会",
+      "org_kind": "その他",
+      "activity_place": "花見川団地(分譲住宅)桜通り",
+      "activity_schedule": "毎週火 9時~12時",
+      "contact_dept": "花見川区保健福祉センター健康課",
+      "contact_phone": "043-275-6295",
+      "evidence": "花見川団地住宅自治会むつみ会 | 花見川団地(分譲住宅)桜通り | ラジオ体操、ウォーキング、グランドゴルフ",
+      "pdf_url": "https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "越智グラウンドゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "越智中央公園(越智町)",
+      "activity_schedule": "月・水・金曜日 5~9月は9時~11時 10~4月は9時30分~11時30分 (祝日、雨天休止)",
+      "contact_dept": "緑区保健福祉センター健康課",
+      "contact_phone": "043-292-2620",
+      "evidence": "越智グラウンドゴルフクラブ | グラウンドゴルフ | 月・水・金曜日",
+      "pdf_url": "https://www.city.chiba.jp/midori/hokenfukushi/kenko/undogroup.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "大木戸台いきいき友の会",
+      "org_kind": "その他",
+      "activity_place": "大木戸第1公園(大木戸町)",
+      "activity_schedule": "木曜日 4~9月は9時~11時30分 10月~3月は9時30分~12時 (雨天中止)",
+      "contact_dept": "緑区保健福祉センター健康課",
+      "contact_phone": "043-292-2620",
+      "evidence": "大木戸台いきいき友の会 | グラウンドゴルフ | 木曜日",
+      "pdf_url": "https://www.city.chiba.jp/midori/hokenfukushi/kenko/undogroup.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html",
+      "note": "みすみ朝顔会・ハッスル会・花見川団地住宅自治会むつみ会は、ラジオ体操等との複合の活動で、グラウンドゴルフを行う日時は表から確定できない(行の活動日時をそのまま記載)。"
+    }
+  ]
 }

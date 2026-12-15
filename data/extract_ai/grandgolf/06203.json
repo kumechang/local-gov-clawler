@@ -8,6 +8,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/asahi.files/asahi2025.pdf",
+      "title": "【チラシ】あさひスポーツクラブ 会員募集",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sportssisetuitiran.html",
+      "title": "体育施設一覧 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/admin20190123.html",
+      "title": "藤島体育館・ふれあいと躍動の広場 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html",
+      "title": "稲穂ファミリースポーツクラブ(鶴岡第二中学校区) 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://tsuruoka-taikyo.jp/shisetsu/index.html",
+      "title": "NPO法人 鶴岡市スポーツ協会 | 体育施設一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.tsuruoka-taikyo.jp/shisetsu/index.html",
+      "title": "NPO法人 鶴岡市スポーツ協会 | 体育施設一覧",
+      "relevant": true,
+      "skip_reason": "T1と同内容(wwwあり)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +64,128 @@
       "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sportsguraunndogoruh.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "ふれあいと躍動の広場 グラウンドゴルフ場",
+      "address": "鶴岡市藤の花一丁目1-1",
+      "phone": "0235-64-2143",
+      "inquiry_dept": "藤島体育館(指定管理者:NPO法人鶴岡市スポーツ協会)",
+      "inquiry_phone": "0235-64-2143",
+      "usage_note": "全面天然芝の常設コース(全16ホール)。利用可能時間5:00~21:30、冬期間(12月~3月)は使用できません。用具貸出可",
+      "gg_evidence": "グラウンドゴルフ場(東西各8ホール)",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/admin20190123.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "藤島体育館 屋内運動場(クレーコート)",
+      "address": "鶴岡市藤の花一丁目1-1",
+      "phone": "0235-64-2143",
+      "inquiry_dept": "藤島体育館(指定管理者:NPO法人鶴岡市スポーツ協会)",
+      "inquiry_phone": "0235-64-2143",
+      "usage_note": "クレーコート(36m×27.5m)。開館時間8:30~21:30(年末年始休館)",
+      "gg_evidence": "野球・サッカーなどの屋外競技から、グラウンドゴルフ・ゲートボール(2面)等の軽スポーツまで、冬期間でも練習が可能です。",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/admin20190123.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "鶴岡市グラウンド・ゴルフ場",
+      "address": "勝福寺字田畑地内(櫛引地域)",
+      "phone": "",
+      "inquiry_dept": "NPO法人鶴岡市スポーツ協会",
+      "inquiry_phone": "0235-57-4311",
+      "usage_note": "",
+      "gg_evidence": "鶴岡市グラウンド・ゴルフ場 | グラウンドゴルフ場 | 勝福寺字田畑地内 | NPO法人鶴岡市スポーツ協会 電話0235-57-4311",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sportssisetuitiran.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "櫛引総合運動公園 グラウンドゴルフ場",
+      "address": "黒川字大杉川原地内、勝福寺字福島地内",
+      "phone": "",
+      "inquiry_dept": "NPO法人鶴岡市スポーツ協会",
+      "inquiry_phone": "0235-57-4311",
+      "usage_note": "",
+      "gg_evidence": "櫛引総合運動公園 | 陸上競技場、多目的広場、野球場(夜間照明設備)、野外ステージ、グラウンドゴルフ場、ゲートボール場、各種広場",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sportssisetuitiran.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "赤川河川緑地 グラウンドゴルフ場",
+      "address": "大宝寺~伊勢横内地内",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "市の体育施設一覧(sportssisetuitiran.html)の赤川河川緑地の欄にはグラウンドゴルフ場の記載なし",
+      "gg_evidence": "赤川河川緑地 | サッカー場、ラグビー場、ソフトボール場、野球場、自由広場、子供広場、グラウンドゴルフ場 | 大宝寺~伊勢横内地内",
+      "pdf_url": "https://tsuruoka-taikyo.jp/shisetsu/index.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "温海湯見ヶ代運動場",
+      "address": "湯温海字湯見ケ代10-1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "市の体育施設一覧では『テニスコート、ゲートボール場』でGGの記載なし",
+      "gg_evidence": "温海湯見ヶ代運動場 | テニス、ゲートボール、 グラウンドゴルフ | 湯温海字湯見ケ代10-1",
+      "pdf_url": "https://tsuruoka-taikyo.jp/shisetsu/index.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
-  "organizations": [],
-  "unsure": []
+  "events": [
+    {
+      "event_name": "あさひスポーツクラブ グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "(6月·9月·3月)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "あさひスポーツクラブ",
+      "target": "どなたでも参加できます(会員登録不要)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "あさひスポーツクラブ事務局",
+      "contact_phone": "0235-53-3302",
+      "evidence": "室内で練習できます。年3回の大会に向けて",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/asahi.files/asahi2025.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "あさひスポーツクラブ(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "朝日スポーツセンター",
+      "activity_schedule": "通年 火曜日・木曜日13:00~15:00(冬期間は室内で練習)。年会費に加え2,500円/年",
+      "contact_dept": "あさひスポーツクラブ事務局",
+      "contact_phone": "0235-53-3302",
+      "evidence": "通年火曜日·木曜日13:00~15:00",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/asahi.files/asahi2025.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "けやき元気村(稲穂ファミリースポーツクラブ内の中高年グラウンドゴルフを主にした健康クラブ)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "けやき元気村(中高年グラウンドゴルフを主に健康クラブ)",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/asahi.files/asahi2025.pdf",
+      "note": "GG大会の月(6月・9月・3月)は2列の表の左列から読んだ。会場・日付は記載なし(令和7年度の会員募集チラシ)。"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html",
+      "note": "GG大会(春・秋)は日付・会場なし、ページ更新2021年のため行にしない。活動場所は団体全体のもので、けやき元気村の場所は確定できない"
+    }
+  ]
 }

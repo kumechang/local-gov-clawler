@@ -1,0 +1,17 @@
+{
+  "municipality_code": "10344",
+  "municipality_name": "榛東村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000396.html",
+      "title": "グラウンドゴルフ | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "競技の説明のみ(場所・日時・団体なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,22 @@
+{
+  "municipality_code": "07205",
+  "municipality_name": "白河市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shirakawa.fukushima.jp/data/doc/1692244373_doc_132_0.pdf",
+      "title": "第2期白河市スポーツ推進計画",
+      "relevant": false,
+      "skip_reason": "計画。アンケート集計と教室一覧のみ(日付なし)",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shirakawa.fukushima.jp/data/doc/1692244373_doc_132_0.pdf",
+      "note": "教室一覧の「37 グラウンドゴルフ教室 白河市総合運動公園 多目的グラウンド 一般男女」は開催日・年度が抜粋から確定できず、計画の資料のため行にしない"
+    }
+  ]
+}

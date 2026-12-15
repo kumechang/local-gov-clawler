@@ -1,0 +1,17 @@
+{
+  "municipality_code": "01214",
+  "municipality_name": "稚内市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.wakkanai.hokkaido.jp/files/00002900/00002968/06guraundo.pdf",
+      "title": "グラウンドゴルフ",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

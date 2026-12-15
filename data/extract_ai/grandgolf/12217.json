@@ -50,10 +50,125 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "title": "柏市スポーツ推進委員協議会 | 柏市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/koenryokuchi/shiseijoho/keikaku/shigoto/kaihatsu/kouen/shiyoshinse.html",
+      "title": "公園の使用申請 | 柏市",
+      "relevant": false,
+      "skip_reason": "公園は自由利用の一般説明のみで、GGができる特定の公園名が無い",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "ニュースポーツまつり(柏八小・校庭でグラウンドゴルフ)",
+      "event_kind": "その他",
+      "date_text": "12月13日 (日曜日)",
+      "date_start": "2026-12-13",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "柏八小",
+      "organizer": "柏市スポーツ推進委員協議会",
+      "target": "小学生からシニア世代(小学1年生から3年生は、保護者同伴)",
+      "fee": "無料",
+      "entry": "事前申し込み不要",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "04-7167-1133",
+      "evidence": "ニュースポーツまつり <種目> 体育館:ボッチャ・ミニバレー・ピックルボール・ふわどっち等 校庭:グラウンドゴルフ",
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "ファミリースポーツの日(柏八小・校庭でグラウンドゴルフ)",
+      "event_kind": "その他",
+      "date_text": "1月10日 (日曜日)",
+      "date_start": "2027-01-10",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "柏八小",
+      "organizer": "柏市スポーツ推進委員協議会",
+      "target": "小学生からシニア世代(小学1年生から3年生は、保護者同伴)",
+      "fee": "無料",
+      "entry": "事前申し込み不要",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "04-7167-1133",
+      "evidence": "バッゴー・ふわどっち等 校庭:グラウンドゴルフ",
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "みんなで楽しむニュースポーツまつり(室内グラウンドゴルフ・実施報告)",
+      "event_kind": "その他",
+      "date_text": "(11月28日)みんなで楽しむニュースポーツまつり",
+      "date_start": "2026-11-28",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "柏市中央体育館",
+      "organizer": "柏市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "04-7167-1133",
+      "evidence": "体育館でボッチャ・ペガーボール・オセロ・パラバルーン・インドアモルック・室内グラウンドゴルフを実施しました。",
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "秋のスポーツフェスタ(西部支部・グラウンドゴルフ・実施報告)",
+      "event_kind": "その他",
+      "date_text": "(11月22日)秋のスポーツフェスタ",
+      "date_start": "2026-11-22",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "柏四小",
+      "organizer": "柏市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "04-7167-1133",
+      "evidence": "グラウンドゴルフでは、少し難しいコース設定でしたが",
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "秋のがんばるデイまつり(沼南支部・校庭でグラウンドゴルフ・実施報告)",
+      "event_kind": "その他",
+      "date_text": "(11月7日)秋のがんばるデイまつり",
+      "date_start": "2026-11-07",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "高柳小 体育館・校庭",
+      "organizer": "柏市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "04-7167-1133",
+      "evidence": "また、校庭でもグラウンドゴルフで盛り上がりました。",
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "香取台グランド・ゴルフ会",
@@ -144,6 +259,14 @@
     {
       "pdf_url": "https://www.city.kashiwa.lg.jp/documents/3220/seibu-akinosportsfesta.pdf",
       "note": "『秋のスポーツフェスタ』に『グラウンドゴルフ(中学生以上)』の種目があるが、日付・会場が抜粋に無く確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "note": "活動報告3件(11/28・11/22・11/7)は年の記載が無く、ページ更新日(令和8年12月)と同じシーズンとして2026年と補った(曜日の記載が無いので確認できない)。confidence=medium。"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
+      "note": "沼南支部の問い合わせ先はメールアドレス(個人の可能性があるため省略)。"
     }
   ]
 }

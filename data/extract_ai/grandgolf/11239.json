@@ -43,6 +43,118 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf",
+      "title": "かかし令和8年4月号(浅羽野地域交流センターだより)",
+      "relevant": true,
+      "doc_kind": "広報誌",
+      "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/life/1/16/85/",
+      "title": "スポーツ - 坂戸市ホームページ",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "お知らせ一覧にGG大会の題名が並ぶだけ(日時・会場なし)"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/54885.html",
+      "title": "第49回グラウンドゴルフ大会を開催します",
+      "relevant": true,
+      "doc_kind": "大会要項",
+      "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/52456.html",
+      "title": "第48回グラウンドゴルフ大会を開催します",
+      "relevant": true,
+      "doc_kind": "大会要項",
+      "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/48058.html",
+      "title": "第47回グラウンドゴルフ大会を開催します",
+      "relevant": false,
+      "doc_kind": "大会要項",
+      "skip_reason": "過去(2024年11月)の大会案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/45056.html",
+      "title": "第46回グラウンドゴルフ大会を開催します",
+      "relevant": false,
+      "doc_kind": "大会要項",
+      "skip_reason": "過去(2024年6月)の大会案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/life/1/16/84/",
+      "title": "生涯学習・催し・教室 - 坂戸市ホームページ",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "お知らせ一覧にGG大会の題名が並ぶだけ(日時・会場なし)"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/55311.html",
+      "title": "第49回グラウンド・ゴルフ大会は中止となりました",
+      "relevant": true,
+      "doc_kind": "その他",
+      "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/53097.html",
+      "title": "第48回グラウンド・ゴルフ大会を開催しました",
+      "relevant": true,
+      "doc_kind": "その他",
+      "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/48673.html",
+      "title": "第47回グラウンドゴルフ大会を開催しました",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "過去(2024年11月)の開催報告"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/46062.html",
+      "title": "第46回グラウンドゴルフ大会を開催しました",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "過去(2024年6月)の開催報告"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/41525.html",
+      "title": "第45回グラウンドゴルフ大会を開催しました",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "過去(2023年11月)の開催報告"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "title": "坂戸市北坂戸地域交流センター",
+      "relevant": true,
+      "doc_kind": "年間予定",
+      "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/56/46082.html",
+      "title": "【開催結果】令和6年度かるかや大学・浅羽野",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "過去(2024年10月)の開催報告"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/",
+      "title": "三芳野地域交流センター",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "お知らせ一覧にGG大会の題名が並ぶだけ(日時・会場なし)"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/16/",
+      "title": "入西地域交流センター",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "お知らせ一覧に入西地区GG大会の題名があるだけ(日時・会場なし)"
     }
   ],
   "facilities": [
@@ -57,6 +169,50 @@
       "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/22573.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "溝端公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "北坂戸地区グラウンド・ゴルフ大会の会場(2025年5月・11月、2026年5月)",
+      "gg_evidence": "第48回北坂戸地区グラウンド・ゴルフ大会 | 時間:午前8時30分~午前11時30分 場所:溝端公園",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "芦山公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第49回北坂戸地区グラウンド・ゴルフ大会の会場(2026年11月22日)",
+      "gg_evidence": "第49回北坂戸地区グラウンド・ゴルフ大会 | 時間:午前8時30分~午前11時33分 場所:芦山公園",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "栗の木公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "北坂戸寿大学のグラウンド・ゴルフ実技の会場",
+      "gg_evidence": "スポーツ実技「グラウンド・ゴルフ~R8栗の木公園カップ~」 | 時間:午前9時30分~午前11時30分 場所:栗の木公園",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "高麗川ふるさと広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第45回浅羽野地区グラウンド・ゴルフ大会の会場(2026年3月7日)",
+      "gg_evidence": "3月7日(土)、高麗川ふるさと広場で「第45 回浅羽野地区グラウンド・ゴルフ大会」が",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -206,8 +362,225 @@
       "pdf_url": "https://www.city.sakado.lg.jp/soshiki/16/59070.html",
       "confidence": "high",
       "note": "開催報告。72名参加"
+    },
+    {
+      "event_name": "かるかや大学・浅羽野 健康講座「グラウンド・ゴルフ体験」",
+      "event_kind": "教室",
+      "date_text": "10月 健康講座 グラウンド・ゴルフ体験(毎月第3水曜日、午後1時30分から約2時間)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "60歳以上の方(かるかや大学の受講生・定員40名)",
+      "fee": "参加費300円(教材費等。かるかや大学全9回)",
+      "entry": "電話又は直接窓口へ(4月8日(水)から14日(火)まで受付。多数の場合は抽せん)",
+      "deadline": "4月14日(火)",
+      "contact_dept": "浅羽野地域交流センター",
+      "contact_phone": "283-6262",
+      "evidence": "10月 健康講座 グラウンド・ゴルフ体験",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第45回浅羽野地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月7日(土)",
+      "date_start": "2026-03-07",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "高麗川ふるさと広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "浅羽野地域交流センター",
+      "contact_phone": "283-6262",
+      "evidence": "3月7日(土)、高麗川ふるさと広場で「第45 回浅羽野地区グラウンド・ゴルフ大会」が",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第49回グラウンドゴルフ大会(雨天中止)",
+      "event_kind": "大会",
+      "date_text": "令和7年11月9日(日曜日)午前8時30分から午前11時30分(予定)",
+      "date_start": "2025-11-09",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "三芳野小学校 校庭",
+      "organizer": "",
+      "target": "地区にお住まいの方(小学校4年生以上)",
+      "fee": "無料",
+      "entry": "申込書に必要事項を記載の上、三芳野地域交流センターへ(窓口または電話049-281-0058)",
+      "deadline": "10月31日(金曜日)",
+      "contact_dept": "三芳野地域交流センター",
+      "contact_phone": "049-281-0058",
+      "evidence": "令和7年11月9日(日曜日)午前8時30分から午前11時30分(予定)",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/54885.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第48回グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和7年6月22日(日曜日)午前8時30分から午前11時30分(予定)",
+      "date_start": "2025-06-22",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "三芳野小学校 校庭",
+      "organizer": "",
+      "target": "地区にお住まいの方(小学校4年生以上)",
+      "fee": "無料",
+      "entry": "申込書に必要事項を記載の上、三芳野地域交流センターへ(窓口または電話049-281-0058)",
+      "deadline": "6月13日(金曜日)",
+      "contact_dept": "三芳野地域交流センター",
+      "contact_phone": "049-281-0058",
+      "evidence": "令和7年6月22日(日曜日)午前8時30分から午前11時30分(予定)",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/52456.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第48回北坂戸地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月10日(日曜日) 時間:午前8時30分~午前11時30分",
+      "date_start": "2026-05-10",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "溝端公園",
+      "organizer": "坂戸市スポーツ協会北坂戸支部",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北坂戸地域交流センター",
+      "contact_phone": "049-283-3962",
+      "evidence": "5月10日(日曜日) | 第48回北坂戸地区グラウンド・ゴルフ大会 | 時間:午前8時30分~午前11時30分 場所:溝端公園",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第49回北坂戸地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月22日(日曜日) 時間:午前8時30分~午前11時33分",
+      "date_start": "2026-11-22",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "芦山公園",
+      "organizer": "坂戸市スポーツ協会北坂戸支部",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北坂戸地域交流センター",
+      "contact_phone": "049-283-3962",
+      "evidence": "11月22日(日曜日) | 第49回北坂戸地区グラウンド・ゴルフ大会 | 時間:午前8時30分~午前11時33分 場所:芦山公園",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第46回北坂戸地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月11日(日曜日) 時間:午前8時32分~午前11時25分",
+      "date_start": "2025-05-11",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "溝端公園",
+      "organizer": "体協北坂戸支部",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北坂戸地域交流センター",
+      "contact_phone": "049-283-3962",
+      "evidence": "5月11日(日曜日) | 第46回北坂戸地区グラウンド・ゴルフ大会 | 時間:午前8時32分~午前11時25分 場所:溝端公園",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第47回北坂戸地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月9日(日曜日) 時間:午前8時32分から午前11時5分",
+      "date_start": "2025-11-09",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "溝端公園",
+      "organizer": "体協北坂戸支部",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北坂戸地域交流センター",
+      "contact_phone": "049-283-3962",
+      "evidence": "11月9日(日曜日) | 第47回北坂戸地区グラウンド・ゴルフ大会 | 時間:午前8時32分から午前11時5分 場所:溝端公園",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "北坂戸寿大学【第5回】スポーツ実技「グラウンド・ゴルフ~R8栗の木公園カップ~」",
+      "event_kind": "教室",
+      "date_text": "10月20日(火曜日) 時間:午前9時30分~午前11時30分",
+      "date_start": "2026-10-20",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "栗の木公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北坂戸地域交流センター",
+      "contact_phone": "049-283-3962",
+      "evidence": "令和8年度北坂戸寿大学【第5回】 ・スポーツ実技「グラウンド・ゴルフ~R8栗の木公園カップ~」",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "北坂戸寿大学【第5回】スポーツ実技「グラウンド・ゴルフに挑戦!~G.G.栗の木公園杯」",
+      "event_kind": "教室",
+      "date_text": "10月21日(火曜日) 時間:午前9時30分~午前11時30分",
+      "date_start": "2025-10-21",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "集会室・栗の木公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北坂戸地域交流センター",
+      "contact_phone": "049-283-3962",
+      "evidence": "令和7年度北坂戸寿大学 【第5回 スポーツ実技「グラウンド・ゴルフに挑戦!~G.G.栗の木公園杯」】",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf",
+      "note": "かるかや大学のGG体験は10月(毎月第3水曜日の講義)。具体の日付と屋外の会場は本文に無いため date_start・venue は空(場所欄は『集会室(2階)ほか』)。参加費300円・申込期間は講座全体のもの"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/51/54885.html",
+      "note": "三芳野小学校 校庭が会場だが、GGの語と同じ文に無いため施設の行にしていない。第49回は雨天中止(中止のお知らせページ参照)。連絡先は三芳野地域交流センター"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/16/",
+      "note": "第39回(2026-05)・第40回(2026-11)入西地区グラウンド・ゴルフ大会の開催済みの題名のみ。日付・会場が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
+      "note": "令和8年度の第5回寿大学の会場は『栗の木公園』、令和7年度は『集会室・栗の木公園』。第49回北坂戸地区GG大会の時刻は本文のまま(午前11時33分)"
+    }
+  ]
 }

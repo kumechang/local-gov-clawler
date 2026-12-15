@@ -1,0 +1,86 @@
+{
+  "municipality_code": "11202",
+  "municipality_name": "熊谷市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/980/kyogikai2_gaiyo.pdf",
+      "title": "第2回会議の概要(荒川公園周辺再整備基本計画策定協議会)",
+      "relevant": false,
+      "skip_reason": "再整備計画の協議会概要。委員の発言にGGが出るだけで施設・日時の案内なし",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/kanko/sports/1004986/1004988.html",
+      "title": "熊谷市スポレクフェスティバル",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
+      "title": "施設&マップ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "熊谷スポーツ文化公園 グラウンド・ゴルフ場",
+      "address": "熊谷市上川上300",
+      "phone": "",
+      "inquiry_dept": "総合政策部 スポーツタウン推進課",
+      "inquiry_phone": "048-524-1760",
+      "usage_note": "",
+      "gg_evidence": "投てき場、グラウンド・ゴルフ場、多目的広場",
+      "pdf_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "江南総合公園(小原運動公園) グランド・ゴルフ場",
+      "address": "熊谷市板井377",
+      "phone": "",
+      "inquiry_dept": "総合政策部 スポーツタウン推進課",
+      "inquiry_phone": "048-524-1760",
+      "usage_note": "",
+      "gg_evidence": "スポーツ施設:野球場、ソフトボール場、サッカー場、グランド・ゴルフ場",
+      "pdf_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ヘリテイジリゾート グラウンド・ゴルフ場",
+      "address": "熊谷市小江川228",
+      "phone": "",
+      "inquiry_dept": "総合政策部 スポーツタウン推進課",
+      "inquiry_phone": "048-524-1760",
+      "usage_note": "",
+      "gg_evidence": "スポーツ施設:ゴルフ場、グラウンド・ゴルフ場、テニスコート",
+      "pdf_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第6回熊谷市スポレクフェスティバル 小学校区対校グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和7年11月29日(土曜日)8時から受付開始",
+      "date_start": "2025-11-29",
+      "date_end": "2025-11-29",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "熊谷スポーツ文化公園 グラウンド・ゴルフ専用コート",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "公益財団法人 熊谷市スポーツ協会(市民体育館内)",
+      "contact_phone": "048-525-6463",
+      "evidence": "(注釈)リレーカーニバル、駅伝競走、小学校区対校グラウンドゴルフ大会が開催されます。",
+      "pdf_url": "https://www.city.kumagaya.lg.jp/kanko/sports/1004986/1004988.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

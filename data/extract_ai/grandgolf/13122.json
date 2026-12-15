@@ -29,9 +29,116 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/031/811/groundgolf.pdf",
+      "title": "葛飾区グラウンド・ゴルフ協会ご案内 (PDF 222.8KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/gg2026_autumn_result.pdf",
+      "title": "第79回葛飾区民秋季グラウンド・ゴルフ大会 (PDF 1.2MB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/033/073/2026gg2.pdf",
+      "title": "グラウンドゴルフ体験コーナー チラシ (PDF 516.6KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1031811.html",
+      "title": "高齢者スポーツ|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "高齢者推奨スポーツの一般紹介のみ。場所・日時は協会案内PDFで確定",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030214/1042177.html",
+      "title": "体育功労者・社会体育優良団体、葛飾区スポーツ協会優秀選手賞|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "表彰者一覧のみ(大会の日付なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1038810.html",
+      "title": "区民体育大会等結果|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "結果PDFへのリンク一覧のみで日付・会場が確定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/index.html",
+      "title": "スポーツ教室・イベント・体験会|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "行事名の一覧で、GG行事の日付・会場が確定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035276/index.html",
+      "title": "広報かつしか15日号スポーツ面(令和6~7年度)|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "バックナンバー一覧。GG教室の言及は令和6年度で過去",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1037942.html",
+      "title": "広報かつしかスポーツ面 令和6年度3月15日号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "令和6年度(2024年度以前)の資料で、訂正のお知らせのみ",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1033153.html",
+      "title": "スポーツかつしか令和5年度9月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "過去(2023年)の資料で、日付・会場なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1029710.html",
+      "title": "スポーツかつしか令和4年度9月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "過去(2022年)の資料で、日付・会場なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030212/1038952.html",
+      "title": "【終了いたしました】2026かつしかスポーツ大会総合開会式 エンジョイスポーツ2026のお知らせ|葛飾区公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "柴又少年野球場B・C面 球技場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "葛飾区民秋季グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/gg2026_autumn_result.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "奥戸総合スポーツセンター 少年野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "(1)グラウンド・ゴルフ体験教室",
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030212/1038952.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "葛飾区民春季グラウンド・ゴルフ大会",
@@ -116,8 +223,97 @@
       "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1038987.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "第79回葛飾区民秋季グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年11月25日(水)",
+      "date_start": "2026-11-25",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "柴又少年野球場B・C面 球技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "葛飾区民秋季グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/gg2026_autumn_result.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ体験コーナー",
+      "event_kind": "体験会",
+      "date_text": "令和8年 11 月 25 日(水) 予備日:12 月2日(水) 午前 10 時から正午",
+      "date_start": "2026-11-25",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "柴又球技場横(柴又6-35-8 先)",
+      "organizer": "葛飾区教育委員会事務局 生涯スポーツ課",
+      "target": "",
+      "fee": "無料(用具の貸し出しも無料)",
+      "entry": "葛飾区ホームページから電子申請、または郵送",
+      "deadline": "令和8年 11 月 18 日(水)必着",
+      "contact_dept": "葛飾区教育委員会事務局 生涯スポーツ課",
+      "contact_phone": "03(3691)7111",
+      "evidence": "区民大会の開催と同時にグラウンド・ゴルフ体験コーナーを開",
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/033/073/2026gg2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "シルバーエンジョイスポーツ グラウンド・ゴルフ体験教室",
+      "event_kind": "体験会",
+      "date_text": "令和8年4月12日(日曜日) 午前10時30分~午後3時 ※雨天中止",
+      "date_start": "2026-04-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "奥戸総合スポーツセンター 少年野球場",
+      "organizer": "",
+      "target": "どなたでも",
+      "fee": "無料",
+      "entry": "電子申請",
+      "deadline": "令和8年3月23日(月曜日)",
+      "contact_dept": "教育委員会事務局生涯スポーツ課事業係",
+      "contact_phone": "03-3691-7111",
+      "evidence": "(1)グラウンド・ゴルフ体験教室",
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030212/1038952.html",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "葛飾区グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "柴又公園",
+      "activity_schedule": "毎週水・土(不定休) 午前9時~午前11時30分",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "活動場所 柴又公園",
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/031/811/groundgolf.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/031/811/groundgolf.pdf",
+      "note": "お問合せ先は個人名つきの電話番号(青木・佐藤)のため個人の連絡先として省略。OCR文字化けあり、活動日は『每週水·土(不定休)』、時間は午前9時~午前11時30分と読めるが協会名はOCR誤字"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/gg2026_autumn_result.pdf",
+      "note": "結果表PDF。会場の見出し『柴又少年野球場B・C面 球技場』が1会場か2会場か本文から確定できない。主催・申込などは本文なし"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030214/1042177.html",
+      "note": "東京都GG交歓大会(辰巳の森海浜公園・天王洲公園野球場)の優勝者記載のみで開催日が不明のため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1038810.html",
+      "note": "区民春季/秋季グラウンド・ゴルフ大会結果PDFへのリンクのみ。日付・会場が分からないため行にしない"
+    }
+  ]
 }

@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.minakami.gunma.jp/politics/13sisetu/taiiku/2026-0515-1734-71.html",
+      "title": "月夜野多目的広場 | みなかみ町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "月夜野多目的広場(グランドゴルフ場)",
+      "address": "みなかみ町月夜野38",
+      "phone": "0278-62-2461",
+      "inquiry_dept": "月夜野総合体育館",
+      "inquiry_phone": "0278-62-2461",
+      "usage_note": "使用料: 1人 町内無料・町外250円、全面 町内無料・町外10,500円(午前8時30分から12時/午後13時から17時)。夜間の貸し出しなし。電話予約、体育施設利用許可申請書を月夜野総合体育館に提出",
+      "gg_evidence": "グランドゴルフ場 (1人) | 町内 無料 町外 250円 | 町内 無料 町外 250円",
+      "pdf_url": "https://www.town.minakami.gunma.jp/politics/13sisetu/taiiku/2026-0515-1734-71.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "みなかみ町春季グラウンドゴルフ大会",

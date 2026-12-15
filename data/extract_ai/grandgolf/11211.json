@@ -8,6 +8,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec13.pdf",
+      "title": "レクリエーション本庄第13号(令和3年3月15日発行)",
+      "relevant": false,
+      "skip_reason": "令和3年(2021年)発行の過去資料(2024年以前)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec8.pdf",
+      "title": "レクリエーション本庄第8号(平成23年3月15日発行)",
+      "relevant": false,
+      "skip_reason": "平成23年(2011年)発行の過去資料(2024年以前)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec7.pdf",
+      "title": "レクリエーション本庄第7号(平成21年3月15日発行)",
+      "relevant": false,
+      "skip_reason": "平成21年(2009年)発行の過去資料(2024年以前)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/30/rec6.pdf",
+      "title": "レクリエーション本庄第6号(平成19年3月15日発行)",
+      "relevant": false,
+      "skip_reason": "平成19年(2007年)発行の過去資料(2024年以前)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec3.pdf",
+      "title": "レクリエーション本庄第3号(平成13年11月15日発行)",
+      "relevant": false,
+      "skip_reason": "平成13年(2001年)発行の過去資料(2024年以前)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec2.pdf",
+      "title": "レクリエーション本庄第2号(平成11年10月15日発行)",
+      "relevant": false,
+      "skip_reason": "平成11年(1999年)発行の過去資料(2024年以前)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

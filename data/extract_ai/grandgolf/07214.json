@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.motomiya.lg.jp/map/66.html",
+      "title": "恵向公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.motomiya.lg.jp/soshiki/51/20221026.html",
+      "title": "市民グラウンドゴルフ大会 150人が参加",
+      "relevant": false,
+      "skip_reason": "2022年の大会結果(期間外)で、個人名の成績のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -22,9 +36,25 @@
       "pdf_url": "https://www.city.motomiya.lg.jp/soshiki/51/golfopen.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "恵向公園グラウンド・ゴルフ場",
+      "address": "本宮市荒井字恵向121-6",
+      "phone": "0243-24-5517",
+      "inquiry_dept": "都市整備課",
+      "inquiry_phone": "0243-24-5406",
+      "usage_note": "8ホール4コース。プレイ料金1日 大人200円・小学生以上高校生以下100円・幼児と市内75歳以上は無料。用具使用料1組100円。9時~17時、毎週木曜休場、12月から4月上旬まで休場予定。大会等の利用は都市整備課で受付",
+      "gg_evidence": "公園北側のファミリーエリアと南側のグラウンド・ゴルフ場にエリアが分かれています",
+      "pdf_url": "https://www.city.motomiya.lg.jp/map/66.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.motomiya.lg.jp/map/66.html",
+      "note": "電話0243-24-5517は管理棟、0243-24-5406は都市整備課"
+    }
+  ]
 }

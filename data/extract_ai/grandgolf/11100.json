@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083137.html",
+      "title": "レクリエーションフェスティバルについて",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746.html",
+      "title": "屋外スポーツ施設の利用について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/005/p018852.html",
+      "title": "さいたま市の臨時グラウンド一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,9 +55,97 @@
       "pdf_url": "https://www.city.saitama.lg.jp/002/001/014/002/p054156.html",
       "confidence": "high",
       "note": "所在地・電話は抜粋に無い。ページの更新は2024年2月"
+    },
+    {
+      "facility_name": "江川グラウンドゴルフ場",
+      "address": "岩槻区岩槻6869-2",
+      "phone": "",
+      "inquiry_dept": "スポーツ文化局 スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "048-829-1729",
+      "usage_note": "臨時グラウンドとして開放。利用料金は無料。利用団体登録申請のうえ、利用月の前月の第2水曜日に岩槻区役所コミュニティ課で受付・抽選(岩槻区コミュニティ課 048-790-0123)",
+      "gg_evidence": "江川グラウンドゴルフ場 | 岩槻区岩槻6869-2",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/005/p018852.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "宝来グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市局 みどり公園推進部 南部公園整備課",
+      "inquiry_phone": "048-840-6179",
+      "usage_note": "公共施設予約システムで予約。抽選後の空き施設予約の申込は利用日の10日前の17時まで(市内団体・市外団体)",
+      "gg_evidence": "※宝来グラウンド・ゴルフ場は 利用日の10日前の17時まで",
+      "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第25回レクリエーションフェスティバル(グラウンド・ゴルフ体験)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年6月7日(日曜日)10時から15時まで",
+      "date_start": "2026-06-07",
+      "date_end": "2026-06-07",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "岩槻文化公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ文化局 スポーツ部 スポーツ振興課",
+      "contact_phone": "048-829-1058",
+      "evidence": "ディスコン、社交ダンス、フォークダンス、日本民踊、グラウンド・ゴルフ、ターゲット・バードゴルフ、サイクリング(13種目)",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083137.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第24回レクリエーションフェスティバル(グラウンド・ゴルフ体験)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年6月15日(日曜日)10時から15時まで",
+      "date_start": "2025-06-15",
+      "date_end": "2025-06-15",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "岩槻文化公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ文化局 スポーツ部 スポーツ振興課",
+      "contact_phone": "048-829-1058",
+      "evidence": "※グラウンド・ゴルフ、ターゲット・バードゴルフ、サイクリングは雨天中止",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083137.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "令和6年度埼玉県レクリエーション大会inさいたま 兼 第23回さいたま市レクリエーションフェスティバル(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和6年10月27日(日曜日)12時30分から15時30分まで",
+      "date_start": "2024-10-27",
+      "date_end": "2024-10-27",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "埼玉大学グラウンド(桜区下大久保255) 陸上競技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ文化局 スポーツ部 スポーツ振興課",
+      "contact_phone": "048-829-1058",
+      "evidence": "金魚釣り、キャンプ、グラウンド・ゴルフ、ターゲット・バードゴルフ",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083137.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746.html",
+      "note": "宝来グラウンド・ゴルフ場は名称と予約期限の記載のみで、所在地・料金は本文から確定できない"
+    }
+  ]
 }

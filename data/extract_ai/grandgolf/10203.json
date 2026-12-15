@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "title": "スポーツ施設一覧|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/kouen/1018377.html",
+      "title": "さくら遊園におけるグラウンドゴルフ用具の貸出し|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +36,124 @@
       "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/kouen/1010089.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "新里サッカー場",
+      "address": "桐生市新里町新川2981-1",
+      "phone": "",
+      "inquiry_dept": "桐生市立新里公民館",
+      "inquiry_phone": "0277-74-4151",
+      "usage_note": "使用可能種目: サッカー、グラウンド・ゴルフ",
+      "gg_evidence": "新里サッカー場 | 桐生市新里町新川2981-1 | サッカー、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "黒保根運動公園",
+      "address": "桐生市黒保根町水沼地内",
+      "phone": "",
+      "inquiry_dept": "桐生市立黒保根公民館",
+      "inquiry_phone": "0277-96-2501",
+      "usage_note": "使用可能種目: ソフトボール、グラウンドゴルフ、サッカー、ラグビー",
+      "gg_evidence": "黒保根運動公園 | 桐生市黒保根町水沼地内 | ソフトボール、グラウンドゴルフ、サッカー、ラグビー",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "さくら遊園(多目的広場AB)",
+      "address": "桐生市桜木町地内(渡良瀬川河川敷)",
+      "phone": "",
+      "inquiry_dept": "公園緑地課公園管理係",
+      "inquiry_phone": "0277-48-9037",
+      "usage_note": "使用可能種目: グラウンド・ゴルフ、ラグビー。グラウンドゴルフ用具の貸出しあり(公園使用許可申請が必要。クラブ・ボールは各自用意)",
+      "gg_evidence": "さくら遊園(多目的広場AB) | 桐生市桜木町地内(渡良瀬川河川敷) | グラウンド・ゴルフ、ラグビー",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "市民広場(スポーツ広場)",
+      "address": "桐生市相生町3丁目地内(渡良瀬川河川敷)",
+      "phone": "",
+      "inquiry_dept": "公園緑地課公園管理係",
+      "inquiry_phone": "0277-48-9037",
+      "usage_note": "使用可能種目: 野球(軟)、ソフトボール、グラウンド・ゴルフ",
+      "gg_evidence": "市民広場(スポーツ広場) | 桐生市相生町3丁目地内(渡良瀬川河川敷) | 野球(軟)、ソフトボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "松原橋公園(多目的広場)",
+      "address": "桐生市広沢町6丁目地内(渡良瀬川河川敷)",
+      "phone": "",
+      "inquiry_dept": "公園緑地課公園管理係",
+      "inquiry_phone": "0277-48-9037",
+      "usage_note": "使用可能種目: グラウンド・ゴルフ",
+      "gg_evidence": "松原橋公園(多目的広場) | 桐生市広沢町6丁目地内(渡良瀬川河川敷) | グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "小梅琴平公園(芝生広場)",
+      "address": "桐生市小梅町・琴平町地内(渡良瀬川河川敷)",
+      "phone": "",
+      "inquiry_dept": "公園緑地課公園管理係",
+      "inquiry_phone": "0277-48-9037",
+      "usage_note": "使用可能種目: グラウンド・ゴルフ",
+      "gg_evidence": "小梅琴平公園(芝生広場) | 桐生市小梅町・琴平町地内(渡良瀬川河川敷) | グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "間ノ島公園(運動広場)",
+      "address": "桐生市広沢町間ノ島地内(渡良瀬川河川敷)",
+      "phone": "",
+      "inquiry_dept": "公園緑地課公園管理係",
+      "inquiry_phone": "0277-48-9037",
+      "usage_note": "使用可能種目: サッカー(少年)、グラウンド・ゴルフ",
+      "gg_evidence": "間ノ島公園(運動広場) | 桐生市広沢町間ノ島地内(渡良瀬川河川敷) | サッカー(少年)、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "間ノ島公園(多目的広場)",
+      "address": "桐生市広沢町間ノ島地内(渡良瀬川河川敷)",
+      "phone": "",
+      "inquiry_dept": "公園緑地課公園管理係",
+      "inquiry_phone": "0277-48-9037",
+      "usage_note": "使用可能種目: グラウンド・ゴルフ、ターゲットバードゴルフ",
+      "gg_evidence": "間ノ島公園(多目的広場) | 桐生市広沢町間ノ島地内(渡良瀬川河川敷) | グラウンド・ゴルフ、ターゲットバードゴルフ",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "グラウンド・ゴルフ場(新里温水プール管理)",
+      "address": "桐生市新里町野",
+      "phone": "",
+      "inquiry_dept": "桐生市新里温水プール(カリビアンビーチ)",
+      "inquiry_phone": "0277-70-2121",
+      "usage_note": "使用可能種目: グラウンド・ゴルフ(桐生市新里温水プール(カリビアンビーチ)管理施設の欄)",
+      "gg_evidence": "49 | グラウンド・ゴルフ場 | 桐生市新里町野 | グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "さくら遊園グラウンドゴルフ場",
+      "address": "中通り大橋付近、渡良瀬川河川敷内",
+      "phone": "",
+      "inquiry_dept": "都市整備部 公園緑地課 公園管理係",
+      "inquiry_phone": "0277-48-9037",
+      "usage_note": "グラウンドゴルフ用具の貸出し(公園使用許可申請をした人。クラブ・ボールは各自用意。令和4年1月25日更新のページ)",
+      "gg_evidence": "中通り大橋付近、渡良瀬川河川敷内のさくら遊園グラウンドゴルフ場にてグラウンドゴルフ用具の貸出しを開始いたします。",
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/kouen/1018377.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
+      "note": "さくら遊園(多目的広場AB)と、用具貸出ページのさくら遊園グラウンドゴルフ場が同じ場所かは本文から確定できないため別行にした"
+    }
+  ]
 }

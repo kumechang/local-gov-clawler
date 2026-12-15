@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "title": "報告書2025(PDF版)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1013832.html",
+      "title": "太田市スポーツ施設一覧(スポーツ施設管理課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -60,9 +74,103 @@
       "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1133.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "渡良瀬スポーツ広場グラウンドゴルフ場",
+      "address": "太田市只上町2862-7",
+      "phone": "0276-37-2990",
+      "inquiry_dept": "",
+      "inquiry_phone": "0276-37-2990",
+      "usage_note": "",
+      "gg_evidence": "渡良瀬スポーツ広場グラウンドゴルフ場 | 太田市只上町2862-7 | 0276-37-2990",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1013832.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "利根グラウンドゴルフ場",
+      "address": "太田市 武蔵島町 地先",
+      "phone": "0276-61-3355",
+      "inquiry_dept": "",
+      "inquiry_phone": "0276-61-3355",
+      "usage_note": "",
+      "gg_evidence": "利根グラウンドゴルフ場 | 太田市 武蔵島町 地先 | 0276-61-3355",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1013832.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "古戸グラウンドゴルフ場",
+      "address": "太田市 古戸町 地先",
+      "phone": "0276-45-8118",
+      "inquiry_dept": "",
+      "inquiry_phone": "0276-45-8118",
+      "usage_note": "",
+      "gg_evidence": "古戸グラウンドゴルフ場 | 太田市 古戸町 地先 | 0276-45-8118",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1013832.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "運動公園サッカー・ラグビー場",
+      "address": "太田市飯塚町1059-1",
+      "phone": "",
+      "inquiry_dept": "スポーツ施設管理課東地区スポーツ施設係",
+      "inquiry_phone": "0276-45-8118",
+      "usage_note": "2025太田市民総合スポーツ大会のグラウンドゴルフの会場。住所は施設一覧ページ(1013832.html)の記載",
+      "gg_evidence": "14 グラウンドゴルフ 令和7年 10 月 12 日 運動公園サッカー・ラグビー場",
+      "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "2025 太田市民総合スポーツ大会 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年 10 月 12 日",
+      "date_start": "2025-10-12",
+      "date_end": "2025-10-12",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "運動公園サッカー・ラグビー場",
+      "organizer": "太田市・(一財)太田市文化スポーツ振興財団・太田市スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "14 グラウンドゴルフ 令和7年 10 月 12 日 運動公園サッカー・ラグビー場",
+      "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "チャレンジ・ザ・スポーツ(太田スポレク祭・OTA SPORTS RECREATION FESTIVAL)",
+      "event_kind": "体験会",
+      "date_text": "25日(土) 10時00分~15時00分",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "■実施種目 オリエンテーリング、グラウンドゴルフ",
+      "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "note": "チャレンジ・ザ・スポーツは『25日(土)』のみで月の記載が本文抜粋に無く(同ページ周辺に令和7年10月26日(日)のマラソンの記載あり)、会場も見出しの並びが崩れていて確定できないため、日付・会場は空にした"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "note": "太田市グラウンド・ゴルフ協会はスポーツ功労者賞の受賞者の所属として名前が出るだけで、活動場所・日が無いため団体の行にしていない"
+    }
+  ]
 }

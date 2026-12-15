@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/R8ziyuuoohirobashibahuhirobakasennzikihiroba.pdf",
+      "title": "令和8年度施設利用予約状況(自由大広場、芝生広場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/r7ziyuuoohiroba.shibahuhiroba.kasennzikihiroba.pdf",
+      "title": "令和7年度施設利用予約状況(自由大広場、芝生広場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/shisetsu/kouen/1001069.html",
+      "title": "関宿パークMOPS(関宿総合公園)|野田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -36,6 +57,17 @@
       "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/069/r7sekiyadopa-kumoxtupusu.goruhuzyou.huxtutosaruzyou.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "関宿パークMOPS(関宿総合公園) グラウンド・ゴルフ場",
+      "address": "野田市平井401番地",
+      "phone": "04-7198-8500",
+      "inquiry_dept": "関宿パークMOPS(関宿総合公園)体育館",
+      "inquiry_phone": "04-7198-8500",
+      "usage_note": "利用時間9時から18時まで(雨天等によるコース不良で利用できない場合あり)、定休日は月曜日(祝日の場合は翌日)・年末年始、利用料無料。使用日の2か月前の日の9時から電話で関宿総合公園体育館に予約し、当日までに受付で申請手続き。",
+      "gg_evidence": "グラウンドゴルフ場(16ホール)、フットサル場(1面)、ゲートボールコートなどの施設",
+      "pdf_url": "https://www.city.noda.chiba.jp/shisetsu/kouen/1001069.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -83,5 +115,14 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/R8ziyuuoohirobashibahuhirobakasennzikihiroba.pdf",
+      "note": "野田市総合公園(自由大広場・芝生広場・江戸川河川敷広場)の予約カレンダー。表が崩れ、日付の列と行事名が別々に並び、どの日・どの広場の行事か対応が確定できないため行にしない。GG関連の行事名は『清水・堤台支部交歓親睦グラウンド・ゴルフ大会(いきいきクラブ連合会清水・堤台支部)』『第5回東支部大会・新春東支部交流大会・南支部大会・第7回東支部大会(グラウンド・ゴルフ協会)』『グラウンドゴルフ大会(女性団体連絡協議会)』『交歓親睦グラウンドゴルフ大会(いきいきクラブ連合)』など。"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/r7ziyuuoohiroba.shibahuhiroba.kasennzikihiroba.pdf",
+      "note": "令和7年度版も同様に表が崩れて日付・会場の対応が確定できない(上の令和8年度版と同種の行事名)。"
+    }
+  ]
 }

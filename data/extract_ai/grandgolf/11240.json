@@ -1,0 +1,122 @@
+{
+  "municipality_code": "11240",
+  "municipality_name": "幸手市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/85.pdf",
+      "title": "令和7年(2025年)1月発行スポーツ幸手第85号(PDFファイル:3.9MB)",
+      "relevant": false,
+      "skip_reason": "過去の大会結果報告・成績表のみ(行事の案内ではない、2025年1月発行で対象は2024年の結果)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/83.pdf",
+      "title": "令和6年(2024年)1月発行スポーツ幸手第83号(PDFファイル:5MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/80.pdf",
+      "title": "令和4年(2022年)8月発行スポーツ幸手第80号(PDFファイル:3.2MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/sports_satte_78.pdf",
+      "title": "令和3年(2021年)8月発行No78(PDFファイル:2.5MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/sport77.pdf",
+      "title": "令和3年(2021年)1月発行No77(PDFファイル:5.3MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/sport76.pdf",
+      "title": "令和2年(2020年)1月発行No76(PDFファイル:2.7MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/spot75.pdf",
+      "title": "令和元年(2019年)8月発行No75(PDFファイル:4.3MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/sportssatte74.pdf",
+      "title": "平成31年(2019年)1月発行No74(PDFファイル:2.8MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/73.pdf",
+      "title": "平成30年(2018年)8月発行No73(PDFファイル:4.4MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/28/72.pdf",
+      "title": "平成30年(2018年)1月発行No72(PDFファイル:3.6MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/28/71.pdf",
+      "title": "平成29年(2017年)8月発行No71(PDFファイル:3.9MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/28/69.pdf",
+      "title": "平成28年(2016年)8月発行No69(PDFファイル:3.5MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/28/68.pdf",
+      "title": "平成28年(2016年)1月発行No68(PDFファイル:4.7MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/28/67.pdf",
+      "title": "平成27年(2015年)8月発行No67(PDFファイル:2MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/28/66.pdf",
+      "title": "平成27年(2015年)1月発行No66(PDFファイル:3.1MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/28/65.pdf",
+      "title": "平成26年(2014年)8月発行No65(PDFファイル:2.4MB)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報誌",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

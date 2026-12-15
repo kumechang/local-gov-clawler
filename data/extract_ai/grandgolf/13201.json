@@ -1,0 +1,22 @@
+{
+  "municipality_code": "13201",
+  "municipality_name": "八王子市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hachioji.tokyo.jp/shisetsu/109/p011995.html",
+      "title": "グランドゴルフやゲートボールをしたい|八王子市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hachioji.tokyo.jp/shisetsu/109/p011995.html",
+      "note": "公園広場でのグラウンドゴルフ利用案内(平日午前のみ・問い合わせ先 建設部公園課)だが、対象の公園名が本文から確定できないため施設の行にしない。更新日は平成30年"
+    }
+  ]
+}

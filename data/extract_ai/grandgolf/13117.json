@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://akabane-sports.com/facilities/forest-park",
+      "title": "赤羽スポーツの森公園競技場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +29,17 @@
       "pdf_url": "https://www.city.kita.lg.jp/_res/projects/default_project/_page_/001/010/388/r8kitanodaiannnai.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "赤羽スポーツの森公園競技場",
+      "address": "東京都北区赤羽西5-2-27",
+      "phone": "03-5948-9281",
+      "inquiry_dept": "体育系窓口",
+      "inquiry_phone": "",
+      "usage_note": "人工芝のグランド。グランドゴルフは1/2面利用可。グランド(1/2面)は午前5,420円・午後1 6,090円・午後2 6,780円・夜間7,450円・全日20,350円。利用には北区スポーツ施設利用登録が必要。休場日は毎月第三火曜日(祝日の場合は翌営業日)、年末年始。",
+      "gg_evidence": "利用種目 | サッカー(大人1面、少年2面)、フットサル(3面)、グランドゴルフ(2面)等",
+      "pdf_url": "https://akabane-sports.com/facilities/forest-park",
+      "confidence": "high"
     }
   ],
   "events": [],

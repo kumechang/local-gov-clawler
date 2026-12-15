@@ -15,6 +15,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/68d0f8bb1210c.pdf",
+      "title": "2025市民体育祭グラウンド・ゴルフ大会結果",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/688ff8f18b993.pdf",
+      "title": "令和6年度さくら市スポーツ優秀選手",
+      "relevant": false,
+      "skip_reason": "優秀選手名簿(個人の出場実績のみ、場所・日程の案内なし)",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6672409d536af.pdf",
+      "title": "令和5年度さくら市スポーツ優秀選手",
+      "relevant": false,
+      "skip_reason": "優秀選手名簿・過去(2024年以前)",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63e225723405e.pdf",
+      "title": "令和4年度さくら市スポーツ優秀選手",
+      "relevant": false,
+      "skip_reason": "優秀選手名簿・過去(2024年以前)",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/61f88ea2a9b1b.pdf",
+      "title": "令和2年度さくら市スポーツ優秀選手",
+      "relevant": false,
+      "skip_reason": "優秀選手名簿・過去(2024年以前)",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/61f88eaf5a4b1.pdf",
+      "title": "令和元年度さくら市スポーツ優秀選手",
+      "relevant": false,
+      "skip_reason": "優秀選手名簿・過去(2024年以前)",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p004710.html",
+      "title": "さくら市20周年記念 さくら市民体育祭 大会結果",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -64,8 +113,37 @@
       "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6ad6c0f8aa088.pdf",
       "confidence": "high",
       "note": "組合せ表(結果)のPDF"
+    },
+    {
+      "event_name": "さくら市20周年記念さくら市民体育祭 グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和7年9月21日(日曜日)",
+      "date_start": "2025-09-21",
+      "date_end": "2025-09-21",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "行政区対抗(Aブロック〜Dブロック)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ振興課",
+      "contact_phone": "028-682-8888",
+      "evidence": "グラウンド・ゴルフ結果(令和7年9月21日(日曜日))",
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p004710.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p004710.html",
+      "note": "会場が本文から確定できない(結果ページ・組合せ表のみ)。夏季球技大会の組合せ表PDFには開催日の記載なし、HTMLの結果ページの日付を採用"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63e225723405e.pdf",
+      "note": "優秀選手名簿に『さくら市グラウンド・ゴルフ協会氏家支部』『喜連川支部』の名があるが、活動場所・日の記載がなく団体行にしない"
+    }
+  ]
 }
