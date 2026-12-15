@@ -1,30 +1,60 @@
 ﻿municipality_code,municipality_name,org_name,org_kind,activity_place,activity_schedule,contact_dept,contact_phone,evidence,pdf_url,confidence,note
 02202,弘前市,弘前グラウンドゴルフ協会,協会,,,,,弘前グラウンドゴルフ協会事務局,https://www.city.hirosaki.aomori.jp/fukushi/sports/2607_HP_sportskyoshitsu.pdf,high,問合せ先の担当者名・携帯電話は個人の連絡先のため省略
+02208,むつ市,むつグラウンド・ゴルフ協会,協会,,,,,12日 第8回青森県グラウンド・ゴルフ交歓むつ大会 しもきた克雪ドーム むつグラウンド・ゴルフ協会,https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/ka.pdf,high,
+02412,おいらせ町,グラウンド・ゴルフ協会(おいらせ町),協会,東支部:いちょう公園/西支部:下田公園のキャンプ場やイベントホール周辺,東支部:毎日 午後1時00分~午後2時30分/西支部:火・木・土曜日 午前9時00分~午後3時00分,,,場 所:いちょう公園,https://www.town.oirase.aomori.jp/uploaded/attachment/9988.pdf,high,
+03211,釜石市,甲子グラウンドゴルフクラブ,クラブ,,,,,大会運営にご協力いただいた甲子グラウンドゴルフクラブの皆さんに感謝申し上げます。,https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf,medium,
 03215,奥州市,江刺グラウンド・ゴルフ協会藤里支部,協会,,,,,江刺グラウンド・ゴルフ協会藤里支部,https://www.city.oshu.iwate.jp/material/files/group/14/grand.pdf,high,団体の登録情報(団体名・対象 男女・一般)
+03215,奥州市,江刺グラウンド・ゴルフ協会藤里支部,協会,,,生涯学習スポーツ課 スポーツ振興係,0197-34-2498,グラウンドゴルフ | 江刺グラウンド・ゴルフ協会藤里支部 | 有,https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9163.html,high,
 04216,富谷市,富谷市グランドゴルフ協会,協会,総合運動公園,総合運動公園の予定表に、月に複数回の利用枠(予備日あり),,,富谷市グランドゴルフ協会(C),https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.10souunyoteihyou.pdf,medium,総合運動公園予定表(令和8年10月分)。曜日・時間は表の崩れで確定できない
+04216,富谷市,富谷市グランドゴルフ協会,協会,総合運動公園(予定表の(C)面),予定表では水曜日の使用が中心(2026年6月24日(水)など),,,富谷市グランドゴルフ協会(C),https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf,medium,
+04361,亘理町,グラウンドゴルフ強化クラブ,クラブ,旧舘運動場(亘理警察署隣),毎週火曜日 9:30~11:30,,,グラウンドゴルフ強化クラブ 【日時】毎週火曜日 9:30~11:30,https://www.town.watari.miyagi.jp/common/img/content/content_20260401_132208.pdf,medium,
 04505,美里町,松ヶ崎グラウンドゴルフ会,同好会,,毎週月曜日(第1月曜日を除く) 9:00〜12:00,,,松ヶ崎グラウンドゴルフ会 毎週月曜日(第1月曜日を除く) 9:00~12:00,https://www.town.misato.miyagi.jp/10shisetu/pdf/R8tourokusa-kuru.pdf,high,
 04505,美里町,常盤会グランドゴルフ,同好会,,毎週水曜日,,,常盤会グランドゴルフ 毎週水曜日,https://www.town.misato.miyagi.jp/10shisetu/pdf/R8tourokusa-kuru.pdf,medium,表の崩れで時間は確定できない
 04505,美里町,なかよしグランドゴルフ愛好会,同好会,,,,,なかよしグランドゴルフ愛好会,https://www.town.misato.miyagi.jp/10shisetu/pdf/R8tourokusa-kuru.pdf,medium,活動日は表の崩れで確定できない
 05214,にかほ市,仁賀保グラウンド・ゴルフ協会,協会,薫風苑・とんがり童夢ぱお(12〜3月はエスパーク★にかほ),4〜11月は毎日13:00〜16:00、12〜3月は第1・3金曜日,,,仁賀保グラウンド・ゴルフ協会 | 薫風苑・とんがり童夢ぱお | 4月~11月:毎日 | 13時~16時,https://www.city.nikaho.akita.jp/gyosei/kanko_bunka_sports/sports/sportstaikai_event/4684.html,high,
 05214,にかほ市,金浦グラウンド・ゴルフ協会,協会,南極公園,悪天候を除き毎日13:00〜,,,金浦グラウンド・ゴルフ協会 | 南極公園 | 悪天候除き毎日 | 13時~,https://www.city.nikaho.akita.jp/gyosei/kanko_bunka_sports/sports/sportstaikai_event/4684.html,high,
 05214,にかほ市,にかほ市グラウンド・ゴルフ協会,協会,,,,,にかほ市グラウンド・ゴルフ協会 | お気軽にお問い合わせください。,https://www.city.nikaho.akita.jp/gyosei/kanko_bunka_sports/sports/sportstaikai_event/4684.html,high,活動場所・日時は掲載無し
+06203,鶴岡市,あさひスポーツクラブ(グラウンドゴルフ),クラブ,朝日スポーツセンター,"通年 火曜日・木曜日13:00~15:00(冬期間は室内で練習)。年会費に加え2,500円/年",あさひスポーツクラブ事務局,0235-53-3302,通年火曜日·木曜日13:00~15:00,https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/asahi.files/asahi2025.pdf,medium,
+06203,鶴岡市,けやき元気村(稲穂ファミリースポーツクラブ内の中高年グラウンドゴルフを主にした健康クラブ),その他,,,,,けやき元気村(中高年グラウンドゴルフを主に健康クラブ),https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html,medium,
 06302,中山町,中山町グラウンド・ゴルフ協会,協会,ひまわりグラウンド・ゴルフ場,4月〜11月(月1回の月例大会ほか各種大会),,,団体名 | 中山町グラウンド・ゴルフ協会,https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/817.html,high,設立平成14年9月、会員123名。代表者・問合せは個人名のため省略
+06302,中山町,中山町グラウンド・ゴルフ協会,協会,ひまわりグラウンド・ゴルフ場,4月~11月(月1回の月例大会含む),教育委員会教育課 生涯学習グループ,023-662-2235,活動日 4月~11月 活動場所 ひまわりグラウンド・ゴルフ場,https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/161.html,high,
 06426,三川町,三川町グラウンド・ゴルフ協会,協会,,,,,三川町グラウンド・ゴルフ協会は、令和8 年度の会員を募集しています。,https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.2.pdf,high,令和8年度の会員募集(広報2月号)
+06426,三川町,三川町グラウンド・ゴルフ協会,協会,かっぱつ広場(冬期間はアスレなの花),毎週月・水・金曜日 午後1時から,三川町教育委員会教育課社会教育係(テオトル),64-8310,毎週月・水・金曜日の午後1時からかっぱつ広場(冬期間はアスレなの花)で練習していますので,https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.2.pdf,medium,
+08232,神栖市,かみすスポーツクラブ,クラブ,クラブ事務所横,8:30~12:00,クラブ事務局,0299-93-0040,*グラウンド・ゴルフ* 8:30~12:00 (クラブ事務所横),https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf,medium,
 08236,小美玉市,小川グラウンドゴルフクラブ,クラブ,宮田防災公園など,練習 毎週火・木・金,教育委員会 スポーツ推進課 スポーツ推進係,0299-48-1111,小川グラウンドゴルフクラブ,https://www.city.omitama.lg.jp/0144/info-0000004138-0.html,medium,体育協会所属。1チーム58人。ページの更新は平成29年(古い)
+09202,足利市,きたごうスポーツクラブ(北郷地区),その他,,,教育委員会事務局 スポーツ戦略課,,グラウンドゴルフ記録会,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000538.html,high,
+09202,足利市,スポーツコミュニティとうこう(東校地区),その他,,,教育委員会事務局 スポーツ戦略課,,フォークダンス グラウンドゴルフ スポーツイベント ウォーキング大会 体力つくり相談室,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,medium,
+09202,足利市,三和やまびこスポーツクラブ(三和地区),その他,,,教育委員会事務局 スポーツ戦略課,,事業 ペタンク グラウンドゴルフ ウォーキング 年会費 なし,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,medium,
+09202,足利市,みくりやスポーツクラブ(御厨地区),その他,,,教育委員会事務局 スポーツ戦略課,,ソフトボール グラウンドゴルフ ターゲットバードゴルフ ペタンク 少女バドミントン 少年野球,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,medium,
+09202,足利市,やまべスポーツクラブ(山辺地区),その他,,,教育委員会事務局 スポーツ戦略課,,スポーツ交流大会 グラウンドゴルフ 大会 太極拳交流会 バレーボールナイターリーグ,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,medium,
+09202,足利市,千歳さくら倶楽部(千歳地区),その他,,,教育委員会事務局 スポーツ戦略課,,バドミントン グラウンドゴルフ 卓球 学童野球 学童サッカー 学童バドミントン,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,medium,
+09202,足利市,さいこうふれあいスポーツクラブ(西小地区),その他,,,教育委員会事務局 スポーツ戦略課,,吹矢・輪投げ・グラウンドゴルフ 少年野球 イベント ミニバスケットボール,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,medium,
 09213,那須塩原市,那須塩原市グラウンド・ゴルフ協会,協会,,,,,グラウンド・ゴルフ協会,https://www.city.nasushiobara.tochigi.jp/material/files/group/56/r2supokyoukameidanntai.pdf,medium,令和2年度の加盟団体一覧(古い資料)
 10449,みなかみ町,みなかみ町グラウンドゴルフ協会,協会,,,,,グラウンドゴルフ協会,https://www.town.minakami.gunma.jp/life/10bunka_sports/shakaitaiiku/files/20260513_taikaikyousituyoteihyou.pdf,medium,町スポーツ協会の加盟競技団体(各競技団体主催の行事あり)
+11208,所沢市,牛沼グラウンドゴルフ同好会,同好会,うしぬま荘(老人福祉センター),,うしぬま荘,04-2998-4745,グラウンドゴルフ | 牛沼グラウンドゴルフ同好会 | やすらぎグラウンドゴルフ同好会,https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227155800789.html,medium,
+11208,所沢市,やすらぎグラウンドゴルフ同好会,同好会,うしぬま荘(老人福祉センター),,うしぬま荘,04-2998-4745,グラウンドゴルフ | 牛沼グラウンドゴルフ同好会 | やすらぎグラウンドゴルフ同好会,https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227155800789.html,medium,
 11211,本庄市,大久保シニアクラブ,クラブ,児玉小学校グラウンド,"(土) 8:30~12:00。会費 1,000円/年、入会金 1,000円",,,3 グラウンドゴルフ 大久保シニアクラブ,https://www.city.honjo.lg.jp/material/files/group/53/R8dantai.pdf,high,連絡先は個人名・個人の電話番号のため省略
 11212,東松山市,平野グラウンド・ゴルフクラブ,クラブ,,練習会を実施(日時は抜粋に無い),,,平野クラブは、2000年(平成12年)に「健康とふれあい」を目的に発足、誰でもいつでも入会できます。,https://www.city.higashimatsuyama.lg.jp/site/circle/1952.html,high,2000年発足。東松山市のサークル紹介ページ
 11212,東松山市,野本グラウンドゴルフ愛好会,サークル,,月4回、第1〜第4土曜日の午前中,,,練習は1か月4回で、第1土曜日から第4土曜日の午前中に行っています。,https://www.city.higashimatsuyama.lg.jp/site/circle/25953.html,high,会員の約60%以上が女性
 11212,東松山市,平野グラウンド・ゴルフクラブ,クラブ,,練習会を実施(日時は抜粋に無い),,,平野クラブは、2000年(平成12年)に「健康とふれあい」を目的に発足、誰でもいつでも入会できます。,https://www.city.higashimatsuyama.lg.jp/site/circle/1952.html,high,2000年発足。東松山市のサークル紹介ページ
 11212,東松山市,野本グラウンドゴルフ愛好会,サークル,,月4回、第1〜第4土曜日の午前中,,,練習は1か月4回で、第1土曜日から第4土曜日の午前中に行っています。,https://www.city.higashimatsuyama.lg.jp/site/circle/25953.html,high,会員の約60%以上が女性
+11214,春日部市,春日部市グラウンドゴルフ連盟,連盟,谷原中西側グラウンド,,,,谷原中西側グラウンド グラウンドゴルフ連盟 連盟春季大会 4/23,https://www.city.kasukabe.lg.jp/material/files/group/67/supokasusaisinn1.pdf,medium,春日部市レクリエーション協会の加盟団体一覧にも載るが、担当者は個人名・携帯電話のため省略
+11216,羽生市,羽生市グラウンドゴルフ協会,協会,,,,,グラウンドゴルフ協会,http://www.hanyu-gym.com/,low,体育館サイトのメニュー(スポーツ団体紹介のレクリエーション協会の下)に名前があるだけ。活動場所・日は不明
 11217,鴻巣市,鴻巣市グラウンド・ゴルフ協会,協会,市内公園等,各チーム週1〜3回練習、年2〜3回大会,,,構成クラブ 13クラブ 主な活動場所 市内公園等,https://www.city.kounosu.saitama.jp/site/konosu-education/2206.html,high,13クラブで構成。会長の氏名・連絡先(携帯電話)は個人のため省略
 11225,入間市,高倉グラウンドゴルフ愛好会,同好会,,学校開放の予約枠 2026年11月7日・21日・28日 9:00〜12:30,,,高倉グラウンドゴルフ愛好会,https://www.city.iruma.saitama.jp/material/files/group/39/081029toyooka.pdf,medium,予約一覧のため活動場所の学校名は、段組みから確定できず空
+11225,入間市,高倉グラウンドゴルフ愛好会,同好会,高倉小学校 校庭(奥)・校庭(手前),2026年12月5日・12日・19日・26日 9:00〜12:30(学校開放の利用枠),,,2026年12月5日 9:00〜12:30 高倉グラウンドゴルフ愛好会,https://www.city.iruma.saitama.jp/material/files/group/39/toyookaaaa.pdf,medium,
 11231,桶川市,桶川市グラウンドゴルフ協会,協会,,春・夏・秋の親睦大会、毎月の合同練習。年度末に県協主催大会の上位入賞者を表彰。新規加入者向けの講習会,,,本協会には 3 クラブが所属し、親睦と交流を目的として、春・夏・秋の親睦大会や毎月の合同練習を行っています。,https://www.city.okegawa.lg.jp/material/files/group/57/sportskyokai_70kinenshi.pdf,high,平成12年3月発足。3クラブが所属
+11233,北本市,北本市グラウンド・ゴルフ協会,協会,北本宿緑地公園(月曜日)・中丸スポーツ広場(木曜日)・深井スポーツ広場(金曜日),月曜日・木曜日・金曜日の午前9時30分から12時,,,月曜日 北本宿緑地公園(午前)木曜日 中丸スポーツ広場(午前)金曜日 深井スポーツ広場(午前),https://www.city.kitamoto.lg.jp/material/files/group/25/R6groundgolf.pdf,medium,
 11234,八潮市,八潮市グラウンド・ゴルフ協会,協会,鶴ケ曾根運動広場(令和6年度大会要項の会場),クラブ対抗・選手権・春季交歓大会など,,,2、主 催 八潮市グラウンド・ゴルフ協会,https://yashio-groundgolf.jimdofree.com/大会開催要項-クラブ対抗-選手権各大会要項/,high,登録団体を統括する協会。会長・事務局担当者の氏名・連絡先(携帯電話)は個人のため省略
 11234,八潮市,八潮市グラウンド・ゴルフ協会,協会,鶴ケ曾根運動広場(令和6年度大会要項の会場),クラブ対抗・選手権・春季交歓大会など,,,2、主 催 八潮市グラウンド・ゴルフ協会,https://yashio-groundgolf.jimdofree.com/大会開催要項-クラブ対抗-選手権各大会要項/,high,登録団体を統括する協会。会長・事務局担当者の氏名・連絡先(携帯電話)は個人のため省略
+11234,八潮市,八潮市グラウンド・ゴルフ協会,協会,鶴ケ曽根運動広場(エイトアリーナ横),日曜日午前中に大会を開催(年間7大会),,,八潮市グラウンド・ゴルフ協会は、昭和63年に設立した比較的新しいスポーツ団体で、現在は25団体・247名で活動しています。,https://www.city.yashio.lg.jp/kurashi/sports_rec/dantai/reku.html,high,
 11246,白岡市,白岡市グラウンド・ゴルフ協会,協会,,練習は週2〜3回。入会希望者募集中,,,白岡市グラウンド・ゴルフ協会,https://www.city.shiraoka.lg.jp/material/files/group/45/2026sportskawaraban.pdf,high,会長の氏名・携帯電話番号は個人の連絡先のため省略
 11324,三芳町,三芳町スポーツ協会 グラウンドゴルフ連盟,連盟,,,,,グラウンドゴルフ連盟,https://www.town.saitama-miyoshi.lg.jp/study/sports/documents/r8sportsas.soukai.pdf,high,三芳町スポーツ協会の加盟団体。会長は個人名のため省略
+12100,千葉市,みすみ朝顔会,その他,みすみ公園,毎日 6時30分~7時45分 12月25日~3月1日除く,花見川区保健福祉センター健康課,043-275-6295,みすみ朝顔会 | みすみ公園 | ラジオ体操・グランドゴルフ・ウォーキング,https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html,medium,
+12100,千葉市,ハッスル会,その他,千種第2公園(雨天、猛暑の場合は千種台ハイツ自治会館),毎週土 9時30分~,花見川区保健福祉センター健康課,043-275-6295,ハッスル会 | 千種第2公園 雨天、猛暑の場合は 千種台ハイツ自治会館 | ラジオ体操、グラウンドゴルフ、練功、健康体操,https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html,medium,
+12100,千葉市,花見川団地住宅自治会むつみ会,その他,花見川団地(分譲住宅)桜通り,毎週火 9時~12時,花見川区保健福祉センター健康課,043-275-6295,花見川団地住宅自治会むつみ会 | 花見川団地(分譲住宅)桜通り | ラジオ体操、ウォーキング、グランドゴルフ,https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html,medium,
+12100,千葉市,越智グラウンドゴルフクラブ,クラブ,越智中央公園(越智町),月・水・金曜日 5~9月は9時~11時 10~4月は9時30分~11時30分 (祝日、雨天休止),緑区保健福祉センター健康課,043-292-2620,越智グラウンドゴルフクラブ | グラウンドゴルフ | 月・水・金曜日,https://www.city.chiba.jp/midori/hokenfukushi/kenko/undogroup.html,high,
+12100,千葉市,大木戸台いきいき友の会,その他,大木戸第1公園(大木戸町),木曜日 4~9月は9時~11時30分 10月~3月は9時30分~12時 (雨天中止),緑区保健福祉センター健康課,043-292-2620,大木戸台いきいき友の会 | グラウンドゴルフ | 木曜日,https://www.city.chiba.jp/midori/hokenfukushi/kenko/undogroup.html,high,
 12207,松戸市,グランドゴルフ友の会(松戸市矢切・東部),サークル,いちご公園、美野里公園、二十世紀公園運動場等,毎週月・水・金曜日,,,グランドゴルフ友の会,https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/yagiri.html,high,健康松戸21応援団。連絡先は個人のため省略
 12217,柏市,香取台グランド・ゴルフ会,クラブ,柏第四小学校 校庭(グラウンド),,,,香取台グランド・ゴルフ会 校庭(グラウンド) グラウンド・ゴルフ,https://www.city.kashiwa.lg.jp/documents/34867/04kashiwa4shou.pdf,medium,
 12217,柏市,ふれあい友の会,クラブ,柏第五小学校 校庭(グラウンド),,,,ふれあい友の会 校庭(グラウンド) グラウンド・ゴルフ,https://www.city.kashiwa.lg.jp/documents/34867/05kashiwa5shou.pdf,medium,
@@ -33,25 +63,132 @@
 12217,柏市,中原グランドゴルフクラブ,クラブ,酒井根東小学校 校庭(グラウンド),,,,中原グランドゴルフクラブ 校庭(グラウンド) グラウンドゴルフ,https://www.city.kashiwa.lg.jp/documents/34867/27sakainehigashishou.pdf,medium,
 12217,柏市,高柳高友会グランドゴルフ会,クラブ,高柳小学校 校庭(グラウンド),,,,高柳高友会グランドゴルフ会 校庭(グラウンド) グラウンド・ゴルフ,https://www.city.kashiwa.lg.jp/documents/34867/38takayanagishou.pdf,medium,
 12217,柏市,柏エンジェルス(グラウンドゴルフ),クラブ,柏第三小学校 グラウンド,,,,柏エンジェルス グラウンド グラウンドゴルフ,https://www.city.kashiwa.lg.jp/documents/34867/03kashiwa3shou.pdf,medium,団体名・種目の記載のみ
+12222,我孫子市,あびこ根戸エンジョイクラブ(総合型地域スポーツクラブ),クラブ,中央学院大学サッカー場(利用不可日はつくし野多目的運動広場)、つくし野多目的運動広場,毎週月曜日 9時15分から11時30分(中央学院大学サッカー場)、毎週火曜日 9時15分から11時30分(つくし野多目的運動広場),教育委員会 生涯学習部 文化・スポーツ課,04-7185-1604,毎週火曜日 9時15分から11時30分 | つくし野多目的運動広場 | グラウンドゴルフ | 飲み物、タオル,https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html,high,個人の連絡先のため電話番号は省略
+12222,我孫子市,あびこ三小健康クラブ(総合型地域スポーツクラブ),クラブ,五本松運動広場、我孫子第三小学校 校庭、川村学園女子大学 グラウンド,毎週木曜日 9時15分から11時30分(五本松運動広場)、毎月第1・3・5土曜日 9時15分から11時30分(我孫子第三小学校 校庭)、毎月第2・4土曜日と毎週日曜日 9時15分から11時30分(川村学園女子大学 グラウンド),教育委員会 生涯学習部 文化・スポーツ課,04-7185-1604,毎週木曜日 9時15分から11時30分 | 五本松運動広場 | グラウンドゴルフ、ターゲットバードゴルフ | 飲み物、タオル,https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html,high,個人の連絡先のため電話番号は省略
+12222,我孫子市,湖北はつらつクラブ(総合型地域スポーツクラブ),クラブ,湖北台西小学校 体育館・校庭,毎週第土曜日 9時30分から13時(原文のまま),教育委員会 生涯学習部 文化・スポーツ課,04-7185-1604,湖北台西小学校 体育館・校庭 | 健康体操、自彊術、ショートテニス、グラウンドゴルフ、ペタンク,https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html,medium,個人の連絡先のため電話番号は省略
+12222,我孫子市,四小元気会(総合型地域スポーツクラブ),クラブ,つつじ荘グラウンド,平日(月2回) 10時から12時30分,教育委員会 生涯学習部 文化・スポーツ課,04-7185-1604,平日(月2回) 10時から12時30分 | つつじ荘グラウンド | グランドゴルフ | 飲み物、タオル,https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html,high,個人の連絡先のため電話番号は省略
+12222,我孫子市,布佐健康クラブ(総合型地域スポーツクラブ),クラブ,布佐南小学校 体育館・校庭,毎月第1・3・5土曜日、第2・4日曜日 10時から正午,教育委員会 生涯学習部 文化・スポーツ課,04-7185-1604,布佐南小学校 体育館・校庭 | 簡単ヨガ、健康体操、ショートテニス、グラウンドゴルフ,https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html,high,個人の連絡先のため電話番号は省略
+12222,我孫子市,あびこ湖北悠遊クラブ(総合型地域スポーツクラブ),クラブ,千葉県立湖北特別支援学校 グラウンド,毎月第1・3・5土曜日 9時30分から正午,教育委員会 生涯学習部 文化・スポーツ課,04-7185-1604,毎月第1・3・5土曜日 9時30分から正午 | 千葉県立湖北特別支援学校 グラウンド | グラウンドゴルフ,https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html,high,個人の連絡先のため電話番号は省略
+12222,我孫子市,久寺家グランドゴルフサークル,同好会,並木小学校 校庭,土曜日 第1・3・5 09:00~11:00,,,並木小学校 校庭 土曜日 第1・3・5 09:00~11:00 久寺家グランドゴルフサークル グラウンドゴルフ,https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/kaihou_oshirase.files/r8list0915syougaku.pdf,medium,令和8年度の小学校開放の利用団体一覧
+12223,鴨川市,鴨川市グラウンド・ゴルフ協会,協会,,週3回の練習、月1回の月例大会,ふれあいセンター福祉課 地域ささえあい係,04-7093-7112,鴨川市グラウンド・ゴルフ協会も週3回の練習と、月1回の月例大会を開催しています。,https://www.city.kamogawa.lg.jp/site/mayor/16340.html,high,
+12226,富津市,富津市グラウンド・ゴルフ協会,協会,,,,,3 主 管 富津市グラウンド・ゴルフ協会,https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf,medium,
 12238,いすみ市,いすみ市グラウンドゴルフ協会,協会,,,,,21 グラウンドゴルフ協会,https://www.city.isumi.lg.jp/material/files/group/64/20230524.pdf,high,いすみ市スポーツ協会の加盟団体(2023年5月現在)
+12238,いすみ市,グラウンドゴルフ協会(いすみ市スポーツ協会加盟団体),協会,いすみ市岬運動場,練習会 原則毎月第2・第4水曜日 13:00~15:30、親善大会等 8:00~12:00,いすみ市スポーツ協会事務局,0470-62-2811,56名の会員は、和気藹々いつも笑顔で「グラウンドゴルフ」を楽しんでいます。,https://www.city.isumi.lg.jp/material/files/group/64/supo-tukyoukaidayori8.pdf,medium,
+13122,葛飾区,葛飾区グラウンド・ゴルフ協会,協会,柴又公園,毎週水・土(不定休) 午前9時~午前11時30分,,,活動場所 柴又公園,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/031/811/groundgolf.pdf,medium,
 13123,江戸川区,鹿骨1丁目リバーズ,サークル,鹿骨松本小学校 校庭,毎週日曜日 9:00〜11:00,,,鹿骨地区で活動するグラウンドゴルフのサークルです。,https://www.city.edogawa.tokyo.jp/e028/sports/sports/kensaku/groundgolf_shi_d.html,high,"年会費7,000円。江戸川区グラウンドゴルフ協会加盟団体。江戸川大会(春・夏・秋)3回。申込・問合せは個人名のため省略"
+13207,昭島市,昭島市グラウンド・ゴルフ協会,協会,陸上競技場,月例大会、ペアーマッチ大会、シニアGG研修会、普及指導員研修会、交換大会などを令和8年度に予定(日付は表が崩れ確定できない),,,昭島市グラウンド・ゴルフ協会 (ペアーマッチ大会),https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf,medium,
+13227,羽村市,友住フィールド・グラウンドゴルフクラブ,クラブ,あさひ公園,火 午前10時0分から正午,,,友住フィールド・グラウンドゴルフクラブ | フィールドゴルフ・グランドゴルフ | あさひ公園 | 火 午前10時0分から正午,https://www.city.hamura.tokyo.jp/prsite/0000006941.html,high,
+13227,羽村市,グランドゴルフ 東台,クラブ,S&Dスポーツパーク富士見,火 午前10時0分から正午,,,グランドゴルフ 東台 | グランドゴルフ | S&Dスポーツパーク富士見 | 火 午前10時0分から正午,https://www.city.hamura.tokyo.jp/prsite/0000006941.html,high,
+13227,羽村市,グラウンドゴルフフライデークラブ,クラブ,S&Dスポーツパーク富士見、あさひ公園,金 10時0分から12時0分,,,グラウンドゴルフフライデークラブ | グラウンドゴルフ | S&Dスポーツパーク富士見、あさひ公園 | 金 10時0分から12時0分,https://www.city.hamura.tokyo.jp/prsite/0000006941.html,high,
+13227,羽村市,GGゴールド会,同好会,S&Dスポーツパーク富士見,金 午前10時0分から正午,,,GGゴールド会 | グラウンドゴルフ | S&Dスポーツパーク富士見 | 金 午前10時0分から正午,https://www.city.hamura.tokyo.jp/prsite/0000006941.html,high,
+14100,横浜市,(特非)若葉台スポーツ・文化クラブ,クラブ,旧若葉台西中学校 他,,,,(特非)若葉台スポーツ・文化クラブ(外部サイト) | 旧若葉台西中学校 他 | 健康体操 グラウンドゴルフ 剣道,https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html,medium,
+14100,横浜市,鶴見スポーツ&カルチャークラブ,クラブ,三ツ池公園,,,,鶴見スポーツ&カルチャークラブ(外部サイト) | 三ツ池公園 | グラウンドゴルフ ボッチャ モルック,https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html,high,
+14100,横浜市,クローバースポーツクラブ,クラブ,汲沢小学校,,,,クローバースポーツクラブ(外部サイト) | 汲沢小学校 | 卓球 バドミントン グラウンドゴルフ,https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html,medium,
+14100,横浜市,弘明寺くらぶ,クラブ,大岡公園 大岡地区センター,,,,弘明寺くらぶ(外部サイト) | 大岡公園 大岡地区センター | スポーツ吹矢 体操 ターゲットバードゴルフ グラウンドゴルフ,https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html,high,
+14150,相模原市,相模原市グラウンド・ゴルフ協会,協会,,,,,●相模原市グラウンド・ゴルフ協会,https://sagamihara-sport.or.jp/tournament,medium,
 14206,小田原市,小田原市グランドゴルフ協会,協会,,,,,小田原市グランドゴルフ協会,https://www.city.odawara.kanagawa.jp/global-image/units/609077/1-20231130140800_b656818b07c770.pdf,medium,ヒアリング結果(資料2-2)に、小田原市スポーツ協会の加盟団体として載る。主な活動場所の欄にグラウンドゴルフ場がある(団体との対応は表の崩れで確定できない)
+14206,小田原市,小田原市グラウンドゴルフ協会,協会,,,,,平成23年度には小田原市グラウンドゴルフ協会が設立されました,https://www.city.odawara.kanagawa.jp/field/lifelong/sports/movement/sporting_goods/p0841011.html,high,
+14207,茅ヶ崎市,茅ヶ崎グラウンド・ゴルフ協会,協会,,年間実施内容 大会2回、旅行大会1回、地域交流大会2回、初心者のGG教室5日間、会報誌1回/年,,,年間実施内容 大会2回、旅行大会1回、地域交流大会2回、初心者のGG教室5日間、会報誌1回/年,http://c-taikyo.org/about_us/member-organization/ground-golf/,medium,
+14213,大和市,大和市グラウンド・ゴルフ協会,協会,,,スポーツ×ライフ課,046-260-5762,大和市グラウンド・ゴルフ協会(外部リンク),https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/taikai_event/6712.html,medium,
+14301,葉山町,グラウンド・ゴルフフレンド葉山,クラブ,葉山小学校 グラウンド,令和8年(2026)12月: 5日(土)8:00~12:00(優先予約)、12日(土)8:00~12:00(予備日)、13日(日)10:00~12:00、20日(日)10:00~12:00(予約一覧表より),,,グラウンド 10:00~12:00 グラウンド・ゴルフフレンド葉山 301001951 レクリエーション活動 20 人,https://www.town.hayama.lg.jp/material/files/group/23/R812hashou.pdf,medium,
+14301,葉山町,グラウンドゴルフ・フレンズ長柄,クラブ,長柄小学校 グラウンド,令和8年(2026)12月: 5日(土)8:00~12:00、6日(日)10:00~12:00、12日(土)8:00~12:00、13日(日)10:00~12:00、19日(土)8:00~12:00、20日(日)10:00~12:00(予約一覧表より),,,グラウンド 10:00~12:00 グラウンドゴルフ・フレンズ長柄 301001908 レクリエーション活動 20 人,https://www.town.hayama.lg.jp/material/files/group/23/R0812nagaeshou.pdf,medium,
+14321,寒川町,寒川町レクリエーション協会 グラウンドゴルフの部,その他,青少年広場 川とのふれあい公園サッカー場,毎週 火・水・木・金曜日 (時間は開催日により変動有あり),スポーツ課スポーツ推進担当,0467-37-3733,グラウンドゴルフ | 毎週 火・水・木・金曜日 (時間は開催日により変動有あり) | 青少年広場 川とのふれあい公園サッカー場,https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sports/info/sportskannkeisosikisyoukai/17745.html,high,
 14401,愛川町,愛川町グラウンド・ゴルフ協会,協会,,,,,愛川町グラウンド・ゴルフ協会,https://www.town.aikawa.kanagawa.jp/saposen/member/4/graundgolfkyoukai/index.html,high,公益活動団体として平成23年9月登録、会員40人。代表者の住所・電話・メールは個人のため省略
+14401,愛川町,愛川町グラウンド・ゴルフ協会,協会,中津小学校のグラウンド、小沢の松林内,週2回(曜日・時間の記載なし),スポーツ・文化振興課内 愛川町スポーツ協会事務局,046-285-6958,愛川町グラウンド・ゴルフ協会は、今年で創立20,https://www.town.aikawa.kanagawa.jp/material/files/group/28/2024AIKAWASPORTS47.pdf,medium,
 15206,新発田市,新発田市グラウンド・ゴルフ協会,協会,,,,,グラウンド・ゴルフ協会,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/568/supokamei.pdf,medium,新発田市スポーツ協会の加盟団体一覧
+17212,野々市市,野々市市スポーツ協会 グラウンド・ゴルフ(協会グラウンドゴルフ),協会,,,,,投稿者 協会グラウンドゴルフ,http://taikyo.nono1.jp/,medium,
+21212,土岐市,土岐市グラウンドゴルフ協会,協会,各町内クラブにより異なる,各町内クラブにより異なる,,,土岐市グラウンドゴルフ協会 | グラウンドゴルフ | 各町内クラブにより異なる | 各町内クラブにより異なる,https://www.city.toki.lg.jp/kanko/sports/1004864/1003305.html,high,
+21218,本巣市,本巣市スポーツ協会 グラウンドゴルフ(真正支部),協会,真桑みどり公園,第1・2日曜日 8時30分~11時00分 水曜日・金曜日 8時00分~9時30分,本巣市スポーツ協会 事務局,058-227-6155,グラウンドゴルフ | 真正 | 真桑みどり公園 | 第1・2日曜日 8時30分~11時00分 水曜日・金曜日 8時00分~9時30分,https://www.city.motosu.lg.jp/0000001120.html,high,
+21218,本巣市,本巣市スポーツ協会 グラウンドゴルフ(糸貫支部),協会,席田北部公園 他,水曜日・金曜日・日曜日 7時00分~9時00分,本巣市スポーツ協会 事務局,058-227-6155,グラウンドゴルフ | 糸貫 | 席田北部公園 他 | 水曜日・金曜日・日曜日 7時00分~9時00分,https://www.city.motosu.lg.jp/0000001120.html,high,
+21218,本巣市,本巣市スポーツ協会 グラウンドゴルフ(本巣支部),協会,本巣多目的広場 かがやきドーム 本巣総合運動場,水曜日・日曜日 8時00分~10時30分 金曜日 8時00分~10時30分,本巣市スポーツ協会 事務局,058-227-6155,グラウンドゴルフ | 本巣 | 本巣多目的広場 かがやきドーム 本巣総合運動場 | 水曜日・日曜日 8時00分~10時30分 金曜日 8時00分~10時30分,https://www.city.motosu.lg.jp/0000001120.html,high,
+21218,本巣市,本巣市スポーツ協会 グラウンドゴルフ(根尾支部),協会,淡墨グラウンド,毎日(晴天のみ) 8時30分~10時00分,本巣市スポーツ協会 事務局,058-227-6155,グラウンドゴルフ | 根尾 | 淡墨グラウンド | 毎日(晴天のみ) 8時30分~10時00分,https://www.city.motosu.lg.jp/0000001120.html,high,
+21403,大野町,大野第一グラウンドゴルフクラブ,クラブ,東運動場B面(第4金曜日),毎週金曜日 8:30~10:30、第4金曜日 東運動場B面 8:30~10:30,,,コミュニケーションを深めながら、楽しく 健康維持に努めています。,https://www.town-ono.jp/cmsfiles/contents/0000000/40/sgh2026.pdf,medium,
+21403,大野町,大野第2グラウンドゴルフクラブ,クラブ,,毎週木・金曜日 8:00~11:00(1・2・8月は休み),,,プレーを通じて親睦を深め、健康、技術 の向上を行う。,https://www.town-ono.jp/cmsfiles/contents/0000000/40/sgh2026.pdf,medium,
+21403,大野町,大野西グラウンド・ゴルフクラブ,クラブ,毎週木曜日 瀬古ふれあい広場、毎週土曜日 西小グラウンド,毎週木曜日・毎週土曜日 8:30~11:00,,,毎週木・土曜日の午前中のひととき、指 導員にルール、マナー等の説明を受けな がら、和気あいあいとゲームを楽しんで おります。,https://www.town-ono.jp/cmsfiles/contents/0000000/40/sgh2026.pdf,high,
+21403,大野町,鶯グラウンド・ゴルフクラブ,クラブ,,毎週火曜日 夏7:30~9:30 冬8:00~10:00,,,心身の健全な維持と実技の向上を目指す。,https://www.town-ono.jp/cmsfiles/contents/0000000/40/sgh2026.pdf,medium,
+21502,富加町,富加町グラウンド・ゴルフ協会,協会,,,,,4 富加町グラウンド・ゴルフ協会,https://www.town.tomika.gifu.jp/fs/3/3/1/8/8/1/_/R08_______.pdf,medium,
+21502,富加町,緑会グラウンドゴルフ,クラブ,,,,,8 緑会グラウンドゴルフ,https://www.town.tomika.gifu.jp/fs/3/3/1/8/8/1/_/R08_______.pdf,medium,
+23100,名古屋市,大和小グラウンドゴルフ(千種区地域ジュニアスポーツクラブ),その他,みやこ小学校運動場,毎週日曜日 午前7時30分から午前9時30分,千種区地域力推進課,,大和小グラウンドゴルフ【種目:グラウンドゴルフ】 活動日・時間帯 毎週日曜日 午前7時30分から午前9時30分 活動場所 みやこ小学校運動場,https://www.city.nagoya.jp/chikusa/kurashi/1036473/1033166.html,medium,
+23100,名古屋市,宮根ジュニアスポーツクラブ(グラウンドゴルフ),その他,宮根小学校運動場,第2日曜日の午前8時30分から午前10時30分,千種区地域力推進課,,宮根ジュニアスポーツクラブ【種目:グラウンドゴルフ】 活動日・時間帯 第2日曜日の午前8時30分から午前10時30分 活動場所 宮根小学校運動場,https://www.city.nagoya.jp/chikusa/kurashi/1036473/1033166.html,high,
+23100,名古屋市,明治学区 地域ジュニアスポーツクラブ(グラウンドゴルフ),その他,明治小学校運動場,第2・4日曜日 午前,南区役所 区政部 地域力推進課,052-823-9327,明治学区 【種目:グラウンドゴルフ】 活動日・時間帯 第2・4日曜日 午前 活動場所 明治小学校運動場,https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html,high,
+23100,名古屋市,呼続学区 地域ジュニアスポーツクラブ(グラウンドゴルフ),その他,呼続小学校運動場,日曜日 午前9時から午前11時半,南区役所 区政部 地域力推進課,052-823-9327,呼続学区 【種目:グラウンドゴルフ】 活動日・時間帯 日曜日 午前9時から午前11時半 活動場所 呼続小学校運動場,https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html,high,
+23100,名古屋市,大磯学区 地域ジュニアスポーツクラブ(グラウンドゴルフ),その他,大磯小学校運動場,第3土曜日 午前,南区役所 区政部 地域力推進課,052-823-9327,大磯学区 【種目:グラウンドゴルフ】 活動日・時間帯 第3土曜日 午前 活動場所 大磯小学校運動場,https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html,high,
+23100,名古屋市,桜グラウンドゴルフクラブ,その他,桜小学校運動場,毎週土曜日 午前9時から午前11時,南区役所 区政部 地域力推進課,052-823-9327,桜グラウンドゴルフクラブ【種目:グラウンドゴルフ】 活動日・時間帯 毎週土曜日 午前9時から午前11時 活動場所 桜小学校運動場,https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html,high,
+23100,名古屋市,菊住グラウンドゴルフサロン,その他,菊住小学校運動場,日曜日 午前8時30分から午前11時,南区役所 区政部 地域力推進課,052-823-9327,菊住グラウンドゴルフサロン【種目:グラウンドゴルフ】 活動日・時間帯 日曜日 午前8時30分から午前11時 活動場所 菊住小学校運動場,https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html,high,
+23100,名古屋市,宝学区 地域ジュニアスポーツクラブ(グラウンドゴルフ),その他,宝小学校運動場,第2土曜日 午前8時30分開始,南区役所 区政部 地域力推進課,052-823-9327,宝学区 【種目:グラウンドゴルフ】 活動日・時間帯 第2土曜日 午前8時30分開始 活動場所 宝小学校運動場,https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html,high,
+23100,名古屋市,下志段味ジュニアスポーツクラブ(グラウンドゴルフ),その他,下志段味小学校 運動場,毎月第4土曜日 午前中,守山区役所地域力推進課,052-796-4527,下志段味ジュニアスポーツクラブ【種目:グラウンドゴルフ】 活動日・時間帯 毎月第4土曜日 午前中 活動場所 下志段味小学校 運動場,https://www.city.nagoya.jp/moriyama/kurashi/1032973/1032974.html,high,
+23100,名古屋市,山根小学区 Jrスポーツ(グラウンドゴルフ),その他,山根小学校運動場,日曜日(月2回)午前,,,Jrスポーツ【種目:グラウンドゴルフ】 活動日・時間帯 日曜日(月2回)午前 活動場所 山根小学校運動場,https://www.city.nagoya.jp/tempaku/kurashi/1025688/1025691.html,high,
+23100,名古屋市,名東区グラウンド・ゴルフ協会,協会,,,名東区役所 区政部 地域力推進課 生涯学習担当,052-778-3025,主管 名東区グラウンド・ゴルフ協会,https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036870/1036349.html,medium,
+23205,半田市,住吉高砂会,その他,,月・水・金曜日 午前(半田児童センター週間予定表),,,月曜日 | グラウンドゴルフ(住吉高砂会) | レッツトライ!,https://www.city.handa.lg.jp/kosodate/kosodate/1002015/1002016/1002021.html,medium,
 23210,刈谷市,刈谷市グラウンド・ゴルフ連盟,連盟,,,,,2013(平成25)年度にグラウンド・ゴルフ連盟が刈谷市レクリエーション協会より移行し,https://www.city.kariya.lg.jp/_res/projects/default_project/_page_/001/006/488/shiryo2-10124.pdf,medium,刈谷市体育協会の加盟団体。会員数 485〜503人(5年間)。計画書の記述で、連絡先はない
+23212,安城市,安城市グラウンドゴルフ協会,協会,多目的グラウンド,月例会(例: 12/9、1/13 水曜 8:00〜12:30)、後期協会杯,,,月例会 8:00 12:30 多目的グラウンド 全面 安城市グラウンドゴルフ協会 100,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf,high,
+23212,安城市,安城グラウンドゴルフ郵友会,クラブ,多目的グラウンド,,,,多目的グラウンド 全面 安城グラウンドゴルフ郵友会 100,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf,medium,
+23229,豊明市,豊明市グラウンド・ゴルフ協会,協会,,,生涯学習課,0562-92-8317,グラウンドゴルフ協会 グラウンド・ゴルフ協会活動案内(pdf 426KB),https://www.city.toyoake.lg.jp/3409.htm,medium,
 23236,みよし市,みよし市グラウンド・ゴルフ協会,協会,,,,,みよし市グラウンド・ゴルフ協会,https://www.city.aichi-miyoshi.lg.jp/material/files/group/11/080917.pdf,high,代表者名が載っているが、個人名のため省略
 23236,みよし市,三好上グラウンド・ゴルフクラブ,クラブ,,,,,三好上グラウンド・ゴルフクラブ,https://www.city.aichi-miyoshi.lg.jp/material/files/group/11/080917.pdf,high,代表者名が載っているが、個人名のため省略
 23238,長久手市,長久手市グラウンド・ゴルフ連盟,連盟,スポーツの杜(冬は市民球場),定期練習 毎月第1・3水曜日,,,グラウンド・ゴルフ連盟,https://www.nagakute-sport.com/グラウンド-ゴルフ連盟,high,会員数41名。役員の氏名は個人名のため省略
 23362,扶桑町,扶桑町グラウンド・ゴルフ協会,協会,総合グラウンド,水・金 8:00〜12:00,扶桑町スポーツ協会事務局(扶桑町総合体育館),(93)2441,グラウンド・ゴルフ協会,https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/962/katudou.pdf,high,会長・副会長は個人名のため省略。電話は市外局番が本文に無い
+23425,蟹江町,グラウンドゴルフ協会,協会,,,蟹江町スポーツ協会事務局(生涯学習課),0567-95-1111,10 | グラウンドゴルフ協会 | 町民グラウンドゴルフ大会 | グラウンドゴルフ教室,https://www.town.kanie.aichi.jp/soshiki/18/supokyou-kanie.html,medium,
 23427,飛島村,飛島村 グラウンドゴルフ協会,協会,南部運動場(表の崩れにより推定),毎週日曜 9:30〜(表の崩れにより対応は要確認),,,グラウンドゴルフ協会,https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/002/057/2026_zenki_kyoiku_center_tushin.pdf,low,生涯学習情報の団体活動表。他団体(インディアカ・軟式野球・ソフトテニス)と並ぶ。曜日・会場の対応は確定できない
 23427,飛島村,飛島村グラウンドゴルフ協会,協会,古政公園,毎週土曜・日曜及び祝日 7:30〜9:00(月8〜9回の例会),,,グラウンドゴルフ協会,https://www.vill.tobishima.aichi.jp/bunkasports/sports/1002030/1003003/1002035.html,high,"会員28名(40〜80歳代)、会費2,000円/年、会員募集あり。代表者氏名は省略"
 23442,東浦町,東浦町老人クラブ連合会グラウンドゴルフ部,クラブ,,,,,東浦町老人クラブ連合会グラウンドゴルフ部,https://www.town.aichi-higashiura.lg.jp/material/files/group/91/20261023genmen.pdf,high,施設使用料の減免を認めた団体の一覧。代表者名・日付は省略
+23446,美浜町,グラウンド・ゴルフ部(美浜町スポーツ協会),その他,,,,,グラウンド・ゴルフ部,https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf,medium,
+23446,美浜町,JA河和南部支店年金友の会GGクラブ,クラブ,南部グランド,,,,JA河和南部支店年金友の会GGクラブ グラウンドゴルフ グランド,https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf,medium,
+23446,美浜町,奥田ラッコクラブ,クラブ,奥田小学校グランド,,,,奥田ラッコクラブ グラウンドゴルフ グランド,https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf,medium,
+23446,美浜町,上野間グラウンドゴルフ愛好会,同好会,上野間小学校グランド,,,,上野間グラウンドゴルフ愛好会 グラウンドゴルフ グランド,https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf,medium,
 23447,武豊町,武豊町グラウンド・ゴルフクラブ,クラブ,鹿狩池公園グラウンド、中央公民館グラウンド、運動公園,毎週木曜日 8:00〜11:00,,,グラウンド・ゴルフクラブ,https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/002/037/2026-04.pdf,medium,講座・サークル案内の表。クラブ名と活動場所の対応は、表の崩れから判断した
+24201,津市,西橋内文化・スポーツクラブ,クラブ,津市東古河町7-1 西橋内中学校内(クラブの所在地),,,059-246-5524,ソフトボール、バドミントン、ソフトテニス、バスケットボール、グラウンドゴルフ、卓球、太極拳,https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html,medium,
+24201,津市,橋南スポーツクラブ,クラブ,津市上弁財町津興2537-4 橋南中学校内(クラブの所在地),,,059-227-5155,絵手紙、グラウンドゴルフ、ヨガ、サッカー、各種イベント など,https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html,medium,
+24201,津市,ひさい文化・スポーツクラブ,クラブ,,,,,ヨガ、卓球、テニス、バレーボール、グラウンドゴルフ、ダンス、パソコン など,https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html,medium,
+24201,津市,ひさい総合型地域スポーツ・レクリエーションクラブ FAN・fun,クラブ,,,,,バレーボール、バドミントン、ユニカール、グラウンドゴルフ、ペタンク、シャフルボード など,https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html,medium,
+24205,桑名市,桑名市グラウンド・ゴルフ協会,協会,,,桑名市グラウンド・ゴルフ協会事務局,,桑名市グラウンド・ゴルフ協会事務局,https://www.city.kuwana.lg.jp/sports/bunka/sports/60shiminntaiikutaikaiichirann.html,medium,
 24562,紀宝町,紀宝スポーツクラブ グラウンドゴルフ教室,クラブ,井内多目的広場、井田神社の上、田代公園、深田グランド、鮒田区憩いの広場,朝〜昼の時間帯(8:00〜12:00、9:00〜12:00、9:30〜12:00、13:00〜15:00 など)。雨天中止。曜日は表の崩れで確定できない,,,グラウンドゴルフ 小学1年生以上 8:00~12:00 井内多目的地広場 雨天の場合中止,https://www.town.kiho.lg.jp/wp-content/uploads/2025/07/reiwa7nendo-sportsclub-list.pdf,medium,複数のグラウンドゴルフ教室がある。対象は小学1年生以上と18歳以上の2種類
+25214,米原市,いぶきスポーツクラブ,その他,,,いぶきスポーツクラブ事務局,0749-58-1155,通年リーグの「グラウンドゴルフ」,https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4812.html,medium,
 26214,木津川市,木津川市グラウンドゴルフ協会,協会,木津支部: 木津ふれあい健康グラウンド / 加茂支部: 赤田川グラウンド,木津支部 水曜9:00〜 / 加茂支部 水・金9:00〜,,,グラウンドゴルフ協会,https://www.kizugawa-sports-association.or.jp/members/12_groundgolf/1.shtml,high,木津川市スポーツ協会の加盟団体。3支部・153名(男子88名・女子65名)。代表者の氏名は省略
+27140,堺市,一般社団法人Escorde野田SC,その他,,,,,サッカー、 ゴールキーパースクール 、 陸上、 走り方教室、 ソフトテニス、グラウンド・ゴルフ、卓球、ダンス、 軟式野球,https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html,medium,
+27140,堺市,特定非営利活動法人 オーキック,その他,,,,,サッカー、グラウンド・ゴルフ、モルック,https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html,medium,
+27140,堺市,ウマクスクール設立準備委員会,その他,,,,,サッカー、幼児体操、ダンス、陸上、グラウンド・ゴルフ、バレーボール、アスリートのための食育,https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html,low,
+27223,門真市,門真市グラウンドゴルフ連盟,連盟,,,,,グラウンドゴルフ体験 午後1時から | なし | なし | 門真市グラウンドゴルフ連盟,https://www.city.kadoma.osaka.jp/event/40418.html,medium,
+27227,東大阪市,荒本老人センター グラウンドゴルフ同好会,同好会,東大阪市立荒本老人センター,月曜日(午前) 水曜日(午前) 金曜日(午前),東大阪市福祉部 荒本老人センター,06(6788)2214,グラウンドゴルフ | 月曜日(午前) 水曜日(午前) 金曜日(午前),https://www.city.higashiosaka.lg.jp/0000013360.html,high,
+27361,熊取町,グラウンドゴルフ連盟,連盟,,,,,1.主 管 : グラウンドゴルフ連盟,https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf,high,
+27382,河南町,河南町グラウンド・ゴルフ連盟,連盟,,,,,3.主 管 河南町グラウンド・ゴルフ連盟,https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf,high,
+28204,西宮市,スポーツクラブ21なじお,クラブ,名塩小グラウンド,日曜 9時00分~11時00分(中学生以上)。活動を行わない日 7月19日~8月30日、12月7日~1月31日,スポーツクラブ21なじお,0797-61-0690,グラウンドゴルフ | 中学生以上 | 日曜 | 9時00分~11時00分 | 名塩小グラウンド,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/najio.html,high,
+28207,伊丹市,グラウンドゴルフクラブ,その他,,土9~11,,,3 グラウンドゴルフクラブ ○ グラウンドゴルフ 土9~11,https://www.city.itami.lg.jp/material/files/group/60/tou.pdf,medium,
+28207,伊丹市,グラウンドゴルフ同好会,その他,,月・木16~17:30,,,3 グラウンドゴルフ同好会 〇 グラウンドゴルフ 月・木16~17:30,https://www.city.itami.lg.jp/material/files/group/60/tou.pdf,medium,
+28207,伊丹市,グラウンドゴルフ,その他,,第2・4土午前中,,,11 グラウンドゴルフ ○ グラウンドゴルフ 第2・4土午前中,https://www.city.itami.lg.jp/material/files/group/60/tou.pdf,medium,
+28207,伊丹市,SC21グランドゴルフ,その他,,第1・3土9~12,,,9 SC21グランドゴルフ 〇 グラウンドゴルフ 第1・3土9~12,https://www.city.itami.lg.jp/material/files/group/60/tou.pdf,medium,
+28214,宝塚市,スポーツクラブ21西谷,その他,,,スポーツ振興課,0797-77-9117,登山、健康体操、ゲートボール、バレーボール、グラウンドゴルフ,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21宝塚,その他,,,スポーツ振興課,0797-77-9117,卓球、グラウンドゴルフ、新体操、空手道,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21美座,その他,,,スポーツ振興課,0797-77-9117,野球、バレーボール、グラウンドゴルフ、サッカー、卓球,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21仁川,その他,,,スポーツ振興課,0797-77-9117,サッカー、バスケットボール、グラウンドゴルフ、少年野球,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21長尾南,その他,,,スポーツ振興課,0797-77-9117,健康体操、グラウンドゴルフ、バドミントン、キンボール,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21すみれガ丘,その他,,,スポーツ振興課,0797-77-9117,グラウンドゴルフ、卓球、バドミントン、硬式テニス、ハイキング,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21ゆずり葉,その他,,,スポーツ振興課,0797-77-9117,バレーボール、グラウンドゴルフ、空手道、ハイキング、卓球,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21売布,その他,,,スポーツ振興課,0797-77-9117,少年野球、卓球、グラウンドゴルフ、バドミントン,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21高小,その他,,,スポーツ振興課,0797-77-9117,ボッチャ、5×5ビンゴ、空手道、カローリング、フライングディスク、ふうせんバレー、グラウンドゴルフ,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21丸橋,その他,,,スポーツ振興課,0797-77-9117,グラウンドゴルフ、太極柔力球、バドミントン、スローイングビンゴ,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21長尾,その他,,,スポーツ振興課,0797-77-9117,バドミントン、キャッチボール、グラウンドゴルフ、スローイングビンゴ,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21すえなり,その他,,,スポーツ振興課,0797-77-9117,グラウンドゴルフ、カローリング、室内ペタンク、卓球、バドミントン,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21良元,その他,,,スポーツ振興課,0797-77-9117,卓球、健康体操、ディスコン、グラウンドゴルフ、ハイキング,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21西山,その他,,,スポーツ振興課,0797-77-9117,コーラス、グラウンドゴルフ、スナッグゴルフ,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28214,宝塚市,スポーツクラブ21光明,その他,,,スポーツ振興課,0797-77-9117,卓球、グラウンドゴルフ、バドミントン,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,medium,
+28219,三田市,三田市グラウンド・ゴルフ協会,協会,,毎週木曜日 交歓大会、毎月第3金曜日 三田杯、毎月第4金曜日 三田杯合同練習日(1月・8月は活動休止),文化スポーツ課(スポーツ担当),079-559-5022,毎週木曜日 交歓大会 毎月第3金曜日 三田杯 毎月第4金曜日 三田杯合同練習日,https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/11263.html,high,協会の電話・住所は個人の連絡先のため省略。無料体験会実施中(協会PR)
 28446,神河町,SC21かわかみグラウンドゴルフ,クラブ,川上小跡地グラウンド,,,,11 SC21かわかみグラウンドゴルフ(川上小跡地グラウンド),https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000001/1126/shiyouwarihurihyo.pdf,medium,2026年度施設使用割振表
+29205,橿原市,香久山総合型スポーツクラブ グラウンドゴルフ部,クラブ,香久山地区営農スポーツ広場,週3回 火曜日・水曜日・金曜日(月会費500円),,,実施日: 週3回 火曜日・水曜日・金曜日 | 場 所 :香久山地区営農スポーツ広場,http://kaguyamasportsclub.web.fc2.com/gurandogorufu.html,medium,
+30209,岩出市,山崎楽生会グラウンドゴルフ(老人クラブ),その他,さぎのせ公園 多目的広場(中島1183),毎週金曜日 午前8時30分~9時30分(対象は山崎楽生会老人クラブ会員),,,山崎楽生会グラウンドゴルフ(老人クラブ) 場所 さぎのせ公園 多目的広場,https://www.city.iwade.lg.jp/soshiki/8/1446.html,high,
 31401,日南町,日南町スポーツ協会 グラウンドゴルフ部,その他,,,,,グラウンドゴルフ部,https://www.town.nichinan.lg.jp/material/files/group/10/20230529kaisoku.pdf,high,日南町スポーツ協会の部(会則第7条)
+33213,赤磐市,赤磐市グラウンド・ゴルフ協会,協会,,,,,赤磐市グラウンド・ゴルフ協会のベテランプレーヤーによる指導のもと,https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/2235.html,medium,
+34203,竹原市,竹原市グラウンド・ゴルフ協会,協会,,各地域別大会(週1回)、竹原市内グラウンド・ゴルフ交流会(年3回)、中部地区(年2回),,,団体名: 竹原市グラウンド・ゴルフ協会,https://www.city.takehara.lg.jp/material/files/group/19/R7groundgolfkyoukai.pdf,high,
 35215,周南市,長穂グラウンドゴルフクラブ,クラブ,長穂市民センター(徳山),毎週(月・火・木),,,グランドゴルフ 長穂グラウンドゴルフクラブ,https://www.city.shunan.lg.jp/uploaded/attachment/121964.pdf,medium,市のサークル・団体の一覧表。時間は表の崩れで確定できない
 35215,周南市,はつらつクラブ(グランドゴルフ),クラブ,大道理夢求の里交流館(徳山),第1・4(金)・第3木曜日 9:00〜,,,グランドゴルフ はつらつクラブ,https://www.city.shunan.lg.jp/uploaded/attachment/121964.pdf,medium,代表者の氏名は個人のため省略
+40202,大牟田市,大牟田グラウンドゴルフ協会,協会,,,,,スポーツ推進室 大牟田グラウンドゴルフ協会,https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf,medium,
 40224,福津市,東福間グランドゴルフクラブ,クラブ,,,,,東福間グランドゴルフクラブ,https://www.city.fukutsu.lg.jp/material/files/group/28/teikiitiranR8.pdf,medium,学校施設の定期利用団体の一覧。活動場所・曜日は表の崩れで確定できない
+40224,福津市,末広グラウンドゴルフ,クラブ,,,,,末広グラウンドゴルフ,https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf,low,
+40224,福津市,花見区GG同好会,同好会,,,,,水・土曜日 8:30~10:30 花見区GG同好会,https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf,low,
+40224,福津市,久末グラウンドゴルフ,クラブ,,,,,久末グラウンドゴルフ,https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf,low,
+40383,岡垣町,グラウンドゴルフ同好会,同好会,ふれあいスポーツ広場,毎週火曜日 09時00分~11時00分(大人),,,グラウンドゴルフ同好会 大 人 毎週火曜日 09時00分~11時00分 ふれあいスポーツ広場,https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_itiran.pdf,medium,
+41204,多久市,多久市グラウンド・ゴルフ協会,協会,,,,,多久市グラウンド・ゴルフ協会のみなさんが香月市長のもとを訪れ、結果の報告をされました。,https://www.city.taku.lg.jp/soshiki/12/38064.html,high,
+41207,鹿島市,佐賀県グラウンド・ゴルフ協会,協会,,,,,令和8年度佐賀県グラウンド・ゴルフ協会総会,https://www.saga-groundgolf.jp/schedule.html,medium,
+41425,白石町,ほっと白石クラブ グラウンドゴルフサークル,その他,ふれあい郷 芝広場,8:30~11:00 毎週水・土曜日(夏休みあり),ほっと白石クラブ事務局(白石町交流館 有明公民館係),0954-65-3135,●ふれあい郷 芝広場 8:30~11:00 (毎週水・土曜日)※夏休みあり,https://www.town.shiroishi.lg.jp/jyuumin/manabu/shougai_gakushuu/hotto_ariake.html,high,
+43211,宇土市,うとスポーツクラブ グラウンドゴルフ(サークル),その他,運動公園グラウンド,毎週金曜9:00(4月~11月) 13:30(12月~3月),,,グラウンドゴルフ 般 対象 | 一般(60歳~) 開催時間 | 毎週金曜9:00(4月~11月) 13:30(12月~3月),https://uto-sc.jp/school.php,high,
 44205,佐伯市,佐伯市グラウンド・ゴルフ協会,協会,,,,,佐伯市グラウンド・ゴルフ協会,https://www.city.saiki.oita.jp/kiji0033658/3_3658_45423_up_sm6tmt84.pdf,high,佐伯市スポーツ協会の加盟団体

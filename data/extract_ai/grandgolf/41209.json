@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1492/miyuki_pamphlet_201211_a.pdf",
+      "title": "パンフレット(表面)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/shisetsu/miyuki.html",
+      "title": "嬉野市|嬉野総合運動公園(みゆき公園)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +36,40 @@
       "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/9056/12472911229.pdf",
       "confidence": "high",
       "note": "AED設置施設一覧とパンフレットの記述"
+    },
+    {
+      "facility_name": "みゆきグラウンド・ゴルフ場(嬉野総合運動公園内)",
+      "address": "嬉野市嬉野町大字下宿甲2834番地",
+      "phone": "0954-42-0099",
+      "inquiry_dept": "一般社団法人嬉野市スポーツ協会",
+      "inquiry_phone": "0954-42-0099",
+      "usage_note": "全面(3時間)1人当たり100円(20人以上は2,000円)。利用時間は午前7時から午後6時まで。事前に予約・申請が必要。日本グラウンド・ゴルフ協会の認定コース(平成17年)。クラブ・ボールは18人分が用具庫にある。",
+      "gg_evidence": "「のほほんコース8ホール」と 「湯楽里コース8ホール」の2コースを備えたグラウンド・ゴルフ専用コート",
+      "pdf_url": "https://www.city.ureshino.lg.jp/shisetsu/miyuki.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "全天候型屋内多目的広場(みゆきドーム、現・朝日I&Rドーム)",
+      "address": "",
+      "phone": "0954-42-0099",
+      "inquiry_dept": "一般社団法人嬉野市スポーツ協会",
+      "inquiry_phone": "0954-42-0099",
+      "usage_note": "屋根付のグラウンド(50m×50m)。パンフレットの使用競技にグラウンドゴルフ。HTML側の利用時間は午前7時から午後9時30分まで、高校生以下300円・一般600円(1時間当たり)。",
+      "gg_evidence": "テニス ・ゲートボール ・グラウンドゴルフなど",
+      "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1492/miyuki_pamphlet_201211_a.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1492/miyuki_pamphlet_201211_a.pdf",
+      "note": "パンフレット(OCR・2012年発行)は文字化けが多く、グラウンドゴルフ場の記載は施設一覧「14) グラウンドゴルフ場」程度。内容はHTMLページと重複するためグラウンド・ゴルフ場の行はHTML側に出した"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/shisetsu/miyuki.html",
+      "note": "屋内広場(朝日I&Rドーム)のHTML説明にはグラウンドゴルフの記載がなく、GGができるとの根拠はOCRのパンフレットの使用競技のみ。使用競技の並びが文字化けしているため確度は中"
+    }
+  ]
 }

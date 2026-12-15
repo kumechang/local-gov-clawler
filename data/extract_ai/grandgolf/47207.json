@@ -1,0 +1,22 @@
+{
+  "municipality_code": "47207",
+  "municipality_name": "石垣市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ishigaki.okinawa.jp/material/files/group/12/ishigakicity_sports_suishinkeikaku.pdf",
+      "title": "石垣市スポーツ推進計画",
+      "relevant": false,
+      "skip_reason": "計画。アンケート結果・団体の加盟名簿での言及のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ishigaki.okinawa.jp/material/files/group/12/ishigakicity_sports_suishinkeikaku.pdf",
+      "note": "『石垣市グラウンド・ゴルフ協会』が石垣市体育協会の加盟団体として名前のみ列挙(活動場所・日の記載なし)のため団体行にしていない。市民アンケートで『グラウンド・ゴルフ場』を充実してほしい施設に挙げる回答あり"
+    }
+  ]
+}

@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "http://we.magma.jp/~h.park/",
+      "title": "サカイキャニングスポーツパーク(橋本市運動公園)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://bunsupo.or.jp/sports-park/",
+      "title": "サカイキャニングスポーツパーク(橋本市運動公園)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -73,8 +87,73 @@
       "pdf_url": "https://www.city.hashimoto.lg.jp/guide/kyoikuiinkai/syougaku/sports/23259.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "新春グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和9年1月20日(水)",
+      "date_start": "2027-01-20",
+      "date_end": "2027-01-20",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和9年1月20日(水)新春グラウンドゴルフ大会を開催します",
+      "pdf_url": "https://bunsupo.or.jp/sports-park/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "春季グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年4月16日",
+      "date_start": "2026-04-16",
+      "date_end": "2026-04-16",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年4月16日春季グラウンドゴルフ大会の結果報告",
+      "pdf_url": "https://bunsupo.or.jp/sports-park/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "新春グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年1月14日",
+      "date_start": "2026-01-14",
+      "date_end": "2026-01-14",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年1月14日新春グラウンドゴルフ大会の結果報告",
+      "pdf_url": "https://bunsupo.or.jp/sports-park/",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://bunsupo.or.jp/sports-park/",
+      "note": "お知らせの見出しのみで、GG大会の会場・主催・参加費・申込は本文に無い(運動公園のサイトだが会場と断定できないため venue は空)。『令和8年度グラウンド大会予定表』は見出しのみで中身なし。同内容のページが we.magma.jp にもある"
+    }
+  ]
 }

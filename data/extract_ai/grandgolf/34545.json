@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "title": "主な体育施設の使用申込・お問い合わせ先",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "http://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "title": "主な体育施設の使用申込・お問い合わせ先",
+      "relevant": true,
+      "skip_reason": "同内容(httpの別URL)",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -22,6 +36,50 @@
       "pdf_url": "http://www.jinsekigun.jp/user/filer_public/91/9c/919cb521-c4ab-49e9-8c8a-1d3b24fd515c/04guraundogoruhuchang-02_li-song-shan-cun-guang-chang-ggchang-shi-yong-ri-zhi.pdf",
       "confidence": "medium",
       "note": "使用日誌の様式"
+    },
+    {
+      "facility_name": "牧農村公園 グランドゴルフ場",
+      "address": "牧225番地1",
+      "phone": "",
+      "inquiry_dept": "未来創造課",
+      "inquiry_phone": "89-3332",
+      "usage_note": "町直営。8:30~17:00 3,300円(グラウンドゴルフ場3施設共通の区分)",
+      "gg_evidence": "牧農村公園 グランドゴルフ場 /牧225番地1",
+      "pdf_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "豊松山村広場 グラウンドゴルフ場",
+      "address": "下豊松5321番地",
+      "phone": "",
+      "inquiry_dept": "豊松支所町民課",
+      "inquiry_phone": "84-2211",
+      "usage_note": "町直営。8:30~17:00 3,300円(グラウンドゴルフ場3施設共通の区分)。申請書・利用簿あり",
+      "gg_evidence": "豊松山村広場 グラウンドゴルフ場 /下豊松5321番地",
+      "pdf_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "さんわ総合センター グラウンドゴルフ場",
+      "address": "高蓋472番地",
+      "phone": "",
+      "inquiry_dept": "さんわ総合センター",
+      "inquiry_phone": "85-3097",
+      "usage_note": "町直営。8:30~17:00 3,300円(グラウンドゴルフ場3施設共通の区分)。申請書あり",
+      "gg_evidence": "さんわ総合センター グラウンドゴルフ場 /高蓋472番地",
+      "pdf_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "笹尾ふれあいプラザ グラウンドゴルフ場",
+      "address": "笹尾912番地2",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "各地域の自治振興会、団体等が管理(直接問い合わせ)。施設使用料 1時間440円、照明 2時間550円・1時間超えるごと270円",
+      "gg_evidence": "笹尾ふれあいプラザ グラウンドゴルフ場 /笹尾912番地2",
+      "pdf_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
+      "confidence": "high"
     }
   ],
   "events": [],

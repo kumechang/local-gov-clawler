@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/5411.htm",
+      "title": "野球、ソフトボール、サッカーなどの球技をしたいときは/伊万里市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/6357.htm",
+      "title": "松浦コミュニティセンター利用案内/伊万里市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +36,25 @@
       "pdf_url": "https://www.city.imari.lg.jp/secure/34336/★使用料一覧（社会体育施設）R6.4.1.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "伊万里松浦グラウンド・ゴルフ場",
+      "address": "松浦町山形5538-1",
+      "phone": "0955-26-2001",
+      "inquiry_dept": "松浦コミュニティセンター",
+      "inquiry_phone": "0955-26-2001",
+      "usage_note": "グラウンド・ゴルフ 2コース(6,158平方メートル)。使用時間 午前8時30分~日没、休日 12月29日から翌年1月3日。使用許可申請あり・有料。料金は2時間ごと(一般使用料は9人まで1人200円、専用使用料は10人以上で2時間2,000円の例示あり)。予約は伊万里市公共施設利用案内システムまたは松浦コミュニティセンター窓口(受付 平日8時30分~17時15分)",
+      "gg_evidence": "伊万里松浦グラウンド・ゴルフ場 (松浦コミュニティセンター) TEL (0955)26-2001",
+      "pdf_url": "https://www.city.imari.lg.jp/5411.htm",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/5411.htm",
+      "note": "『定期休日 火曜日』は国見台・東山代運動広場・伊万里湾大橋球技場・伊万里松浦球技場の記載でグラウンド・ゴルフ場は対象外。ゲートボール場・運動広場など他施設はGGの記載が無いため行にしていない"
+    }
+  ]
 }

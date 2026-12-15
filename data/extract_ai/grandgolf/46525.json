@@ -1,0 +1,90 @@
+{
+  "municipality_code": "46525",
+  "municipality_name": "瀬戸内町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.setouchi.lg.jp/syakyou/spofes.html",
+      "title": "町制施行70周年記念第2回せとうちスポーツフェスティバル2026",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.town.setouchi.lg.jp/syakyou/spofes.html",
+      "title": "町制施行70周年記念第2回せとうちスポーツフェスティバル2026",
+      "relevant": true,
+      "skip_reason": "e1と同内容(http版・1行に集約)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "せとうちスポーツフェスティバル2026 グラウンド・ゴルフ(清水会場)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月11日(日曜日)午前9時30分~午後3時",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "清水公園(グラウンド)",
+      "organizer": "グラウンド・ゴルフ連盟 教育委員会総務課",
+      "target": "午前:事前申込制の個人戦(5人1チームで8コース)/午後:自由参加の体験",
+      "fee": "",
+      "entry": "申込フォームまたは電話",
+      "deadline": "令和8年9月30日(水曜日)",
+      "contact_dept": "瀬戸内町社会教育課生涯学習係",
+      "contact_phone": "0997-72-2905",
+      "evidence": "午前: 事前申込制(景品有り) 、個人戦(当日は事務局が指定した5人1チームで8コースを回るゲーム大会)",
+      "pdf_url": "https://www.town.setouchi.lg.jp/syakyou/spofes.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "せとうちスポーツフェスティバル2026 グラウンド・ゴルフ(加計呂麻島・薩川会場)",
+      "event_kind": "交流会",
+      "date_text": "令和8年10月12日(月曜日)午前中(10月12日午前9時~正午)",
+      "date_start": "2026-10-12",
+      "date_end": "2026-10-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "加計呂麻島・薩川中学校(薩川中グラウンド)",
+      "organizer": "スポーツ推進委員他",
+      "target": "加計呂麻地区住民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "瀬戸内町社会教育課生涯学習係",
+      "contact_phone": "0997-72-2905",
+      "evidence": "18 | 薩川中グラウンド | グラウンド・ゴルフ | 10月12日午前9時~正午 | 加計呂麻地区住民による交流",
+      "pdf_url": "https://www.town.setouchi.lg.jp/syakyou/spofes.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "せとうちスポーツフェスティバル2026 グラウンド・ゴルフ他(与路島・与路会場)",
+      "event_kind": "交流会",
+      "date_text": "令和8年10月24日(土曜日)午前中(10月24日午前9時30分~正午)",
+      "date_start": "2026-10-24",
+      "date_end": "2026-10-24",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "与路島・与路小中学校",
+      "organizer": "スポーツ推進委員他",
+      "target": "請・与路地区住民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "瀬戸内町社会教育課生涯学習係",
+      "contact_phone": "0997-72-2905",
+      "evidence": "19 | 与路小中学校 | グラウンド・ゴルフ他 | 10月24日午前9時30分~正午 | 請・与路地区住民による交流",
+      "pdf_url": "https://www.town.setouchi.lg.jp/syakyou/spofes.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.setouchi.lg.jp/syakyou/spofes.html",
+      "note": "与路会場は台風の影響で『規模縮小開催』(与路地区住民中心)と告知されている。清水会場のGG(No.12)の会場は種目表のエリア『グラウンド』と日時表の『清水公園・清水海岸』から補った"
+    }
+  ]
+}

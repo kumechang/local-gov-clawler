@@ -1,0 +1,125 @@
+{
+  "municipality_code": "45201",
+  "municipality_name": "宮崎市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/8/0/1/1/4/_/__8________________________.pdf",
+      "title": "令和8年度宮崎県総合型地域スポーツクラブ パンフレット",
+      "relevant": false,
+      "skip_reason": "総合型クラブ一覧。グラウンドゴルフは種目・イベント名の言及のみで、日時・会場が確定できない(段組みが崩れて活動場所との対応も不明)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/8/_/_58_.pdf",
+      "title": "第58号 スポーツ推進委員協議会だより",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/大会-イベントの報告/",
+      "title": "2026年度大会・イベント報告・要綱 - 東大宮スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "宮崎市地区対抗グランドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月8日",
+      "date_start": "2026-03-08",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "宮崎市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3月8日 宮崎市地区対抗ダランドゴルフ大会",
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/8/_/_58_.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第5回ライフ親子グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2025.11.15",
+      "date_start": "2025-11-15",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "NPO法人 東大宮スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第5回ライフ親子グラウンドゴルフ大会 (2025.11.15)",
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/大会-イベントの報告/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第50回健康づくりGG交歓大会",
+      "event_kind": "大会",
+      "date_text": "2025.12.10",
+      "date_start": "2025-12-10",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "NPO法人 東大宮スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第50回健康づくりGG交歓大会 (2025.12.10)",
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/大会-イベントの報告/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第51回健康づくりGG交歓大会",
+      "event_kind": "大会",
+      "date_text": "2026.6.11",
+      "date_start": "2026-06-11",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "NPO法人 東大宮スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第51回健康づくりGG交歓大会(2026.6.11)",
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/大会-イベントの報告/",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/8/_/_58_.pdf",
+      "note": "令和7年8月発行の今後の日程にある『3月8日』は年の記載がない(曜日なし)。発行月と日程の並び(9月7日→12月7日→1月→3月8日)から2026年と補ったが推定。会場の記載なし。OCR誤字(ダランドゴルフ)あり。主催は会長あいさつの『グラウンドゴルフを主催する』による。"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/大会-イベントの報告/",
+      "note": "報告・要綱ページの一覧で、会場・主催の記載なし(主催は掲載元クラブ名から)。2025年度『第49回健康づくりグラウンドゴルフ大会(雨天のため中止)』は日付なし・中止のため行にしていない。2024年度以前の大会は対象外。"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/8/0/1/1/4/_/__8________________________.pdf",
+      "note": "総合型クラブのパンフレット。東大宮SC・住吉SC・潮見SC・小林・真幸ホットほっと・ひむかYOUゆう等のイベント欄に『グラウンドゴルフ大会』、都農enjoySC・のべおかSCの活動種目にグラウンドゴルフとあるが、段組みが崩れ活動場所・日時との対応が確定できないため行にしていない。"
+    }
+  ]
+}

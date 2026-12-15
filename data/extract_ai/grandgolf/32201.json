@@ -43,6 +43,104 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/material/files/group/36/higashiizumo-gg_kensyushitsu_ryoukin.pdf",
+      "title": "東出雲グラウンドゴルフ場クラブハウス利用料金 (PDFファイル: 35.3KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/index.html",
+      "title": "運動施設/松江市ホームページ",
+      "relevant": false,
+      "skip_reason": "施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/index.html",
+      "title": "運動施設/松江市ホームページ",
+      "relevant": false,
+      "skip_reason": "施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/shisetsuwosagasu/12074.html",
+      "title": "スポーツ施設一覧(地区分け)/松江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/95.html",
+      "title": "スポーツ施設一覧(地区分け)/松江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/8326.html",
+      "title": "スポーツ施設一覧(地区分け)/松江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/141.html",
+      "title": "鹿島グラウンドゴルフ場/松江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/166.html",
+      "title": "東出雲グラウンドゴルフ場/松江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/9844.html",
+      "title": "スポーツ施設の紹介/松江市ホームページ",
+      "relevant": false,
+      "skip_reason": "施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2809.html",
+      "title": "スポーツ施設の紹介/松江市ホームページ",
+      "relevant": false,
+      "skip_reason": "施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/100.html",
+      "title": "松江市ニュースポーツ公園グラウンドゴルフ場、ターゲット・バードゴルフ場/松江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/8329.html",
+      "title": "スポーツ用具の貸出/松江市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具の貸出一覧のみで、GGのプレー場所・日時が確定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportska/138.html",
+      "title": "スポーツ用具の貸出/松江市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具の貸出一覧のみで、GGのプレー場所・日時が確定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.matsue-sposhin.jp/business/sports/recreation",
+      "title": "松江市レクリエーション団体連合会|スポーツ振興受託事業|主な事業|松江市スポーツ・文化振興財団 公益財団法人 松江市スポーツ・文化振興財団",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -117,9 +215,96 @@
       "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/8352.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "東出雲グラウンドゴルフ場",
+      "address": "松江市東出雲町錦新町六丁目8番1号",
+      "phone": "0852-52-7560",
+      "inquiry_dept": "文化スポーツ部スポーツ施設課",
+      "inquiry_phone": "0852-55-5337",
+      "usage_note": "8ホール×2面(芝コース、クレーコース)、クラブハウスあり。供用時間は1月4日から12月28日(毎週月曜日を除く日)8時30分から17時(クラブハウスは22時まで)。施設管理者は東出雲町グラウンド・ゴルフ協会",
+      "gg_evidence": "グラウンドゴルフ場 8ホール×2面(芝コース、クレーコース)、クラブハウス",
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/166.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "鹿島グラウンドゴルフ場",
+      "address": "松江市鹿島町北講武908番地2",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ部スポーツ施設課",
+      "inquiry_phone": "0852-55-5337",
+      "usage_note": "8ホール×2面(芝コース)。供用時間は1月4日から12月28日の9時から日没。施設管理者は鹿島町グラウンド・ゴルフ協会(連絡先は携帯電話番号のため省略)",
+      "gg_evidence": "グラウンドゴルフ場 8ホール×2面(芝コース)",
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/141.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "松江市ニュースポーツ公園グラウンドゴルフ場",
+      "address": "松江市東長江町927番地(花木公園花冠の里併設)",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ部スポーツ施設課",
+      "inquiry_phone": "0852-55-5337",
+      "usage_note": "8ホール×2面(芝コース)、8ホール×2面(クレイコース)。供用時間は1月4日から12月28日の9時から日没。駐車場 普通車63台、大型車5台。施設管理者は松江市ニュースポーツ公園管理組合(連絡先は携帯電話番号のため省略)",
+      "gg_evidence": "松江市ニュースポーツ公園グラウンドゴルフ場 グラウンドゴルフ場 8ホール×2面(芝コース)、8ホール×2面(クレイコース)",
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/100.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "レクリエーション・スポーツフェスティバル2026(グラウンド・ゴルフ体験コーナー)",
+      "event_kind": "体験会",
+      "date_text": "令和8年9月20日(日) 10:00~12:00",
+      "date_start": "2026-09-20",
+      "date_end": "2026-09-20",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "松江市総合体育館(サブアリーナ・多目的ルーム・多目的広場) 松江市北公園",
+      "organizer": "",
+      "target": "こどもから高齢者まで",
+      "fee": "参加無料・駐車場無料",
+      "entry": "イベント会場にて当日受付",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "《グラウンド・ゴルフ》 ...ゴルフのようにボールをクラブで打ち、プレーを体験できます。",
+      "pdf_url": "https://www.matsue-sposhin.jp/business/sports/recreation",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "レクリエーション・スポーツフェスティバル2025(グラウンド・ゴルフ体験コーナー)",
+      "event_kind": "体験会",
+      "date_text": "令和7年6月15日(日) 13:00~15:00",
+      "date_start": "2025-06-15",
+      "date_end": "2025-06-15",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "松江市総合体育館(メインアリーナ)",
+      "organizer": "",
+      "target": "こどもから高齢者まで",
+      "fee": "参加無料・駐車場無料",
+      "entry": "イベント当日の開催場所にて受付",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "《グラウンド・ゴルフ》 ...ゴルフのようにボールをクラブで打ち、プレーを体験。",
+      "pdf_url": "https://www.matsue-sposhin.jp/business/sports/recreation",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/material/files/group/36/higashiizumo-gg_kensyushitsu_ryoukin.pdf",
+      "note": "東出雲GG場クラブハウス利用料金は表が崩れ(370円/460円と一般/営利宣伝の対応が確定できない)、料金は施設行に載せていない"
+    },
+    {
+      "pdf_url": "https://www.matsue-sposhin.jp/business/sports/recreation",
+      "note": "フェスティバルの主催者は本文に明記がない(連合会のページに掲載)ため organizer は空。9つの体験種目の1つとしてGGがある複数競技の体験イベントで、2024年(令和6年6月30日)分はGGの記述が抜粋になく行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/141.html",
+      "note": "鹿島GG場・ニュースポーツ公園の施設管理者(協会・管理組合)の連絡先は080の携帯電話番号で、個人の可能性があるため省略。団体行にもしていない(施設管理者としての記載のみで活動日・場所が確定しない)"
+    }
+  ]
 }

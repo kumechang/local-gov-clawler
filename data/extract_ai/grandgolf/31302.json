@@ -8,6 +8,19 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/2771.htm",
+      "title": "岩井グラウンドゴルフ場|岩美町公式サイト",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.iwamikanko.org/news/9986/",
+      "title": "第2回 岩井温泉ガストロノミーウォーキング | 岩美町観光協会",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "ウォーキングイベント。GG場は集合・ゴール地点として出るだけ(GGの行事ではない)"
     }
   ],
   "facilities": [
@@ -22,9 +35,25 @@
       "pdf_url": "https://www.iwami.gr.jp/secure/6692/syakaikyouikushisetsu.pdf",
       "confidence": "medium",
       "note": "電話は資料の表記のまま(市外局番省略)。施設名の読み取りは表の崩れにより要確認"
+    },
+    {
+      "facility_name": "岩井グラウンドゴルフ場",
+      "address": "〒681-0025 鳥取県岩美郡岩美町宇治",
+      "phone": "",
+      "inquiry_dept": "岩美町教育委員会事務局 社会教育係",
+      "inquiry_phone": "0857-73-1302",
+      "usage_note": "2コース(16ホール)。駐車場14台。使用料 一般1人1回400円・団体(20人以上)1人1回300円。休場日12月26日~3月19日。問い合わせ時間 平日8時30分から17時15分",
+      "gg_evidence": "●岩井グラウンドゴルフ場●場所〒681-0025鳥取県岩美郡岩美町宇治",
+      "pdf_url": "https://www.iwami.gr.jp/2771.htm",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.iwamikanko.org/news/9986/",
+      "note": "ガストロノミーウォーキング(2026年11月7日)のスタート/ゴール受付会場として『岩井温泉グラウンドゴルフ場(鳥取県岩美郡岩美町宇治)』が出る。施設ページの『岩井グラウンドゴルフ場』(宇治)と同じ施設と思われるが、名称が違うため施設行は統合せず、ウォーキングはGGの行事ではないため行にしなかった。"
+    }
+  ]
 }

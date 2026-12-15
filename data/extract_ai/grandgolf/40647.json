@@ -1,0 +1,43 @@
+{
+  "municipality_code": "40647",
+  "municipality_name": "築上町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.chikujo.fukuoka.jp/s046/030/010/010/110/110/sports_festival.html",
+      "title": "築上町ふれあいスポーツフェスティバル2026【9月11日締切】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "築上町グラウンドゴルフ大会(第14回自治会対抗戦・個人戦)",
+      "event_kind": "大会",
+      "date_text": "令和8年10月11日(日曜日) 受付:7時30分~ 開会:8時00分",
+      "date_start": "2026-10-11",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "サン・スポーツランド浜の宮グラウンド 椎田グラウンド (2会場で実施予定)",
+      "organizer": "",
+      "target": "町内在住または町内に通勤・通学する中学生以上",
+      "fee": "無料",
+      "entry": "申込場所 生涯学習課窓口、椎田体育館、築城海洋センター体育館",
+      "deadline": "令和8年9月11日(金曜日)",
+      "contact_dept": "生涯学習課 スポーツ振興係",
+      "contact_phone": "0930-56-0300",
+      "evidence": "グラウンドゴルフ大会(第14回自治会対抗戦・個人戦)会場",
+      "pdf_url": "https://www.town.chikujo.fukuoka.jp/s046/030/010/010/110/110/sports_festival.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.chikujo.fukuoka.jp/s046/030/010/010/110/110/sports_festival.html",
+      "note": "パークゴルフ体験・チャレンジ・ザ・ゲーム体験会は別競技のため行にしていない。申込期間は令和8年9月1日~9月11日。参加費無料は『各種大会・体験会については、参加費は無料』の記載による"
+    }
+  ]
+}

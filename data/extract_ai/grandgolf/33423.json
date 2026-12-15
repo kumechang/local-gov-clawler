@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "title": "グランド・スポーツ施設/早島町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/shisetsu/2/1842.html",
+      "title": "矢尾グラウンド・ゴルフ場の利用/早島町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3488.html",
+      "title": "早島町スポーツ施設のご利用案内/早島町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/shisetsu/2/1766.html",
+      "title": "早島町スポーツ施設のご利用案内/早島町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -34,9 +62,69 @@
       "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3566.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "矢尾グラウンド・ゴルフ場",
+      "address": "早島町矢尾357-2",
+      "phone": "086-482-1585",
+      "inquiry_dept": "早島町 生涯学習課",
+      "inquiry_phone": "086-482-1511",
+      "usage_note": "火曜日~日曜日(月曜休業)、9時00分~17時00分(6月1日~9月30日は8時00分~16時00分)。1回 一般300円・中学生以下150円、年間パスポート 一般5,000円・中学生以下2,500円。熊野コース・扇谷コース。予約は利用日の1か月前から窓口または電話",
+      "gg_evidence": "矢尾グラウンド・ゴルフ場の利用",
+      "pdf_url": "https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/shisetsu/2/1842.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南グランド",
+      "address": "早島町前潟395-2",
+      "phone": "",
+      "inquiry_dept": "早島町役場生涯学習課",
+      "inquiry_phone": "086-482-1511",
+      "usage_note": "利用種目 ソフトボール、サッカー、グラウンドゴルフ 等 / 1時間あたり250円 / 照明なし / 9時00分~18時00分(利用案内ページより)",
+      "gg_evidence": "地域団体によるグラウンド・ゴルフなどが行われるグランドです。",
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "宮山グランド",
+      "address": "早島町早島2240-1",
+      "phone": "",
+      "inquiry_dept": "早島町役場生涯学習課",
+      "inquiry_phone": "086-482-1511",
+      "usage_note": "利用案内の利用種目表では「サッカー 等」(グラウンドゴルフの記載なし)",
+      "gg_evidence": "早島町消防団の訓練やスポーツ少年団の練習、地域団体によるグラウンド・ゴルフなどが行われるグランドです。",
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "若宮グランド",
+      "address": "早島町若宮4番地4及び4番地5",
+      "phone": "",
+      "inquiry_dept": "早島町役場生涯学習課",
+      "inquiry_phone": "086-482-1511",
+      "usage_note": "利用種目 ソフトボール、サッカー、グラウンドゴルフ 等 / 1時間あたり250円 / 照明750円を加算 / 9時00分~21時00分(月・木は18時00分まで)(利用案内ページより)",
+      "gg_evidence": "早島町消防団の訓練やスポーツ少年団の練習、地域団体によるグラウンド・ゴルフ、夏まつりなどが行われるグランドです。",
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "深砂グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "早島町 生涯学習課",
+      "inquiry_phone": "086-482-1511",
+      "usage_note": "1時間あたり250円、照明なし、9時00分~18時00分。土日祝は3ヵ月毎に町内団体対象の抽選",
+      "gg_evidence": "深砂グランド | 軟式野球、ソフトボール、グラウンドゴルフ 等 | 1時間あたり250円 | なし",
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3488.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
+      "note": "宮山グランドは利用種目表(3488)ではサッカー等のみでGGの記載なし。紹介ページの記述のみを根拠にmediumとした。深砂運動公園と深砂グランドの同一性は本文から確定できない"
+    }
+  ]
 }

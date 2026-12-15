@@ -1,0 +1,118 @@
+{
+  "municipality_code": "35204",
+  "municipality_name": "萩市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf",
+      "title": "2025年(萩市週間スケジュール表 2025年3月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/28948.pdf",
+      "title": "2024年(萩市週間スケジュール表)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の資料のため",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/24302.pdf",
+      "title": "2023年(萩市週間スケジュール表)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の資料のため",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/21931.pdf",
+      "title": "2022年(萩市週間スケジュール表)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の資料のため",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/20749.pdf",
+      "title": "2021年(萩市週間スケジュール表)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の資料のため",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/20751.pdf",
+      "title": "2019年(萩市週間スケジュール表)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の資料のため",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "須佐エンジョイグラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3/2 (日) 9:00~",
+      "date_start": "2025-03-02",
+      "date_end": "",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "育英小学校グラウンド",
+      "organizer": "須佐公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "須佐エンジョイグラウンドゴルフ大会 須佐公民館 館長 9:00~ 育英小学校グラウンド",
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "交通安全グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3/6 (木) 9:30~",
+      "date_start": "2025-03-06",
+      "date_end": "",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "サンライフ萩",
+      "organizer": "市民活動推進課",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "交通安全グラウンド・ゴルフ大会 市民活動推進課 市長 9:30~ サンライフ萩",
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "老人クラブ連合会旭支部グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3/7 (金) 9:15~",
+      "date_start": "2025-03-07",
+      "date_end": "",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "旭山村広場",
+      "organizer": "佐々並公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "老人クラブ連合会旭支部グラウンドゴルフ大会 佐々並公民館 所長外 9:15~ 旭山村広場",
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf",
+      "note": "年は資料名『2025年』と、3/1(土)・3/6(木)・3/7(金)などの曜日が2025年と合うことから2025年3月と判断(本文に年の記載なし)。日付はいずれも2025-04-01より前のため期間外"
+    }
+  ]
+}

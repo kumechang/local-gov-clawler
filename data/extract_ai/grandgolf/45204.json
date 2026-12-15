@@ -1,0 +1,74 @@
+{
+  "municipality_code": "45204",
+  "municipality_name": "日南市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/35631703.pdf",
+      "title": "スポーツパンフレット",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/e879f10afd5f21e76258e43e2aede8e2.pdf",
+      "title": "日南市スポーツ推進計画",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/shisetsujoho/4/2545.html",
+      "title": "公園利用の申し込みについて/日南市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "日南おびすぎドーム",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "日南市 観光・スポーツ課",
+      "inquiry_phone": "0987-31-1175",
+      "usage_note": "全天候型施設(面積1,766m2)。利用料は区分(午前・午後・薄暮・夜間・全日等)別で、児童・生徒・高齢者(65歳以上)と一般で金額が異なる",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/35631703.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "芝生広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "芝生広場 【主な利用】 グラウンドゴルフ",
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/e879f10afd5f21e76258e43e2aede8e2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "ハマボウ公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "日南市建設課 管理係",
+      "inquiry_phone": "0987-31-1139",
+      "usage_note": "建設課管理の公園。グラウンドゴルフは基本的に1日1回2時間まで。定期利用は6ヶ月分ごとに申請(重複時は抽選)。利用希望日の10日前までに公園利用許可申請書を提出",
+      "gg_evidence": "グラウンドゴルフの利用については、特に利用希望者の多いハマボウ公園は基本的に1日1回2時間までとし",
+      "pdf_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/shisetsujoho/4/2545.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/e879f10afd5f21e76258e43e2aede8e2.pdf",
+      "note": "施設一覧の段組みが崩れ、『芝生広場』『【主な利用】グラウンドゴルフ、四半的、フットサル』『多目的芝生広場 【主な利用】グラウンドゴルフ、ウォーキング』がどの公園・施設の記述か確定できない(日南総合運動公園/天福公園/南郷中央公園など)。芝生広場の所在地は空にした。南郷側の多目的芝生広場は行にしていない。"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/35631703.pdf",
+      "note": "パンフレットの料金表で『グラウンドゴルフ』は野球・フットサルと並ぶ種目欄にあり、おびすぎドームの利用料表に属すると読んだが、表が崩れており金額の対応は転記していない。芝生広場(◦ゲートボール ◦グラウンドゴルフ)も段組みで見出しとの対応が確かでないため、計画資料の記述を根拠にした。パンフ末尾の加盟団体一覧に『日南市グラウンド・ゴルフ協会』があるが名称のみで活動場所なし。"
+    }
+  ]
+}

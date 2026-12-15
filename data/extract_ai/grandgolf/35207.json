@@ -1,0 +1,17 @@
+{
+  "municipality_code": "35207",
+  "municipality_name": "下松市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kudamatsu.lg.jp/chiiki/sports/newsports.html",
+      "title": "ニュースポーツ",
+      "relevant": false,
+      "skip_reason": "用具貸出(団体向け)の案内のみ。GGができる場所・日時は本文になし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

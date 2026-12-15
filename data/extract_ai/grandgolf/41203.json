@@ -1,0 +1,29 @@
+{
+  "municipality_code": "41203",
+  "municipality_name": "鳥栖市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/13/52728.html",
+      "title": "こくさいカフェ(グラウンド・ゴルフ)を開きました(令和4年11月6日)",
+      "relevant": false,
+      "skip_reason": "過去(2022年)の実施報告で会場も無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/13/32992.html",
+      "title": "こくさいカフェ(グラウンド・ゴルフ)を開きました(令和3年11月23日)",
+      "relevant": false,
+      "skip_reason": "過去(2021年)の実施報告で会場も無い",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/13/52728.html",
+      "note": "鳥栖市グラウンド・ゴルフ協会の名は出るが活動場所・日は書かれていないため団体行にしていない"
+    }
+  ]
+}

@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3090.html",
+      "title": "向島運動公園 - 教育委員会 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
+      "title": "【募集】令和9年度尾道市スポーツ施設利用調整 - 教育委員会 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/map/m281.html",
+      "title": "御調グラウンド・ゴルフ場 - 地図でさがす - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +43,58 @@
       "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3087.html",
       "confidence": "high",
       "note": "ページの更新は2017年"
+    },
+    {
+      "facility_name": "向島運動公園 グラウンド・ゴルフ場",
+      "address": "〒722-0073 広島県尾道市向島町11098-289",
+      "phone": "0848-44-6700",
+      "inquiry_dept": "生涯学習課スポーツ振興係",
+      "inquiry_phone": "0848-20-7499",
+      "usage_note": "休園日 毎週月曜日、年末年始(12月29日~1月3日)。受付 午前8時30分~午後9時00分(開園日)。指定管理者 一般社団法人尾道市体育協会。多目的グラウンドは令和8年7月1日から改修工事で利用不可(グラウンド・ゴルフ場は使用可と案内)",
+      "gg_evidence": "常設のグラウンド・ゴルフ場(天然芝)があります。",
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3090.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "御調グラウンド・ゴルフ場",
+      "address": "広島県尾道市御調町綾目1929番地1",
+      "phone": "0848-76-3025",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "御調グラウンド・ゴルフ場をGoogle Mapsで開く",
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/map/m281.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "東尾道多目的競技場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0848-20-7499",
+      "usage_note": "大会等開催のための令和9年度利用調整の対象施設。人工芝グラウンド、有料",
+      "gg_evidence": "2 | 東尾道多目的競技場 | サッカー、ソフトボール、グラウンド・ゴルフ、少年野球等",
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "因島運動公園(天然芝グラウンド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0848-20-7499",
+      "usage_note": "大会等開催のための令和9年度利用調整の対象施設。表が崩れており、GGの行が因島運動公園の天然芝グラウンドに対応すると読み取った",
+      "gg_evidence": "サッカー、グラウンド・ゴルフ等 | 天然芝グラウンド",
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
+      "note": "東尾道多目的競技場の行は競技種目が2行に分かれており、どちらの行が同施設か表が崩れて確定できないが、どちらにもグラウンド・ゴルフを含む。因島運動公園の行も同様。大会日程の記載はなくイベント行にしない"
+    }
+  ]
 }

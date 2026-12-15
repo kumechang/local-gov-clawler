@@ -1,0 +1,59 @@
+{
+  "municipality_code": "45209",
+  "municipality_name": "えびの市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html",
+      "title": "永山運動公園・永山河川敷運動公園/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/benri_service/shisetsuannai/2897.html",
+      "title": "永山運動公園・永山河川敷運動公園/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/1/1/732.html",
+      "title": "永山運動公園・永山河川敷運動公園/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "永山運動公園",
+      "address": "えびの市大字永山785番地",
+      "phone": "0984-35-0953",
+      "inquiry_dept": "えびの市 社会教育課 市民体育係",
+      "inquiry_phone": "0984-35-2268",
+      "usage_note": "芝生グラウンド・多目的グラウンドがグラウンドゴルフ4ホール分相当。テニスコート以外は無料。運動公園使用許可願を使用前2日までに提出。指定管理者はえびの市総合型地域スポーツクラブ連絡協議会",
+      "gg_evidence": "芝生グラウンド (サッカー1面分相当・ゲートボール20面分相当・グラウンドゴルフ 4ホール分相当)",
+      "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "永山河川敷運動公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "えびの市 社会教育課 市民体育係",
+      "inquiry_phone": "0984-35-2268",
+      "usage_note": "多目的グラウンドがグラウンドゴルフ4ホール分相当。テニスコート以外は無料。運動公園使用許可願を使用前2日までに提出",
+      "gg_evidence": "多目的グラウンド (サッカー・ラグビー1面分相当・ゲートボール20面分相当・グラウンドゴルフ 4ホール分相当)",
+      "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html",
+      "note": "所在地・電話番号欄は2公園分が1つで、永山運動公園のものとして記載した(河川敷運動公園の住所は空)。施設利用申込先の携帯電話は連絡先のため省略。同内容の3URLを1行にまとめた。"
+    }
+  ]
+}

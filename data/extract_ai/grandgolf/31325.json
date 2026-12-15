@@ -8,6 +8,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.wakasa.tottori.jp/kanko_bunka_sports/machishuhen_shisetsu/575.html",
+      "title": "各種施設/若桜町",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +28,25 @@
       "pdf_url": "https://www.town.wakasa.tottori.jp/material/files/group/2/98684955.pdf",
       "confidence": "medium",
       "note": "連休中の施設の利用案内"
+    },
+    {
+      "facility_name": "八幡広場(八幡グラウンド・ゴルフコース)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "若桜町教育委員会事務局",
+      "inquiry_phone": "0858-82-2213",
+      "usage_note": "公認グラウンド・ゴルフコース1面、芝生広場6,481平方メートル。毎週月曜日~日曜日 8時30分~17時。使用料(1回=4時間以内)町内 大人200円・小人100円、町外 大人400円・小人200円。申込は教育委員会事務局(平日)または若桜町公民館(0858-82-1584)",
+      "gg_evidence": "八幡広場(グラウンドゴルフ公認コース・芝生広場)",
+      "pdf_url": "https://www.town.wakasa.tottori.jp/kanko_bunka_sports/machishuhen_shisetsu/575.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.wakasa.tottori.jp/kanko_bunka_sports/machishuhen_shisetsu/575.html",
+      "note": "ページの更新日は2023年7月28日(施設の現況ページのため施設行にした)。所在地の記載は抜粋に無く空にした。"
+    }
+  ]
 }

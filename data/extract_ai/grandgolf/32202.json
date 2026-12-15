@@ -8,9 +8,57 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html",
+      "title": "浜田市スポーツ施設|浜田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://fureaigym-kanagi.jp/imahuku/",
+      "title": "今福スポーツ広場 - ふれあいジム・かなぎ -金城総合運動公園・今福スポーツ広場-",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "浜田市今福スポーツ広場 グラウンド・ゴルフ場",
+      "address": "浜田市金城町今福1469-2",
+      "phone": "0855-42-2141",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "4コース(32ホール)、うち2コースは公認コース。営業時間8:30~17:00。利用可能期間は3/1~12/28まで年中無休、12/29~2月末は閉場",
+      "gg_evidence": "4コース(32ホール)を有する豊かな自然に恵まれたグラウンドゴルフ場です。",
+      "pdf_url": "https://fureaigym-kanagi.jp/imahuku/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浜田市東公園 ふれあい広場",
+      "address": "黒川町3738番地1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積9,484m2。グラウンド・ゴルフ、ペタンク",
+      "gg_evidence": "面積 9,484m2 グラウンド・ゴルフ ペタンク",
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "浜田市金城総合運動公園 多目的広場",
+      "address": "金城町七条イ982番地",
+      "phone": "0855-42-1238",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積10,700m2。野球、ソフトボール、グラウンド・ゴルフ",
+      "gg_evidence": "面積 10,700m2 野球 両翼90m中堅120m ソフトボール グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "浜田市総合スポーツ大会 グラウンドゴルフ",
@@ -35,5 +83,18 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html",
+      "note": "東公園 ふれあい広場の連絡先が本文では 0822-22-2310(他の東公園施設は 0855-22-2310)で誤記の可能性があるため、電話は空にした"
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html",
+      "note": "施設表では今福スポーツ広場GG場を『冬期(1~2月)閉鎖』とするが、公式の施設ページ(fureaigym-kanagi.jp)は『12/29~2月末は閉場』。後者を採用"
+    },
+    {
+      "pdf_url": "https://fureaigym-kanagi.jp/imahuku/",
+      "note": "お知らせ『2025.03.25 かなぎアスレチックきんた杯 グラウンドゴルフ大会 開催日程』は見出しのみで、大会の日付・会場が本文にないためイベント行にしない(2025.03.25は掲載日)"
+    }
+  ]
 }

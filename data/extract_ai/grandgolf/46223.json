@@ -1,0 +1,50 @@
+{
+  "municipality_code": "46223",
+  "municipality_name": "南九州市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html",
+      "title": "こおりDeマーケット☆一般募集イベント☆",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/event/2/12116.html",
+      "title": "こおりDeマーケット☆一般募集イベント☆",
+      "relevant": true,
+      "skip_reason": "m1と同内容(1行に集約)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "こおりDeマーケット(グランドゴルフ大会あり)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年12月20日(日曜日)10時から15時",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "株式会社一幸(南九州市頴娃町郡854-1)",
+      "organizer": "",
+      "target": "どなたでも",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "グループホームみどりの郷",
+      "contact_phone": "0993-28-2250",
+      "evidence": "グランドゴルフ大会に出場される方は、12時に集合してください。",
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html",
+      "note": "マルシェ・セミナーとの複合イベント。『グランドゴルフ大会は今年が最後』とあるが主催者名は記載なし(問合せ先はグループホームみどりの郷)"
+    }
+  ]
+}

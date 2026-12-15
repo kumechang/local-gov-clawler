@@ -1,0 +1,85 @@
+{
+  "municipality_code": "41204",
+  "municipality_name": "多久市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/20/24688.html",
+      "title": "多久市グリーンパーク オープニング記念 多久市民グラウンド・ゴルフ大会が開催されました",
+      "relevant": false,
+      "skip_reason": "過去(2023年5月)の開催報告で本文に会場名・GGの語が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/20/32000.html",
+      "title": "グリーンパークグラウンドゴルフ大会が開催されました",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/12/38064.html",
+      "title": "多久市グラウンド・ゴルフ協会が県民スポーツ大会準優勝の報告をされました",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多久市グリーンパーク",
+      "address": "北多久町大字小侍4644番地7",
+      "phone": "",
+      "inquiry_dept": "教育振興課東多久公民館",
+      "inquiry_phone": "0952-76-2402",
+      "usage_note": "参加費は施設使用料のみ。定休日 月曜日(祝日の場合は翌火曜日)。利用時間 9時から18時(10月)、9時から17時(11月)(令和6年のチャレンジ大会期間中の記載)",
+      "gg_evidence": "多久市グリーンパークチャレンジ大会(パークゴルフ、グラウンドゴルフをチャレンジ期間内にプレーし",
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/20/32000.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第78回県民スポーツ大会グラウンド・ゴルフ競技",
+      "event_kind": "大会",
+      "date_text": "10月17日(土曜日)",
+      "date_start": "2026-10-17",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "唐津市",
+      "organizer": "",
+      "target": "一般男女混成(多久市チームは12人が参加)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第78回県民スポーツ大会グラウンド・ゴルフ競技は10月17日(土曜日)唐津市で開催され",
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/12/38064.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "多久市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "多久市グラウンド・ゴルフ協会のみなさんが香月市長のもとを訪れ、結果の報告をされました。",
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/12/38064.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/12/38064.html",
+      "note": "10月17日の年は本文に無い。更新日が2026年12月10日で、2026年10月17日が土曜日と合うため2026年と判断。会場は『唐津市』のみで具体的な施設は不明。協会の活動場所・日は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/20/32000.html",
+      "note": "グリーンパークのグラウンドゴルフ大会自体は令和6年(2024年)のため期間外で events には出していない"
+    }
+  ]
+}

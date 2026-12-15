@@ -1,0 +1,34 @@
+{
+  "municipality_code": "33623",
+  "municipality_name": "奈義町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/sougou_undoukouen.html",
+      "title": "奈義町/奈義町総合運動公園(B&G海洋センター)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "奈義町グラウンドゴルフ場(総合運動公園内)",
+      "address": "",
+      "phone": "0868-36-3300",
+      "inquiry_dept": "奈義町B&G海洋センター",
+      "inquiry_phone": "0868-36-3300",
+      "usage_note": "使用時間 午前9時00分~午後5時00分。那岐山コース・菩提寺コース・滝山コース(日本グラウンド・ゴルフ協会認定コース)。休館日 毎週月曜日(祝日の場合を除く)・祝日の翌日・年末年始。申請書を記入してB&G海洋センターへ",
+      "gg_evidence": "国定公園那岐山をバックに、クラブハウスを備えた、起伏に富んだ3コース(24ホール)の専用コースです。",
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/sougou_undoukouen.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/sougou_undoukouen.html",
+      "note": "「グラウンドゴルフ大会」は写真キャプションのみで日付・会場が確定できないためイベント行にしない。グラウンドゴルフ場の所在地は本文に個別記載なし"
+    }
+  ]
+}

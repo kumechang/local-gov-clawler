@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town-kawasaki.com/machiannai/shisetsu/773",
+      "title": "川崎町大島運動場(大島グラウンド)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,6 +36,17 @@
       "pdf_url": "https://www.town-kawasaki.com/wp-content/uploads/2017/03/K402_R010620_shisetsu_undokoen.pdf",
       "confidence": "medium",
       "note": "公園名はURL(undokoen)から"
+    },
+    {
+      "facility_name": "川崎町大島運動場(大島グラウンド)",
+      "address": "川崎町大字川崎244番地",
+      "phone": "73-3899",
+      "inquiry_dept": "川崎町役場 コミュニティセンター 社会教育課社会体育係",
+      "inquiry_phone": "0947-72-3000",
+      "usage_note": "申込み 川崎町B&G海洋センター(受付 9時~19時30分、休館日 月曜日(祝日の場合はその翌日)・年末年始)。使用料 6時~19時30分 無料",
+      "gg_evidence": "大島グラウンドゴルフ場 | 6時~19時30分 | 無料",
+      "pdf_url": "https://www.town-kawasaki.com/machiannai/shisetsu/773",
+      "confidence": "high"
     }
   ],
   "events": [

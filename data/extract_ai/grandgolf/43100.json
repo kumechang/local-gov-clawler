@@ -8,9 +8,199 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji003639/Bun_14346_22gb.pdf",
+      "title": "グラウンド・ゴルフ(PDF)",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji003639/5_639_403228_up_YV3CCU36.pdf",
+      "title": "スポーツ用具無料貸出一覧(R6)",
+      "relevant": false,
+      "skip_reason": "用具貸出一覧のみ(GGセットの数量)・R6年度",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00348308/3_48308_up_b1pxwm10.pdf",
+      "title": "令和8年度(2026年度)熊本市民スポーツフェスタ秋季大会について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_5tvs5lgj.pdf",
+      "title": "各クラブ実施予定プログラム",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "title": "スポーツ振興課所管の施設(グラウンド) / 熊本市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "植木総合スポーツセンター",
+      "address": "熊本市北区植木町山本788番地1",
+      "phone": "096-273-0800",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "半面のみGG可。全面620円/時・半面310円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "半面 | 2面 | 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "城山公園グラウンド",
+      "address": "熊本市西区城山半田4丁目16-1",
+      "phone": "096-329-4008",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面620円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | 軟式野球(中学生以上)、サッカー、 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "清水新地野球場",
+      "address": "熊本市北区清水新地7丁目5番1号",
+      "phone": "096-338-0814",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面620円/時(GGは全面)。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | 軟式野球(中学生以上)、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北部公園グラウンド",
+      "address": "熊本市北区下硯川町416番地2",
+      "phone": "096-245-0983",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面620円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | 軟式野球(中学生以上)、サッカー、 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "今熊グラウンド",
+      "address": "熊本市北区立福寺町91番地2",
+      "phone": "096-245-2965",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "半面のみGG可。全面620円/時・半面310円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "半面 | 1面 | 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "吉松スポーツ公園",
+      "address": "熊本市北区植木町亀甲452番地",
+      "phone": "096-273-3716",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面620円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | 軟式野球(中学生以上)、学童軟式野球、ソフトボール、 グラウンドゴルフ、硬式野球(中学生まで)",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "田原スポーツ公園",
+      "address": "熊本市北区植木町富応1595番地",
+      "phone": "096-272-3093",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面620円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | 軟式野球(中学生以上)、学童軟式野球、ソフトボール、 グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "明徳グラウンド",
+      "address": "熊本市北区小糸山町318番地1",
+      "phone": "096-245-0924",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "半面のみGG可。全面620円/時・半面310円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "半面 | 2面 | 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "河内グラウンド",
+      "address": "熊本市西区河内町野出976番地",
+      "phone": "096-277-2148",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面620円/時。夜間照明なし。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | 軟式野球(中学生以上)、サッカー、 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "飽田グラウンド",
+      "address": "熊本市南区浜口町126番地",
+      "phone": "096-227-3288",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "半面のみGG可。全面620円/時・半面310円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "半面 | 2面 | 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "天明グラウンド",
+      "address": "熊本市南区奥古閑町1877番地",
+      "phone": "096-223-1430",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "半面のみGG可。全面620円/時・半面310円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "半面 | 2面 | 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "雁回公園グラウンド",
+      "address": "熊本市南区富合町木原2748番地",
+      "phone": "096-358-2501",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "4分の1面のみGG可(310円/時)。夜間照明なし。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "4分の1面 | 4面 | 学童軟式野球、ソフトボール、 キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "塚原グラウンド",
+      "address": "熊本市南区城南町塚原81番地3",
+      "phone": "0964-28-3206",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面620円/時。夜間照明なし。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | 軟式野球(中学生以上)、学童軟式野球、ソフトボール、 グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "富合屋外運動場",
+      "address": "熊本市南区富合町平原67−1",
+      "phone": "096-358-8129",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "全面310円/時。予約は熊本市公共施設予約システムまたは施設窓口",
+      "gg_evidence": "全面 | 1面 | キッズサッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "令和8年度熊本市民スポーツフェスタ グラウンドゴルフ",
@@ -32,8 +222,37 @@
       "pdf_url": "https://www.city.kumamoto.jp/kiji00348308/3_48308_up_vlocrvd5.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "熊本市民スポーツフェスタ秋季大会 グラウンドゴルフ",
+      "event_kind": "大会",
+      "date_text": "令和8年(2026年)10月3日(土)小雨決行 【予備日:10月4日(日)】",
+      "date_start": "2026-10-03",
+      "date_end": "2026-10-03",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "城山公園運動施設",
+      "organizer": "熊本市民スポーツフェスタ実行委員会(熊本市)",
+      "target": "熊本市内に在住・通勤の方、または熊本市総合型地域スポーツクラブ加入者(学生・生徒・児童は不可)",
+      "fee": "500円(大会当日徴収)",
+      "entry": "申込書を持参、郵送(必着)、FAXまたはメール",
+      "deadline": "先着順(定員300名程度に達し次第締切)。受付開始9月8日(火)9時",
+      "contact_dept": "熊本市民スポーツフェスタ実行委員会事務局",
+      "contact_phone": "096-385-1010",
+      "evidence": "日 時 令和8年(2026年)10月3日(土)小雨決行 【予備日:10月4日(日)】",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00348308/3_48308_up_b1pxwm10.pdf",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_5tvs5lgj.pdf",
+      "note": "総合型地域スポーツクラブの実施予定プログラム表。グラウンドゴルフの実施曜日はあるが、表が崩れてどのクラブの行か確定できないため団体行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00348308/3_48308_up_b1pxwm10.pdf",
+      "note": "大会当日の問い合わせ先の携帯番号は個人用の可能性があるため省略"
+    }
+  ]
 }

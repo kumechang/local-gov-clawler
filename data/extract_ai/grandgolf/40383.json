@@ -8,9 +8,57 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_itiran.pdf",
+      "title": "令和7・8年度岡垣町体育施設定期利用団体一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_ninteikijun.pdf",
+      "title": "岡垣町体育施設定期利用団体登録認定基準",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "町民総合グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 7:00~日没(夜間照明は午後10時まで。4月1日から11月30日まで)。定期利用は1面単位、1週当たり2回まで・1回3時間以内",
+      "gg_evidence": "ゲートボール・グラウンドゴルフ等",
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_ninteikijun.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "ふれあいスポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 7:00~日没。定期利用は1面単位",
+      "gg_evidence": "ふれあいスポーツ広場 軟式野球・ソフトボール・ゲートボール・グラウンド",
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_ninteikijun.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "松ケ台グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 7:00~日没。定期利用は1面単位(A面:バックネット側、B面:溜め池側)",
+      "gg_evidence": "松ケ台グラウンド 軟式野球・ソフトボール・サッカー・ゲートボール・",
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_ninteikijun.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンドゴルフ大会(岡垣町・令和8年6月21日)",
@@ -34,6 +82,27 @@
       "note": "開催報告。約50人が参加。健康促進と地域間交流が目的"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ同好会",
+      "org_kind": "同好会",
+      "activity_place": "ふれあいスポーツ広場",
+      "activity_schedule": "毎週火曜日 09時00分~11時00分(大人)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ同好会 大 人 毎週火曜日 09時00分~11時00分 ふれあいスポーツ広場",
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_itiran.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_itiran.pdf",
+      "note": "表が崩れている。『JA北九岡垣支店年金友の会』が前行にあり『グラウンドゴルフ同好会』の親団体かは確定できない。次行の『岡垣町グラウンド/ゴルフ同好会 大人 毎週火~金曜日 09時00分~11時00分 総合グラウンドB面』は団体名が行をまたぎ対応が確定できないため行にしていない。『高塚区むつみクラブ』の競技種目も不明"
+    },
+    {
+      "pdf_url": "https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_ninteikijun.pdf",
+      "note": "松ケ台グラウンドの『グラウンドゴルフ』は表4の1面単位欄(2面区分の少年軟式野球等と並ぶ)にある。表2/表3の窓口と施設の対応は表が崩れていて確定できないため問い合わせ先は空"
+    }
+  ]
 }

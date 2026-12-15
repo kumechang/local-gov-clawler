@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html",
+      "title": "スポーツ振興くじ助成金を活用し、スポーツ振興事業を行っています。",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -32,8 +39,53 @@
       "pdf_url": "https://www.city.yamatokoriyama.lg.jp/material/files/group/20/75sportsfes.pdf",
       "confidence": "high",
       "note": "3ゲーム 8ホール(青・赤・黄)。担当者の氏名・携帯電話は個人の連絡先のため省略"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室(大和郡山AC・総合型地域スポーツクラブ活動助成)",
+      "event_kind": "教室",
+      "date_text": "令和8年度(事業予定期間 令和8年4月1日~令和9年3月31日)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "大和郡山AC",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課",
+      "contact_phone": "0743-53-1151",
+      "evidence": "事業内容:走り方教室、サッカー教室、卓球教室、グラウンドゴルフ教室",
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室(大和郡山AC・総合型地域スポーツクラブ活動助成)",
+      "event_kind": "教室",
+      "date_text": "令和7年度(事業予定期間 令和7年4月1日~令和8年3月31日)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "大和郡山AC",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課",
+      "contact_phone": "0743-53-1151",
+      "evidence": "事業内容:走り方教室、サッカー教室、卓球教室、グラウンドゴルフ教室",
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html",
+      "note": "助成事業の報告で、教室の開催日・会場・回数は書かれていない(年度単位の事業期間のみ)ため date_start は空。団体の連絡先は個人名・携帯電話のため省略"
+    }
+  ]
 }
