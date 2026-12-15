@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/shisetsu/sports/049.html",
+      "title": "溝辺グラウンドゴルフ場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/sposiyouryou2023.html",
+      "title": "霧島市社会体育施設使用料",
+      "relevant": true,
+      "skip_reason": "溝辺グラウンドゴルフ場の使用料(施設行に集約)",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -22,6 +36,17 @@
       "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/groundgolf.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "溝辺グラウンドゴルフ場",
+      "address": "霧島市溝辺町麓3391",
+      "phone": "0995-58-2451",
+      "inquiry_dept": "市民環境部スポーツ・文化振興課施設管理グループ",
+      "inquiry_phone": "0995-64-0740",
+      "usage_note": "利用時間 午前8時30分から午後10時まで。休館日 年末年始(12月29日から翌年1月3日)。使用料(1時間につき)団体使用(30人以上に限る)2,670円、個人使用(1人につき)100円。予約は各施設へ",
+      "gg_evidence": "日本グラウンドゴルフ協会認定コース全16ホール",
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/shisetsu/sports/049.html",
+      "confidence": "high"
     }
   ],
   "events": [],

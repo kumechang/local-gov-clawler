@@ -1,0 +1,41 @@
+{
+  "municipality_code": "32203",
+  "municipality_name": "出雲市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1607076886764/index.html",
+      "title": "平成スポーツ公園 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1763452399665/index.html",
+      "title": "ニュースポーツ用品等の貸出 | 出雲市",
+      "relevant": false,
+      "skip_reason": "用具の貸出一覧のみで、GGのプレー場所・日時が確定できない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "平成スポーツ公園 グラウンドゴルフ場",
+      "address": "出雲市平成町2320番地13",
+      "phone": "0853-23-6386",
+      "inquiry_dept": "市民文化部 文化スポーツ課",
+      "inquiry_phone": "0853-21-6347",
+      "usage_note": "8ホール×2コース 天然芝。利用時間 5月~10月 9:00~19:00、11月~4月 9:00~17:00。閉場日 月曜日(祝日と重なった場合はその翌日)、1月1日及び12月31日。使用料 1人1日400円。団体(20人以上)使用などは減免あり。申込み先は平成スポーツ公園・平成温泉",
+      "gg_evidence": "グラウンドゴルフ場は、日本グラウンドゴルフ協会の認定コースとなっています。",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1607076886764/index.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1763452399665/index.html",
+      "note": "出雲総合体育館・平田スポーツ公園・大社健康スポーツ公園でGG用具(クラブ・ホール)を無料貸出。貸出施設でのGGプレー可否は本文に書かれていないため施設行にしない"
+    }
+  ]
+}

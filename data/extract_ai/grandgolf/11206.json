@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "備品台帳の用具の記載",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.gyoda.lg.jp/material/files/group/63/r7sposhngikaikaigiroku.pdf",
+      "title": "令和7年度第1回行田市スポーツ推進審議会 会議録",
+      "relevant": false,
+      "skip_reason": "会議録。委員発言にグランドゴルフが出るだけで大会・施設・団体の案内なし",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [],

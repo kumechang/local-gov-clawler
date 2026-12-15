@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/event/calendar/list_calendar.html",
+      "title": "2026年12月イベントカレンダー",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",
+      "title": "2026年12月イベントカレンダー(スポーツ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -88,8 +102,73 @@
       "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/guraundogolf.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "グラウンドゴルフの集い",
+      "event_kind": "交流会",
+      "date_text": "2026年12月 2日 水曜日",
+      "date_start": "2026-12-02",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "中央文化センター",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフの集い(中央文化センター)",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフの集い",
+      "event_kind": "交流会",
+      "date_text": "2026年12月 16日 水曜日",
+      "date_start": "2026-12-16",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "中央文化センター",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフの集い(中央文化センター)",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフの集い",
+      "event_kind": "交流会",
+      "date_text": "2026年12月 23日 水曜日",
+      "date_start": "2026-12-23",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "中央文化センター",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフの集い(中央文化センター)",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",
+      "note": "グラウンドゴルフの集いは12/2・12/16・12/23(いずれも水曜)の3回。主催・時間・対象・申込は一覧に無く空欄。同内容が全分類のカレンダー(list_calendar)にもある。中央文化センターをGG施設とは断定しない"
+    }
+  ]
 }

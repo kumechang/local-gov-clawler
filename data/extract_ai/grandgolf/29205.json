@@ -1,0 +1,41 @@
+{
+  "municipality_code": "29205",
+  "municipality_name": "橿原市",
+  "documents": [
+    {
+      "pdf_url": "http://kaguyamasportsclub.web.fc2.com",
+      "title": "香久山総合型スポーツクラブ トップページ",
+      "relevant": false,
+      "skip_reason": "トップページの項目名・リンクにグラウンドゴルフ(募集案内・グランドゴルフ部)の名前が出るのみで場所・日時なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://kaguyamasportsclub.web.fc2.com/gurandogorufu.html",
+      "title": "香久山総合型スポーツクラブ グラウンドゴルフ部",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "香久山総合型スポーツクラブ グラウンドゴルフ部",
+      "org_kind": "クラブ",
+      "activity_place": "香久山地区営農スポーツ広場",
+      "activity_schedule": "週3回 火曜日・水曜日・金曜日(月会費500円)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "実施日: 週3回 火曜日・水曜日・金曜日 | 場 所 :香久山地区営農スポーツ広場",
+      "pdf_url": "http://kaguyamasportsclub.web.fc2.com/gurandogorufu.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "http://kaguyamasportsclub.web.fc2.com/gurandogorufu.html",
+      "note": "ページはグラウンドゴルフ部の頁(URL gurandogorufu.html)だが、本文の実施日・場所の表記にGGの語が直接は無い。部長は個人名のため省略。『令和3年度 橿原市グラウンド・ゴルフ協会 事業計画(案)』の題名のみ出ており、協会の活動場所・日は不明のため団体行にしていない"
+    }
+  ]
+}

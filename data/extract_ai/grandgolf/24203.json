@@ -1,0 +1,22 @@
+{
+  "municipality_code": "24203",
+  "municipality_name": "伊勢市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ise.mie.jp/kyouiku/sports/shinko/club/1001824.html",
+      "title": "総合型地域スポーツクラブ一覧|伊勢市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "総合型クラブ一覧。活動種目に名前が出るだけで、GGの活動場所・日が確定できない",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ise.mie.jp/kyouiku/sports/shinko/club/1001824.html",
+      "note": "いすずウキウキクラブ等8クラブの活動種目にグラウンドゴルフがあるが、場所・日時の記載がなく行にしていない(クラブ代表の携帯番号あり)"
+    }
+  ]
+}

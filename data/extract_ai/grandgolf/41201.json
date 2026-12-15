@@ -1,0 +1,43 @@
+{
+  "municipality_code": "41201",
+  "municipality_name": "佐賀市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.saga.lg.jp/material/files/group/62/guraunndo.pdf",
+      "title": "15.グラウンド・ゴルフ (PDFファイル: 41.0KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "令和8年5月10日(日) 予備日 5月17日(日)",
+      "date_start": "2026-05-10",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "佐賀市民運動広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "期日:令和8年5月10日(日) 予備日 5月17日(日)",
+      "pdf_url": "https://www.city.saga.lg.jp/material/files/group/62/guraunndo.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.saga.lg.jp/material/files/group/62/guraunndo.pdf",
+      "note": "資料は種目別の要項/組合せ表の一部(題名『15.グラウンド・ゴルフ』)で、大会の正式名・主催は本文に無い。校区名のA・Bパート表から校区対抗の大会とみられるが本文に明記は無いため event_name は題名のまま"
+    }
+  ]
+}

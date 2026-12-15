@@ -1,0 +1,60 @@
+{
+  "municipality_code": "41346",
+  "municipality_name": "みやき町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.miyaki.lg.jp/kanko/shisetsu/_1279.html",
+      "title": "みやき町 町内スポーツ施設について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "中原公園 多目的広場",
+      "address": "",
+      "phone": "0942-94-5733",
+      "inquiry_dept": "中原体育館",
+      "inquiry_phone": "0942-94-5733",
+      "usage_note": "利用時間は午前9時〜午後7時。利用種目はグラウンドゴルフ、サッカーほか。その他施設の休館日は毎週火曜日、年末は12月29日~翌年1月3日。",
+      "gg_evidence": "多目的広場 | グラウンドゴルフ、サッカーほか | 午前9時〜午後7時",
+      "pdf_url": "https://www.town.miyaki.lg.jp/kanko/shisetsu/_1279.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "中央公園 球技場(人工芝)",
+      "address": "大字東尾6436-6",
+      "phone": "0942-89-3163",
+      "inquiry_dept": "社会教育課",
+      "inquiry_phone": "0942-89-3163",
+      "usage_note": "令和8年1月4日オープン。ナイター照明あり、利用時間は午前9時〜午後10時。利用種目はグラウンドゴルフ、サッカーほか。中央公園の休館日は第1、第3月曜日。",
+      "gg_evidence": "球技場(人工芝) | グラウンドゴルフ、サッカーほか(ナイター照明あり) | 大字東尾6436-6",
+      "pdf_url": "https://www.town.miyaki.lg.jp/kanko/shisetsu/_1279.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中央公園 多目的広場",
+      "address": "",
+      "phone": "0942-89-3163",
+      "inquiry_dept": "社会教育課",
+      "inquiry_phone": "0942-89-3163",
+      "usage_note": "令和8年1月4日オープン。利用時間は午前9時〜午後7時。利用種目はグラウンドゴルフ、サッカーほか。中央公園の休館日は第1、第3月曜日。",
+      "gg_evidence": "多目的広場 | グラウンドゴルフ、サッカーほか | 午前9時〜午後7時",
+      "pdf_url": "https://www.town.miyaki.lg.jp/kanko/shisetsu/_1279.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.miyaki.lg.jp/kanko/shisetsu/_1279.html",
+      "note": "中原公園・中央公園の「多目的広場」の行は場所の列が空で、住所が確定できないため address を空にした"
+    },
+    {
+      "pdf_url": "https://www.town.miyaki.lg.jp/kanko/shisetsu/_1279.html",
+      "note": "中原公園・中央公園の問い合わせ先は表の問い合わせ先一覧(中原公園は中原体育館、施設全般は社会教育課)から対応づけた"
+    }
+  ]
+}

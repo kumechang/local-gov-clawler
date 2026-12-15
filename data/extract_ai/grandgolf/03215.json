@@ -29,6 +29,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/taiikusisetu.pdf",
+      "title": "ニュースポーツ等 貸出用具一覧(体育施設)",
+      "relevant": false,
+      "skip_reason": "用具の貸出一覧(備品)のみで、GGができる場所・大会の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/chikusennta-.pdf",
+      "title": "ニュースポーツ等 貸出用具一覧(地区センター)",
+      "relevant": false,
+      "skip_reason": "用具の貸出一覧(備品)のみで、GGができる場所・大会の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9156.html",
+      "title": "ニュースポーツ・ユニバーサルスポーツ 用具の貸出",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内と備品表のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9163.html",
+      "title": "スポーツ愛好団体を紹介します",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/soshiki/4/1013/1/1014.html",
+      "title": "ニュースポーツ・ユニバーサルスポーツ 用具の貸出",
+      "relevant": false,
+      "skip_reason": "9156.htmlと同内容の用具貸出備品表のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -101,7 +136,23 @@
       "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/grand.pdf",
       "confidence": "high",
       "note": "団体の登録情報(団体名・対象 男女・一般)"
+    },
+    {
+      "org_name": "江刺グラウンド・ゴルフ協会藤里支部",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習スポーツ課 スポーツ振興係",
+      "contact_phone": "0197-34-2498",
+      "evidence": "グラウンドゴルフ | 江刺グラウンド・ゴルフ協会藤里支部 | 有",
+      "pdf_url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9163.html",
+      "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9163.html",
+      "note": "会員募集は『有』。活動日・場所は別PDF(01グラウンドゴルフ)にあるが入力に含まれず空欄。contact は市の掲載窓口(団体の連絡先ではない)。"
+    }
+  ]
 }

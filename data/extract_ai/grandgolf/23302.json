@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/7522.html",
+      "title": "ホールインワン基金グラウンドゴルフ備品贈呈式/東郷町",
+      "relevant": false,
+      "skip_reason": "2016年の備品贈呈式の報告(過去資料)で、大会・施設の日時場所が無い",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -50,5 +57,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/7522.html",
+      "note": "TOGOスポーツクラブが毎月第3日曜日の家族体力つくりの日にGG備品を使うとあるが2016年の記事で、活動場所が書かれておらず団体の行にしていない"
+    }
+  ]
 }

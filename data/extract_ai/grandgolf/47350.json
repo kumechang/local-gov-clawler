@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.haebaru.lg.jp/soshiki/17/3358.html",
+      "title": "第23回南風原町シニアスポーツ大会結果報告!",
+      "relevant": false,
+      "skip_reason": "過去(平成27年5月15日=2015年)の大会結果報告",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -35,5 +42,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.haebaru.lg.jp/soshiki/17/3358.html",
+      "note": "黄金森公園陸上競技場がグランドゴルフ会場だった旨の記載があるが、平成27年(2015年)の大会結果のため施設・イベント行にしていない"
+    }
+  ]
 }

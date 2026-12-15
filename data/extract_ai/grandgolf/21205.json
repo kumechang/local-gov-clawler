@@ -1,0 +1,127 @@
+{
+  "municipality_code": "21205",
+  "municipality_name": "関市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "title": "第1回スポーツ推進審議会別紙(令和8年度 生涯スポーツ行事予定表・施設一覧)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "関市片倉グラウンド",
+      "address": "関市片倉町1-4",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "関市片倉グラウンド 関市片倉町1-4 サッカー1面、グラウンドゴルフ 14,720 S48. 4 市有地",
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "関市富之保グラウンド",
+      "address": "関市富之保2929-1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "関市富之保グラウンド 関市富之保2929-1 野球1面(硬式利用可)、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中池かわせみスタジアム(中池公園陸上競技場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "中池かわせみスタジアム (中池公園陸上競技場) ・陸上400mトラック(全天候型) ・サッカー1面 ・グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "中池公園中池東グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "第13回関市自治会対抗グラウンド・ゴルフ大会 11月1日(日) 中池東グラウンド",
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "中池公園多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンド・ゴルフ 4月28日(火) 中池公園多目的広場 予備日 4/29(水)",
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第13回関市自治会対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月1日(日) 予備日11/8(日)",
+      "date_start": "2026-11-01",
+      "date_end": "2026-11-01",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "中池東グラウンド",
+      "organizer": "関市",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第13回関市自治会対抗グラウンド・ゴルフ大会 11月1日(日) 中池東グラウンド 予備日11/8(日)",
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "関市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "4月28日(火) 予備日 4/29(水)",
+      "date_start": "2026-04-28",
+      "date_end": "2026-04-28",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "中池公園多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ 4月28日(火) 中池公園多目的広場 予備日 4/29(水)",
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "note": "中池公園の施設一覧(陸上400mトラック・芝生広場・野球ソフト場にGG記載)は表が崩れ、施設名との対応が確定できないため、料金表で名前と内容が並ぶ中池かわせみスタジアムのみ行にした。"
+    },
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "note": "4月28日のグラウンド・ゴルフは、抜粋では表の見出し(関市民スポーツ大会の種目別かどうか)が見えず、種目別の表と推定。主催も確定できず空欄。"
+    },
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
+      "note": "令和7年度の実績欄の『第12回関市自治会対抗グラウンド・ゴルフ大会』は、開催日と会場の列が崩れて対応が確定できないため行にしない。"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "municipality_code": "11342",
+  "municipality_name": "嵐山町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000007571.html",
+      "title": "『町民スポーツの日』嵐山町ヘルシースポーツ・フェスティバルについて",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "嵐山町総合運動公園グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年5月10日のグラウンド・ゴルフ大会、5月14日の老人クラブ連合会春季スポーツ大会グラウンド・ゴルフの部の会場",
+      "gg_evidence": "●グラウンド・ゴルフ大会 【会場】嵐山町総合運動公園グラウンド",
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000007571.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ大会(嵐山町ヘルシースポーツ・フェスティバル)",
+      "event_kind": "複数競技の大会",
+      "date_text": "5月10日(日曜日) ヘルシースポーツ・フェスティバル(令和8年5月9日から5月25日)",
+      "date_start": "2026-05-10",
+      "date_end": "2026-05-10",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "嵐山町総合運動公園グラウンド",
+      "organizer": "嵐山町グラウンド・ゴルフ連盟",
+      "target": "18歳以上",
+      "fee": "",
+      "entry": "指定の申込用紙で生涯学習課までお申し込みください(申込期間 令和8年4月1日〜4月20日)",
+      "deadline": "2026-04-20",
+      "contact_dept": "嵐山町教育委員会 生涯学習課",
+      "contact_phone": "0493-62-0824",
+      "evidence": "●グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000007571.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "嵐山町老人クラブ連合会春季スポーツ大会 グラウンド・ゴルフの部",
+      "event_kind": "大会",
+      "date_text": "5月14日(木)12時30分開始 /予備日 15日(金)",
+      "date_start": "2026-05-14",
+      "date_end": "2026-05-14",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "嵐山町総合運動公園グラウンド",
+      "organizer": "嵐山町社会福祉協議会、嵐山町老人クラブ連合会",
+      "target": "嵐山町老人クラブ連合会員",
+      "fee": "",
+      "entry": "嵐山町社会福祉協議会へ申込み",
+      "deadline": "",
+      "contact_dept": "嵐山町社会福祉協議会",
+      "contact_phone": "0493-62-0722",
+      "evidence": "・グラウンド・ゴルフの部",
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000007571.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000007571.html",
+      "note": "「嵐山町グラウンド・ゴルフ連盟」は大会の主管として名前が出るだけで、活動場所・日が無いため団体の行にしていない。申込期間(4/1〜4/20)は老人クラブ大会の申込先が社会福祉協議会で別のため、老人クラブ大会の締切は空にした"
+    }
+  ]
+}

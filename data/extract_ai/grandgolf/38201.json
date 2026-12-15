@@ -8,9 +8,233 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "title": "グラウンド・ゴルフができる施設 松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/hojosportscenter.html",
+      "title": "北条スポーツセンター 松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "野外活動センター 多目的グラウンド",
+      "address": "菅沢町乙280",
+      "phone": "",
+      "inquiry_dept": "野外活動センター",
+      "inquiry_phone": "089-977-2400",
+      "usage_note": "使用料 1時間 3,060円(アマチュア・大人・平日・全面利用の場合)、予約方法 電話",
+      "gg_evidence": "湯山・日浦・五明・伊台のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "南久米公園",
+      "address": "南久米町594他",
+      "phone": "",
+      "inquiry_dept": "松山市公園管理課",
+      "inquiry_phone": "089-948-6519",
+      "usage_note": "使用料 半日 1,020円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "久米・小野・石井・浮穴・荏原・坂本のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "重信川緑地(浮穴地区)",
+      "address": "重信川河川敷 (森松町)",
+      "phone": "",
+      "inquiry_dept": "松山市公園管理課",
+      "inquiry_phone": "089-948-6519",
+      "usage_note": "使用料 半日 1,020円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "久米・小野・石井・浮穴・荏原・坂本のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "重信川ソフトボール場",
+      "address": "井門町地先",
+      "phone": "",
+      "inquiry_dept": "空港東テニスコート",
+      "inquiry_phone": "089-972-3703",
+      "usage_note": "使用料 なし、予約方法 つばきネット",
+      "gg_evidence": "久米・小野・石井・浮穴・荏原・坂本のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "奥久谷公園",
+      "address": "久谷町乙1067-1",
+      "phone": "",
+      "inquiry_dept": "松山市公園管理課",
+      "inquiry_phone": "089-948-6519",
+      "usage_note": "使用料 半日 1,020円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "久米・小野・石井・浮穴・荏原・坂本のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "石手川緑地 (立花4丁目地区)",
+      "address": "石手川河川敷 (立花4丁目)",
+      "phone": "",
+      "inquiry_dept": "松山市公園管理課",
+      "inquiry_phone": "089-948-6519",
+      "usage_note": "使用料 半日 1,020円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "八坂・素鵞・道後・東雲・番町・桑原のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "拓川市民運動広場",
+      "address": "拓川町453-1",
+      "phone": "",
+      "inquiry_dept": "空港東テニスコート",
+      "inquiry_phone": "089-972-3703",
+      "usage_note": "使用料 半日 1,950円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "八坂・素鵞・道後・東雲・番町・桑原のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "中央公園運動広場",
+      "address": "市坪西町625-1",
+      "phone": "",
+      "inquiry_dept": "中央公園",
+      "inquiry_phone": "089-965-3000",
+      "usage_note": "使用料 4時間 8,420円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "生石・余土・垣生・味生のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "三津公園",
+      "address": "大可賀1丁目5",
+      "phone": "",
+      "inquiry_dept": "松山市公園管理課",
+      "inquiry_phone": "089-948-6519",
+      "usage_note": "使用料 半日 1,020円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "生石・余土・垣生・味生のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "別府市民運動広場 第一",
+      "address": "別府町621-3",
+      "phone": "",
+      "inquiry_dept": "空港東テニスコート",
+      "inquiry_phone": "089-972-3703",
+      "usage_note": "使用料 半日 3,900円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "生石・余土・垣生・味生のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "別府市民運動広場 第二",
+      "address": "別府町621-3",
+      "phone": "",
+      "inquiry_dept": "空港東テニスコート",
+      "inquiry_phone": "089-972-3703",
+      "usage_note": "使用料 半日 2,600円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "生石・余土・垣生・味生のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "東大栗公園",
+      "address": "東大栗町甲1273-1",
+      "phone": "",
+      "inquiry_dept": "松山市公園管理課",
+      "inquiry_phone": "089-948-6519",
+      "usage_note": "使用料 半日 1,020円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "和気・潮見・堀江・久枝のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "北条スポーツセンター 陸上競技場",
+      "address": "大浦86-1",
+      "phone": "",
+      "inquiry_dept": "北条スポーツセンター",
+      "inquiry_phone": "089-993-1900",
+      "usage_note": "使用料 1時間 2,660円(アマチュア・大人・平日・全面利用の場合)、予約方法 電話",
+      "gg_evidence": "浅海・立岩・難波・正岡・北条・河野・粟井のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "北条スポーツセンター 球技場",
+      "address": "大浦86-1",
+      "phone": "",
+      "inquiry_dept": "北条スポーツセンター",
+      "inquiry_phone": "089-993-1900",
+      "usage_note": "使用料 1時間 2,120円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "浅海・立岩・難波・正岡・北条・河野・粟井のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "法橋運動広場",
+      "address": "下難波甲20",
+      "phone": "",
+      "inquiry_dept": "北条ふるさと館",
+      "inquiry_phone": "089-993-3266",
+      "usage_note": "使用料 2時間 1,320円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "浅海・立岩・難波・正岡・北条・河野・粟井のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "河野別府公園",
+      "address": "河野別府921-1",
+      "phone": "",
+      "inquiry_dept": "北条ふるさと館",
+      "inquiry_phone": "089-993-3266",
+      "usage_note": "使用料 なし、予約方法 なし",
+      "gg_evidence": "浅海・立岩・難波・正岡・北条・河野・粟井のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "河野別府公園市民グラウンド",
+      "address": "河野別府921-1",
+      "phone": "",
+      "inquiry_dept": "北条ふるさと館",
+      "inquiry_phone": "089-993-3266",
+      "usage_note": "使用料 2時間 1,320円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "浅海・立岩・難波・正岡・北条・河野・粟井のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "河野別府公園サブグラウンド",
+      "address": "河野別府921-1",
+      "phone": "",
+      "inquiry_dept": "北条ふるさと館",
+      "inquiry_phone": "089-993-3266",
+      "usage_note": "使用料 2時間 660円(アマチュア・大人・平日・全面利用の場合)、予約方法 つばきネット",
+      "gg_evidence": "浅海・立岩・難波・正岡・北条・河野・粟井のグラウンド・ゴルフができる施設の一覧表",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "北条スポーツセンター 野球場",
+      "address": "松山市大浦86番地1",
+      "phone": "089-993-1900",
+      "inquiry_dept": "北条スポーツセンター管理事務所",
+      "inquiry_phone": "089-993-1900",
+      "usage_note": "使用時間 午前9時から午後6時まで、休場日 12月29日から翌年1月3日まで。使用料(平日・アマチュア)1面・午前5,200円、午後6,500円。事前に施設予約が必要(つばきネット、電話または窓口)",
+      "gg_evidence": "硬式野球、軟式野球、ソフトボール、グラウンド・ゴルフ、ゲートボール、ペタンク、運動会 他",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/hojosportscenter.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第38回松山市民グラウンド・ゴルフ大会",

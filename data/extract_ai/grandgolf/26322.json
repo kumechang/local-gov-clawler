@@ -1,0 +1,22 @@
+{
+  "municipality_code": "26322",
+  "municipality_name": "久御山町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kumiyama.lg.jp/cmsfiles/contents/0000004/4120/gaiyou2.pdf",
+      "title": "「久御山まちのにわ構想」に基づく久御山中央公園再整備【概要】",
+      "relevant": false,
+      "skip_reason": "公園再整備計画。GGの利用実態の言及のみで利用条件・日時なし",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kumiyama.lg.jp/cmsfiles/contents/0000004/4120/gaiyou2.pdf",
+      "note": "久御山中央公園にグラウンドゴルフ場・屋根付きゲートボール場があると読めるが、図表が崩れており現況か計画か・名称が確定できないため行にしない"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "municipality_code": "09203",
+  "municipality_name": "栃木市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/uploaded/attachment/65671.pdf",
+      "title": "大平運動公園整備構想",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/68649.html",
+      "title": "令和5年度 岩舟公民館講座",
+      "relevant": false,
+      "skip_reason": "2023年度の過去の講座報告",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/58083.html",
+      "title": "令和4年度 岩舟公民館講座",
+      "relevant": false,
+      "skip_reason": "2022年度の過去の講座報告",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大平運動公園 グラウンドゴルフ場",
+      "address": "栃木県栃木市大平町蔵井 1547 外",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフ場、わんぱく広場、噴水広場、ピクニックの森、さくら広場等のある「レクリエーションエリア」",
+      "pdf_url": "https://www.city.tochigi.lg.jp/uploaded/attachment/65671.pdf",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/68649.html",
+      "note": "岩舟町グラウンドゴルフ協会が岩舟公民館いきいき教室のGG講師(2022・2023年度)。団体の活動場所・日の記載がなく、資料も過去のため団体行にしなかった。"
+    }
+  ]
+}

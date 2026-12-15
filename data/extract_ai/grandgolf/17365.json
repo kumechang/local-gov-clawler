@@ -1,0 +1,22 @@
+{
+  "municipality_code": "17365",
+  "municipality_name": "内灘町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.uchinada.lg.jp/soshiki/ohnebu-ph/",
+      "title": "大根布公民館(地域防災センター) - 内灘町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "公民館の団体別事業一覧にGG大会の名が並ぶのみで、日付・会場が確定できない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.uchinada.lg.jp/soshiki/ohnebu-ph/",
+      "note": "壮年団・青年団・女性部等の事業にグラウンドゴルフ大会とあるが、日時・場所の記載なし"
+    }
+  ]
+}

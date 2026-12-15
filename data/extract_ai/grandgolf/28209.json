@@ -1,0 +1,17 @@
+{
+  "municipality_code": "28209",
+  "municipality_name": "豊岡市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/030/636/ru-rubook202505.pdf",
+      "title": "ニュースポーツルールブック",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(場所・日時・団体なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

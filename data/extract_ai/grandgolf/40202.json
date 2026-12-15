@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
+      "title": "令和7年10月の行事",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -172,8 +179,65 @@
       "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_124304_up_vusm8tzo.pdf",
       "confidence": "medium",
       "note": "令和8年1月の行事予定。行の数字を日付と判断した(曜日は計算した)"
+    },
+    {
+      "event_name": "おおむた市GG選手権大会(グランドゴルフ)",
+      "event_kind": "大会",
+      "date_text": "令和7年10月 14",
+      "date_start": "2025-10-14",
+      "date_end": "2025-10-14",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "緑地(広場)",
+      "organizer": "大牟田グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "ゴルフ) 14 緑地(広場) スポーツ推進室 大牟田グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "南筑後南部支部グラウンドゴルフ大牟田大会",
+      "event_kind": "大会",
+      "date_text": "令和7年10月 28",
+      "date_start": "2025-10-28",
+      "date_end": "2025-10-28",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "緑地(広場)",
+      "organizer": "大牟田グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "牟田大会 28 緑地(広場) スポーツ推進室 大牟田グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "大牟田グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "スポーツ推進室 大牟田グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
+      "note": "日付は『令和7年10月行事計画表』の日の列(14、28)から読み取り。表が崩れており、行事名が2行に分かれている。曜日は本文になし"
+    }
+  ]
 }

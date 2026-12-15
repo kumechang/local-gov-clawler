@@ -1,0 +1,79 @@
+{
+  "municipality_code": "14214",
+  "municipality_name": "伊勢原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_2026330114575_1.pdf",
+      "title": "いせはらスポーツ推進委員だより 第37号[PDF]",
+      "relevant": false,
+      "skip_reason": "令和8年3月発行。桜台学区が年2回のGG大会を実施と一言のみ。日付・会場なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_20262172132338_1.pdf",
+      "title": "いせはらスポーツ推進委員だより 第36号[PDF]",
+      "relevant": false,
+      "skip_reason": "令和8年1月発行。大山地区・成瀬地区等のGG大会は回数のみ、日付・会場なし(OCR崩れ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/35.pdf",
+      "title": "いせはらスポーツ推進委員だより 第35号[PDF]",
+      "relevant": false,
+      "skip_reason": "令和7年10月発行。成瀬地区のGG大会は年3回/月のみで会場なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/29.pdf",
+      "title": "いせはらスポーツ推進委員だより 第29号[PDF]",
+      "relevant": false,
+      "skip_reason": "令和5年3月発行(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/25.pdf",
+      "title": "いせはらスポーツ推進委員だより 第25号[PDF]",
+      "relevant": false,
+      "skip_reason": "令和3年3月発行(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori16.pdf",
+      "title": "いせはらスポーツ推進委員だより 第16号[PDF]",
+      "relevant": false,
+      "skip_reason": "平成29年発行(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori11.pdf",
+      "title": "いせはらスポーツ推進委員だより 第11号[PDF]",
+      "relevant": false,
+      "skip_reason": "平成27年発行(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori10.pdf",
+      "title": "いせはらスポーツ推進委員だより 第10号[PDF]",
+      "relevant": false,
+      "skip_reason": "平成27年発行(過去資料)",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_2026330114575_1.pdf",
+      "note": "第37号: 桜台学区『年2回のグラウンドゴルフ大会』、竹園学区の体験種目にGGの記載はあるが、日付・会場が確定できず行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_20262172132338_1.pdf",
+      "note": "第36号: 大山地区『年2回のグラウンドゴルフ大会』、高部屋地区『すこやかスポーツデー』でGG(月は表が崩れ対応不確実)。日付・会場が確定できず行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/35.pdf",
+      "note": "第35号: 成瀬地区『グラウンドゴルフ大会(年3回)』6月/9月/3月の月のみで会場なし。行にしない"
+    }
+  ]
+}

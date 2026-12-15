@@ -1,4 +1,5 @@
 ﻿自治体コード,自治体名,資料のURL(PDFまたはHTMLページ),題名,資料の種類,関係あり,スキップの理由
+01214,稚内市,https://www.city.wakkanai.hokkaido.jp/files/00002900/00002968/06guraundo.pdf,グラウンドゴルフ,その他,×,ルール解説のみ(場所・日時なし)
 01221,名寄市,http://www.city.nayoro.lg.jp/section/sports/vdh2d10000005yfu-att/prkeql000004esal.pdf,アリーナ(利用案内),施設案内,○,
 02201,青森市,https://www.city.aomori.aomori.jp/_res/projects/default_project/_page_/001/005/208/2026nen7gatubun.pdf,令和8年7月スポーツイベント,広報誌,○,
 02201,青森市,https://www.city.aomori.aomori.jp/_res/projects/default_project/_page_/001/009/973/260119_setumeikaisiryou2.pdf,(仮称)新青森市屋内グラウンド整備について,計画,○,
@@ -10,177 +11,442 @@
 02208,むつ市,https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/SportsCalendar2026.pdf,令和8年度スポーツカレンダー,,○,
 02208,むつ市,https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/kannsei.pdf,令和7年度スポーツカレンダー,,○,
 02208,むつ市,http://kyoushin.org/sports/index.php?QBlog-20260923-1,大畑中央公園ブログ,,○,
+02208,むつ市,https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/ka.pdf,令和6年度スポーツカレンダー,年間予定,○,
+02208,むつ市,http://kyoushin.org/sports/,大畑中央公園【公式ホームページ】,施設案内,○,
 02209,つがる市,https://www.city.tsugaru.aomori.jp/material/files/group/52/R8seihokugosuports.pdf,令和8年度西北五圏域スポーツ施設一覧,施設案内,○,
 02210,平川市,https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_shutten.pdf,出店一覧,,○,
 02210,平川市,https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/2026-0903-1313-87.html,【公開競技】グラウンド・ゴルフ,,○,
 02321,鰺ヶ沢町,https://www.town.ajigasawa.lg.jp/kurashi/shisetsu/sportsshisetsu.files/seihokugo_sportsshisetsu_20201221.pdf,西北五圏域スポーツ施設一覧,施設案内,○,
 02323,深浦町,https://www.town.fukaura.lg.jp/doc/2020013000017/file_contents/file_2026619593052_1.pdf,西北五圏域スポーツ施設一覧,施設案内,○,
+02387,中泊町,https://www.town.nakadomari.lg.jp/material/files/group/14/20201224-164932.pdf,西北五圏域スポーツ施設一覧,施設案内,○,
+02412,おいらせ町,https://www.town.oirase.aomori.jp/uploaded/attachment/9988.pdf,グラウンド・ゴルフ協会,団体紹介,○,
 03202,宮古市,https://www.city.miyako.iwate.jp/material/files/group/38/gennoukandayori19.pdf,玄翁館だより第19号,広報誌,○,
+03205,花巻市,https://www.city.hanamaki.iwate.jp/_res/projects/default_project/_page_/001/001/965/newsports.pdf,花巻市内ニュースポーツ用具貸出物品一覧,その他,×,用具の貸出備品一覧のみ(GGの場所・日時なし)
 03206,北上市,https://www.city.kitakami.iwate.jp/material/files/group/12/R805.pdf,2026年度スポーツ施設行事予定表,年間予定,○,
+03206,北上市,https://kitakami-sports.com/event/,イベント情報 | 公益財団法人北上市スポーツ協会,年間予定,○,
+03206,北上市,https://city-kitakami.sports-town.jp/,スポーツタウン北上市,その他,×,競技カテゴリ名にグラウンドゴルフが出るだけ
 03209,一関市,https://www.city.ichinoseki.iwate.jp/uploads/public/archive_0000003369_00/【様式】令和８年１０月（一関・花泉・大東・千厩）.pdf,令和8年10月分スポーツカレンダー(一関・花泉・大東・千厩),,○,
 03209,一関市,https://www.city.ichinoseki.iwate.jp/uploads/public/archive_0000003369_00/【様式】令和８年１０月（東山・室根・川崎・藤沢）.pdf,令和8年10月分スポーツカレンダー(東山・室根・川崎・藤沢),,○,
 03209,一関市,https://www.city.ichinoseki.iwate.jp/uploads/public/archive_0000003369_00/【様式】令和８年１１月（東山・室根・川崎・藤沢）訂正.pdf,令和8年11月分スポーツカレンダー(東山・室根・川崎・藤沢),,○,
 03209,一関市,https://www.city.ichinoseki.iwate.jp/archive/p20260917135853,グラウンドゴルフ大会,,○,
+03211,釜石市,https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf,令和8年12月 甲子地区生活応援センターだより,広報誌,○,
+03211,釜石市,https://www.city.kamaishi.iwate.jp/docs/2017031300069/,ニュースポーツ紹介 | 釜石市,その他,×,ニュースポーツ用具貸出の紹介のみ。場所・日時・団体なし
 03215,奥州市,https://www.city.oshu.iwate.jp/material/files/group/14/ny.pdf,令和8年度奥州市民スポーツ祭 開催要項,,○,
 03215,奥州市,https://www.city.oshu.iwate.jp/material/files/group/14/grand.pdf,01グラウンドゴルフ(団体登録),,○,
 03215,奥州市,https://www.city.oshu.iwate.jp/material/files/group/14/28711.pdf,胆沢川桜づつみ広場グランドゴルフ場兼パークゴルフ場料金表,,○,
 03215,奥州市,https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9157.html,令和8年度奥州市民スポーツ祭開催日程のお知らせ,,○,
+03215,奥州市,https://www.city.oshu.iwate.jp/material/files/group/14/taiikusisetu.pdf,ニュースポーツ等 貸出用具一覧(体育施設),その他,×,用具の貸出一覧(備品)のみで、GGができる場所・大会の記載なし
+03215,奥州市,https://www.city.oshu.iwate.jp/material/files/group/14/chikusennta-.pdf,ニュースポーツ等 貸出用具一覧(地区センター),その他,×,用具の貸出一覧(備品)のみで、GGができる場所・大会の記載なし
+03215,奥州市,https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9156.html,ニュースポーツ・ユニバーサルスポーツ 用具の貸出,その他,×,用具貸出の案内と備品表のみ
+03215,奥州市,https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/9163.html,スポーツ愛好団体を紹介します,団体紹介,○,
+03215,奥州市,https://www.city.oshu.iwate.jp/soshiki/4/1013/1/1014.html,ニュースポーツ・ユニバーサルスポーツ 用具の貸出,その他,×,9156.htmlと同内容の用具貸出備品表のみ
 03381,金ケ崎町,https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/gurandogoruhu.pdf,大会要項(グランド・ゴルフ),,○,
+03381,金ケ崎町,https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/moushikomisho.pdf,参加申込書(グラウンド・ゴルフ),大会要項,○,
+03381,金ケ崎町,https://www.town.kanegasaki.iwate.jp/articles/2026061500035/,令和8年度金ケ崎町スポーツ大会の開催について,大会要項,○,
 04206,白石市,https://www.city.shiroishi.miyagi.jp/uploaded/attachment/23764.pdf,グラウンド・ゴルフ場パンフレット,,○,
 04206,白石市,https://www.city.shiroishi.miyagi.jp/soshiki/30/31566.html,白石市グラウンド・ゴルフ場,,○,
+04206,白石市,https://www.city.shiroishi.miyagi.jp/uploaded/attachment/26346.pdf,ニュースポーツルールブック,その他,○,
 04214,東松島市,https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/sports/sportsivent/R8groundgolf.html,第20回東松島市グラウンドゴルフ大会,,○,
 04216,富谷市,https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.10souunyoteihyou.pdf,総合運動公園予定表(10月分),,○,
+04216,富谷市,https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf,総合運動公園予定表(6月分)(2026年5月28日現在),その他,○,
+04216,富谷市,https://www.tomiya-city.miyagi.jp/uploads/pdf/77773989d33ca92844683b4109d70bc71e5d46d2.pdf,総合運動公園予定表(5月分)(2026年4月24日現在),その他,○,
+04216,富谷市,https://www.tomiya-city.miyagi.jp/uploads/pdf/4a7d259865283b37a45ec7b2fde89f4a720e4c85.pdf,総合運動公園予定表(10月分)(2025年9月18日現在),その他,○,
+04216,富谷市,https://www.tomiya-city.miyagi.jp/uploads/pdf/49b6ca0cb323901f9162a4183f89f08f9d30b5db.pdf,総合運動公園予定表(5月分)(2025年4月17日現在),その他,○,
+04216,富谷市,https://www.tomiya-city.miyagi.jp/uploads/pdf/b0c1b21ebe5d8e792dc9b440d1ece4e6eb59289d.pdf,総合運動公園予定表(6月分)(2024年5月24日現在),その他,×,2024年の予定表(期間外)
+04216,富谷市,https://www.tomiya-city.miyagi.jp/uploads/pdf/81466602d126acf4ef6eea8c98d9cb018baf4afb.pdf,総合運動公園予定表(5月分)(2024年5月14日現在),その他,×,2024年の予定表(期間外)
 04301,蔵王町,https://www.town.zao.miyagi.jp/kurashi_guide/koukyoushisetsu/taiikushisetsu/sogokoen.files/yutai.pdf,優待確認書,,○,
+04301,蔵王町,https://www.town.zao.miyagi.jp/kurashi_guide/koukyoushisetsu/taiikushisetsu/sogokoen.html,蔵王町総合運動公園 蔵王町ホームページ,施設案内,○,
 04322,村田町,https://www.town.murata.miyagi.jp/kosodate/sports/sports_shinkokeikaku/file/05.pdf,スポーツ振興計画(本文),その他,×,計画(専用グラウンドが無いという現状の記述)
+04341,丸森町,https://www.town.marumori.miyagi.jp/common/img/content/content_20260106_135924.pdf,町所有ニュースポーツ一覧,その他,×,備品(用具)一覧で場所・日時なし
+04341,丸森町,https://www.town.marumori.miyagi.jp/common/img/content/content_20211223_093950.pdf,丸森町スポーツ推進委員だより第1号(H25.3発行),広報誌,×,平成25年の広報紙(過去)。グラウンドゴルフは一言触れるのみ
+04361,亘理町,https://www.town.watari.miyagi.jp/common/img/content/content_20260401_132208.pdf,やすらぎ通信(第15号)R5.1,団体紹介,○,
 04505,美里町,https://www.town.misato.miyagi.jp/10shisetu/pdf/R8tourokusa-kuru.pdf,美里町サークル情報,団体紹介,○,
 05201,秋田市,https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/016/213/r8okugai.pdf,屋外体育施設オープン予定一覧(令和8年),,○,
+05201,秋田市,https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/451/itiranr2.pdf,秋田市体育施設別貸出用具一覧表,その他,×,備品(貸出用具)台帳で2020年現在。施設別の対応も表が崩れて確定不可
+05201,秋田市,https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006397.html,施設案内 CNAアリーナ★あきた(市立体育館),施設案内,○,
+05201,秋田市,https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006400.html,施設案内 スミケンアリーナ(茨島体育館),施設案内,○,
+05201,秋田市,https://www.city.akita.lg.jp/kurashi/sports/1022720/1002204.html,ニュースポーツ,その他,×,競技の紹介文のみで場所・日時なし
+05201,秋田市,https://www.city.akita.lg.jp/kurashi/sports/1032222/1002403.html,はずむスポーツ都市宣言,その他,○,
+05201,秋田市,https://akitasports.com/sportsclub/,総合型地域スポーツクラブ情報(秋田県スポーツステーション),団体紹介,×,県内の総合型クラブ一覧で、グラウンドゴルフの団体・場所が確定できない(表が崩れている)
+05202,能代市,https://www.city.noshiro.lg.jp/up/files/www/kurashi/kenko/kenko-zukuri/H27shuukeikekka.pdf,平成27年度能代市市民健康意識調査(平成28年3月),その他,×,2016年の健康意識調査。自由回答に『グランドゴルフ』が出るだけ(過去資料)
 05203,横手市,https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/012/073/r8.2.pdf,令和8年2月 横手市スポーツスケジュール,,○,
 05203,横手市,https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/445/r8.4.pdf.pdf,横手市社会体育施設使用許可申請書,施設案内,○,
 05203,横手市,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001542/1006756.html,施設案内 大森グラウンド・ゴルフ場,,○,
 05203,横手市,https://www.city.yokote.lg.jp/shisetsu/1001526/1004539.html,施設案内 赤坂総合公園,,○,
+05203,横手市,https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/004/842/r7sportsshingikaisiryou.pdf,令和7年度第2回横手市スポーツ推進審議会資料(令和8年3月23日開催),その他,○,
+05203,横手市,https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/004/842/r6sportsshingikaisiryou.pdf,令和6年度第1回横手市スポーツ推進審議会資料(令和7年3月10日開催),その他,×,2024年度の事業報告(GG大会は2024-10-22で過去資料)
+05203,横手市,https://www.city.yokote.lg.jp/shisetsu/1001526/1002575.html,施設案内 大森グラウンド・ゴルフ場,施設案内,○,
+05203,横手市,https://www.city.yokote.lg.jp/dl-list/1003445.html,赤坂総合公園グラウンド・ゴルフ場使用許可申請書,その他,○,
+05203,横手市,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1002739.html,大雄地区交流センターだより「まなびの広場」,広報誌,×,号ごとの記事見出しにGG大会名が並ぶだけで、日付・会場が確定できない
+05203,横手市,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1012984.html,令和7年度大雄地区交流センターの事業実績,その他,○,
+05203,横手市,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1006646.html,令和4年度大雄地区交流センターの事業実績,その他,×,過去(2022年度)の資料
+05203,横手市,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1006580.html,令和3年度大雄地区交流センター事業実績,その他,×,過去(2021年度)の資料
+05203,横手市,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1006309/1005712.html,大雄地区交流センターだより「まなびの広場」(別URL),広報誌,×,u5と同内容。見出しのみで日付・会場が確定できない
+05203,横手市,https://yokote-taikyo.org/clubs/omori-sports-club/,大森スポーツクラブさくら - 一般財団法人 横手市スポーツ協会,団体紹介,×,総合型スポーツクラブ(GG専門団体ではない)。掲載の事業計画は2020年度で過去
 05204,大館市,https://www.city.odate.lg.jp/city/soshiki/sportskouryu/p10326,第35回大館市スポーツ・レクリエーション祭を開催しました!,,○,
 05210,由利本荘市,https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/1006409.html,ぽぽろっこグラウンドゴルフ場,,○,
+05210,由利本荘市,https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/index.html,パークゴルフ場・グランドゴルフ場|由利本荘市公式ウェブサイト,施設案内,○,
 05211,潟上市,https://www.city.katagami.lg.jp/material/files/group/17/supofesu2026tirasi2.pdf,スポーツフェスティバル2026チラシ,,○,
 05211,潟上市,https://www.city.katagami.lg.jp/material/files/group/17/katagamisuportskeikaku.pdf,潟上市スポーツ推進計画,施設案内,○,
 05211,潟上市,https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/4276.html,潟上市スポーツフェスティバル 2026,,○,
+05211,潟上市,https://www.city.katagami.lg.jp/gyosei/lifescene/shogaigakushu/supotsu/5204.html,潟上市スポーツフェスティバル 2026を開催しました。/潟上市,その他,○,
+05211,潟上市,https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsevent/4263.html,潟上市スポーツフェスティバル 2026を開催しました。/潟上市(別URL),その他,○,
+05211,潟上市,https://www.katagamipark.jp/facility,各施設のご紹介|潟上市都市公園,施設案内,○,
+05211,潟上市,https://www.katagamipark.jp/facility/index.html,各施設のご紹介|潟上市都市公園(別URL),施設案内,○,
 05212,大仙市,https://www.city.daisen.lg.jp/uploads/public/archive_0000000071_00/daisen_walking_map.pdf,大仙市ウォーキングマップ,施設案内,○,
 05212,大仙市,https://www.city.daisen.lg.jp/archive/contents-14155,米ヶ森公園,,○,
 05212,大仙市,https://www.city.daisen.lg.jp/archive/contents-14156,南外ふれあいパーク,,○,
 05212,大仙市,https://www.city.daisen.lg.jp/archive/contents-14157,太田ふれあいの里,,○,
 05212,大仙市,https://www.city.daisen.lg.jp/archive/p20261001132415,健幸まちづくりグラウンドゴルフ,,○,
+05212,大仙市,https://www.city.daisen.lg.jp/genre/facilities,施設案内 | 大仙市,施設案内,○,
+05212,大仙市,https://www.city.daisen.lg.jp/archive/contents-14292,米ヶ森公園 | 大仙市,施設案内,○,
 05214,にかほ市,https://www.city.nikaho.akita.jp/gyosei/kanko_bunka_sports/sports/sportstaikai_event/4684.html,スポーツ団体・サークル紹介(にかほ市),,○,
 05434,美郷町,https://www.town.misato.akita.jp/archive/contents-1160,大台野広場(美郷町),,○,
+05463,羽後町,https://www.town.ugo.lg.jp/life/detail.html?id=375&category_id=106,五輪坂スポーツガーデン | 羽後町,施設案内,○,
+05463,羽後町,https://www.town.ugo.lg.jp/sightseeing/detail.html?id=375&category_id=211,五輪坂スポーツガーデン | 羽後町(別URL),施設案内,○,
 06201,山形市,https://www.city.yamagata-yamagata.lg.jp/_res/projects/default_project/_page_/001/004/615/r7_shisetugennmenn.pdf,市有施設使用料等減免施設の一覧,施設案内,○,
 06201,山形市,https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/1002023.html,コンフォート ヤマガタ グラウンド・ゴルフ場,,○,
 06201,山形市,https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/1002017.html,南石関グラウンド・ゴルフ場,,○,
 06201,山形市,https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006712/1019594.html,第18回地区親善グラウンド・ゴルフ大会の結果,,○,
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/index.html,スポーツ施設|山形市公式ホームページ,施設案内,○,
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/index.html,グラウンド・ゴルフ場|山形市公式ホームページ,施設案内,○,
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/index.html,スポーツに関するお知らせ|山形市公式ホームページ,その他,×,お知らせの見出し一覧のみ(場所・日時なし)
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1017742.html,コンフォートヤマガタグラウンド・ゴルフ場の年間パスポート受付開始について,施設案内,○,
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1001940.html,山形市グラウンド・ゴルフ場ネーミングライツパートナーの決定について,施設案内,○,
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1001955.html,「山形市グラウンド・ゴルフ場の施設命名権に関する協定」を締結しました,施設案内,○,
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006711/1001975.html,株式会社オフィスコンフォートM様より子供用グラウンド・ゴルフクラブが寄贈されました。,その他,×,過去(2020年)の寄贈式の報告で、行事の案内ではない
+06201,山形市,https://www.city.yamagata-yamagata.lg.jp/kenkofukushi/iryou/1006672/1010026/1011614.html,【SUKSK×グラウンドゴルフ】,その他,×,健康ポイント事業の説明(2023年)。施設は既出の施設行で扱う
 06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sportsguraunndogoruh.html,鶴岡市グラウンド・ゴルフ場,,○,
+06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/asahi.files/asahi2025.pdf,【チラシ】あさひスポーツクラブ 会員募集,団体紹介,○,
+06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sportssisetuitiran.html,体育施設一覧 鶴岡市,施設案内,○,
+06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/admin20190123.html,藤島体育館・ふれあいと躍動の広場 鶴岡市,施設案内,○,
+06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html,稲穂ファミリースポーツクラブ(鶴岡第二中学校区) 鶴岡市,団体紹介,○,
+06203,鶴岡市,https://tsuruoka-taikyo.jp/shisetsu/index.html,NPO法人 鶴岡市スポーツ協会 | 体育施設一覧,施設案内,○,
+06203,鶴岡市,https://www.tsuruoka-taikyo.jp/shisetsu/index.html,NPO法人 鶴岡市スポーツ協会 | 体育施設一覧,施設案内,○,T1と同内容(wwwあり)
+06204,酒田市,https://www.city.sakata.lg.jp/bunka/sports/sportskatsudo/sports022020041.files/20250508kaihou.pdf,会報「みんなでスポーツNo.47」,広報誌,×,GGの記述は地区の活動報告の断片で、地区名・年・会場が確定できない(縦書き崩れ)
+06204,酒田市,https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/kouengaido.html,公園ガイド:酒田市公式ウェブサイト,施設案内,○,
+06204,酒田市,https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html,公園の使用及び占用の手続き:酒田市公式ウェブサイト,施設案内,○,
 06208,村山市,https://www.city.murayama.lg.jp/kurashi/sports_yoka/sports/sports_shisetsu.files/shiyouryouichiran.pdf,村山市スポーツ施設使用料一覧,施設案内,○,
 06208,村山市,https://murayama-spokyou.com/facility,施設一覧(村山市スポーツ協会),,○,
+06208,村山市,https://murayama-sports.com/,一般財団法人 村山市スポーツ協会 村山市スポーツ施設,施設案内,○,
+06208,村山市,https://murayama-spokyou.com/,一般財団法人 村山市スポーツ協会 村山市スポーツ施設,施設案内,○,S1と同内容(別ドメイン)
+06208,村山市,https://murayama-spokyou.com/gym,sun+Rosetta Murayama[村山市民体育館],施設案内,×,村山市民体育館の案内。GGは施設一覧の種目名に出るだけで、この施設自体はGGの会場ではない
 06210,天童市,https://www.city.tendo.yamagata.jp/lifeinfo/sports/2026akaneenjoy.pdf,2026年度あかねエンジョイクラブご案内,施設案内,○,
 06210,天童市,https://www.city.tendo.yamagata.jp/lifeinfo/sports/sports_shisetsu.html,スポーツ施設(天童市),,○,
+06210,天童市,https://www.tendocity-sports.or.jp/introduction/,天童市スポーツセンター,施設案内,○,
 06212,尾花沢市,https://www.city.obanazawa.yamagata.jp/files/original/2025122015545461686e52938.pdf,大会要項(花笠マラソン),,○,
 06302,中山町,https://www.town.nakayama.yamagata.jp/kanko_bunka/shizen/1245.html,最上川中山緑地,,○,
 06302,中山町,https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/817.html,中山町スポーツ協会専門部紹介,,○,
+06302,中山町,https://www.town.nakayama.yamagata.jp/kanko_bunka/syogaigakusyu_sports/moshikomi/index.html,グラウンド・ゴルフ場の申込,その他,×,見出しとリンク文のみで施設・日時などの内容なし
+06302,中山町,https://www.town.nakayama.yamagata.jp/kanko_bunka/syogaigakusyu_sports/moshikomi/902.html,最上川中山緑地(ひまわり)グラウンド・ゴルフ場「年間使用券購入」「コース独占使用」の申込受付について,料金表,○,
+06302,中山町,https://www.town.nakayama.yamagata.jp/sightseeing/miru_taiken/1758.html,最上川中山緑地(せせらぎ公園・各広場・ひまわりグラウンド・ゴルフ場),施設案内,○,
+06302,中山町,https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/265.html,最上川中山緑地グラウンド・ゴルフ場(ひまわりグラウンド・ゴルフ場)の利用再開について,施設案内,○,
+06302,中山町,https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/161.html,中山町スポーツ協会専門部紹介(中山町グラウンド・ゴルフ協会),団体紹介,○,
 06361,金山町,https://www.town.kaneyama.yamagata.jp/material/files/group/1/206.pdf,金山町行事予定カレンダー2026,年間予定,○,
+06361,金山町,https://www.town.kaneyama.yamagata.jp/material/files/group/1/gyoujiyotei2023.pdf,金山町行事予定カレンダー2023,年間予定,×,2023年の資料(期間外)。カレンダーの表が崩れ、地区行事(外沢・安沢・宮のGG大会)の日付と会場が確定できない
 06364,真室川町,https://www.town.mamurogawa.yamagata.jp/material/files/group/9/karennda-0804.pdf,令和8年4月行事予定カレンダー,,○,
 06364,真室川町,https://www.town.mamurogawa.yamagata.jp/material/files/group/6/2109taiikusisetusiyouryou.pdf,社会体育施設使用料一覧,施設案内,○,
 06426,三川町,https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.2.pdf,三川町スポーツ協会だより2月号,,○,
 06426,三川町,https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.5.pdf,三川町スポーツ協会だより2026年5月号,,○,
+06426,三川町,https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.2.pdf,スポーツ三川 2月号(No.358),広報誌,○,
 06428,庄内町,https://www.town.shonai.lg.jp/kurashi/shisetsu/undou/siteikannritaiikukann.files/210302_kome_sitei.pdf,指定経過,施設案内,○,
+06461,遊佐町,https://www.town.yuza.yamagata.jp/archive/contents-284,遊佐町総合運動公園「鳥海パノラマパーク」,施設案内,○,
+07201,福島市,https://www.sportspc.jp/,福島市スポーツ振興公社,施設案内,○,
 07203,郡山市,https://www.city.koriyama.lg.jp/soshiki/66/184991.html,第45回郡山市老人クラブ連合会グラウンド・ゴルフ大会,,○,
 07203,郡山市,https://www.city.koriyama.lg.jp/soshiki/66/197739.html,第46回郡山市老人クラブ連合会グラウンド・ゴルフ大会,,○,
 07203,郡山市,https://www.city.koriyama.lg.jp/site/manabi/117914.html,【東部地域公民館】「東部地区スポーツ大会」,,○,
+07203,郡山市,https://www.city.koriyama.lg.jp/soshiki/44/76678.html,「する・みる・支える・知る」スポーツ教育推進事業,その他,×,令和5年度(2023年)の実績で期間外。行徳小学校のGG体験(11月9・10日)のみ、会場は学校
+07203,郡山市,https://www.city.koriyama.lg.jp/site/kokokara-koriyama/56351.html,スポーツ用具の貸出,その他,×,GG用具などの貸出案内のみで、施設・大会・団体の記載なし
+07205,白河市,https://www.city.shirakawa.fukushima.jp/data/doc/1692244373_doc_132_0.pdf,第2期白河市スポーツ推進計画,計画,×,計画。アンケート集計と教室一覧のみ(日付なし)
 07207,須賀川市,https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawasportstaikai_kyougiitiran2.pdf,第59回須賀川市民スポーツ大会 開催競技一覧,,○,
+07207,須賀川市,https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawa_groundgolf.pdf,【開催要項】グラウンドゴルフ,大会要項,○,
+07207,須賀川市,https://www.city.sukagawa.fukushima.jp/bunka_sports/sports/1014939/1016460.html,第59回(令和8年度)須賀川市民スポーツ大会,大会要項,○,
 07212,南相馬市,https://www.city.minamisoma.lg.jp/material/files/group/15/itiran.pdf,スポーツ施設一覧,施設案内,○,
 07214,本宮市,https://www.city.motomiya.lg.jp/soshiki/51/golfopen.html,パークゴルフ場及び恵向公園グラウンド・ゴルフ場の再オープン,,○,
+07214,本宮市,https://www.city.motomiya.lg.jp/map/66.html,恵向公園,施設案内,○,
+07214,本宮市,https://www.city.motomiya.lg.jp/soshiki/51/20221026.html,市民グラウンドゴルフ大会 150人が参加,その他,×,2022年の大会結果(期間外)で、個人名の成績のみ
 07367,只見町,https://www.town.tadami.lg.jp/lifeguide/2026/03/23/calendar2026.pdf,生涯学習カレンダー,その他,×,月・日が表の崩れで確定できない
+07484,鮫川村,https://www.vill.samegawa.fukushima.jp/kosodate-kyoiku/sports/sports-dantai/page001063.html,特定非営利活動法人さめがわスポーツクラブ,団体紹介,×,総合型スポーツクラブの紹介で、GG教室・GG大会は名前のみ(日時・場所なし)。2018年更新
+07521,三春町,https://www.town.miharu.fukushima.jp/uploaded/attachment/16893.pdf,グラウンドゴルフやり方,その他,×,ルール解説のみ(施設・日時・団体なし)
 08201,水戸市,https://www.city.mito.lg.jp/page/2294.html,下入野健康増進センターのご案内,,○,
 08203,土浦市,https://www.city.tsuchiura.lg.jp/data/doc/1688350265_doc_47_0.pdf,施設の利用案内,施設案内,○,
+08203,土浦市,https://www.city.tsuchiura.lg.jp/data/doc/1603778318_doc_47_0.pdf,【市町村別】リーダーバンク登録指導者一覧,名簿,×,個人名の指導者名簿(GG指導者は個人。施設・日時・団体なし)
+08203,土浦市,https://www.city.tsuchiura.lg.jp/data/doc/1603778318_doc_47_1.pdf,【種目別】リーダーバンク登録指導者一覧,名簿,×,個人名の指導者名簿(GG指導者は個人。施設・日時・団体なし)
 08207,結城市,https://www.city.yuki.lg.jp/data/doc/1718351007_doc_114_0.pdf,鹿窪パンフレット,施設案内,○,
 08212,常陸太田市,https://www.city.hitachiota.ibaraki.jp/data/doc/1631685337_doc_116_0.pdf,新総合体育館整備基本設計業務プロポーザル実施要領,計画,×,プロポーザルの要領(計画)
 08214,高萩市,https://www.city.takahagi.ibaraki.jp/cal.php?mode=detail&lc=0&category=0&year=2026&month=11&day=4,イベントカレンダー(高萩市),,○,
+08214,高萩市,https://www.city.takahagi.ibaraki.jp/kankou/spot/shisetsu/page000110.html,さくら宇宙公園 | 高萩市公式ホームページ,施設案内,○,
 08215,北茨城市,https://shisetsu.mizuno.jp/m-7622/guide,施設利用|北茨城市スポーツ施設,,○,
+08215,北茨城市,https://www.city.kitaibaraki.lg.jp/docs/2023060900019/,北茨城市華川スポーツパーク | 北茨城市,施設案内,○,
 08216,笠間市,https://www.city.kasama.lg.jp/data/doc/1720058188_doc_70_0.pdf,いばらき県央地域広域利用施設ガイド,施設案内,○,
 08217,取手市,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/groundgolf2026.html,第27回取手市民グラウンドゴルフ大会,,○,
+08217,取手市,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/25groundgolf.html,第27回取手市民グラウンドゴルフ大会を開催しました,大会要項,○,
+08217,取手市,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/groundgolf2026.html,第27回取手市民グラウンドゴルフ大会を開催します,大会要項,○,
+08217,取手市,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/25groundgolf.html,第27回取手市民グラウンドゴルフ大会を開催しました(http版),大会要項,○,同内容(1行目のURLと重複)
 08220,つくば市,https://www.city.tsukuba.lg.jp/material/files/group/131/panhu2.pdf,つくば市の公園2,施設案内,○,
+08220,つくば市,https://tsukuba-wp.com/location/%e3%82%a8%e3%83%aa%e3%82%a2%ef%bd%83%e3%80%80%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89-2/,つくばウェルネスパーク エリアC スポーツフィールド(多目的広場),施設案内,○,
+08221,ひたちなか市,https://www.city.hitachinaka.lg.jp/_res/projects/default_project/_page_/001/009/378/newsports.pdf,ニュースポーツガイドブック(令和2年度版),その他,×,ルール解説のみ・令和2年度版(施設・日時・団体なし)
 08222,鹿嶋市,https://www.city.kashima.ibaraki.jp/site/kouminkan/91589.html,【はまなす公民館】健康増進部 グラウンドゴルフ大会,,○,
 08224,守谷市,https://www.city.moriya.ibaraki.jp/bunka_sports_shiminkatsudou/sports/1008050/1009252.html,守谷市グラウンドゴルフ大会 参加者募集中,,○,
+08224,守谷市,https://sports-moriya.com/,ホーム | 一般社団法人 守谷市スポーツ協会,その他,×,お知らせ一覧に大会名が出るだけ。内容は個別ページの行に集約
+08224,守谷市,https://sports-moriya.com/information,お知らせ・イベント情報 | 一般社団法人 守谷市スポーツ協会,その他,×,お知らせ一覧に大会名が出るだけ。内容は個別ページの行に集約
+08224,守谷市,https://sports-moriya.com/information/20260928/2302/,9/28(月)守谷市グラウンドゴルフ大会 開催について,大会要項,○,
 08228,坂東市,https://www.city.bando.lg.jp/page/page009745.html,坂東市グラウンドゴルフ場ネーミングライツ事業募集要領,,○,
+08232,神栖市,https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/002/360/ggkekka.pdf,グラウンド・ゴルフ競技結果,その他,×,都道府県対抗の順位表のみ(大会名・日付・会場なし)
+08232,神栖市,https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf,かみすスポーツクラブ会報2026年12月号,広報誌,○,
+08232,神栖市,https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202611.pdf,かみすスポーツクラブ会報2026年11月号,広報誌,○,
+08232,神栖市,https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/002/360/gaido.pdf,神栖市観戦ガイド,その他,×,2019年の国体観戦ガイド(過去の資料)
+08232,神栖市,https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/002/360/shiryouhen.pdf,資料編,その他,×,2019年国体の大会報告書の資料編(過去の資料)
+08232,神栖市,https://k-bssk-budoukan.sakura.ne.jp/event.html,事業/大会 | 神栖市武道館,年間予定,○,
 08234,鉾田市,https://www.city.hokota.lg.jp/data/doc/1555485587_doc_88_0.pdf,平成31年度鉾田市スポーツレクリエーション結果(男子),その他,×,成績表(古い年度)
 08234,鉾田市,https://www.city.hokota.lg.jp/data/doc/1555485587_doc_88_1.pdf,平成31年度鉾田市スポーツレクリエーション結果(女子),その他,×,成績表(古い年度)
 08234,鉾田市,https://www.city.hokota.lg.jp/data/doc/1776921438_doc_88_0.pdf,男子の部,その他,×,成績表で、大会名・日付・会場が本文に無い
 08234,鉾田市,https://www.city.hokota.lg.jp/data/doc/1776921442_doc_88_0.pdf,女子の部,その他,×,成績表で、大会名・日付・会場が本文に無い
 08234,鉾田市,https://www.city.hokota.lg.jp/data/doc/1747719354_doc_88_0.pdf,男子の部,その他,×,成績表で、大会名・日付・会場が本文に無い
 08234,鉾田市,https://www.city.hokota.lg.jp/data/doc/1747719358_doc_88_0.pdf,女子の部,その他,×,成績表で、大会名・日付・会場が本文に無い
+08234,鉾田市,https://www.city.hokota.lg.jp/page/page000819.html,鉾田市スポーツレクリエーション | 鉾田市公式ホームページ,大会要項,○,
 08236,小美玉市,https://www.city.omitama.lg.jp/0144/info-0000004138-0.html,小川グラウンドゴルフクラブ,,○,
+08236,小美玉市,https://www.city.omitama.lg.jp/manage/contents/upload/642e44dd58dd8.pdf,第4章 基本施策と基本方向,計画,×,スポーツ推進計画。GGは高齢者向け教室の一言のみで日付・会場なし
 08310,城里町,https://www.town.shirosato.lg.jp/kurashi/news-kurashi/page004002.html,グラウンドゴルフ無料開放日のお知らせ,,○,
+08310,城里町,https://www.town.shirosato.lg.jp/section.php?code=50,各課紹介 | 城里町公式ホームページ,施設案内,○,
+08443,阿見町,https://www.town.ami.lg.jp/cmsfiles/contents/0000017/17025/amisportsrun2026.pdf,あみスポーツフェスタ2026,大会要項,○,
+08521,八千代町,https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1617932457_doc_85_0.pdf,R04社会体育事業予定表,年間予定,×,2022年度の予定表(過去の資料)
 08542,五霞町,https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/kaiyou/page006301.html,丸池台グラウンド・ゴルフ場について,,○,
+08546,境町,https://www.town.ibaraki-sakai.lg.jp/page/page000615.html,グラウンドゴルフ大会 | 境町公式ホームページ,その他,×,2016年掲載の写真ページで、会場・日付(年)なし
+09201,宇都宮市,https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/015/893/hokuseibukihonhousin2.pdf,北西部地域体育施設整備基本方針,計画,○,
+09202,足利市,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,総合型地域スポーツクラブ | 足利市 公式ホームページ,団体紹介,○,
+09202,足利市,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000538.html,きたごうスポーツクラブ(北郷地区),団体紹介,○,
+09203,栃木市,https://www.city.tochigi.lg.jp/uploaded/attachment/65671.pdf,大平運動公園整備構想,その他,○,
+09203,栃木市,https://www.city.tochigi.lg.jp/site/culture/68649.html,令和5年度 岩舟公民館講座,その他,×,2023年度の過去の講座報告
+09203,栃木市,https://www.city.tochigi.lg.jp/site/culture/58083.html,令和4年度 岩舟公民館講座,その他,×,2022年度の過去の講座報告
 09204,佐野市,https://www.city.sano.lg.jp/material/files/group/52/r07_spcal.pdf,令和7年度スポーツカレンダー,年間予定,○,
+09208,小山市,https://www.city.oyama.tochigi.jp/kurashi/sports-shogaigakushu/sports/page000406.html,ニュースポーツ用具貸出しのご案内,その他,×,用具貸出の案内で、GGの場所・日時・団体の記載なし
 09209,真岡市,https://www.city.moka.lg.jp/material/files/group/33/R8sportskyousituitiran2.pdf,令和8年度スポーツ教室のご案内,,○,
+09210,大田原市,https://www.city.ohtawara.tochigi.jp/docs/2013082773432/file_contents/file_20263264134750_1.pdf,R08各種学級案内,その他,×,表が崩れ、GG講座がどの学級のものか・日時・会場が確定できない
+09210,大田原市,https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf,令和8年度公民館だより号外,広報誌,○,
 09211,矢板市,https://www.city.yaita.tochigi.jp/uploaded/attachment/23229.pdf,令和8年度矢板市スポーツ教室一覧,,○,
 09211,矢板市,https://www.city.yaita.tochigi.jp/site/kenkou/yaita-athletic-facilities.html,矢板市体育施設の使用方法,,○,
+09211,矢板市,https://www.city.yaita.tochigi.jp/uploaded/attachment/3996.pdf,矢板市スポーツツーリズム推進アクションプラン,計画,×,計画。GGは利用が増えているという一般的言及のみで、施設名・大会・団体が特定できない
 09213,那須塩原市,https://www.city.nasushiobara.tochigi.jp/material/files/group/56/r2supokyoukameidanntai.pdf,令和2年度那須塩原市スポーツ協会加盟団体一覧,団体紹介,○,
 09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6ad6c0f8aa088.pdf,グラウンド・ゴルフ大会結果(組合せ表),,○,
 09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6997e3c7904cd.pdf,さくら市スポーツ施設ストック最適化計画(概要版),施設案内,○,
+09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/68d0f8bb1210c.pdf,2025市民体育祭グラウンド・ゴルフ大会結果,大会要項,○,
+09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/688ff8f18b993.pdf,令和6年度さくら市スポーツ優秀選手,名簿,×,優秀選手名簿(個人の出場実績のみ、場所・日程の案内なし)
+09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6672409d536af.pdf,令和5年度さくら市スポーツ優秀選手,名簿,×,優秀選手名簿・過去(2024年以前)
+09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63e225723405e.pdf,令和4年度さくら市スポーツ優秀選手,名簿,×,優秀選手名簿・過去(2024年以前)
+09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/61f88ea2a9b1b.pdf,令和2年度さくら市スポーツ優秀選手,名簿,×,優秀選手名簿・過去(2024年以前)
+09214,さくら市,https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/61f88eaf5a4b1.pdf,令和元年度さくら市スポーツ優秀選手,名簿,×,優秀選手名簿・過去(2024年以前)
+09214,さくら市,https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p004710.html,さくら市20周年記念 さくら市民体育祭 大会結果,その他,○,
 09215,那須烏山市,https://www.city.nasukarasuyama.lg.jp/data/doc/1776852068_doc_116_0.pdf,【大桶運動公園】施設・備品台帳,施設案内,○,
 09215,那須烏山市,https://www.city.nasukarasuyama.lg.jp/data/doc/1776852257_doc_116_0.pdf,【緑地運動公園】施設・備品台帳,施設案内,○,
 09301,上三川町,https://www.town.kaminokawa.lg.jp/manage/contents/upload/69eab36f6189e.pdf,令和8年度スポーツイベント・教室一覧,,○,
+09301,上三川町,https://www.town.kaminokawa.lg.jp/manage/contents/upload/6997f49d662fe.pdf,実施要項,大会要項,○,
+09386,高根沢町,https://www.town.takanezawa.tochigi.jp/learning/sports/petanque/2023-0421-1058-99.html,ペタンク、カローリング、グラウンド・ゴルフ出前講座 | 高根沢町,その他,○,
+09386,高根沢町,https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/2024-0528-1517-99.html,ニュースポーツ大会 | 高根沢町 ニュースポーツ大会結果,その他,○,
 09411,那珂川町,https://www.town.tochigi-nakagawa.lg.jp/manage/contents/upload/694901dae8f1e.pdf,体育施設(馬頭西体育館・大山田体育館・小川南体育館)の利用予定,年間予定,○,
 10202,高崎市,https://www.city.takasaki.gunma.jp/page/2546.html,京目公園グラウンドゴルフ場,,○,
 10202,高崎市,https://www.city.takasaki.gunma.jp/page/4897.html,川浦グラウンドゴルフ場,,○,
 10202,高崎市,https://www.city.takasaki.gunma.jp/site/jougesuidou/1994.html,阿久津水処理センター多目的グラウンド,,○,
+10202,高崎市,https://www.city.takasaki.gunma.jp/page/1592.html,スポーツ施設紹介 - 高崎市公式ホームページ(スポーツ課),施設案内,○,
+10202,高崎市,https://www.city.takasaki.gunma.jp/page/6430.html,箕郷地区のスポーツ大会・イベント - 高崎市公式ホームページ(箕郷支所),年間予定,○,
 10203,桐生市,https://www.city.kiryu.lg.jp/shisetsu/sports/kouen/1010089.html,さくら遊園(グラウンドゴルフ場) 施設案内,,○,
+10203,桐生市,https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html,スポーツ施設一覧|桐生市ホームページ,施設案内,○,
+10203,桐生市,https://www.city.kiryu.lg.jp/shisetsu/kouen/1018377.html,さくら遊園におけるグラウンドゴルフ用具の貸出し|桐生市ホームページ,施設案内,○,
 10204,伊勢崎市,https://www.city.isesaki.lg.jp/material/files/group/34/azumaryoukin.pdf,新料金表,施設案内,○,
 10204,伊勢崎市,https://www.city.isesaki.lg.jp/material/files/group/34/R1-10-1.pdf,新料金表,施設案内,○,
 10204,伊勢崎市,https://www.city.isesaki.lg.jp/kanko_bunka_sports/sports/sportsshisetsu_yagaikatsudoshisetsu/15759.html,グラウンドゴルフ場・ゲートボール場(伊勢崎市),,○,
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/material/files/group/34/azuma_new.pdf,新利用料金表(あずま運動施設),料金表,○,
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/material/files/group/34/R1-10-1-.pdf,令和元年10月1日からの新料金表(境運動施設),料金表,○,
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/material/files/group/34/ikenbosyu_sportssinkoukasyokansisetukobetuiestukeikakuan.pdf,伊勢崎市スポーツ振興課所管施設個別施設計画(案),計画,×,計画(案)。GG場は施設名の一覧のみ
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/17472.html,グラウンドゴルフ場・ゲートボール場/伊勢崎市,施設案内,○,
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/soshiki/kensui/sport/sisetukanri/shisetsu/1462.html,グラウンドゴルフ場・ゲートボール場/伊勢崎市(同内容の別URL),施設案内,○,
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/15443.html,あずま運動施設管理事務所,施設案内,×,管理施設名の一覧のみ(GG場の詳細は17472.htmlの行に反映)
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/soshiki/kensui/sport/undousisetu/1403.html,あずま運動施設管理事務所(別URL),施設案内,×,管理施設名の一覧のみ(重複)
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/15444.html,境運動施設管理事務所,施設案内,×,管理施設名の一覧のみ(GG場の詳細は17472.htmlの行に反映)
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/soshiki/kensui/sport/undousisetu/1882.html,境運動施設管理事務所(別URL),施設案内,×,管理施設名の一覧のみ(重複)
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/15446.html,赤堀運動施設管理事務所,施設案内,×,管理施設名の一覧のみ(GG場の詳細は17472.htmlの行に反映)
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/soshiki/kensui/sport/undousisetu/2560.html,赤堀運動施設管理事務所(別URL),施設案内,×,管理施設名の一覧のみ(重複)
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/soshiki/kensui/sport/sisetukanri/9832.html,伊勢崎市スポーツ振興課所管施設個別施設計画,計画,×,計画の案内ページ。施設名の一覧のみ
 10205,太田市,https://www.city.ota.gunma.jp/uploaded/life/14172_60132_misc.pdf,太田市スポーツ施設ストック適正化計画,施設案内,○,
 10205,太田市,https://www.city.ota.gunma.jp/site/home-town-ota/1115.html,渡良瀬スポーツ広場グラウンドゴルフ場,,○,
 10205,太田市,https://www.city.ota.gunma.jp/site/home-town-ota/1133.html,利根グラウンドゴルフ場,,○,
+10205,太田市,https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf,報告書2025(PDF版),広報誌,○,
+10205,太田市,https://www.city.ota.gunma.jp/site/home-town-ota/1013832.html,太田市スポーツ施設一覧(スポーツ施設管理課),施設案内,○,
 10206,沼田市,https://www.city.numata.gunma.jp/event/taiiku/1009428.html,令和6年度 第32回沼田市民グラウンド・ゴルフ大会,,○,
 10206,沼田市,https://www.city.numata.gunma.jp/event/taiiku/1016166.html,【中止】令和7年度 第33回沼田市民グラウンド・ゴルフ大会,,○,
 10206,沼田市,https://www.city.numata.gunma.jp/event/taiiku/1018133.html,令和8年度 第34回沼田市民グラウンド・ゴルフ大会,,○,
+10206,沼田市,https://www.city.numata.gunma.jp/shisetsu/taiiku/1001645.html,施設案内 ニュースポーツ広場|沼田市公式ホームページ,施設案内,○,
+10206,沼田市,https://www.city.numata.gunma.jp/event/taiiku/index.html,スポーツ振興課(行事一覧)|沼田市公式ホームページ,その他,×,行事名の一覧のみ(日付・会場なし)
 10207,館林市,https://www.city.tatebayashi.gunma.jp/s094/map/050/20201105162456.html,城沼グラウンドゴルフ場,,○,
 10208,渋川市,https://www.city.shibukawa.lg.jp/manage/contents/upload/677b863145dd0.pdf,有料公園施設利用料金一覧,施設案内,○,
+10208,渋川市,https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001531.html,渋川市伊香保屋外運動場 | 渋川市公式ホームページ,施設案内,○,
 10209,藤岡市,https://www.city.fujioka.gunma.jp/kanko_bunka_sports/sports/3/3/10220.html,令和8年度藤岡市民初心者グラウンドゴルフ教室,,○,
 10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/10358.html,第35回藤岡市民春季グラウンドゴルフ大会,,○,
 10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/10407.html,第17回藤岡市長杯グラウンドゴルフ大会,,○,
 10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9600.html,第57回藤岡市民総合体育大会兼第35回藤岡市民秋季グラウンドゴルフ大会,,○,
+10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/3/10219.html,【終了しました】令和8年度藤岡市民初心者グラウンドゴルフ教室/藤岡市,大会要項,○,
+10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/index.html,その他のスポーツ/藤岡市,その他,×,大会名の一覧のみで日付・会場が無い
+10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/11042.html,第35回藤岡市民秋季グラウンドゴルフ大会(結果)/藤岡市,大会要項,○,
+10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/10088.html,第55回藤岡市民総合体育大会兼第33回藤岡市民秋季グラウンドゴルフ大会(結果)/藤岡市,その他,×,過去(2024年)の大会結果
+10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9474.html,第17回藤岡市長杯グラウンドゴルフ大会(結果)/藤岡市,大会要項,○,
+10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9446.html,第35回藤岡市民春季グラウンドゴルフ大会(結果)/藤岡市,大会要項,○,
+10209,藤岡市,https://www.city.fujioka.gunma.jp/kanko_bunka_sports/sports/3/1/3/index.html,その他のスポーツに関して/藤岡市,その他,×,大会名の一覧のみで日付・会場が無い
+10209,藤岡市,https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9561.html,【終了しました】第23回藤岡市ふれあいスポーツフェスティバル/藤岡市,大会要項,○,
 10211,安中市,https://www.city.annaka.lg.jp/page/2396.html,市内スポーツ施設案内(安中市),,○,
 10211,安中市,https://www.city.annaka.lg.jp/page/2397.html,松井田地域・安中市総合運動公園スポーツ施設,,○,
+10211,安中市,https://www.city.annaka.lg.jp/page/2390.html,安中地域スポーツ施設-グラウンド- - 安中市ホームページ,施設案内,○,
+10211,安中市,https://www.city.annaka.lg.jp/page/2391.html,安中地域スポーツ施設-グラウンド紹介- - 安中市ホームページ,施設案内,○,
 10212,みどり市,https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/003/762/syakai.pdf,社会体育施設利用の手引(令和8年度),施設案内,○,
+10212,みどり市,https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/002/649/1002649_000.pdf,みどり市スポーツ推進計画(中間見直し),計画,×,計画(稼働率・統廃合の記述で、施設の利用案内ではない。施設は施設ページから取る)
+10212,みどり市,https://www.city.midori.gunma.jp/shisetsu/1001688/1003758.html,笠懸グラウンド(チームアールグラウンド) |群馬県みどり市,施設案内,○,
+10212,みどり市,https://www.city.midori.gunma.jp/shisetsu/1001673/1003763.html,社会体育施設の利用申込と利用料 |群馬県みどり市,施設案内,○,
+10212,みどり市,https://midoricity-sports.jp/pub/event.html,行事予定|みどり市スポーツ協会|群馬県みどり市,年間予定,○,
+10344,榛東村,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000396.html,グラウンドゴルフ | 榛東村公式ホームページ,その他,×,競技の説明のみ(場所・日時・団体なし)
 10345,吉岡町,https://www.town.yoshioka.lg.jp/kosodate/pdf/78bd1cad38a381c0b9ab51aea85ce5a5_1.pdf,施設のご案内,施設案内,○,
+10421,中之条町,https://www.town.nakanojo.gunma.jp/soshiki/15/1029.html,スポーツ行事一覧(令和5年度) - 中之条町公式サイト,年間予定,×,過去(令和5年度=2023年度)の行事一覧
 10424,長野原町,https://www.town.naganohara.gunma.jp/development/?content=329,川原畑グラウンド・ゴルフ場の利用案内について,,○,
 10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R08_kyositsutaikai.pdf,各種大会・教室開催要項(令和8年4月時点),,○,
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/sportssisetushokai/files/01/groundgolf_04.pdf,グラウンドゴルフ場使用許可申請書 (49KB),その他,×,様式(申請書)。施設情報は施設ページから取る
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R6_05.pdf,5月カレンダー (217KB),年間予定,×,過去(令和6年=2024年)のカレンダー
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/SUPOKYOcalender_R6.pdf,各種大会・教室等開催要項(4月時点) (4309KB),年間予定,×,過去(令和6年度=2024年度)の開催要項
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R5_05.pdf,5月カレンダー (102KB),年間予定,×,過去(令和5年=2023年)のカレンダー
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R5.pdf,各種大会・教室等開催要項(4月,年間予定,×,過去(令和5年度=2023年度)の開催要項
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R4_05.pdf,5月カレンダー (98KB),年間予定,×,過去(令和4年=2022年)のカレンダー
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/sportssisetushokai/2017-0309-1343-1.html,総合運動公園内のスポーツ施設|教育・文化・スポーツ |群馬県昭和村公式ホームページ,施設案内,○,
+10448,昭和村,https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/2017-0323-1529-1.html,各スポーツ施設・照明施設の料金表|教育・文化・スポーツ |群馬県昭和村公式ホームページ,料金表,○,
 10449,みなかみ町,https://www.town.minakami.gunma.jp/life/10bunka_sports/shakaitaiiku/files/20260513_taikaikyousituyoteihyou.pdf,令和8年度みなかみ町スポーツ大会・各スポーツ教室年間予定表,,○,
+10449,みなかみ町,https://www.town.minakami.gunma.jp/politics/13sisetu/taiiku/2026-0515-1734-71.html,月夜野多目的広場 | みなかみ町,施設案内,○,
 10464,玉村町,https://www.town.tamamura.lg.jp/docs/2018052200314/,玉村町グラウンド・ゴルフ場/スポーツ施設,,○,
 10464,玉村町,https://www.town.tamamura.lg.jp/docs/2024040800022/,令和8年度玉村町スポーツ行事一覧,,○,
+10522,明和町,https://www.town.meiwa.gunma.jp/material/files/group/13/HP_R8taiikugyouji.pdf,令和8年度明和町社会体育行事計画表 (PDFファイル: 475.8KB),年間予定,○,
 11100,さいたま市,https://www.city.saitama.lg.jp/002/001/014/002/p054156.html,さいたま市宝来グラウンド・ゴルフ場,,○,
+11100,さいたま市,https://www.city.saitama.lg.jp/004/006/013/002/006/p083137.html,レクリエーションフェスティバルについて,大会要項,○,
+11100,さいたま市,https://www.city.saitama.lg.jp/008/002/001/p001746.html,屋外スポーツ施設の利用について,施設案内,○,
+11100,さいたま市,https://www.city.saitama.lg.jp/004/006/005/p018852.html,さいたま市の臨時グラウンド一覧,施設案内,○,
+11202,熊谷市,https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/980/kyogikai2_gaiyo.pdf,第2回会議の概要(荒川公園周辺再整備基本計画策定協議会),計画,×,再整備計画の協議会概要。委員の発言にGGが出るだけで施設・日時の案内なし
+11202,熊谷市,https://www.city.kumagaya.lg.jp/kanko/sports/1004986/1004988.html,熊谷市スポレクフェスティバル,大会要項,○,
+11202,熊谷市,https://www.city.kumagaya.lg.jp/kumagaya/1005730.html,施設&マップ,施設案内,○,
 11206,行田市,https://www.city.gyoda.lg.jp/material/files/group/44/taiikusisetubihin.pdf,体育施設備品台帳,その他,×,備品台帳の用具の記載
+11206,行田市,https://www.city.gyoda.lg.jp/material/files/group/63/r7sposhngikaikaigiroku.pdf,令和7年度第1回行田市スポーツ推進審議会 会議録,計画,×,会議録。委員発言にグランドゴルフが出るだけで大会・施設・団体の案内なし
 11207,秩父市,https://www.city.chichibu.lg.jp/secure/19685/p16～p22.pdf,スポーツ施設一覧,施設案内,○,
+11208,所沢市,https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/bunkakyoyo/sports/gakkoukaihoukyuusinoosirase.files/R8gakkoukaihousisetu.syumokuitirann.pdf,学校体育施設開放事業 開放校一覧,施設案内,×,表が崩れ、校庭の種目(グランドゴルフ)と学校名の対応が確定できない
+11208,所沢市,https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227155800789.html,サークル一覧 うしぬま荘(老人福祉センター),団体紹介,○,
 11210,加須市,https://www.city.kazo.lg.jp/iryo_hukushi/sports/2/38526.html,大利根ファミリーグラウンドゴルフ場,,○,
+11210,加須市,https://www.city.kazo.lg.jp/kanko_sports/sports/2/34441.html,大利根ファミリーグラウンドゴルフ場,施設案内,○,
+11210,加須市,https://www.city.kazo.lg.jp/iryo_hukushi/sports/2/38517.html,騎西地域内屋外スポーツ施設,施設案内,○,
+11210,加須市,https://www.city.kazo.lg.jp/kanko_sports/sports/2/34431.html,騎西地域内屋外スポーツ施設(別URL・同内容),施設案内,○,
 11211,本庄市,https://www.city.honjo.lg.jp/material/files/group/53/R8dantai.pdf,令和8年度定期利用登録団体紹介一覧,団体紹介,○,
+11211,本庄市,https://www.city.honjo.lg.jp/material/files/group/53/rec13.pdf,レクリエーション本庄第13号(令和3年3月15日発行),広報誌,×,令和3年(2021年)発行の過去資料(2024年以前)
+11211,本庄市,https://www.city.honjo.lg.jp/material/files/group/53/rec8.pdf,レクリエーション本庄第8号(平成23年3月15日発行),広報誌,×,平成23年(2011年)発行の過去資料(2024年以前)
+11211,本庄市,https://www.city.honjo.lg.jp/material/files/group/53/rec7.pdf,レクリエーション本庄第7号(平成21年3月15日発行),広報誌,×,平成21年(2009年)発行の過去資料(2024年以前)
+11211,本庄市,https://www.city.honjo.lg.jp/material/files/group/30/rec6.pdf,レクリエーション本庄第6号(平成19年3月15日発行),広報誌,×,平成19年(2007年)発行の過去資料(2024年以前)
+11211,本庄市,https://www.city.honjo.lg.jp/material/files/group/53/rec3.pdf,レクリエーション本庄第3号(平成13年11月15日発行),広報誌,×,平成13年(2001年)発行の過去資料(2024年以前)
+11211,本庄市,https://www.city.honjo.lg.jp/material/files/group/53/rec2.pdf,レクリエーション本庄第2号(平成11年10月15日発行),広報誌,×,平成11年(1999年)発行の過去資料(2024年以前)
 11212,東松山市,https://www.city.higashimatsuyama.lg.jp/site/circle/1952.html,平野グラウンド・ゴルフクラブ,,○,
 11212,東松山市,https://www.city.higashimatsuyama.lg.jp/site/circle/25953.html,野本グラウンドゴルフ愛好会,,○,
+11212,東松山市,https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html,令和8年度スポーツイベント写真集 - 東松山市公式ホームページ,広報誌,○,
+11214,春日部市,https://www.city.kasukabe.lg.jp/material/files/group/67/supokasusaisinn1.pdf,令和8年度スポーツ春日部PDF,年間予定,○,
 11215,狭山市,https://www.city.sayama.saitama.jp/shisei/shisetsu/sports/okugaiundoshisetsu/annai/00_manual.files/R8.10.1.pdf,屋外運動施設利用の手引き,施設案内,○,
+11215,狭山市,https://www.city.sayama.saitama.jp/shisei/shisetsu/kominkan/sayamadai/kakonodayori/tayori202005.html,2014~2019年度の狭山台公民館・地区センターだより,広報誌,×,2014〜2019年度の過去の公民館だより目次(2024年以前)。GG大会・実習会の記載はあるが過去
 11216,羽生市,https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/h30_youkou.pdf,運動会要項,その他,×,運動会の種目の一文のみ
 11216,羽生市,https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/30kaiyoukou.pdf,運動会要項,その他,×,運動会の種目の一文のみ
 11216,羽生市,https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/29youkou.pdf,運動会要項,その他,×,運動会の種目の一文のみ
+11216,羽生市,http://www.hanyu-gym.com/,ホーム - 羽生市体育館 What's New,年間予定,○,
 11217,鴻巣市,https://www.city.kounosu.saitama.jp/site/konosu-education/2206.html,鴻巣市グラウンド・ゴルフ協会,,○,
 11218,深谷市,https://www.city.fukaya.saitama.jp/kurashi/sports/sports/shisetsu/1545803280715.html,川本グラウンド・ゴルフ場,,○,
 11222,越谷市,https://www.city.koshigaya.saitama.jp/kurashi_shisei/kosodate/supotu/taiikusai/files/r8_gg_result.pdf,グラウンド・ゴルフ大会(結果表),大会要項,○,
 11222,越谷市,https://www.city.koshigaya.saitama.jp/kurashi_shisei/kosodate/supotu/event/files/reku_gg_r8.html,第39回グラウンド・ゴルフ大会(越谷市),,○,
 11223,蕨市,https://www.city.warabi.saitama.jp/_res/projects/default_project/_page_/001/002/225/2025-1.pdf,令和7年度第1回スポーツ推進審議会会議録,その他,×,会議録
+11224,戸田市,https://www.city.toda.saitama.jp/uploaded/attachment/69537.pdf,会議資料(スポーツ実態調査の調査票),その他,×,アンケート調査票の選択肢にグラウンドゴルフの語があるだけ
+11224,戸田市,https://www.city.toda.saitama.jp/uploaded/attachment/72549.pdf,会議資料(陸上競技場の整備検討),計画,×,会議資料。団体の要望にグラウンドゴルフ協会の名が出るだけで場所・日時なし
 11225,入間市,https://www.city.iruma.saitama.jp/material/files/group/39/081029toyooka.pdf,(10月29日時点)豊岡地区11月日程表(学校開放予約一覧),年間予定,○,
+11225,入間市,https://www.city.iruma.saitama.jp/material/files/group/39/toyookaaaa.pdf,(11月30日時点)豊岡地区日程表,施設案内,○,
 11231,桶川市,https://www.city.okegawa.lg.jp/material/files/group/57/sportskyokai_70kinenshi.pdf,桶川市スポーツ協会70周年記念誌,団体紹介,○,
 11231,桶川市,https://www.city.okegawa.lg.jp/material/files/group/57/suposuidayori45.pdf,スポーツ推進委員だより第45号,広報誌,○,
 11231,桶川市,https://www.city.okegawa.lg.jp/material/files/group/57/R8_3.pdf,スポーツ推進委員だより第49号,,○,
+11231,桶川市,https://www.city.okegawa.lg.jp/material/files/group/57/sposuidayori43.pdf,スポーツ推進委員だより 第43号(令和5年3月発行),広報誌,×,過去(2022年度)の資料。シルバーレク大会2022-09-25・シルバーニュースポーツ教室の実施報告
+11231,桶川市,https://www.city.okegawa.lg.jp/material/files/group/40/dai34.pdf,スポーツ推進委員だより 第34号(平成29年3月発行),広報誌,×,過去(2016年度)の資料
 11233,北本市,https://www.city.kitamoto.lg.jp/material/files/group/5/26382210.pdf,わくわくハッピー市民活動フェスタチラシ,その他,×,婦人会の活動紹介の一文のみ
+11233,北本市,https://www.city.kitamoto.lg.jp/material/files/group/25/R6groundgolf.pdf,グラウンドゴルフ協会,団体紹介,○,
 11234,八潮市,https://yashio-groundgolf.jimdofree.com/大会開催要項-クラブ対抗-選手権各大会要項/,令和6年度 八潮市グラウンド・ゴルフ大会要項,,○,
 11234,八潮市,https://yashio-groundgolf.jimdofree.com/令和８年度大会成績表/,令和8年度 クラブ対抗交歓大会 順位,,○,
+11234,八潮市,https://www.city.yashio.lg.jp/kurashi/sports_rec/dantai/reku.html,八潮市レクリエーション協会/八潮市,団体紹介,○,
+11234,八潮市,https://yashio-groundgolf.jimdofree.com/,令和8年度(2026)各大会受付日程,大会要項,○,
+11234,八潮市,https://yashio-groundgolf.jimdofree.com/八潮市グラウンド-ゴルフ協会規約/,八潮市グラウンド・ゴルフ協会規約,その他,×,規約・規程(役員・会計)のみ
+11234,八潮市,https://yashio-groundgolf.jimdofree.com/令和7-年度2025-大会成績/,令和7年度 大会成績,その他,×,成績表のみ(大会名・日付はあるが会場が無い)
+11234,八潮市,https://yashio-groundgolf.jimdofree.com/グラウンド-ゴルフスポーツ教室/,第1回 グラウンド・ゴルフ スポーツ教室成績(参考資料),その他,×,成績表のみ(日付・会場なし)
 11239,坂戸市,https://www.city.sakado.lg.jp/uploaded/life/57802_121390_misc.pdf,第25回坂戸市民スポーツフェスティバルプログラム,大会要項,○,
 11239,坂戸市,https://www.city.sakado.lg.jp/uploaded/attachment/22573.pdf,公園利用案内,施設案内,○,
 11239,坂戸市,https://www.city.sakado.lg.jp/uploaded/attachment/33460.pdf,申込書(第49回),,○,
 11239,坂戸市,https://www.city.sakado.lg.jp/uploaded/attachment/32014.pdf,申込書(第48回),,○,
 11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/16/55741.html,第40回入西地区グラウンド・ゴルフ大会,,○,
 11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/16/59070.html,第39回入西地区グラウンド・ゴルフ大会,,○,
+11239,坂戸市,https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf,かかし令和8年4月号(浅羽野地域交流センターだより),広報誌,○,
+11239,坂戸市,https://www.city.sakado.lg.jp/life/1/16/85/,スポーツ - 坂戸市ホームページ,その他,×,お知らせ一覧にGG大会の題名が並ぶだけ(日時・会場なし)
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/54885.html,第49回グラウンドゴルフ大会を開催します,大会要項,○,
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/52456.html,第48回グラウンドゴルフ大会を開催します,大会要項,○,
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/48058.html,第47回グラウンドゴルフ大会を開催します,大会要項,×,過去(2024年11月)の大会案内
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/45056.html,第46回グラウンドゴルフ大会を開催します,大会要項,×,過去(2024年6月)の大会案内
+11239,坂戸市,https://www.city.sakado.lg.jp/life/1/16/84/,生涯学習・催し・教室 - 坂戸市ホームページ,その他,×,お知らせ一覧にGG大会の題名が並ぶだけ(日時・会場なし)
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/55311.html,第49回グラウンド・ゴルフ大会は中止となりました,その他,○,
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/53097.html,第48回グラウンド・ゴルフ大会を開催しました,その他,○,
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/48673.html,第47回グラウンドゴルフ大会を開催しました,その他,×,過去(2024年11月)の開催報告
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/46062.html,第46回グラウンドゴルフ大会を開催しました,その他,×,過去(2024年6月)の開催報告
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/41525.html,第45回グラウンドゴルフ大会を開催しました,その他,×,過去(2023年11月)の開催報告
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/54/498.html,坂戸市北坂戸地域交流センター,年間予定,○,
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/56/46082.html,【開催結果】令和6年度かるかや大学・浅羽野,その他,×,過去(2024年10月)の開催報告
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/51/,三芳野地域交流センター,その他,×,お知らせ一覧にGG大会の題名が並ぶだけ(日時・会場なし)
+11239,坂戸市,https://www.city.sakado.lg.jp/soshiki/16/,入西地域交流センター,その他,×,お知らせ一覧に入西地区GG大会の題名があるだけ(日時・会場なし)
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/85.pdf,令和7年(2025年)1月発行スポーツ幸手第85号(PDFファイル:3.9MB),広報誌,×,過去の大会結果報告・成績表のみ(行事の案内ではない、2025年1月発行で対象は2024年の結果)
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/83.pdf,令和6年(2024年)1月発行スポーツ幸手第83号(PDFファイル:5MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/80.pdf,令和4年(2022年)8月発行スポーツ幸手第80号(PDFファイル:3.2MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/sports_satte_78.pdf,令和3年(2021年)8月発行No78(PDFファイル:2.5MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/sport77.pdf,令和3年(2021年)1月発行No77(PDFファイル:5.3MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/sport76.pdf,令和2年(2020年)1月発行No76(PDFファイル:2.7MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/spot75.pdf,令和元年(2019年)8月発行No75(PDFファイル:4.3MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/sportssatte74.pdf,平成31年(2019年)1月発行No74(PDFファイル:2.8MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/27/73.pdf,平成30年(2018年)8月発行No73(PDFファイル:4.4MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/28/72.pdf,平成30年(2018年)1月発行No72(PDFファイル:3.6MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/28/71.pdf,平成29年(2017年)8月発行No71(PDFファイル:3.9MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/28/69.pdf,平成28年(2016年)8月発行No69(PDFファイル:3.5MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/28/68.pdf,平成28年(2016年)1月発行No68(PDFファイル:4.7MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/28/67.pdf,平成27年(2015年)8月発行No67(PDFファイル:2MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/28/66.pdf,平成27年(2015年)1月発行No66(PDFファイル:3.1MB),広報誌,×,過去(2024年以前)の広報誌
+11240,幸手市,https://www.city.satte.lg.jp/material/files/group/28/65.pdf,平成26年(2014年)8月発行No65(PDFファイル:2.4MB),広報誌,×,過去(2024年以前)の広報誌
+11242,日高市,https://www.city.hidaka.lg.jp/culture_sports/1/3591.html,体育施設開放/日高市ホームページ,施設案内,○,
+11242,日高市,https://www.city.hidaka.lg.jp/soshiki/kyoiku/shogaigakushu/shiminsupotsu/supotsu/1098.html,体育施設開放/日高市ホームページ(同内容の別URL),施設案内,○,
 11243,吉川市,"https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261102-114024.pdf",2026年11月イベントカレンダー,年間予定,○,
 11243,吉川市,"https://www.city.yoshikawa.saitama.jp/index.cfm/26,107298,143,771,html",第11回グラウンドゴルフ大会参加者募集中,,○,
+11243,吉川市,"https://www.city.yoshikawa.saitama.jp/index.cfm/26,951,c,html/951/20261201-103233.pdf",小学校(校庭)予定表.pdf,施設案内,○,
 11245,ふじみ野市,https://www.city.fujimino.saitama.jp/material/files/group/18/R7_fujiminocity_sports.pdf,令和7年度ふじみ野市のスポーツ,施設案内,○,
 11245,ふじみ野市,https://www.city.fujimino.saitama.jp/shinojoho/shisetsuannai/sportsshisetsu/5614.html,ゲートボール場、グラウンド・ゴルフ場(ふじみ野市),,○,
 11246,白岡市,https://www.city.shiraoka.lg.jp/material/files/group/45/2026sportskawaraban.pdf,スポーツかわら版(2026年),広報誌,○,
 11324,三芳町,https://www.town.saitama-miyoshi.lg.jp/study/sports/documents/r8sportsas.soukai.pdf,令和8年度総会資料,団体紹介,○,
 11326,毛呂山町,https://www.town.moroyama.saitama.jp/material/files/group/26/SKMBT_C284e17091414231.pdf,毛呂山総合公園パンフレット(裏),施設案内,○,
 11327,越生町,https://www.town.ogose.saitama.jp/material/files/group/7/R6kenkoudukurinenkanhoukokumihonn.pdf,健康づくり地区活動記録の提出について,その他,×,提出様式の記入例
+11342,嵐山町,https://www.town.ranzan.saitama.jp/0000007571.html,『町民スポーツの日』嵐山町ヘルシースポーツ・フェスティバルについて,大会要項,○,
+11369,東秩父村,https://www.vill.higashichichibu.saitama.jp/soshiki/09/taiikushisetsu.html,体育施設利用案内 - 東秩父村役場ホームページ,施設案内,○,
 12100,千葉市,https://www.city.chiba.jp/shimin/seikatsubunka/sports/nakatasupo-tusennta-.html,中田スポーツセンター,,○,
+12100,千葉市,https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html,健康づくりのための運動自主グループのご案内(花見川区),団体紹介,○,
+12100,千葉市,https://www.city.chiba.jp/midori/hokenfukushi/kenko/undogroup.html,健康づくりのための運動自主グループの紹介(緑区),団体紹介,○,
+12100,千葉市,http://www.city.chiba.jp/shimin/seikatsubunka/sports/nakatasupo-tusennta-.html,中田スポーツセンター(球技場・多目的運動場・野球場・庭球場・グラウンドゴルフ場),施設案内,○,
+12203,市川市,https://www.city.ichikawa.lg.jp/page/4758.html,市川市スポーツ推進委員による軽スポーツ教室開催!,年間予定,○,
 12205,館山市,https://www.city.tateyama.chiba.jp/sports/page100700.html,館山市スポーツ少年団親子グラウンドゴルフ大会が開催!,,○,
 12207,松戸市,https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/shingikai/sportssingikai.files/shiryo04-4-1.pdf,スポーツ施設の資料,施設案内,○,
 12207,松戸市,https://www.city.matsudo.chiba.jp/shisetsu-guide/setsubi_sport/ground-golf.html,グラウンド・ゴルフ、ゲートボール場(松戸市),,○,
 12207,松戸市,https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/yagiri.html,矢切・東部「健康松戸21応援団」,,○,
+12207,松戸市,https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/sendabori_sports.files/riyouru-ru_R8.11.1.pdf,千駄堀多目的スポーツ広場 利用ルール(令和8年11月1日),施設案内,○,
+12207,松戸市,https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf,松戸市スポーツ施設整備方針(概要版),計画,○,
+12207,松戸市,https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/sendabori_sports.html,千駄堀多目的スポーツ広場|松戸市,施設案内,○,
+12207,松戸市,https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/sougousportclub.html,総合型地域スポーツクラブ|松戸市,団体紹介,×,総合型クラブの種目の一つとして言及、2020年更新・平成30年時点で、GGの活動場所・日時が確定できない
 12208,野田市,https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/069/R8sekiyadopa-kumoxtupusugoruhuzyouhuxtutosaruzyou.pdf,令和8年度施設利用予約状況(体育館、グラウンド・ゴルフ場、フットサル場),,○,
 12208,野田市,https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/069/r7sekiyadopa-kumoxtupusu.goruhuzyou.huxtutosaruzyou.pdf,令和8年度施設利用予約状況,施設案内,○,
 12208,野田市,https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/076/R8hukudayakyuuzyou.pdf,令和8年度施設利用予約状況【福田運動場】,,○,
+12208,野田市,https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/R8ziyuuoohirobashibahuhirobakasennzikihiroba.pdf,令和8年度施設利用予約状況(自由大広場、芝生広場),年間予定,○,
+12208,野田市,https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/r7ziyuuoohiroba.shibahuhiroba.kasennzikihiroba.pdf,令和7年度施設利用予約状況(自由大広場、芝生広場),年間予定,○,
+12208,野田市,https://www.city.noda.chiba.jp/shisetsu/kouen/1001069.html,関宿パークMOPS(関宿総合公園)|野田市ホームページ,施設案内,○,
 12213,東金市,https://www.city.togane.chiba.jp/cmsfiles/contents/0000005/5830/siryou.pdf,資料編(スポーツ施設),施設案内,○,
+12216,習志野市,https://www.city.narashino.lg.jp/material/files/group/29/09879232.pdf,グラウンドゴルフ(PDFファイル:122.9KB),その他,×,競技の説明と貸出セットの一覧のみ。場所・日時・団体の記載がない
 12217,柏市,https://www.city.kashiwa.lg.jp/documents/34867/04kashiwa4shou.pdf,柏第四小学校(学校開放),,○,
 12217,柏市,https://www.city.kashiwa.lg.jp/documents/34867/05kashiwa5shou.pdf,柏第五小学校(学校開放),,○,
 12217,柏市,https://www.city.kashiwa.lg.jp/documents/34867/14kashiwa8shou.pdf,柏第八小学校(学校開放),,○,
@@ -188,111 +454,304 @@
 12217,柏市,https://www.city.kashiwa.lg.jp/documents/34867/27sakainehigashishou.pdf,酒井根東小学校(学校開放),,○,
 12217,柏市,https://www.city.kashiwa.lg.jp/documents/34867/38takayanagishou.pdf,高柳小学校(学校開放),,○,
 12217,柏市,https://www.city.kashiwa.lg.jp/documents/34867/03kashiwa3shou.pdf,柏第三小学校(学校開放),,○,
+12217,柏市,https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html,柏市スポーツ推進委員協議会 | 柏市,年間予定,○,
+12217,柏市,https://www.city.kashiwa.lg.jp/koenryokuchi/shiseijoho/keikaku/shigoto/kaihatsu/kouen/shiyoshinse.html,公園の使用申請 | 柏市,その他,×,公園は自由利用の一般説明のみで、GGができる特定の公園名が無い
 12221,八千代市,https://www.city.yachiyo.lg.jp/soshiki/67/83901.html,阿蘇公民館主催講座 グラウンドゴルフ体験,,○,
+12221,八千代市,https://www.city.yachiyo.lg.jp/soshiki/46/4057.html,保品近隣公園 - 八千代市公式ホームページ,施設案内,○,
+12221,八千代市,https://www.city.yachiyo.lg.jp/soshiki/46/35513.html,都市公園内行為および団体利用について - 八千代市公式ホームページ,施設案内,○,
 12222,我孫子市,https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran08.pdf,令和7年度体育施設使用許可(参考),施設案内,○,
+12222,我孫子市,https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/kaihou_oshirase.files/r8list0915syougaku.pdf,【R8学校開放】小学校利用団体一覧,団体紹介,○,
+12222,我孫子市,https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0402gohonmatukeikakuzentai.pdf,五本松運動広場整備基本計画(全体版),計画,○,
+12222,我孫子市,https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html,総合型地域スポーツクラブ:我孫子市公式ウェブサイト,団体紹介,○,
+12223,鴨川市,https://www.city.kamogawa.lg.jp/site/mayor/16340.html,市長杯争奪グラウンド・ゴルフ大会が開催! - 鴨川市公式ホームページ,広報誌,○,
 12225,君津市,https://www.city.kimitsu.lg.jp/soshiki/23/390.html,君津グラウンド・ゴルフ場,,○,
+12225,君津市,https://www.city.kimitsu.lg.jp/soshiki/2/43462.html,君津グラウンド・ゴルフ場の指定管理者を指定しました,施設案内,○,
+12225,君津市,https://www.city.kimitsu.lg.jp/site/kanko/2196.html,君津グラウンド・ゴルフ場,施設案内,○,
+12225,君津市,https://www.city.kimitsu.lg.jp/soshiki/23/49309.html,スポーツ用具の貸出しをしています,その他,×,用具貸出の案内のみで、場所・日時が確定する施設やイベントの記述が無い
 12226,富津市,https://www.city.futtsu.lg.jp/cmsfiles/contents/0000008/8549/ggyoukou.pdf,グラウンド・ゴルフ要項,,○,
+12226,富津市,https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf,第39回富津市新春グラウンド・ゴルフ大会 要項,大会要項,○,
+12226,富津市,https://www.city.futtsu.lg.jp/0000006336.html,第39回富津市新春グラウンド・ゴルフ大会 | 富津市,大会要項,○,要項PDFと同じ大会(1行にまとめ、代表はPDF)
+12226,富津市,https://www.city.futtsu.lg.jp/0000008549.html,富津市ふれあいスポーツフェスタ2026 | 富津市,大会要項,○,
+12226,富津市,https://www.city.futtsu.lg.jp/0000006237.html,令和6年度スポーツ・イベント結果 | 富津市,その他,×,過去(2024年)の結果報告
+12226,富津市,https://www.city.futtsu.lg.jp/0000007152.html,令和4年度富津市スポーツイベント | 富津市,その他,×,過去(2022年)の実施報告
+12226,富津市,https://www.city.futtsu.lg.jp/0000006607.html,令和3年度スポーツイベント | 富津市,その他,×,過去(2021〜2022年)の実施報告
+12228,四街道市,https://www.city.yotsukaido.chiba.jp/miryoku/smile/matsuri/yogukashidashi.html,スポーツ用具の貸し出し 四街道市,その他,×,用具貸出の備品一覧のみ。施設・大会・団体の記述なし
 12232,白井市,https://www.city.shiroi.chiba.jp/manabu/sports/s01/10911.html,スポーツ・レクリエーション祭(白井市),,○,
+12232,白井市,https://www.city.shiroi.chiba.jp/manabu/koen/k02/1466471065988.html,公園を利用されるみなさまへ/白井市,その他,×,公園利用マナーの一般説明(自由利用の扱い)のみ。特定の公園・施設・日時が確定しない(2021年更新)
 12238,いすみ市,https://www.city.isumi.lg.jp/material/files/group/64/20230524.pdf,いすみ市スポーツ協会加盟団体一覧(2023年5月),団体紹介,○,
 12238,いすみ市,https://www.city.isumi.lg.jp/material/files/group/64/isumisiminnsupo-tutaikaiyoukou18.pdf,第18回いすみ市民スポーツ大会要項,大会要項,○,
+12238,いすみ市,https://www.city.isumi.lg.jp/material/files/group/64/supo-tukyoukaidayori8.pdf,いすみ市スポーツ協会だより(第8号),団体紹介,○,
+12238,いすみ市,https://www.city.isumi.lg.jp/material/files/group/64/supokyoudayori.pdf,いすみ市スポーツ協会だより(第6号),団体紹介,×,過去(2024年以前)の号。同じ団体は最新の第8号で行にした
+12238,いすみ市,https://www.city.isumi.lg.jp/material/files/group/64/202305243.pdf,いすみ市体育協会だより(第5号),団体紹介,×,過去(2023年以前)の号。同じ団体は最新の第8号で行にした
+12238,いすみ市,https://www.city.isumi.lg.jp/material/files/group/64/taikyoudayori4.pdf,いすみ市体育協会だより(第4号),団体紹介,×,過去(2022年以前)の号。同じ団体は最新の第8号で行にした
 12349,東庄町,https://www.town.tohnosho.chiba.jp/material/files/group/14/tohnoshosportsfestival.pdf,東庄スポーツフェスタ2023チラシ,その他,×,2023年のチラシ(過去)
+12409,芝山町,https://www.town.shibayama.lg.jp/0000006678.html,「グラウンドゴルフ大会」開催 | 千葉県芝山町ホームページ,広報誌,○,
 13102,中央区,https://www.city.chuo.lg.jp/a0015/bunkakankou/sports/jigyou/taikai/golfkousyukai.html,グラウンドゴルフ・ペタンク・ターゲットバードゴルフ講習会,,○,
+13104,新宿区,https://www.city.shinjuku.lg.jp/content/000440878.pdf,スポーツ推進委員リーフレット,団体紹介,○,
 13107,墨田区,https://www.city.sumida.lg.jp/sisetu_info/kouen/kunai_park_annai/sumida_park/park61.html,竪川親水公園(墨田区),,○,
 13109,品川区,https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/245/20251212144353_10.pdf,公園運動施設利用ガイドブック,施設案内,○,
+13109,品川区,https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf,公園運動施設利用ガイドブック (PDF 1.7 MB),施設案内,○,
+13109,品川区,https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/261/20230329100836_10.pdf,公園運動施設利用ガイドブック (PDF 1.7 MB),施設案内,○,同内容の旧版(令和6年版の記載)。行は代表URLに集約
+13109,品川区,https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/256/hpg000006487_2.pdf,公園運動施設利用ガイドブック (PDF 1.5 MB),施設案内,○,同内容の別版。行は代表URLに集約
 13110,目黒区,https://www.city.meguro.tokyo.jp/documents/13355/groundgolf20261127.pdf,グラウンド・ゴルフ教室 参加申込書,,○,
 13111,大田区,https://www.city.ota.tokyo.jp/shisetsu/park/oomorifurusatonohamabe.files/parkmap.pdf,公園マップ,施設案内,○,
 13111,大田区,https://www.city.ota.tokyo.jp/shisetsu/uguisunet_annai/shisetsushiyouryounokaitei.files/uguisunettaishoushisetsushiyouryoukaitei.pdf,うぐいすネット対象施設使用料改定一覧,施設案内,○,
 13112,世田谷区,https://www.city.setagaya.lg.jp/documents/4902/dai4gou.pdf,上用賀公園拡張事業公園づくりニュース,その他,×,公園整備の計画資料
 13114,中野区,https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/2023shogaigakushu.files/supo-tu.pdf,スポーツコミュニティプラザ/鷺宮運動広場,施設案内,○,
 13114,中野区,https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/manabu/2023shogaigakushu.files/nakanokuritukouenn.pdf,中野区立公園多目的運動場,施設案内,○,
+13114,中野区,https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.html,中野区スポーツ推進委員会について | 中野区,団体紹介,○,
 13117,北区,https://www.city.kita.lg.jp/_res/projects/default_project/_page_/001/010/388/r8kitanodaiannnai.pdf,北ノ台スポーツ多目的広場利用案内,施設案内,○,
+13117,北区,https://akabane-sports.com/facilities/forest-park,赤羽スポーツの森公園競技場,施設案内,○,
 13118,荒川区,https://www.city.arakawa.tokyo.jp/a017/sport/shisetsuriyou/higashiokuriyou.html,東尾久運動場の利用案内,,○,
+13118,荒川区,https://www.city.arakawa.tokyo.jp/documents/1299/07_siryohen.pdf,"資料編(PDF:3,616KB)",計画,×,住民アンケートの種目別割合表のみ(施設・日時・団体なし)
 13119,板橋区,https://www.city.itabashi.tokyo.jp/bunka/sports/jigyo/1054490.html,令和8年度シニアグラウンド・ゴルフ大会,,○,
+13119,板橋区,https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067119/1054490.html,【終了】令和8年度シニアグラウンド・ゴルフ大会|板橋区公式ホームページ,大会要項,○,
 13122,葛飾区,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/2026_gg_result_all.pdf,区民春季グラウンド・ゴルフ大会結果,,○,
 13122,葛飾区,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/groundgolf_2025_autumn_result.pdf,区民秋季グラウンド・ゴルフ大会結果,,○,
 13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1033073.html,グラウンド・ゴルフ体験コーナー,,○,
 13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1038987.html,第43回葛飾区スポーツ指導員養成講習会(グラウンド・ゴルフ),,○,
+13122,葛飾区,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/031/811/groundgolf.pdf,葛飾区グラウンド・ゴルフ協会ご案内 (PDF 222.8KB),団体紹介,○,
+13122,葛飾区,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/gg2026_autumn_result.pdf,第79回葛飾区民秋季グラウンド・ゴルフ大会 (PDF 1.2MB),大会要項,○,
+13122,葛飾区,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/033/073/2026gg2.pdf,グラウンドゴルフ体験コーナー チラシ (PDF 516.6KB),大会要項,○,
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1031811.html,高齢者スポーツ|葛飾区公式サイト,その他,×,高齢者推奨スポーツの一般紹介のみ。場所・日時は協会案内PDFで確定
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1030214/1042177.html,体育功労者・社会体育優良団体、葛飾区スポーツ協会優秀選手賞|葛飾区公式サイト,その他,×,表彰者一覧のみ(大会の日付なし)
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1038810.html,区民体育大会等結果|葛飾区公式サイト,その他,×,結果PDFへのリンク一覧のみで日付・会場が確定できない
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1030213/index.html,スポーツ教室・イベント・体験会|葛飾区公式サイト,その他,×,行事名の一覧で、GG行事の日付・会場が確定できない
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1035276/index.html,広報かつしか15日号スポーツ面(令和6~7年度)|葛飾区公式サイト,広報誌,×,バックナンバー一覧。GG教室の言及は令和6年度で過去
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1037942.html,広報かつしかスポーツ面 令和6年度3月15日号|葛飾区公式サイト,広報誌,×,令和6年度(2024年度以前)の資料で、訂正のお知らせのみ
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1033153.html,スポーツかつしか令和5年度9月号|葛飾区公式サイト,広報誌,×,過去(2023年)の資料で、日付・会場なし
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1029710.html,スポーツかつしか令和4年度9月号|葛飾区公式サイト,広報誌,×,過去(2022年)の資料で、日付・会場なし
+13122,葛飾区,https://www.city.katsushika.lg.jp/tourism/1002753/1030212/1038952.html,【終了いたしました】2026かつしかスポーツ大会総合開会式 エンジョイスポーツ2026のお知らせ|葛飾区公式サイト,大会要項,○,
 13123,江戸川区,https://www.city.edogawa.tokyo.jp/e028/sports/sports/kensaku/groundgolf_shi_d.html,鹿骨1丁目リバーズ(グラウンドゴルフ),,○,
+13201,八王子市,https://www.city.hachioji.tokyo.jp/shisetsu/109/p011995.html,グランドゴルフやゲートボールをしたい|八王子市公式ホームページ,施設案内,○,
 13202,立川市,https://www.city.tachikawa.lg.jp/_res/projects/default_project/_page_/001/008/085/tebiki_20260801.pdf,スポーツ施設利用の手引き,施設案内,○,
 13202,立川市,https://www.city.tachikawa.lg.jp/_res/projects/default_project/_page_/001/025/596/gentibarai1.pdf,現地払い施設における直前キャンセル,施設案内,○,
+13202,立川市,https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024066.html,見影橋公園野球場|立川市,施設案内,○,
+13203,武蔵野市,https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/021/060/7.pdf,むさしの市スポーツ推進委員だより41号,広報誌,×,令和4年4月発行。推進委員が出張できる種目の一覧にGGの名が出るだけで、場所・日時なし
 13204,三鷹市,https://www.city.mitaka.lg.jp/c_service/114/attached/attach_114327_1.pdf,井口グラウンド概要等,施設案内,○,
 13206,府中市,https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/chuo/chuoguraunndogolf.html,グラウンドゴルフの集い(中央文化センター),,○,
 13206,府中市,https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/guraunndogorufutaikai.html,グラウンドゴルフ大会(押立文化センター),,○,
 13206,府中市,https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/guraundogolf.html,グラウンドゴルフ大会(四谷文化センター),,○,
+13206,府中市,https://www.city.fuchu.tokyo.jp/event/calendar/list_calendar.html,2026年12月イベントカレンダー,年間予定,○,
+13206,府中市,https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html,2026年12月イベントカレンダー(スポーツ),年間予定,○,
 13207,昭島市,https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/012/223/homepages.pdf,第73回昭島市民スポーツ大会「種目別大会」一覧,,○,
+13207,昭島市,https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf,令和8年度陸上競技場使用予定表,施設案内,○,
 13209,町田市,https://www.city.machida.tokyo.jp/bunka/sport/sport/sportshiroba.html,スポーツ広場(町田市),,○,
+13210,小金井市,https://www.city.koganei.lg.jp/kurashi/455/040420sportkaigi.files/040214zenpen.pdf,令和3年度第1回資料 前編(令和4年2月14日開催分),計画,×,会議資料。平成30・令和元年度の実績表(グラウンドゴルフ大会 上水公園運動施設グラウンド)で過去、表も崩れている
 13212,日野市,https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinospo1gou.pdf,ひのスポ第1号,その他,×,推進委員の紹介記事(個人の経歴)
+13212,日野市,https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo20.pdf,ひのスポ第20号,年間予定,○,
+13212,日野市,https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo9.pdf,ひのスポ第9号,広報誌,×,2021年1月発行で令和2年の報告(過去)
+13212,日野市,https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo12.pdf,ひのスポ第12号,年間予定,×,2022年6月発行で令和4年度の予定(過去)
+13212,日野市,https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo13.pdf,ひのスポ第13号,広報誌,×,2023年2月発行で令和4年度の活動報告(過去)
+13212,日野市,https://www.city.hino.lg.jp/bunka/sports/1018250.html,スポーツ用具等の貸出について,その他,×,用具貸出の案内(GG用具の貸出場所のみ。GGができる場所・日時の記述なし)
+13212,日野市,https://hino-playground.com/facility/ballfield,球技場 - 日野市立多摩川グラウンドほか13施設,施設案内,○,
+13214,国分寺市,https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011397/1016245/1025879/1025880.html,第1回 グラウンド・ゴルフ|国分寺市,その他,×,令和3年6月更新のスポーツ紹介ページ。体育施設の個人開放日に指導員がいるとあるが、施設名・日時は無い
+13218,福生市,https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf,福生市スポーツ推進計画2022(第2章),計画,○,
 13223,武蔵村山市,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1011315/1011326.html,9月開催 心身障害者(児)グラウンド・ゴルフ教室,,○,
+13223,武蔵村山市,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1011315/index.html,心身障害者(児)グラウンド・ゴルフ教室|武蔵村山市 公式ホームページ,その他,×,親ページ。令和2年更新で日付・会場なし(個別ページに詳細)
+13223,武蔵村山市,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1011315/1011327.html,3月開催 心身障害者(児)グラウンド・ゴルフ教室,大会要項,○,
+13223,武蔵村山市,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1001764.html,心身障害者・児スポーツ教室,年間予定,○,
+13224,多摩市,https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/018/228/97gou.pdf,Let's go スポーツ97号,広報誌,○,
+13224,多摩市,https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html,グラウンド・ゴルフ~誰でも簡単に楽しめる、歩いて健康づくりができるスポーツ~|多摩市公式ホームページ,年間予定,○,
 13225,稲城市,https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/004/106/r8youkou.pdf,グラウンドゴルフ大会 実施要項,,○,
 13225,稲城市,https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/004/106/r8gg_kojin.pdf,R8グラウンドゴルフ大会結果(個人),その他,×,成績表
 13225,稲城市,https://www.city.inagi.tokyo.jp/event/sports/1004106.html,【結果公表】第58回稲城市民スポーツ・レクリエーション大会 グラウンドゴルフ大会,,○,
 13225,稲城市,https://www.city.inagi.tokyo.jp/event/kourei/1012946.html,参加者募集!グラウンドゴルフ講習会,,○,
+13225,稲城市,https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/004/106/r8gg_dantai.pdf,R8グラウンドゴルフ大会結果(団体),その他,×,成績表のみ(順位・チーム名・打数)。大会名・日付・会場の記載なし
+13227,羽村市,https://www.city.hamura.tokyo.jp/prsite/0000006941.html,団体・サークルガイド(スポーツ・レクリエーション部門) | 羽村市公式サイト,団体紹介,○,
+13228,あきる野市,https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/(R7-8).pdf,ヒアリングシート(R7-8),計画,×,施策評価のヒアリングシート。グラウンドゴルフは活動例・大会開催の一言のみ(日付・会場なし)
+13228,あきる野市,https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/ghiarinngu.pdf,ヒアリングシート(ghiarinngu),計画,×,施策評価のヒアリングシート。グラウンドゴルフは活動例・大会開催の一言のみ(日付・会場なし)
+13228,あきる野市,https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/hearingsheet.pdf,ヒアリングシート(hearingsheet),計画,×,施策評価のヒアリングシート。グラウンドゴルフは活動例・大会開催の一言のみ(日付・会場なし)
+13305,日の出町,https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000002/2055/sportshiroba46.pdf,日の出町スポーツ推進委員だより第46号,広報誌,×,令和6年3月発行。GG教室は令和4年12月18日・令和5年5月21日の過去事業(2024年以前)
 14100,横浜市,https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/aobagolf.html,青葉区民グラウンドゴルフ大会,,○,
+14100,横浜市,https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html,総合型地域スポーツクラブについて 横浜市,団体紹介,○,
+14100,横浜市,https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html,青葉区スポーツ推進委員連絡協議会 横浜青葉区,年間予定,○,
+14100,横浜市,https://www.city.yokohama.lg.jp/sakae/kurashi/kyodo_manabi/manabi/shogaigakushu/sports/sakaekesportsreaders.html,栄区スポーツ推進委員連絡協議会 横浜市栄区,その他,×,地区の活動紹介の一言のみ(上郷東地区でGG実施、日付・会場なし)。令和元年度の記事を含む
+14150,相模原市,https://sagamihara-sport.or.jp/tournament,公益財団法人相模原市スポーツ協会 市民選手権大会,年間予定,○,
+14203,平塚市,https://www.city.hiratsuka.kanagawa.jp/sport/page-c_02968.html,グラウンドゴルフ | 平塚市,その他,×,競技の概要と用具貸出(2セット)のみで、場所・日時・団体の記載なし
+14205,藤沢市,https://www.city.fujisawa.kanagawa.jp/documents/10821/fujisawasportsfacilitiesmap2025.pdf,藤沢市スポーツ施設マップ(2025年3月末),施設案内,○,
 14206,小田原市,https://www.city.odawara.kanagawa.jp/global-image/units/609077/1-20231130140800_b656818b07c770.pdf,【資料2-2】ヒアリング結果,,○,
+14206,小田原市,https://www.city.odawara.kanagawa.jp/global-image/units/63311/1-20110702085255.pdf,グラウンドゴルフスコアシート,その他,×,スコアカードの様式のみ
+14206,小田原市,https://www.city.odawara.kanagawa.jp/field/lifelong/sports/movement/sporting_goods/p0841011.html,小田原市 | グラウンドゴルフ(屋外),団体紹介,○,
 14207,茅ヶ崎市,https://www.city.chigasaki.kanagawa.jp/sports/1006321/1006471.html,円蔵スポーツ広場・小出暫定スポーツ広場・堤スポーツ広場,,○,
+14207,茅ヶ崎市,https://www.city.chigasaki.kanagawa.jp/sports/1054233/1054581.html,8.グラウンド・ゴルフ|茅ヶ崎市,その他,×,競技の解説と団体へのリンクのみ(場所・日時なし)
+14207,茅ヶ崎市,http://c-taikyo.org/about_us/member-organization/ground-golf/,グラウンドゴルフ協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会,団体紹介,○,
 14208,逗子市,https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/010/930/tirsai2024.pdf,逗子市スポーツの祭典2024チラシ,その他,×,過去の年のチラシ
 14208,逗子市,https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/009/178/sposai2023.pdf,逗子市スポーツの祭典2023チラシ,その他,×,過去の年のチラシ
+14208,逗子市,https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/523/1-20171017161314.pdf,スポーツの祭典2017パンフレット おもて面,年間予定,×,2017年の過去のイベント(2024年以前)
+14208,逗子市,https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/528/1-20141110131220.pdf,スポーツの祭典チラシ裏面,その他,×,2014年頃の過去のイベント(2024年以前)
+14208,逗子市,https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1007163/1007167.html,スポーツの祭典2019(第一運動公園野球場),年間予定,×,2019年の過去のイベント(2024年以前)
+14208,逗子市,https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1007165/1004527.html,逗子市スポーツの祭典2015 イベント紹介,年間予定,×,2015年の過去のイベント(2024年以前)
 14212,厚木市,https://www.city.atsugi.kanagawa.jp/material/files/group/73/kihonnkousou.pdf,基本構想,施設案内,○,
 14212,厚木市,https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/3/1/35030.html,及川グラウンド・ゴルフ場,,○,
+14212,厚木市,https://www.city.atsugi.kanagawa.jp/material/files/group/73/0057_013778_gulandogolf.pdf,グラウンドゴルフルール,その他,×,ルール解説のみ(場所・日時なし)
+14212,厚木市,https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/5/18505.html,グラウンド・ゴルフ/厚木市,施設案内,○,
+14212,厚木市,https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/7/338.html,グラウンド・ゴルフ/厚木市(同内容の別URL),施設案内,○,
+14212,厚木市,https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html,令和8年度厚木市で開催される大会・イベント情報,年間予定,○,
+14212,厚木市,https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/5/19861.html,スポーツなじみDAYを開催します!,大会要項,○,
+14212,厚木市,https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/27184.html,スポーツなじみDAYを開催します!(同内容の別URL),大会要項,○,
+14213,大和市,https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html,大和市スポーツ関連施設一覧,施設案内,○,
+14213,大和市,https://www.city.yamato.lg.jp/gyosei/yamatoshiinfo/kokyoshisetsu/sports/13930.html,大和市スポーツ関連施設一覧(同内容の別URL),施設案内,○,u1と同内容。行はu1に集約
+14213,大和市,http://yamato-gg.blogspot.com/,大和市グラウンド・ゴルフ協会 2018,団体紹介,×,2018年のブログ(過去資料)。会員募集・お知らせ号数のみで場所/日時なし
+14213,大和市,http://yamato-gg.blogspot.com/2017/10/blog-post.html,大和市グラウンド・ゴルフ協会 2018: 大和市グラウンド・ゴルフ協会,団体紹介,×,2018年のブログ(過去資料)。お知らせ見出しのみ
+14213,大和市,https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/taikai_event/6712.html,大和市民総合スポーツ選手権大会,大会要項,○,
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_2026330114575_1.pdf,いせはらスポーツ推進委員だより 第37号[PDF],広報誌,×,令和8年3月発行。桜台学区が年2回のGG大会を実施と一言のみ。日付・会場なし
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_20262172132338_1.pdf,いせはらスポーツ推進委員だより 第36号[PDF],広報誌,×,令和8年1月発行。大山地区・成瀬地区等のGG大会は回数のみ、日付・会場なし(OCR崩れ)
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/35.pdf,いせはらスポーツ推進委員だより 第35号[PDF],広報誌,×,令和7年10月発行。成瀬地区のGG大会は年3回/月のみで会場なし
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/29.pdf,いせはらスポーツ推進委員だより 第29号[PDF],広報誌,×,令和5年3月発行(過去資料)
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/25.pdf,いせはらスポーツ推進委員だより 第25号[PDF],広報誌,×,令和3年3月発行(過去資料)
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori16.pdf,いせはらスポーツ推進委員だより 第16号[PDF],広報誌,×,平成29年発行(過去資料)
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori11.pdf,いせはらスポーツ推進委員だより 第11号[PDF],広報誌,×,平成27年発行(過去資料)
+14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori10.pdf,いせはらスポーツ推進委員だより 第10号[PDF],広報誌,×,平成27年発行(過去資料)
+14218,綾瀬市,https://www.city.ayase.kanagawa.jp/material/files/group/26/kasidashiitirann.pdf,ニュースポーツ貸出用具一覧,その他,×,備品台帳(貸出用具の数量一覧のみ。場所・日時なし)
+14301,葉山町,https://www.town.hayama.lg.jp/material/files/group/23/R812hashou.pdf,【12月分】葉山小学校1115現在,その他,○,
+14301,葉山町,https://www.town.hayama.lg.jp/material/files/group/23/R0812nagaeshou.pdf,【12月分】長柄小学校1115現在,その他,○,
+14301,葉山町,https://www.hayama-sports.com/about/,協会について - 葉山町スポーツ協会,団体紹介,×,加盟団体としてGGの紹介文のみ。団体名・活動場所・日がなく、連絡先は個人
+14321,寒川町,https://www.town.samukawa.kanagawa.jp/material/files/group/11/78946930.pdf,寒川町スポーツ推進計画 [中期] (資料編),計画,×,計画・アンケート集計(平成29年度ごろ)。GGは回答結果・要望の言及のみ
+14321,寒川町,https://www.town.samukawa.kanagawa.jp/material/files/group/11/koukikeikaku.pdf,寒川町スポーツ推進計画(後期),計画,×,計画。施設利用状況表にGG他の記載はあるが過去(平成28年度まで)のデータ
+14321,寒川町,https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sports/info/sportskannkeisosikisyoukai/17745.html,寒川町レクリエーション協会/寒川町ホームページ,団体紹介,○,
 14401,愛川町,https://www.town.aikawa.kanagawa.jp/saposen/member/4/graundgolfkyoukai/index.html,愛川町グラウンド・ゴルフ協会(公益活動団体情報),,○,
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/material/files/group/28/2024AIKAWASPORTS47.pdf,愛川町スポーツ協会情報誌「Sports Aikawa」No.47(2024年3月15日発行),広報誌,○,
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/material/files/group/28/20241013spo998.pdf,2024あいかわスポーツ・レクリエーション・フェスティバルチラシ,大会要項,○,2024年10月13日開催の同イベント。GGの行は2024年ギャラリーページに集約。チラシはOCRで会場の対応が不確実
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/material/files/group/28/2024aikawasportschirashi.pdf,あいかわスポーツ・レクリエーション・フェスティバルチラシ,大会要項,○,同上(2024年開催のチラシ)。行は集約
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/event/19082.html,2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー,大会要項,○,
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/sports_event/19084.html,2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー,大会要項,○,同内容の別URL。行は最初のURLに集約
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/19080.html,2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー,大会要項,○,同内容の別URL。行は最初のURLに集約
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/event/19083.html,2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー,大会要項,○,同内容の別URL。行は最初のURLに集約
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/sports_event/16941.html,2024あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー,大会要項,○,
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/16311.html,2024あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー,大会要項,○,同内容の別URL。行は最初のURLに集約
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/event/16315.html,2024あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー,大会要項,○,同内容の別URL。行は最初のURLに集約
+14401,愛川町,https://www.town.aikawa.kanagawa.jp/saposen/member/4/graundgolfkyoukai/1427422844742.html,愛川町グラウンド・ゴルフ協会/愛川町ホームページ,団体紹介,×,本文は『資料等をそのまま掲載』とPDFリンクのみで、内容なし
 14402,清川村,https://www.town.kiyokawa.kanagawa.jp/Sightseeing/sports/4013.html,清川村グラウンド・ゴルフ大会,,○,
 15205,柏崎市,https://www.city.kashiwazaki.lg.jp/material/files/group/47/2026suporekugpgg_youkou.pdf,【要項】2026柏崎スポーツレクリエーショングランプリ グラウンドゴルフ大会,,○,
 15205,柏崎市,https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportstaikai_event/7/48353.html,2026柏崎スポーツレクリエーショングランプリ「グラウンドゴルフ大会」,,○,
+15205,柏崎市,https://www.city.kashiwazaki.lg.jp/material/files/group/47/2026suporekugg_flyer.pdf,【チラシ】2026柏崎スポーツレクリエーショングランプリグラウンドゴルフ大会,大会要項,○,
+15205,柏崎市,https://www.city.kashiwazaki.lg.jp/material/files/group/47/groundgolfrule.pdf,グラウンドゴルフルール・審判マニュアル,その他,×,ルール解説のみ(場所・日時なし)
+15205,柏崎市,https://www.city.kashiwazaki.lg.jp/material/files/group/47/newsportsrule.pdf,ニュースポーツのルール・審判マニュアル【全競技】,その他,×,ルール解説のみ(場所・日時なし)
+15205,柏崎市,https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html,2026柏崎スポーツレクリエーショングランプリ「グラウンドゴルフ大会」【開催中止】,大会要項,○,
+15205,柏崎市,https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/6392.html,ニュースポーツの魅力と種類,その他,×,ニュースポーツ紹介・用具貸出のみ(場所・日時なし)
+15205,柏崎市,https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportstaikai_event/7/13530.html,ニュースポーツの魅力と種類,その他,×,ニュースポーツ紹介・用具貸出のみ(場所・日時なし)
 15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/568/supokamei.pdf,【加盟団体】一覧表,団体紹介,○,
 15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/568/supo.pdf,【大会予定】R6スポーツカレンダー,年間予定,○,
 15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r8.7.pdf,令和8年7月 スポーツ大会予定と個人利用可能日,,○,
 15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r8.9.pdf,令和8年9月 スポーツ大会予定と個人利用可能日,,○,
+15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.5.pdf,令和6年5月 スポーツ大会予定と個人利用可能日,年間予定,×,過去(2024年5月)の施設予定表。GG協会の行は会場列が確定できない
 15209,加茂市,https://www.city.kamo.niigata.jp/fs/2/1/8/3/8/2/_/R8%E8%A6%81%E9%A0%85.pdf,R8要項,,○,
 15209,加茂市,https://www.city.kamo.niigata.jp/fs/1/9/6/0/4/9/_/(GG)R7%E8%A6%81%E9%A0%85.pdf,R7要項,,○,
 15209,加茂市,https://www.city.kamo.niigata.jp/shisetsu/list/facility08_11/,リバーサイド加茂グラウンド・ゴルフコース,,○,
+15209,加茂市,https://www.city.kamo.niigata.jp/fs/1/5/8/6/8/4/_/(GG)R5%E8%A6%81%E9%A0%85%E3%83%BB%E7%94%B3%E8%BE%BC%E6%9B%B8.pdf,R5要項・申込書 (グラウンド・ゴルフ),大会要項,×,過去(令和5年=2023年10月)の大会要項
+15209,加茂市,https://www.city.kamo.niigata.jp/docs/65965.html,第66回加茂市総合体育大会 開催一覧,年間予定,×,過去(令和5年度)の総合体育大会一覧
 15210,十日町市,https://www.city.tokamachi.lg.jp/material/files/group/32/hirobachui.pdf,多目的広場利用上の注意事項,施設案内,○,
 15213,燕市,https://www.city.tsubame.niigata.jp/material/files/group/29/yoshida20252.pdf,2025年度吉田地区行事予定表,年間予定,○,
 15216,糸魚川市,https://www.city.itoigawa.lg.jp/page/2342.html,美山グラウンド・ゴルフ場,,○,
+15216,糸魚川市,https://www.city.itoigawa.lg.jp/site/itoigawa-sports/28716.html,国民スポーツ大会【グラウンド・ゴルフ】,その他,×,本文が空(題名のみ・GG語0)で内容が確認できない
 15222,上越市,https://www.city.joetsu.niigata.jp/uploaded/attachment/286589.pdf,いきいきスポーツ出前講座,その他,×,出前講座の一般的な案内(GG体験は例示)
+15461,湯沢町,https://yuzawa-culture.com/?page_id=94,湯沢中央公園:施設概要,施設案内,○,
 16201,富山市,https://www.city.toyama.lg.jp/bunka/sports/1010573/1018872.html,富山市民スポーツ・レクリエーション祭,,○,
 16202,高岡市,https://www.takaoka-sports.jp/?post_type=event,大会・イベント情報(高岡市スポーツ協会),,○,
+16202,高岡市,https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/5/3/index.html,パークゴルフ・グラウンドゴルフ/高岡市公式ホームページ,施設案内,○,
+16204,魚津市,https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=250&cdkb=ctg&cd=3201&topkb=D,ニュースポーツ紹介,その他,×,用具貸出の紹介のみ(場所・日時なし)
+16204,魚津市,https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=250,ニュースポーツ紹介,その他,×,用具貸出の紹介のみ(場所・日時なし)
+16209,小矢部市,https://www.city.oyabe.toyama.jp/bunkasports/1003093/1003103/1003104.html,スポーツ用具の貸し出しについて,その他,×,用具貸出の一覧に名前が出るだけ(場所・日時なし)
 17201,金沢市,https://www4.city.kanazawa.lg.jp/material/files/group/25/R4-shisetsu-ichiran-kanazawa-city.pdf,金沢市営スポーツ施設一覧,施設案内,○,
 17203,小松市,https://www.city.komatsu.lg.jp/material/files/group/14/chikutaiikukan_siyounotebiki.pdf,小松市地区体育施設の使用の手引き,施設案内,○,
+17203,小松市,https://www.city.komatsu.lg.jp/material/files/group/14/h22-sport-prize-winner1.pdf,平成22年度小松市スポーツ賞,その他,×,2010年の表彰資料で過去。GG協会は功労賞の経歴に出るのみ
 17204,輪島市,https://www.city.wajima.ishikawa.jp/shougai/wajimasports/establish/matino_grandgolf.html,輪島市町野グラウンドゴルフ場,,○,
 17204,輪島市,https://www.city.wajima.ishikawa.jp/shougai/wajimasports/establish/monzen_grandgolf.html,輪島市門前グラウンドゴルフ場,,○,
+17204,輪島市,https://www.city.wajima.ishikawa.jp/shougai/wajimasports/establish/monzen_gateball.html,輪島市町野グラウンドゴルフ場/輪島市スポーツ合宿施設,施設案内,○,
+17207,羽咋市,https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/6/8129.html,体育施設使用料/羽咋市公式ホームページ,料金表,○,
 17209,かほく市,https://www.city.kahoku.lg.jp/shisetu/080/d000581.html,かほく市高松グラウンド・ゴルフ場,,○,
+17209,かほく市,https://www.city.kahoku.lg.jp/004/407/d010792_d/fil/sougouseiseki.pdf,総合成績一覧(第75回石川県民スポーツ大会),その他,×,2023年の複数競技の総合成績表(OCR崩れ)。GGは競技名の列見出しのみ
+17209,かほく市,https://www.city.kahoku.lg.jp/004/407/409/d011487_d/fil/sougouseiseki.pdf,総合成績(第77回大会),その他,×,複数競技の総合成績表(OCR崩れ)。GGは競技名の列見出しのみで大会名・日付・会場の記載なし
 17210,白山市,https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/851/siyouryoutouhyou_guraundo.pdf,使用料等表 グラウンド,施設案内,○,
 17211,能美市,https://www.city.nomi.lg.jp/docs/344.html,グラウンドゴルフ場(屋外)(能美市),,○,
 17212,野々市市,https://www.city.nonoichi.lg.jp/soshiki/37/59139.html,第27回本町地区グラウンドゴルフ大会,,○,
 17212,野々市市,https://www.city.nonoichi.lg.jp/soshiki/37/59281.html,第32回押野地区グラウンドゴルフ大会,,○,
 17212,野々市市,https://www.city.nonoichi.lg.jp/soshiki/37/67652.html,郷地区グラウンドゴルフ大会,,○,
+17212,野々市市,https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf,野々市市体育施設整備実施計画,計画,○,
+17212,野々市市,http://taikyo.nono1.jp/,野々市市スポーツ協会 | 野々市市スポーツ協会に関する情報を発信しています,団体紹介,○,
+17365,内灘町,https://www.town.uchinada.lg.jp/soshiki/ohnebu-ph/,大根布公民館(地域防災センター) - 内灘町公式ホームページ,その他,×,公民館の団体別事業一覧にGG大会の名が並ぶのみで、日付・会場が確定できない
 17386,宝達志水町,https://www.hodatsushimizu.jp/material/files/group/15/0000017355.pdf,体育施設使用料一覧,施設案内,○,
+18201,福井市,https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/situgioutou0116.pdf,質疑応答概要(東公園再整備に関する地元説明会 第1回),その他,×,会議の質疑応答概要。GGは設計上の空間確保や意見の言及のみで、現在のGG施設・大会・団体の案内ではない
+18202,敦賀市,https://www.city.tsuruga.lg.jp/page/28508.html,敦賀きらめき温泉リラ・ポート及び敦賀市グランドゴルフ場の個別施設計画について,計画,○,
+18202,敦賀市,https://www.city.tsuruga.lg.jp/page/1543.html,市民スポーツ祭'26 大会記録集について,その他,×,全競技の記録集ページ。GG競技の日付・会場が本文から確定できない(全体日程のみ)
+18202,敦賀市,https://www.city.tsuruga.lg.jp/page/20382.html,各種団体(中郷コミュニティセンター),団体紹介,×,中郷スポーツ協会・老人会の行事一覧にGG大会の名が出るだけで、日時・会場が無い
 18205,大野市,https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/0132_20241111.pdf,資料1-2(スポーツ行事の予定),年間予定,○,
 18208,あわら市,https://www.city.awara.lg.jp/online/6200/6230/6233/p000526_d/fil/6.pdf,トリムパークかなづ 施設利用許可申請書,施設案内,○,
 18209,越前市,https://www.city.echizen.lg.jp/office/010/040/sinkou/newsport_d/fil/NSH_11.pdf,グラウンド・ゴルフ(ニュースポーツの紹介),その他,×,競技の紹介文で、施設・イベント・団体の記述がない
 18442,美浜町,https://www.town.fukui-mihama.lg.jp/soshiki/44/7873.html,美浜町西郷健康ひろば グラウンドゴルフ場,,○,
+18483,おおい町,https://www.town.ohi.fukui.jp/object/object13/p25970.html,【大島公民館】グラウンドゴルフ教室の開催について,大会要項,○,
+18483,おおい町,https://www.town.ohi.fukui.jp/object/object13/p25970_d/fil/1.pdf,グラウンドゴルフ教室チラシ,大会要項,○,
+19210,甲斐市,https://www.city.kai.yamanashi.jp/page/4597.html,やはた公園,施設案内,○,
+19214,中央市,http://www.city.chuo.yamanashi.jp/kankou_bunka/keisupotu/8923.html,グラウンドゴルフ,その他,×,GGの紹介・ルール解説のみで、施設・大会・団体の場所/日時が無い
 19364,早川町,https://www.town.hayakawa.yamanashi.jp/people/sports/groundgolf.html,町民グラウンド・ゴルフ大会(早川町),,○,
+20212,大町市,https://omachi-sports.jp/event/,大会・教室情報 – 大町市スポーツ協会,年間予定,○,
+20215,塩尻市,https://www.city.shiojiri.lg.jp/site/sprts/4013.html,グラウンドゴルフ/塩尻市公式ホームページ,その他,×,GGの紹介・用具貸出・ルール資料のみで、施設・大会・団体の場所/日時が無い
+20217,佐久市,https://www.city.saku.nagano.jp/shisetsu/teijujiritsuken/sports_genre.html,佐久地域定住自立圏 スポーツ施設(ジャンル別),施設案内,×,施設一覧。GG場は御代田町のやまゆり公園のみで佐久市の施設ではなく、所在・利用条件も無い
 20323,御代田町,https://www.town.miyota.nagano.jp/category/shisetsuannai/163684.html,やまゆり公園グラウンドゴルフ場,,○,
 20412,売木村,https://www.urugi.jp/top/introduction_sightseeing/sports/ground_golf/,グラウンドゴルフ(こまどりの湯),,○,
+20412,売木村,https://www.urugi.jp/top/introduction_sightseeing/sports/,スポーツ(売木村),施設案内,○,
+21201,岐阜市,https://www.city.gifu.lg.jp/shitsumon/kanko/1010083/1010086.html,ニュースポーツ・軽スポーツ用具を借りることはできますか?,その他,×,用具貸出の案内のみ(施設・大会の場所/日時なし)
+21201,岐阜市,https://www.city.gifu.lg.jp/kankoubunka/event/1005330/1005346/1005347.html,第42回岐阜市スポーツ・レクリエーション祭,大会要項,×,過去(令和3年=2021年4月27日開催、終了)
+21202,大垣市,https://www.city.ogaki.lg.jp/0000009551.html,大垣市かみいしづ緑の村公園・大垣市山村体験宿泊施設奥養老,施設案内,○,
+21203,高山市,https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf,スポーツ推進課1(公共施設カルテ),施設案内,○,
+21205,関市,https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf,第1回スポーツ推進審議会別紙(令和8年度 生涯スポーツ行事予定表・施設一覧),年間予定,○,
 21206,中津川市,https://www.city.nakatsugawa.lg.jp/material/files/group/44/20210628_shogai-sp_golfryoukin.pdf,使用料金表,施設案内,○,
+21209,羽島市,https://www.city.hashima.lg.jp/1685.html,木曽川・長良川堤外施設,施設案内,○,
 21212,土岐市,https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/003/263/__72.pdf,第72回土岐市民スポーツ大会途中経過,その他,×,成績表
 21212,土岐市,https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/003/263/77.pdf,第71回土岐市民スポーツ大会結果,その他,×,成績表
+21212,土岐市,https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/006/863/festinval-2023.pdf,スポーツフェスティバル案内チラシ,その他,×,2023年のチラシで開催日の記載が抜粋内になく、過去(2024年以前)の資料
+21212,土岐市,https://www.city.toki.lg.jp/kanko/sports/1004864/1003305.html,スポーツ団体紹介制度登録団体一覧,団体紹介,○,
+21213,各務原市,https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin23.pdf,スポーツ推進委員会広報紙 第23号(令和5年9月1日),広報誌,×,過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告
+21213,各務原市,https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin22.pdf,スポーツ推進委員会広報紙 第22号(令和5年3月1日),広報誌,×,過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告
+21213,各務原市,https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suisin20.pdf,スポーツ推進委員会広報紙 第20号(令和4年3月1日),広報誌,×,過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告
+21213,各務原市,https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin14.pdf,スポーツ推進委員会広報紙 第14号(平成31年3月1日),広報誌,×,過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告
+21213,各務原市,https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin7.pdf,スポーツ推進委員会広報紙 第7号(平成27年9月1日),広報誌,×,過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告
+21217,飛騨市,https://hida-sunsportsland.jp/,飛驒市サン・スポーツランドふるかわ及び飛驒市古川町森林公園,施設案内,○,
+21218,本巣市,https://www.city.motosu.lg.jp/0000001120.html,本巣市スポーツ協会ガイド | 本巣市,団体紹介,○,
 21220,下呂市,https://www.city.gero.lg.jp/uploaded/attachment/16567.pdf,きこちゃんスタジアムの詳細情報,施設案内,○,
 21221,海津市,https://www.city.kaizu.lg.jp/kanko/cmsfiles/contents/0000003/3968/camp_map.pdf,駐車場(3)詳細,施設案内,○,
+21221,海津市,https://www.city.kaizu.lg.jp/kurashi/0000000834.html,南濃グラウンド・ゴルフ場 | 海津市,施設案内,○,
 21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2021081200026/file_contents/R8groundgolf.pdf,令和8年度町民・交流グラウンド・ゴルフ大会,,○,
 21303,笠松町,http://www.town.kasamatsu.gifu.jp/docs/2021081200026/,第44回 町民・交流グラウンド・ゴルフ大会,,○,
+21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2021081200026/,第44回 町民・交流グラウンド・ゴルフ大会開催のお知らせ | 笠松町,大会要項,○,
+21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2014042700048/,第32回町民グラウンド・ゴルフ大会が開催されました | 笠松町,広報誌,×,過去(2014年)の結果報告
+21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2013102800025/,ぎふ清流国体1周年記念 第1回小中学生・町内対抗グラウンド・ゴルフ大会が開催されました | 笠松町,広報誌,×,過去(2013年)の結果報告
+21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2013082000019/,全国大会出場報告(グラウンド・ゴルフ) | 笠松町,広報誌,×,過去(2013年)の出場報告
+21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2013043000027/,第31回町民グラウンド・ゴルフ大会が開催されました | 笠松町,広報誌,×,過去(2013年)の結果報告
+21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2013011000158/,2012ぎふ清流国体 デモンストレーションとしてのスポーツ行事「グラウンド・ゴルフ」 大会結果 | 笠松町,広報誌,×,過去(2012年)の大会結果
+21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/index.p38.html,記事一覧 | 笠松町,その他,×,2014年の記事一覧(見出しのみ・過去)
+21403,大野町,https://www.town-ono.jp/cmsfiles/contents/0000000/40/sgh2026.pdf,令和8年度 大野町生涯学習ハンドブック,団体紹介,○,
+21502,富加町,https://www.town.tomika.gifu.jp/fs/3/3/1/8/8/1/_/R08_______.pdf,R08健康チャレンジ事業登録団体一覧表,名簿,○,
 22100,静岡市,https://www.city.shizuoka.lg.jp/shisetsu/s0000157.html,三保真崎グラウンドゴルフ場,,○,
 22130,浜松市,https://www.city.hamamatsu.shizuoka.jp/documents/164026/mikkabiground_price_list.pdf,三ヶ日運動場料金表,施設案内,○,
 22130,浜松市,https://www.city.hamamatsu.shizuoka.jp/koen-kan/shiteikanri/r6yotei/ensyuu.html,令和8年度遠州灘海浜公園主な行事,,○,
 22206,三島市,https://www.city.mishima.shizuoka.jp/page/35897.html,第14回三島市長杯グラウンドゴルフ大会,,○,
 22206,三島市,https://www.city.mishima.shizuoka.jp/page/2560.html,体育施設・広場の一覧(三島市),,○,
+22206,三島市,https://www.city.mishima.shizuoka.jp/page/39690.html,グラウンドゴルフ大塚忠良選手 第14回三島市長杯優勝 - 三島市公式ホームページ,広報誌,○,
 22207,富士宮市,https://www.city.fujinomiya.lg.jp/documents/1804/303.pdf,第47回富士宮市スポーツ祭 グラウンド・ゴルフ大会募集要項,,○,
+22207,富士宮市,https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf,第47回富士宮市民スポーツ祭 大会実施要項(表紙・目次・役員・開催予定一覧),大会要項,○,
+22207,富士宮市,https://www.city.fujinomiya.lg.jp/documents/1820/goruhuhiruhennkou.pdf,令和8年度第3期スポーツ教室要項,その他,×,GG教室ではない(健康体操教室の備考に『グラウンドゴルフを行う際は会場が変更になる場合』とあるのみ)
 22209,島田市,https://www.city.shimada.shizuoka.jp/fs/1/0/1/4/6/1/_/gaidomap4-5.pdf,公園ガイドマップ(島田市中心部),施設案内,○,
 22209,島田市,https://www.city.shimada.shizuoka.jp/kanko-docs/0848.html,グラウンドゴルフ場(島田市),,○,
 22209,島田市,https://www.city.shimada.shizuoka.jp/kanko-docs/1605.html,スポーツ施設一覧(島田市),,○,
 22212,焼津市,https://www.city.yaizu.lg.jp/documents/12019/20250329151554.pdf,スポーツ施設基本料金表,施設案内,○,
+22213,掛川市,https://www.city.kakegawa.shizuoka.jp/gyosei/docs/9384.html,大東総合運動場 - 掛川市 くらし・行政情報,施設案内,○,
 22214,藤枝市,https://www.city.fujieda.shizuoka.jp/material/files/group/114/sougouundoukoensiseturiyouryou.pdf,藤枝総合運動公園施設利用料,施設案内,○,
 22214,藤枝市,https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/1447731254326.html,大井川河川敷スポーツ広場・グラウンドゴルフ場,,○,
+22214,藤枝市,https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254326.html,大井川河川敷スポーツ広場・グラウンドゴルフ場/藤枝市ホームページ,施設案内,○,
+22221,湖西市,https://kosai-taikyo.or.jp/event/general.html,一般スポーツ団体大会予定 | 湖西市スポーツ協会,年間予定,×,グラウンドゴルフの欄は見出し(開催日・大会名・会場)のみで大会の行が無い
 22222,伊豆市,https://www.city.izu.shizuoka.jp/soshiki/1013/1/suport-event/4459.html,令和6年度伊豆市グラウンド・ゴルフ大会,,○,
 22224,菊川市,https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/sports/documents/syusei.pdf,第2次菊川市スポーツ振興基本計画,施設案内,○,
 22224,菊川市,http://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html,運動場・公園一覧(菊川市),,○,
+22224,菊川市,https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/ogasa_groundgolf_ba.html,菊川市/小笠グラウンドゴルフ場,施設案内,○,
+22224,菊川市,https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/obanaundoukouen.html,菊川市/尾花運動公園,施設案内,○,
+22224,菊川市,https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html,菊川市/運動場・公園一覧,施設案内,○,
+22226,牧之原市,https://www.city.makinohara.shizuoka.jp/soshiki/26/2005.html,油田の里公園 - 牧之原市ホームページ,施設案内,○,
 22342,長泉町,https://www.town.nagaizumi.lg.jp/material/files/group/6/monitaringu_R7taiiku.pdf,令和7年度指定管理者モニタリング評価調書,その他,×,評価調書(町民大会の実施の一文のみ)
 22342,長泉町,https://sports-nagaizumi.com/tournament-information/event-results/,大会結果・実績(長泉町スポーツ協会),,○,
+22424,吉田町,https://www.town.yoshida.shizuoka.jp/item/14334.htm,広報よしだ10月号を発行しました/ようこそ吉田町へ ホットニュース,広報誌,×,町内会コミュニティグラウンドゴルフ大会の開催報告(9月10日、県営吉田公園)だが、年の記載がなく4年ぶり・駅伝12月2日(土)等から2023年と読める過去の記事
+22424,吉田町,https://www.town.yoshida.shizuoka.jp/item/14204.htm,広報よしだ9月号を発行しました/ようこそ吉田町へ ホットニュース,広報誌,×,同上(同じ内容の別URL)。2023年と読める過去の開催報告
 23100,名古屋市,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/142/jsc.pdf,地域ジュニアスポーツクラブ(概要),団体紹介,○,
 23100,名古屋市,https://www.city.nagoya.jp/chikusa/kurashi/1036473/1019080/index.html,千種区グラウンド・ゴルフ大会,,○,
 23100,名古屋市,https://www.city.nagoya.jp/kita/kurashi/1019993/1036565/1036314.html,第34回北区グラウンド・ゴルフ大会の結果,,○,
@@ -301,120 +760,419 @@
 23100,名古屋市,https://www.city.nagoya.jp/nishi/kurashi/1020437/1035846.html,令和7年度西区民グラウンド・ゴルフ大会 結果報告,,○,
 23100,名古屋市,https://www.city.nagoya.jp/tempaku/kurashi/1025688/1048879/1050210.html,第36回天白区春のグラウンド・ゴルフ大会の結果,,○,
 23100,名古屋市,https://www.city.nagoya.jp/midori/profile/1051388/1051495.html,笑顔いっぱい!第33回緑区グラウンド・ゴルフ大会,,○,
+23100,名古屋市,https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/489/kouen2.pdf,まちが元気になる公園の使い方 (PDF 1.1 MB),その他,×,公園の使い方の講演録で、公園でグラウンドゴルフをする住民グループの例に触れるだけ(場所・日時・団体名なし)
+23100,名古屋市,https://www.city.nagoya.jp/chikusa/kurashi/1036473/1033166.html,千種区地域ジュニアスポーツクラブ,団体紹介,○,
+23100,名古屋市,https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html,南区地域ジュニアスポーツクラブ,団体紹介,○,
+23100,名古屋市,https://www.city.nagoya.jp/minami/kurashi/1023895/1023900.html,南区グラウンドゴルフ,大会要項,○,
+23100,名古屋市,https://www.city.nagoya.jp/moriyama/kurashi/1032973/1032974.html,守山区地域ジュニアスポーツクラブ,団体紹介,○,
+23100,名古屋市,https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/1024678/index.html,グラウンド・ゴルフ大会[緑区],大会要項,○,
+23100,名古屋市,https://www.city.nagoya.jp/tempaku/kurashi/1025688/1025691.html,天白区地域ジュニアスポーツクラブ,団体紹介,○,
+23100,名古屋市,https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/index.html,名東区のスポーツ行事の開催結果,年間予定,×,行事名の一覧のみ(日付・会場なし)
+23100,名古屋市,https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036870/1036349.html,第33回学区対抗グラウンド・ゴルフ大会を開催しました!,大会要項,○,
+23100,名古屋市,https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036871/1025206.html,第32回学区対抗グラウンド・ゴルフ大会を開催しました!,大会要項,×,2024年の開催報告(過去)
+23100,名古屋市,https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036872/1025226.html,第31回学区対抗グラウンド・ゴルフ大会を開催しました!,大会要項,×,2023年の開催報告(過去)
+23100,名古屋市,https://www.city.nagoya.jp/higashi/kurashi/1019668/1036518/1036521/index.html,東区学区対抗グラウンド・ゴルフ大会,年間予定,×,結果報告へのリンク名のみ(日付・会場なし)
+23100,名古屋市,https://nagos-sports.city.nagoya.jp/play/recreational-sports/,レクリエーションスポーツ - 名古屋のスポーツ情報サイト NAGOS,その他,×,グラウンド・ゴルフの一般的な説明のみ(場所・日時なし)
 23202,岡崎市,https://www.city.okazaki.lg.jp/_res/projects/default_project/_page_/001/014/212/guidebook.pdf,岡崎市スポーツ施設ガイドブック,施設案内,○,
 23203,一宮市,https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/7bisinn.pdf,管理棟貸与備品一覧表,その他,×,備品台帳の中の用具の記載
 23204,瀬戸市,https://www.city.seto.aichi.jp/docs/2026/01/08/00708041950/files/02-1.pdf,学校開放利用者の皆様へ,その他,×,学校開放の利用種目の一覧。学校名との対応が確定できない
 23205,半田市,https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/793/chirasi2.pdf,サマーニュースポーツフェスティバル,大会要項,○,
+23205,半田市,https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf,令和8年度年間利用予定一覧 (PDF 67.5KB),年間予定,○,
+23205,半田市,https://www.city.handa.lg.jp/bunka/sports/1002825/1002852.html,グラウンド照明施設(ナイター),施設案内,○,
+23205,半田市,https://www.city.handa.lg.jp/bunka/sports/1002787/1002802.html,スポーツ用具無料貸出,その他,×,用具の貸出備品一覧とルール解説のみ(場所・日時なし)
+23205,半田市,https://www.city.handa.lg.jp/kosodate/kosodate/1002015/1002016/1002021.html,半田児童センター,団体紹介,○,
 23206,春日井市,https://www.city.kasugai.lg.jp/_res/projects/default_project/_page_/001/004/258/tyuuou.pdf,日本スポーツ協会加盟団体一覧,その他,×,全国組織の一覧
 23206,春日井市,https://www.city.kasugai.lg.jp/bunka/sports/1004285.html,屋外スポーツ施設の概要(春日井市),,○,
+23206,春日井市,https://www.city.kasugai.lg.jp/_res/projects/default_project/_page_/001/006/040/hyousi-18.pdf,表紙~p.18 (PDF 3.0MB),計画,×,朝宮公園整備基本計画(平成29年11月)の現況資料。平成28年度実績の施設一覧・大会一覧で、過去の計画資料
+23206,春日井市,https://www.city.kasugai.lg.jp/shisei/shisetsu/sports/1010076/1010077.html,屋外スポーツ施設(グラウンド・テニスコート),施設案内,○,
 23207,豊川市,https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/3/3/11531.html,市民交流グラウンド・ゴルフ大会,,○,
+23207,豊川市,https://www.city.toyokawa.lg.jp/material/files/group/48/501082302.pdf,第2回策定委員会 資料2,計画,×,スポーツ振興計画のアンケート結果。種目の集計に名前が出るだけ
+23207,豊川市,https://www.city.toyokawa.lg.jp/material/files/group/48/501102506.pdf,第3回策定委員会 資料6,計画,×,スポーツ振興計画のアンケート結果。種目の集計に名前が出るだけ
+23207,豊川市,https://www.city.toyokawa.lg.jp/material/files/group/48/502020405.pdf,第4回策定委員会 資料5,計画,×,スポーツ振興計画のアンケート結果。種目の集計に名前が出るだけ
+23207,豊川市,https://www.city.toyokawa.lg.jp/material/files/group/48/siryou4_1R6.pdf,資料4 小・中学生の運動・スポーツ活動に関するアンケート,計画,×,アンケート様式の種目例に名前が出るだけ
+23207,豊川市,https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html,都市公園等/豊川市,施設案内,○,
+23207,豊川市,https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/360.html,都市公園等/豊川市,施設案内,○,
+23207,豊川市,https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/1/282.html,豊川市市民スポーツ大会について/豊川市,大会要項,○,
 23208,津島市,https://www.city.tsushima.lg.jp/kurashi/sports/higashikouenkihon/20260512.files/higashigaiyou.pdf,東公園一帯整備基本構想(概要版),その他,×,整備構想(計画)
 23210,刈谷市,https://www.city.kariya.lg.jp/_res/projects/default_project/_page_/001/006/488/shiryo2-10124.pdf,第3次刈谷市スポーツマスタープラン(案),計画,○,
+23210,刈谷市,https://www.city.kariya.lg.jp/_res/projects/default_project/_page_/001/006/488/shiryo1022.pdf,資料 プラン第1章案~第5章案,計画,×,計画の現状資料(平成29年度の加盟人数表)。場所・日時なし
 23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/seibuggriyouannnair0806.pdf,西部グラウンドゴルフ場利用案内,施設案内,○,
 23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/11gatsugyojiyotei.pdf,総合運動公園内行事予定表(11月),年間予定,○,
 23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/10gatsugyojiyotei.pdf,総合運動公園内行事予定表(10月),年間予定,○,
 23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/shisetsusyousaitamoku.pdf,施設詳細(多目的グラウンド),施設案内,○,
 23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/anjo-west-gg.html,安城市西部グラウンドゴルフ場,,○,
+23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/1gatsugyojiyotei.pdf,総合運動公園内行事予定表(1月),年間予定,○,
+23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf,総合運動公園内行事予定表(12月),年間予定,○,
 23213,西尾市,https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/003/951/shiyouryou2.pdf,屋外体育施設使用料,料金表,○,
 23213,西尾市,https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003950.html,西尾市吉良グラウンド・ゴルフ場,,○,
 23213,西尾市,https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003951.html,西尾市松原グラウンド・ゴルフ場,,○,
+23214,蒲郡市,https://www.city.gamagori.lg.jp/site/yakyuujou/,野球場・ソフトボール場,施設案内,○,
+23214,蒲郡市,https://www.city.gamagori.lg.jp/site/yakyuujou,野球場・ソフトボール場,施設案内,○,
 23215,犬山市,https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/004/678/2026.06.29yakatu.pdf,グラウンド・ゴルフ場利用再開のお知らせ,施設案内,○,
 23215,犬山市,https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001562.html,野外活動センター(キャンプ場/グラウンド・ゴルフ場),,○,
+23215,犬山市,https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/001/562/gura.pdf,グラウンド・ゴルフ場、キャンプ場見取り図,施設案内,×,本文が題名のみ(場所・日時の記載なし)
+23215,犬山市,https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/795/kinyuurei.pdf,利用団体登録(変更)申請書 (記入例),その他,×,様式の記入例(架空の団体名)
+23215,犬山市,https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1000797.html,犬山市野外活動センター利用の手引き,施設案内,○,
+23215,犬山市,https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001560.html,施設案内 TOYOBOわん丸パーク(木曽川犬山緑地),施設案内,○,
 23216,常滑市,https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/003/952/kashidashi_R71217.pdf,貸出用具一覧,その他,×,貸出用具の一覧
+23216,常滑市,https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/003/952/guraunndogoruhu.pdf,グラウンドゴルフ,その他,×,ルール解説のみで、場所・日時・団体の記述が無い(OCR)
 23217,江南市,https://www.city.konan.lg.jp/_res/projects/default_project/_page_/001/010/451/r7kaisaiyoukou2.pdf,第60回江南市民駅伝競走大会開催要項,大会要項,○,
 23217,江南市,https://www.city.konan.lg.jp/shisetsu/sports/1003417.html,グラウンド・ゴルフ場(緑地公園内),,○,
+23217,江南市,https://www.city.konan.lg.jp/shisetsu/kouen/1002997/1003000.html,施設案内 江南緑地公園(草井)|江南市公式ホームページ,施設案内,○,
+23220,稲沢市,https://www.city.inazawa.aichi.jp/0000000524.html,公園等のスポーツ利用 | 稲沢市,施設案内,○,
+23221,新城市,https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/sibafu.html,芝生広場(鬼久保ふれあい広場):新城市,施設案内,○,
 23222,東海市,https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/002/889/20260728.pdf,令和8年度利用の手引き,その他,×,学校体育施設の利用種目の一覧。学校名との対応が確定できない
 23222,東海市,https://www.city.tokai.aichi.jp/shisetsu/1005662/1002888.html,荒尾グラウンドゴルフ場,,○,
+23222,東海市,https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/006/159/honpen.pdf,東海市スポーツ推進計画書(本編),計画,×,計画書。令和元年度(2019年度)実績の地区事業一覧に大会名が並ぶのみで、日付・会場が確定できない過去資料
 23223,大府市,https://www.city.obu.aichi.jp/_res/projects/default_project/_page_/001/017/267/2026tebiki.pdf,大府市スポーツ施設利用の手引き,施設案内,○,
 23224,知多市,https://www.city.chita.lg.jp/docs/2014012300575/,西知多医療厚生組合(庭球場、グラウンドゴルフ場),,○,
+23224,知多市,https://www.city.chita.lg.jp/docs/2014012200158/,屋外スポーツ | 知多市,その他,×,競技の概要・ルール紹介のみで、場所・日時・団体の記述が無い
+23224,知多市,https://www.city.chita.lg.jp/docs/2014012300155/,学校ナイター施設 | 知多市,施設案内,○,
 23225,知立市,https://www.city.chiryu.aichi.jp/material/files/group/27/8groundgolf2026.pdf,令和8年度 グラウンド・ゴルフ教室,大会要項,○,
 23228,岩倉市,https://www.city.iwakura.aichi.jp/0000005301.html,第30回市民グラウンドゴルフ大会の参加者を募集しています,,○,
+23228,岩倉市,https://www.city.iwakura.aichi.jp/0000006623.html,市民グラウンドゴルフ大会(令和5年11月19日) | 岩倉市,その他,×,2023年の開催報告(過去資料)
+23228,岩倉市,https://www.city.iwakura.aichi.jp/0000006165.html,市民グラウンドゴルフ大会(令和4年11月20日) | 岩倉市,その他,×,2022年の開催報告(過去資料)
+23228,岩倉市,https://www.city.iwakura.aichi.jp/0000005548.html,市民グラウンド・ゴルフ大会(令和3年11月21日) | 岩倉市,その他,×,2021年の開催報告(過去資料)
+23228,岩倉市,https://www.city.iwakura.aichi.jp/0000003974.html,市民グラウンドゴルフ大会(令和元年11月17日) | 岩倉市,その他,×,2019年の開催報告(過去資料)
+23229,豊明市,https://www.city.toyoake.lg.jp/3409.htm,レクリエーション協会/豊明市,団体紹介,○,
 23234,北名古屋市,https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/004/093/unndouhirobakasyozu.pdf,運動広場位置図,施設案内,○,
+23234,北名古屋市,https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004093.html,運動広場|北名古屋市公式ウェブサイト,施設案内,○,
 23236,みよし市,https://www.city.aichi-miyoshi.lg.jp/material/files/group/11/080917.pdf,令和8(2026)年度サポートセンター登録団体一覧,団体紹介,○,
 23238,長久手市,https://www.nagakute-sport.com/グラウンド-ゴルフ連盟,グラウンド・ゴルフ連盟(Nagakute City Sport),,○,
 23302,東郷町,https://www.town.aichi-togo.lg.jp/material/files/group/25/riyounotebiki.pdf,利用の手引き,施設案内,○,
+23302,東郷町,https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/7522.html,ホールインワン基金グラウンドゴルフ備品贈呈式/東郷町,その他,×,2016年の備品贈呈式の報告(過去資料)で、大会・施設の日時場所が無い
+23361,大口町,https://www.town.oguchi.lg.jp/7371.htm,大口町スポーツ大賞について/大口町,大会要項,○,
 23362,扶桑町,https://www.town.fuso.lg.jp/_res/projects/default_project/_page_/001/003/962/katudou.pdf,スポーツ協会 活動日・活動場所一覧表,団体紹介,○,
+23424,大治町,https://www.town.oharu.aichi.jp/3044.htm,第31回町民グラウンドゴルフ大会/大治町,大会要項,×,過去(2021年)の結果報告
+23424,大治町,https://www.town.oharu.aichi.jp/1652.htm,第30回町民グラウンドゴルフ大会/大治町,大会要項,×,過去(2019年)の結果報告
+23425,蟹江町,https://www.town.kanie.aichi.jp/soshiki/18/supokyou-kanie.html,蟹江町スポーツ協会 - 愛知県蟹江町公式ホームページ,団体紹介,○,
 23427,飛島村,https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/002/057/2026_zenki_kyoiku_center_tushin.pdf,生涯学習情報2026年度前期版,,○,
 23427,飛島村,https://www.vill.tobishima.aichi.jp/bunkasports/sports/1002030/1003003/1002035.html,グラウンドゴルフ協会(飛島村),,○,
+23427,飛島村,https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/002/030/r1_soukai_shiryou_.pdf,令和元年度 総会資料,その他,×,過去(令和元年度=2019-2020年)の総会資料。大会参加実績の一覧のみ
 23442,東浦町,https://www.town.aichi-higashiura.lg.jp/material/files/group/91/20261023genmen.pdf,減免を認めた団体一覧(2026年10月23日現在),団体紹介,○,
 23446,美浜町,https://www.town.aichi-mihama.lg.jp/material/files/group/34/1225.pdf,スポーツイベント予定表(令和7年度),年間予定,○,
 23446,美浜町,https://www.town.aichi-mihama.lg.jp/material/files/group/34/0401.pdf,スポーツイベント予定表(令和8年度),年間予定,○,
+23446,美浜町,https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf,美浜町のスポーツ,その他,○,
 23447,武豊町,https://www.town.taketoyo.lg.jp/_res/projects/default_project/_page_/001/002/037/2026-04.pdf,令和8年度前期カルチャー&スポーツ,団体紹介,○,
 23501,幸田町,https://www.town.kota.lg.jp/soshiki/24/820.html,幸田町大日蔭グラウンド・ゴルフ場,,○,
 24201,津市,https://www.info.city.tsu.mie.jp/_res/projects/default_project/_page_/001/010/319/kawage1120.pdf,河芸第一・第二グラウンド 予約状況,,○,
+24201,津市,https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html,津市総合型地域文化・スポーツクラブの紹介,団体紹介,○,
+24202,四日市市,https://www.city.yokkaichi.lg.jp/www/contents/1603151182617/simple/syourei.pdf,5.奨励賞(PDF/385KB),名簿,×,表彰者名簿(競技名が並ぶのみ・大会名/日付/会場なし)
+24202,四日市市,https://www.city.yokkaichi.lg.jp/www/contents/1603151182617/simple/yuukousyou.pdf,6.有功賞 (PDF/229KB),名簿,×,表彰者名簿(団体名・氏名のみ・活動場所/日なし)
+24202,四日市市,https://www.city.yokkaichi.lg.jp/www/contents/1751268024375/index.html,第56回四日市市民スポーツフェスタ開催について,大会要項,○,
+24202,四日市市,https://www.city.yokkaichi.lg.jp/www/contents/1720053850192/index.html,第55回四日市市民スポーツフェスタ開催について,大会要項,×,過去(2024年)の開催案内
+24202,四日市市,https://www.city.yokkaichi.lg.jp/www/contents/1686477340441/index.html,第54回四日市市民スポーツフェスタ開催について,大会要項,×,過去(2023年)の開催案内
+24202,四日市市,https://www.city.yokkaichi.lg.jp/www/contents/1782285993253/index.html,第57回四日市市民スポーツフェスタ開催について,大会要項,○,
+24203,伊勢市,https://www.city.ise.mie.jp/kyouiku/sports/shinko/club/1001824.html,総合型地域スポーツクラブ一覧|伊勢市公式ホームページ,団体紹介,×,総合型クラブ一覧。活動種目に名前が出るだけで、GGの活動場所・日が確定できない
 24204,松阪市,https://www.city.matsusaka.mie.jp/site/sports/261115.html,第22回松阪市長杯グラウンド・ゴルフ大会,,○,
 24205,桑名市,https://www.city.kuwana.lg.jp/sports/bunka/sports/2026guraundogoruhu.html,第63回桑名市民スポーツ大会(グラウンド・ゴルフ),,○,
+24205,桑名市,https://www.city.kuwana.lg.jp/sports/bunka/sports/60shiminntaiikutaikaiichirann.html,市民スポーツ大会/桑名市,年間予定,○,
+24207,鈴鹿市,https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/003/321/03.pdf,グラウンド・ゴルフ 貸し出し用具 (PDF 252.5KB),その他,×,貸出用具の案内のみ(施設名・場所・日時なし)
+24209,尾鷲市,https://pref-mie.recsite.jp/miespo/,みえスポーツフェスティバル - 三重県レクリエーション協会,年間予定,×,県全域の複数競技大会の種目一覧にGGが出るだけで、GGの日付・会場が確定できない
+24212,熊野市,https://www.lsf.or.jp/josei/,スポーツ事業助成金 | 公益財団法人ライフスポーツ財団,その他,×,全国向け助成金の制度案内(熊野市の開催・会場なし)
+24212,熊野市,https://www.lsf.or.jp/josei/golf/,ライフ親子グラウンド・ゴルフ大会 | 公益財団法人ライフスポーツ財団,その他,×,全国向け助成事業の説明。事業一覧に三重県の団体なし
+24215,志摩市,https://www.shima-sportsclub.com/activity-report/,イベント・スポーツ大会 | NPO法人志摩スポーツクラブ,広報誌,○,
 24344,川越町,https://www.town.kawagoe.mie.jp/bunka_sports_event/1002592/1004007.html,おひさま児童館 グラウンドゴルフ,,○,
+24470,度会町,https://www.town.watarai.lg.jp/contents_detail.php?co=kak&frmId=1956,総合型地域スポーツクラブ | 度会町公式ホームページ,団体紹介,○,
 24543,紀北町,https://www.town.mie-kihoku.lg.jp/assets25/pdf/07oosirokoen.pdf,7.大白公園,施設案内,○,
 24543,紀北町,https://www.town.mie-kihoku.lg.jp/assets25/pdf/05hajikamisakura.pdf,5.始神さくら広場,施設案内,○,
+24543,紀北町,https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/,紀北町スポーツ施設一覧 - 紀北町,施設案内,○,
 24562,紀宝町,https://www.town.kiho.lg.jp/wp-content/uploads/2025/07/reiwa7nendo-sportsclub-list.pdf,令和7年度 紀宝スポーツクラブ プログラム,団体紹介,○,
 25201,大津市,https://www.city.otsu.lg.jp/material/files/group/126/rifuretto.pdf,施設案内リーフレット,施設案内,○,
 25201,大津市,https://www.city.otsu.lg.jp/sc/s/sh/c/67776.html,大津大石淀グラウンド・ゴルフ場,,○,
+25201,大津市,https://www.city.otsu.lg.jp/material/files/group/126/gennmennpdf.pdf,大津大石淀グラウンド・ゴルフ場使用料減免申請書,その他,×,様式(申請書)
+25201,大津市,https://www.city.otsu.lg.jp/material/files/group/126/shiyoryonogenmen.pdf,大津市グラウンド・ゴルフ場使用料の減免,その他,×,審査基準整理票(条例の条文)
+25201,大津市,https://www.city.otsu.lg.jp/material/files/group/126/shiyonokyoka.pdf,大津市グラウンド・ゴルフ場の使用の許可,その他,×,審査基準整理票(条例の条文)
+25201,大津市,https://www.city.otsu.lg.jp/material/files/group/126/shiyoryonofukanpu.pdf,大津市グラウンド・ゴルフ場使用料の不還付,その他,×,審査基準整理票(条例の条文)
+25201,大津市,https://www.city.otsu.lg.jp/material/files/group/126/siyouryouhayami.pdf,使用料早見表,料金表,×,料金表のみ(施設の行は施設ページに集約)
+25201,大津市,https://www.city.otsu.lg.jp/material/files/group/126/kashikiri20261207.pdf,専用使用(貸切)の予約状況表,その他,×,予約状況表(予約システム的な資料・イベント情報でない)
+25201,大津市,https://www.city.otsu.lg.jp/soshiki/010/2405/g/shisetsu/c/63158.html,大津大石淀グラウンド・ゴルフ場/大津市,施設案内,○,
+25201,大津市,https://www.city.otsu.lg.jp/soshiki/010/2405/g/kokai/1387689701704.html,審査基準・標準処理期間の公表 スポーツ課/大津市,その他,×,条例・審査基準の一覧
+25201,大津市,https://www.city.otsu.lg.jp/shisei/c/s/f/ps/g/63395.html,大津大石淀グラウンド・ゴルフ場/大津市(同内容の別URL),施設案内,○,同内容の別URL(施設行は上のURLに集約)
 25202,彦根市,https://www.city.hikone.lg.jp/material/files/group/106/ABcourse.pdf,A・Bコース,施設案内,○,
 25202,彦根市,https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/4292.html,荒神山公園運動施設(グラウンド・ゴルフ場),,○,
 25202,彦根市,http://www.koujinyama-park.com/posts/news22.html,R8年度グラウンド・ゴルフ例会(彦根市荒神山公園),,○,
+25202,彦根市,https://www.city.hikone.lg.jp/material/files/group/25/houkokusyo.pdf,報告書 (PDFファイル: 4.0MB),その他,×,アンケート報告書(種目別の実施率にGGの語があるのみ)
+25202,彦根市,https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/12009.html,荒神山公園運動施設(施設外観)/彦根市,施設案内,○,
+25202,彦根市,https://konkipark.org/,彦根市金亀公園,施設案内,○,
+25202,彦根市,http://www.koujinyama-park.com/about.html,施設案内 | 彦根市荒神山公園,施設案内,○,同内容(荒神山公園GG場は市ページに集約)
+25202,彦根市,http://www.koujinyama-park.com/event.html,イベント | 彦根市荒神山公園,年間予定,○,
+25202,彦根市,https://www.city.hikone.lg.jp/kakuka/kanko_bunka/sports/hikonesposui/event/hureaigroudgolf/index.html,ふれあいグラウンドゴルフ交流会/彦根市,その他,×,題名と歴代結果リンクのみ(日付・会場なし)
+25203,長浜市,https://www.city.nagahama.lg.jp/0000017016.html,令和8年度 長浜市優秀スポーツ選手・チーム紹介 | 長浜市,その他,×,選手の成績一覧のみで、GGの大会の日付・会場・開催案内が無い
+25203,長浜市,https://www.city.nagahama.lg.jp/0000016106.html,令和7年度 長浜市優秀スポーツ選手・チーム紹介 | 長浜市,その他,×,選手の成績一覧のみで、GGの大会の日付・会場・開催案内が無い
 25204,近江八幡市,https://www.city.omihachiman.lg.jp/material/files/group/132/honpenR6.pdf,本編,施設案内,○,
+25204,近江八幡市,https://www.city.omihachiman.lg.jp/material/files/group/132/ishikicyousa2024.pdf,スポーツ意識調査 結果報告書[令和5年12月],計画,×,意識調査の集計(令和5年)。種目名の一覧にGGがあるだけ
+25204,近江八幡市,https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html,市内スポーツ施設のご案内/近江八幡市,施設案内,○,
+25204,近江八幡市,https://www.city.omihachiman.lg.jp/soshiki/sports/shisetsu-riyou/1838.html,市内スポーツ施設のご案内/近江八幡市,施設案内,○,上のURLと同内容の別URL(行は上のURLで代表)
 25206,草津市,https://www.city.kusatsu.shiga.jp/kosodate/kozagakushu/index.files/2026eventschedule08.pdf,講座イベントスケジュール,,○,
+25206,草津市,https://www.city.kusatsu.shiga.jp/kurashi/chikicommunity/yakudachi/0704-1.files/5020715yasusupo.pdf,対象スポーツ施設一覧(令和2年7月15日時点),料金表,×,令和2年の湖南4市の料金格差一覧。表が崩れ、GGの記述がどの施設のものか確定できない
+25206,草津市,https://www.city.kusatsu.shiga.jp/bunka/sports/shinko/bihinkashidashi.files/bihin-ichiran081105.pdf,貸出一覧表,その他,×,備品の貸出一覧(備品台帳)で、場所・日時の記述が無い
+25206,草津市,https://www.city.kusatsu.shiga.jp/bunka/sports/shisetsu/shakaishisetsu.html,スポーツ施設|草津市,施設案内,○,
 25207,守山市,https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1002762/1002778/1002809.html,もりやまエコパークグラウンド・ゴルフ場のご案内,,○,
+25207,守山市,https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013707.html,ビッグレイク 令和7年11月度開催イベント|滋賀県守山市公式ウェブサイト,年間予定,○,
+25209,甲賀市,https://www.city.koka.lg.jp/5214.htm,運動公園・グラウンド/甲賀市,施設案内,○,
+25209,甲賀市,https://www.city.koka.lg.jp/3910.htm,野洲川児童公園(野洲川グラウンドゴルフ場等)/甲賀市,施設案内,○,
 25210,野洲市,https://www.city.yasu.lg.jp/material/files/group/72/R8_SYUUKI_SUPOTAI_YOUKOU3.pdf,令和8年度野洲市秋季スポーツ大会 大会要項,,○,
 25210,野洲市,https://www.city.yasu.lg.jp/material/files/group/1/kasenjiki_ryoukin_041001.pdf,施設利用料金一覧表,施設案内,○,
+25210,野洲市,https://www.city.yasu.lg.jp/material/files/group/1/kasenjiki_map.pdf,野洲川河川敷共同利用マップ,施設案内,○,
+25210,野洲市,https://www.city.yasu.lg.jp/material/files/group/72/siryou4.pdf,令和元年度第1回会議結果 資料4 第79回国民スポーツ大会公開競技会場地について,その他,×,2019年の国スポ公開競技の会場地の依頼文書。GGは野洲市の会場ではなく甲賀市の記載のみ
+25210,野洲市,https://www.city.yasu.lg.jp/material/files/group/3/taisyo_sports_itiran.pdf,対象スポーツ施設一覧,料金表,×,令和2年の4市の施設一覧。野洲市のグランドゴルフ24ホールの所属施設が表の崩れで確定できない・過去資料
+25210,野洲市,https://www.city.yasu.lg.jp/soshiki/kouhouhisho/yasu_shisetsu/1450924208494.html,野洲市野洲川河川公園/野洲市,施設案内,○,
+25210,野洲市,http://www5f.biglobe.ne.jp/~hohoemi-club/kasen/,ホームページ|野洲川河川公園,施設案内,○,
+25210,野洲市,https://www.city.yasu.lg.jp/kanko-bunka-sports/yasushinoshisetsu/yochien-hoikushisetsu/4200.html,野洲市野洲川河川公園/野洲市(別URL・同内容),施設案内,○,
+25212,高島市,https://www.city.takashima.lg.jp/material/files/group/80/sposuikeikakukaiteiban.pdf,第2期高島市スポーツ推進計画(改訂版),計画,×,計画。総合型クラブの活動内容や市民体育大会の種目としてGGに触れるだけで、場所・日時が無い
+25212,高島市,https://shiga-imazu.com/park/facility/,施設詳細 | 高島市今津総合運動公園,施設案内,○,
+25213,東近江市,https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003331.html,総合運動公園布引陸上競技場(布引グリーンスタジアム)|東近江市ホームページ,施設案内,○,
 25214,米原市,https://www.city.maibara.lg.jp/material/files/group/46/banbatamokutekihirobanoriyou_ver2.pdf,米原市番場多目的広場の利用について,施設案内,○,
+25214,米原市,https://www.kamon310.com/home,NPO法人カモンスポーツクラブ,団体紹介,×,新着情報の題名に「お出かけグラウンドゴルフ」「グラウンドゴルフ秋季大会」等があるが、掲載日のみで開催日・会場が本文にない
+25214,米原市,https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4812.html,いぶきスポーツクラブ(伊吹地区)/米原市,団体紹介,○,
 25383,日野町,https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000008/8727/11.pdf,令和8年度11月の行事予定,,○,
 25383,日野町,https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000004/4873/shiori.pdf,大谷公園しおり,施設案内,○,
+25383,日野町,https://www.town.shiga-hino.lg.jp/0000009046.html,令和8年11月の行事予定(一覧表)|日野町役場,年間予定,○,
+25383,日野町,https://www.town.shiga-hino.lg.jp/0000008507.html,令和7年11月の行事予定(一覧表)|日野町役場,年間予定,○,
+25384,竜王町,https://www.town.ryuoh.shiga.jp/life/sports/shakai_taiiku_bihin/01ground_golf.pdf,グラウンド・ゴルフ,その他,×,ルール解説(日本グラウンド・ゴルフ協会監修)。場所・日時の記載なし
+25384,竜王町,https://www.town.ryuoh.shiga.jp/life/education/sofugawakouen_riyou.html,竜王町祖父川公園の利用,施設案内,○,
 26201,福知山市,https://www.city.fukuchiyama.lg.jp/soshiki/26/2037.html,大呂グラウンドゴルフ場,,○,
 26203,綾部市,https://www.ayabeonsen.com/leisure/golf/,グラウンドゴルフ(あやべ温泉 二王館),,○,
+26204,宇治市,https://www.city.uji.kyoto.jp/soshiki/91/58591.html,宇治市の体育振興会について 〜地域のスポーツイベントのご紹介,その他,○,
+26209,長岡京市,https://www.city.nagaokakyo.lg.jp/0000008760.html,平成30年度 第3回スポーツ推進審議会会議録,計画,×,会議録(平成31年)。GGは意見交換での言及のみ
+26209,長岡京市,https://www.city.nagaokakyo.lg.jp/0000004270.html,平成26年度 第1回スポーツ推進審議会会議録,計画,×,会議録(平成26年)。GGは意見交換での言及のみ
+26210,八幡市,https://www.city.yawata.kyoto.jp/0000000454.html,グラウンドゴルフ | 八幡市役所,その他,×,ルール解説と用具貸出・スポーツ推進委員派遣の案内のみ。場所・日時なし
+26210,八幡市,http://www.city.yawata.kyoto.jp/0000000454.html,グラウンドゴルフ | 八幡市役所,その他,×,上記と同一ページ(http版)
 26214,木津川市,https://www.city.kizugawa.lg.jp/cmsfiles/contents/0000001/1544/20210128-135008.pdf,利用案内,施設案内,○,
 26214,木津川市,https://www.kizugawa-sports-association.or.jp/members/12_groundgolf/1.shtml,木津川市スポーツ協会 加盟団体 グラウンドゴルフ協会,,○,
 26303,大山崎町,https://www.town.oyamazaki.kyoto.jp/material/files/group/49/41872433.pdf,使用要領,施設案内,○,
+26322,久御山町,https://www.town.kumiyama.lg.jp/cmsfiles/contents/0000004/4120/gaiyou2.pdf,「久御山まちのにわ構想」に基づく久御山中央公園再整備【概要】,計画,×,公園再整備計画。GGの利用実態の言及のみで利用条件・日時なし
+26407,京丹波町,https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf,京丹波町内スポーツ施設案内(平成31年制作)(令和2年3月改訂),施設案内,○,
+26407,京丹波町,https://www.town.kyotamba.kyoto.jp/material/files/group/16/kouseizu.pdf,京丹波町スポーツ関係組織構成図,団体紹介,×,令和5年度の組織図。GG協会・GG交流会の名前のみで場所・日時なし
+26407,京丹波町,https://www.town.kyotamba.kyoto.jp/material/files/group/16/nihinitiran.pdf,スポーツ備品貸出一覧,その他,×,備品台帳(令和5年4月)
 26465,与謝野町,https://www.town.yosano.lg.jp/culture/art/sports/entry_1267/,野田川グラウンド・ゴルフ大会のお知らせ,,○,
 26465,与謝野町,https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/165076/,阿蘇シーサイドパークグラウンド・ゴルフ場の使用,,○,
+26465,与謝野町,https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/entry_284/,野田川森林公園|レジャー施設|…|与謝野町,施設案内,○,
+27140,堺市,https://www.city.sakai.lg.jp/kurashi/sports/kanrenshiryo/SakaiSportsPromotionPlan.files/honpen.pdf,"第3次スポーツ推進プラン(PDF:4,467KB)",計画,×,計画。堺市民オリンピックにGG種目がある旨のみで日付・会場が確定できない
+27140,堺市,https://www.city.sakai.lg.jp/kurashi/sports/sports_shisetsu/seibi/baraike.html,原池公園第3期整備基本計画案及び(仮称)原池公園野球場基本計画案についてのご意見の要旨と本市の考え方 堺市,その他,×,2015年の意見募集結果(過去資料・計画)。GG専用コースの要望と堺市グラウンドゴルフ協会の言及のみ
+27140,堺市,https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html,総合型地域スポーツクラブ 堺市,団体紹介,○,
 27202,岸和田市,https://www.city.kishiwada.lg.jp/page/sportstaiken20260621.html,スポーツ体験会(グラウンドゴルフ・モルック),,○,
+27203,豊中市,https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/play_sports/event/groundgolf.html,グラウンド・ゴルフ(現在、お知らせはありません) 豊中市,その他,×,「現在、お知らせはありません」。体育施設ページへの案内のみで大会・施設の記載なし
 27204,池田市,https://www.city.ikeda.osaka.jp/material/files/group/96/guide_shisetsuriyou.pdf,ガイドブック(施設利用編),施設案内,○,
+27205,吹田市,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040803.html,【南山田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,年間予定,○,
 27207,高槻市,https://www.city.takatsuki.osaka.jp/soshiki/17/168035.html,堤コミュニティセンターグラウンドゴルフ教室,,○,
+27207,高槻市,https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html,南大樋・牧田・庄所運動広場 - 高槻市ホームページ(スポーツ振興課),施設案内,○,
+27210,枚方市,https://www.city.hirakata.osaka.jp/0000037395.html,地域のスポーツを進める!支える!スポーツ推進委員 | 枚方市ホームページ,団体紹介,×,スポーツ推進委員の活動紹介。GG大会の名前は出るが日付・会場なし。GGは道具貸出・体験コーナーの言及のみ
 27212,八尾市,https://www.city.yao.osaka.jp/bunka_sports_event/sports/1011029/1025085.html,八尾市GG協会 第37回グラウンド・ゴルフ大会 出場者募集,,○,
 27215,寝屋川市,https://www.city.neyagawa.osaka.jp/material/files/group/117/annaizu.pdf,池の里市民交流センター施設案内図,施設案内,○,
 27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/r8guraunndogolfgetureitaikaiyoukou.pdf,令和8年度羽曳野グラウンド・ゴルフコース月例大会開催要項,,○,
 27222,羽曳野市,https://cleankobo-groundgolfhabikino.com/accesss/,施設案内・アクセス(羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場),,○,
 27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/ibenntotaikai/9032.html,羽曳野グラウンド・ゴルフコース月例大会開催,,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/r8getureitaikai4gatutaikaikekka.pdf,令和8年度4月大会 (PDFファイル: 254.9KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R8kekka.pdf,令和8年度5月大会 (PDFファイル: 259.9KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R8_6gatutaikaikekka.pdf,令和8年度6月大会 (PDFファイル: 248.7KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R89gatutaikai.pdf,令和8年度9月大会 (PDFファイル: 231.1KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R811gatutaikaikekka.pdf,令和8年度10月大会 (PDFファイル: 258.0KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/r811gatukekka.pdf,令和8年度11月大会 (PDFファイル: 451.5KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/juni.pdf,令和7年度4月大会 (PDFファイル: 232.3KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/5gatu.pdf,令和7年度5月大会 (PDFファイル: 255.6KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/kekka6.pdf,令和7年度6月大会 (PDFファイル: 275.8KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/9gatu.pdf,令和7年度9月大会 (PDFファイル: 224.4KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/geturei.pdf,令和7年度10月大会 (PDFファイル: 236.0KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/11gatu.pdf,令和7年度11月大会 (PDFファイル: 248.0KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/12gatu.pdf,令和7年度12月大会 (PDFファイル: 223.4KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R801kekka.pdf,令和7年度1月大会 (PDFファイル: 256.2KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R802kekka.pdf,令和7年度2月大会 (PDFファイル: 231.3KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R803kekka.pdf,令和7年度3月大会 (PDFファイル: 224.6KB),その他,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/kekkasyuusei.pdf,令和6年度4月大会_(5月2日修正) (PDFファイル: 222.2KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/5gatutaikai.pdf,令和6年度5月大会 (PDFファイル: 243.7KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R66gatugetureikekka.pdf,令和6年度6月大会 (PDFファイル: 111.2KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/kugatugeturei.pdf,令和6年度9月大会 (PDFファイル: 220.5KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/getureitaikaikekkasyuusei2.pdf,令和6年度10月大会 (PDFファイル: 221.9KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/11gatugetureikekka.pdf,令和6年度11月大会 (PDFファイル: 217.2KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R612getureitaikaikekka.pdf,令和6年度12月大会 (PDFファイル: 222.1KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/r6nenndo1gatugetureikekka.pdf,令和6年度1月大会 (PDFファイル: 215.0KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/gggetureitaikai2gatutaikaikekka.pdf,令和6年度2月大会 (PDFファイル: 215.5KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R7getureitaikai3gatukekka.pdf,令和6年度3月大会 (PDFファイル: 269.1KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R54getureikekka.pdf,令和5年度4月大会 (PDFファイル: 308.5KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R55getureikekka.pdf,令和5年度5月大会 (PDFファイル: 306.4KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R56getureitaikaikekka.pdf,令和5年度6月大会 (PDFファイル: 307.6KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R5getureikekka9.pdf,令和5年度9月大会 (PDFファイル: 283.3KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/GGgetureikekkaR510.pdf,令和5年度10月大会 (PDFファイル: 292.9KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R5_11getureikekka.pdf,令和5年度11月大会 (PDFファイル: 266.3KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R5_12getureikekka.pdf,令和5年度12月大会 (PDFファイル: 252.7KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka4.pdf,令和4年度4月大会 (PDFファイル: 299.2KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka5.pdf,令和4年度5月大会 (PDFファイル: 270.6KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka6.pdf,令和4年度6月大会 (PDFファイル: 269.5KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka7.pdf,令和4年度7月大会 (PDFファイル: 292.3KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka9.pdf,令和4年度9月大会 (PDFファイル: 308.0KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka10.pdf,令和4年度10月大会 (PDFファイル: 308.5KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka11.pdf,令和4年度11月大会 (PDFファイル: 294.5KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka12.pdf,令和4年度12月大会 (PDFファイル: 282.4KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka1.pdf,令和4年度1月大会 (PDFファイル: 267.8KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka2.pdf,令和4年度2月大会 (PDFファイル: 250.9KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/4getureikekka3.pdf,令和4年度3月大会 (PDFファイル: 290.0KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R3geturei10gatu2.pdf,令和3年度10月大会 (PDFファイル: 270.7KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R3geturei11gatu2.pdf,令和3年度11月大会 (PDFファイル: 258.7KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/R3getureikekka12.pdf,令和3年度12月大会 (PDFファイル: 264.3KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/2getureikekka6.pdf,令和2年度6月大会 (PDFファイル: 269.0KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/2getureikekka9.pdf,令和2年度9月大会 (PDFファイル: 261.0KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/2getureikekka10.pdf,令和2年度10月大会 (PDFファイル: 285.6KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/31getureikekka4.pdf,令和元年(平成31年)度4月大会 (PDFファイル: 313.1KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/1getureikekka5.pdf,令和元年度5月大会 (PDFファイル: 282.9KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/1getureikekka6.pdf,令和元年度6月大会 (PDFファイル: 306.0KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/1getureikekka9.pdf,令和元年度9月大会 (PDFファイル: 292.2KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/1getureikekka10.pdf,令和元年度10月大会 (PDFファイル: 266.7KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/1getureikekka11.pdf,令和元年度11月大会 (PDFファイル: 275.9KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/1getureikekka12.pdf,令和元年度12月大会 (PDFファイル: 293.2KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/material/files/group/67/1getureikekka1.pdf,令和元年度1月大会 (PDFファイル: 297.1KB),その他,×,2024年度以前の月例大会成績表(過去資料。氏名・得点の表のみ)
+27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/kokyo_sports/14785.html,健康ふれあいの郷 グラウンド・ゴルフ場/羽曳野市,施設案内,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/index.html,スポーツ振興に関すること/羽曳野市,その他,×,施設一覧・行事一覧に名前が出るだけ
+27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/ibenntotaikai/1268.html,羽曳野グラウンド・ゴルフコース月例大会/羽曳野市,年間予定,×,月例大会の結果PDF一覧(日付・会場の記載なし。行は各PDF側で作成)
+27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/ibenntotaikai/shichohai/index.html,市長杯グラウンド・ゴルフ大会/羽曳野市,その他,×,市長杯の一覧ページ(大会名のみ。行は個別ページ側)
+27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/ibenntotaikai/15912.html,ちびっこグラウンド・ゴルフ~親子ふれあいカップ~/羽曳野市,その他,○,
+27222,羽曳野市,https://cleankobo-groundgolfhabikino.com/,羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場,施設案内,○,
+27222,羽曳野市,https://cleankobo-groundgolfhabikino.com,羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場,施設案内,○,同内容の別URL(行は上のURLに代表)
+27222,羽曳野市,https://cleankobo-groundgolfhabikino.com/event/,大会・イベント案内 アーカイブ - 羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場,その他,×,大会名の一覧のみ(日付・会場なし)
+27222,羽曳野市,https://cleankobo-groundgolfhabikino.com/post-1524/,「ちびっこグラウンド・ゴルフ~親子ふれあいカップ~」参加申込受付中! - 羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場,大会要項,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/ibenntotaikai/shichohai/17857.html,令和8年度 第18回羽曳野市長杯グラウンド・ゴルフ大会/羽曳野市,大会要項,○,
+27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/ibenntotaikai/index.html,イベント・大会/羽曳野市,その他,×,行事の一覧のみ(名前だけ)
+27223,門真市,https://www.city.kadoma.osaka.jp/material/files/group/50/guraundo.pdf,大会要項 (PDFファイル: 577.2KB),大会要項,×,2023年度(令和5年度)の大会要項(過去資料)
+27223,門真市,https://www.city.kadoma.osaka.jp/material/files/group/50/guraundogoruhu.pdf,大会要項 (PDFファイル: 235.8KB),大会要項,×,2024年度(令和6年度)の大会要項(過去資料)
+27223,門真市,https://www.city.kadoma.osaka.jp/event/36556.html,令和7(2025)年度 かどま市スポーツレクリエーションフェスティバル2025/門真市,その他,○,
+27223,門真市,https://www.city.kadoma.osaka.jp/event/40418.html,🍁かどま市スポーツレクリエーションフェスティバル2026/門真市,その他,○,
+27223,門真市,https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/24680.html,令和5(2023)年度 かどま市スポーツレクリエーションフェスティバル2023/門真市,その他,×,2023・2024年度のフェスティバル(過去資料)
+27223,門真市,https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/32015.html,令和6(2024)年度 かどま市スポーツレクリエーションフェスティバル2024/門真市,その他,×,2023・2024年度のフェスティバル(過去資料)
+27223,門真市,https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/36315.html,令和7(2025)年度 かどま市スポーツレクリエーションフェスティバル2025/門真市,その他,○,同内容の別URL(行は代表URLに記載)
+27223,門真市,https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/40419.html,🍁かどま市スポーツレクリエーションフェスティバル2026/門真市,その他,○,同内容の別URL(行は代表URLに記載)
+27223,門真市,https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/36314.html,令和7(2025)年度 かどま市スポーツレクリエーションフェスティバル2025/門真市,その他,○,同内容の別URL(行は代表URLに記載)
+27223,門真市,https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/31835.html,令和6(2024)年度 かどま市スポーツレクリエーションフェスティバル2024/門真市,その他,×,2023・2024年度のフェスティバル(過去資料)
+27223,門真市,https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/24596.html,令和5(2023)年度 かどま市スポーツレクリエーションフェスティバル2023/門真市,その他,×,2023・2024年度のフェスティバル(過去資料)
+27227,東大阪市,https://www.city.higashiosaka.lg.jp/0000013360.html,荒本老人センター | 東大阪市,施設案内,○,
 27228,泉南市,https://www.city.sennan.lg.jp/kanko/events/11285.html,2025年10月 ライフ親子グラウンド・ゴルフ大会in泉南,,○,
 27361,熊取町,https://www.town.kumatori.lg.jp/material/files/group/32/R8sourtstaikaiyoukou.pdf,町民スポーツ大会開催要項(冊子),,○,
+27361,熊取町,https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf,各競技別注意事項等,大会要項,○,
+27361,熊取町,https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/sports_shisetsu/14800.html,グラウンド(町民グラウンド)(中央公園多目的広場)(八幡池青少年広場)/熊取町,施設案内,○,
+27361,熊取町,https://www.town.kumatori.lg.jp/bunka_sports/sports/14801.html,グラウンド(町民グラウンド)(中央公園多目的広場)(八幡池青少年広場)/熊取町,施設案内,×,14800.htmlと同内容の重複(行はそちらに記載)
 27381,太子町,https://www.town.taishi.osaka.jp/material/files/group/23/shisetsu_ichiran.pdf,各施設の市(町村)内料金で利用できる施設一覧表,施設案内,○,
 27381,太子町,http://www.town.taishi.osaka.jp/shisetsuguide/1550647673510.html,太子町立グラウンドゴルフ等多目的交流広場(いきいき交流広場),,○,
+27381,太子町,https://www.town.taishi.osaka.jp/material/files/group/17/ggshinnsei_55194466.pdf,グラウンドゴルフ申請書,その他,○,
 27382,河南町,https://www.town.kanan.osaka.jp/kanko_bunka_sports/sports/1/3159.html,グラウンド・ゴルフ場(河南町),,○,
+27382,河南町,https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf,第50回河南町総合スポーツ大会実施要項,大会要項,○,
+28100,神戸市,https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf,2026年度 第97回 神戸市生涯体育大学募集要項,大会要項,○,
+28201,姫路市,https://www.city.himeji.lg.jp/kanko/0000003733.html,スポーツ用具の貸し出し | 姫路市,その他,×,用具貸出の案内(受け渡し場所は総合スポーツ会館だがGGができる施設とは書かれていない)
+28201,姫路市,https://www.city.himeji.lg.jp/kanko/0000003809.html,スポーツクラブ21の紹介 | 姫路市,団体紹介,×,制度紹介。全市交流大会にGGを含むが日付・会場の記載なし
 28202,尼崎市,https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/014/192/R8saimoku.pdf,令和8年度市民スポーツ祭大会予定表,,○,
 28202,尼崎市,https://www.city.amagasaki.hyogo.jp/manabu/sports_act/107ivento/1036582.html,グラウンド・ゴルフ月例大会(尼崎市),,○,
+28202,尼崎市,https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/020/034/suposui1.pdf,尼崎市スポーツ推進委員について,その他,×,スポーツ推進委員の制度説明(場所・日時なし)
+28202,尼崎市,https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/1014192/index.html,市民スポーツ大会|尼崎市公式ホームページ,年間予定,×,種目一覧にGGが出るだけ。日程は別PDFで本文に無い
+28202,尼崎市,https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html,さわやか地域スポーツ活動|尼崎市公式ホームページ,その他,○,
+28203,明石市,https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q2.html,公園内でゲートボール、グラウンドゴルフをしていいですか/明石市 よく尋ねられる質問Q&A,その他,×,公園利用のQ&A(場所・日時なし、特定の公園・専用コースの記載なし)
+28204,西宮市,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/najio.html,スポーツクラブ21なじお|西宮市ホームページ,団体紹介,○,
+28207,伊丹市,https://www.city.itami.lg.jp/material/files/group/60/tou.pdf,令和8年度学校施設開放一覧(令和8年11月更新),団体紹介,○,
+28207,伊丹市,https://www.city.itami.lg.jp/bunka_sports/1/39600.html,ニュースポーツ用具の貸出について/伊丹市,その他,×,用具貸出の案内(GGは用具名のみ。場所・日時なし)
+28207,伊丹市,https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sonotakoumoku/newsports/1386813001178.html,ニュースポーツ用具の貸出について/伊丹市,その他,×,用具貸出の案内(同内容の別URL。GGは用具名のみ)
+28207,伊丹市,https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386751702714.html,伊丹市スポーツクラブ21活動状況,団体紹介,×,更新日2021年(過去の資料)
+28208,相生市,https://www.city.aioi.lg.jp/soshiki/taiikushinko/nennkan2026.html,令和8年度相生市スポーツ振興事業(年間予定表),年間予定,○,
+28209,豊岡市,https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/030/636/ru-rubook202505.pdf,ニュースポーツルールブック,その他,×,ルール解説のみ(場所・日時・団体なし)
 28213,西脇市,https://www.city.nishiwaki.lg.jp/material/files/group/19/r8youkou3.pdf,令和8年度大会要項,大会要項,○,
+28214,宝塚市,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,あなたの街のスポーツクラブ21|宝塚市公式ホームページ,団体紹介,○,
+28215,三木市,https://www.city.miki.lg.jp/uploaded/life/49890_110805_misc.pdf,三木市スポーツ振興ビジョン,計画,×,計画(平成20年度実績を含む古い資料)。施設・行事の記述は一言のみ
 28216,高砂市,https://www.city.takasago.lg.jp/material/files/group/39/20220228-2.pdf,米田多目的広場公園利用申込要領,施設案内,○,
+28216,高砂市,https://www.city.takasago.lg.jp/material/files/group/20/sc21.pdf,「スポーツクラブ21ひょうご」高砂市各地区会員募集,団体紹介,○,
 28218,小野市,https://www.city.ono.hyogo.jp/kanko_sports/sports/12592.html,こだまの森グラウンドゴルフ場の使用料,,○,
 28218,小野市,https://www.city.ono.hyogo.jp/kanko_sports/shizen_koen_seibutsu/onoshinokoen/12673.html,グラウンドゴルフのできる公園(小野市),,○,
+28218,小野市,https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/12672.html,グラウンドゴルフのできる公園,施設案内,○,
+28218,小野市,https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/10952.html,堀井城跡ふれあい公園,施設案内,○,
+28218,小野市,https://www.city.ono.hyogo.jp/soshikikarasagasu/kokokan/iseki/10071.html,堀井城跡ふれあい公園,施設案内,○,同内容(10952.htmlに集約)
+28219,三田市,https://www.city.sanda.lg.jp/material/files/group/16/annnaitirasi.pdf,市民スポーツ教室「グラウンド・ゴルフ」(PDFファイル:162.4KB),大会要項,○,
+28219,三田市,https://www.city.sanda.lg.jp/material/files/group/16/r8sc21katsudouichiran8.pdf,令和8年度スポーツクラブ21さんだ各クラブ活動状況一覧表,年間予定,×,表が崩れ、グラウンドゴルフのクラブ名・場所が確定できない
+28219,三田市,https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/11263.html,三田市グラウンド・ゴルフ協会/三田市ホームページ,団体紹介,○,
+28219,三田市,https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/35247.html,令和8年度市民スポーツ教室/三田市ホームページ,大会要項,○,同内容(PDFの教室と同じ行。PDFを代表にした)
+28219,三田市,https://www.city.sanda.lg.jp/kanko_bunka_sports/event/35246.html,令和8年度市民スポーツ教室/三田市ホームページ,大会要項,○,同内容(35247と重複)
+28219,三田市,https://www.city.sanda.lg.jp/soshiki/15/gyomu/sports/3/1838.html,三田市グラウンド・ゴルフ協会/三田市ホームページ,団体紹介,○,同内容(11263と重複)
+28219,三田市,https://www.city.sanda.lg.jp/soshiki/15/gyomu/sports/3/34838.html,令和8年度市民スポーツ教室/三田市ホームページ,大会要項,○,同内容(35247と重複)
 28228,加東市,https://www.city.kato.lg.jp/material/files/group/1/R9_2.pdf,令和9年2月行事予定,年間予定,○,
 28228,加東市,https://www.city.kato.lg.jp/material/files/group/1/R8_11.pdf,令和8年11月行事予定,年間予定,○,
 28381,稲美町,https://www.town.hyogo-inami.lg.jp/0000000406.html,万葉森林浴グラウンドゴルフ場,,○,
+28381,稲美町,https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf,使用料と施設概要について (PDF形式、593.91KB),料金表,○,
+28381,稲美町,https://www.town.hyogo-inami.lg.jp/0000000053.html,稲美中央公園 | 稲美町ホームページ,施設案内,○,
 28382,播磨町,http://www.town.harima.lg.jp/kyodo/event/golf1125.html,播磨町 【西部コミセン】グラウンド・ゴルフ大会,,○,
 28382,播磨町,https://www.town.harima.lg.jp/kyodo/event/golf.html,播磨町 【野添コミセン】グラウンドゴルフ大会,,○,
+28442,市川町,https://www.town.ichikawa.lg.jp/Info/215,兵庫県市川町 グラウンドゴルフ協会,団体紹介,×,本文なし(文字数0)
+28443,福崎町,https://www.town.fukusaki.hyogo.jp/sports/0000002954.html,スポーツクラブ | 福崎町,団体紹介,×,小学校区スポーツクラブの種目一覧に名前が出るだけで、場所・日時が無い
 28446,神河町,https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000001/1126/shiyouwarihurihyo.pdf,2026年度施設使用割振表,,○,
+28446,神河町,https://www.town.kamikawa.hyogo.jp/0000000662.html,スポーツクラブ21神河 | 兵庫県神河町,団体紹介,×,クラブごとの活動種目一覧に名前が出るだけで、場所・日時が無い
 28464,太子町,https://www.town.hyogo-taishi.lg.jp/material/files/group/2/gyoujiyotei_r809.pdf,令和8年9月行事予定表,年間予定,○,
 28464,太子町,https://www.town.hyogo-taishi.lg.jp/material/files/group/2/gyoujiyotei_r803.pdf,令和8年3月行事予定表,年間予定,○,
 28464,太子町,https://www.town.hyogo-taishi.lg.jp/material/files/group/2/gyoujiyoteihyou_r709.pdf,令和7年9月行事予定表,,○,
+28585,香美町,https://www.town.mikata-kami.lg.jp/material/files/group/20/2keikaku.pdf,第2期香美町スポーツ振興計画 (PDFファイル: 1.4MB),計画,×,計画。グラウンドゴルフ協会の人数・大会数(令和3年度調査)とGG推進の方針のみで、大会名・日付・会場が無い
 28586,新温泉町,https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=c47ccc0b17868bad27b1f54c458f4103,浜坂多目的公園グラウンドゴルフ場,,○,
+28586,新温泉町,https://www.town.shinonsen.hyogo.jp/uppdf/1774337449.pdf,年間の行事予定(令和8年4月~令和9年3月:いきいき生活カレンダー),年間予定,○,
+28586,新温泉町,https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=2ef4646e2d1aa880e3e55718ed822663,カップイングラウンドゴルフが出来るようになりました!,施設案内,○,
+28586,新温泉町,https://www.town.shinonsen.hyogo.jp/page/index.php?mode=detail&page_id=c47ccc0b17868bad27b1f54c458f4103,浜坂多目的公園グラウンドゴルフ場,施設案内,○,
 29203,大和郡山市,https://www.city.yamatokoriyama.lg.jp/material/files/group/20/75sportsfes.pdf,第75回市民スポーツ大会要項,,○,
+29203,大和郡山市,https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html,スポーツ振興くじ助成金を活用し、スポーツ振興事業を行っています。,その他,○,
 29204,天理市,https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/groundgolfjou/1401355004476.html,グラウンド・ゴルフ場(天理市),,○,
+29204,天理市,https://www.city.tenri.nara.jp/material/files/group/72/4894685.pdf,グラウンドゴルフ利用料金,料金表,○,
+29204,天理市,https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/groundgolfjou/index.html,グラウンド・ゴルフ場/天理市,施設案内,○,
+29205,橿原市,http://kaguyamasportsclub.web.fc2.com,香久山総合型スポーツクラブ トップページ,その他,×,トップページの項目名・リンクにグラウンドゴルフ(募集案内・グランドゴルフ部)の名前が出るのみで場所・日時なし
+29205,橿原市,http://kaguyamasportsclub.web.fc2.com/gurandogorufu.html,香久山総合型スポーツクラブ グラウンドゴルフ部,団体紹介,○,
 29212,宇陀市,https://www.city.uda.lg.jp/soshiki/30/13208.html,心の森総合福祉公園グラウンド・ゴルフ場,,○,
+29212,宇陀市,https://www.city.uda.lg.jp/soshiki/30/2069.html,心の森総合福祉公園 - 宇陀市公式ホームページ(公園課),施設案内,○,
 29363,田原本町,https://www.town.tawaramoto.nara.jp/material/files/group/44/R8youkou-10gatu.pdf,大会要項(グラウンドゴルフ・サッカー・ソフトバレーボール),,○,
 29363,田原本町,https://www.town.tawaramoto.nara.jp/gyosei/shisetsu/sport/8804.html,グラウンドゴルフ場(田原本町),,○,
 29402,明日香村,https://www.asukamura.jp/files/syogaigakusyu_syakaitaiiku_03.pdf,近隣公園マップ,施設案内,○,
 29427,河合町,https://www.town.kawai.nara.jp/taiiku/2/1_1/index.html,大字別グラウンドゴルフ大会(河合町),,○,
+30201,和歌山市,https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/002/146/dainiki.pdf,第2期和歌山市スポーツ推進計画,計画,×,計画書。GGは障害者スポーツ教室の実施種目(令和2~3年度)と生涯スポーツ交流大会の種目一覧に出るのみで、日付・会場なし
 30203,橋本市,https://www.city.hashimoto.lg.jp/material/files/group/64/R8_sports_youkou.pdf,開催要項,,○,
 30203,橋本市,https://www.city.hashimoto.lg.jp/guide/kyoikuiinkai/syougaku/sports/23259.html,令和8年度 親子グラウンドゴルフ大会の開催について,,○,
+30203,橋本市,http://we.magma.jp/~h.park/,サカイキャニングスポーツパーク(橋本市運動公園),その他,○,
+30203,橋本市,https://bunsupo.or.jp/sports-park/,サカイキャニングスポーツパーク(橋本市運動公園),その他,○,
+30206,田辺市,https://www.city.tanabe.lg.jp/kanko_bunka_sports/sports/4/5527.html,田辺市立体育施設の概要について,施設案内,○,
+30209,岩出市,https://www.city.iwade.lg.jp/soshiki/8/1446.html,さぎのせ公園 - 岩出市(保険介護課),団体紹介,○,
 31201,鳥取市,https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/5786.html,湖山池公園(多目的広場)でのグラウンドゴルフ等の使用について,,○,
+31201,鳥取市,https://www.city.tottori.lg.jp/page/35046.html,令和8年度 第69回鳥取市民スポーツ大会,大会要項,○,
+31201,鳥取市,https://www.city.tottori.lg.jp/page/6136.html,令和7年度 第68回鳥取市民スポーツ大会,大会要項,○,
+31201,鳥取市,https://www.city.tottori.lg.jp/page/6155.html,スポーツ施設の利用可能時間等について,施設案内,○,
+31202,米子市,https://www.city.yonago.lg.jp/secure/62482/13gyoujiyoteimatome.pdf,令和8年度一覧(行事予定),年間予定,○,
+31202,米子市,https://www.city.yonago.lg.jp/secure/59354/gyoujiyoteihyou.pdf,令和7年度一覧(行事予定),年間予定,○,
+31202,米子市,https://www.city.yonago.lg.jp/secure/51997/r5gyoujiyotei.pdf,令和5年度一覧(行事予定),年間予定,×,過去(令和5年度=2023年度)の行事予定表
 31302,岩美町,https://www.iwami.gr.jp/secure/6692/syakaikyouikushisetsu.pdf,社会教育(生涯学習)関連施設案内,施設案内,○,
+31302,岩美町,https://www.iwami.gr.jp/2771.htm,岩井グラウンドゴルフ場|岩美町公式サイト,施設案内,○,
+31302,岩美町,https://www.iwamikanko.org/news/9986/,第2回 岩井温泉ガストロノミーウォーキング | 岩美町観光協会,その他,×,ウォーキングイベント。GG場は集合・ゴール地点として出るだけ(GGの行事ではない)
 31325,若桜町,https://www.town.wakasa.tottori.jp/material/files/group/2/98684955.pdf,教育委員会所管施設の連休中の利用,施設案内,○,
+31325,若桜町,https://www.town.wakasa.tottori.jp/kanko_bunka_sports/machishuhen_shisetsu/575.html,各種施設/若桜町,施設案内,○,
 31370,湯梨浜町,http://www.yurihama.jp/soshiki/20/28417.html,第38回グラウンド・ゴルフ発祥地大会(結果),,○,
 31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10630.html,グラウンド・ゴルフの聖地「潮風の丘とまり」,,○,
+31370,湯梨浜町,https://www.yurihama.jp/adv/ba.php?id=38,湯梨浜町で生まれたグラウンド・ゴルフ,その他,×,紹介ページの目次。場所・日時のある行事や施設の記載なし
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/8207.html,湯梨浜町で生まれたグラウンド・ゴルフ,その他,×,紹介ページの目次(同内容の別URLあり)。場所・日時のある行事や施設の記載なし
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/8207.html,湯梨浜町で生まれたグラウンド・ゴルフ,その他,×,同じ内容の別URL(http版)。紹介ページの目次(同内容の別URLあり)。場所・日時のある行事や施設の記載なし
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10627.html,グラウンド・ゴルフの誕生,その他,×,競技の歴史の解説のみ
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10627.html,グラウンド・ゴルフの誕生,その他,×,同じ内容の別URL(http版)。競技の歴史の解説のみ
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10628.html,グラウンド・ゴルフの特徴,その他,×,競技の特徴の解説のみ
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10628.html,グラウンド・ゴルフの特徴,その他,×,同じ内容の別URL(http版)。競技の特徴の解説のみ
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10629.html,グラウンド・ゴルフのルール,その他,×,ルール解説のみ
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10629.html,グラウンド・ゴルフのルール,その他,×,同じ内容の別URL(http版)。ルール解説のみ
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10630.html,グラウンド・ゴルフの聖地「潮風の丘とまり」,施設案内,○,
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10631.html,ジュニアグラウンド・ゴルフ発祥地大会,その他,×,概要のみ(夏休み中に開催とあるが日付・会場の記載なし)
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10631.html,ジュニアグラウンド・ゴルフ発祥地大会,その他,×,同じ内容の別URL(http版)。概要のみ(夏休み中に開催とあるが日付・会場の記載なし)
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10632.html,グラウンド・ゴルフ発祥地大会,その他,×,沿革の概要のみ(日付の記載なし)。会場の潮風の丘とまりは施設行で拾った
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10632.html,グラウンド・ゴルフ発祥地大会,その他,×,同じ内容の別URL(http版)。沿革の概要のみ(日付の記載なし)。会場の潮風の丘とまりは施設行で拾った
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10633.html,グラウンド・ゴルフ国際大会YURIHAMA,その他,×,年ごとの参加実績の表のみ(開催日・会場の記載なし)
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10633.html,グラウンド・ゴルフ国際大会YURIHAMA,その他,×,同じ内容の別URL(http版)。年ごとの参加実績の表のみ(開催日・会場の記載なし)
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/7/10780.html,グラウンド・ゴルフの用具,その他,×,海外への用具贈呈・販売の説明
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/7/10780.html,グラウンド・ゴルフの用具,その他,×,同じ内容の別URL(http版)。海外への用具贈呈・販売の説明
+31370,湯梨浜町,https://www.yurihama.jp/site/sightseeing/29165.html,グラウンド・ゴルフ&温泉体験ツアー,その他,×,インバウンド向けツアー商品の案内。開催日の記載なし
+31370,湯梨浜町,http://www.yurihama.jp/site/sightseeing/29165.html,グラウンド・ゴルフ&温泉体験ツアー,その他,×,同じ内容の別URL(http版)。インバウンド向けツアー商品の案内。開催日の記載なし
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/20/26558.html,第39回グラウンド・ゴルフ発祥地大会【参加者募集】,大会要項,○,
+31370,湯梨浜町,http://www.yurihama.jp/soshiki/20/26558.html,第39回グラウンド・ゴルフ発祥地大会【参加者募集】,大会要項,○,
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/20/28417.html,第38回グラウンド・ゴルフ発祥地大会(結果),広報誌,○,
+31370,湯梨浜町,https://www.yurihama.jp/life/12/8/145/,町のスポーツイベント,その他,×,新着情報の見出し一覧のみ
+31370,湯梨浜町,https://www.yurihama.jp/soshiki/20/24278.html,ワールドマスターズゲームズ2027関西 グラウンド・ゴルフ競技開催!,大会要項,○,
+31370,湯梨浜町,https://www.yurihama.jp/life/12/8/,スポーツ・生涯学習,その他,×,新着情報の見出し一覧のみ
 31371,琴浦町,https://www.town.kotoura.tottori.jp/docs/2026042700034/file_contents/youkou_guraundogoruhu1.pdf,グラウンド・ゴルフの部 要項,,○,
+31371,琴浦町,https://www.town.kotoura.tottori.jp/docs/2022091300010/file_contents/kaitou_3.pdf,個別質問および回答3(令和4年11月18日掲載)(2MB),年間予定,×,掲載されている行事表は平成31年度・令和2年度(2024年以前)の過去資料
 31372,北栄町,https://www.e-hokuei.net/soshiki/2/9144.html,第4回 あつまらいや北条 松ぼっくりグラウンドゴルフ大会,,○,
 31384,日吉津村,https://www.hiezu.jp/wp-content/uploads/2026/06/日吉津村グラウンドゴルフ大会チラシ.pdf,日吉津村グラウンドゴルフ大会チラシ,,○,
 31384,日吉津村,https://www.hiezu.jp/%e6%b5%b7%e6%b5%9c%e9%81%8b%e5%8b%95%e5%85%ac%e5%9c%92%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e5%ba%83%e5%a0%b4%e3%82%aa%e3%83%bc%e3%83%97%e3%83%b3%e3%82%a4%e3%83%99%e3%83%b3%e3%83%88%e3%80%8c%e6%97%a5/,【中止】日吉津村グラウンドゴルフ大会,,○,
+31386,大山町,https://www.daisen.jp/kurashi/9/2/,体育施設 手続きの流れ|鳥取県大山町,施設案内,○,
 31390,伯耆町,https://www.houki-town.jp/user/filer_public/00/1d/001d6e15-5af4-44cf-8be9-dd8928ea3775/bo-qi-ting-ti-yu-shi-she-shi-yong-liao-yi-lan.pdf,伯耆町体育施設使用料一覧,施設案内,○,
 31401,日南町,https://www.town.nichinan.lg.jp/material/files/group/10/20230529kaisoku.pdf,日南町スポーツ協会会則,団体紹介,○,
 31401,日南町,https://www.town.nichinan.lg.jp/material/files/group/10/sportskkyoukaijigyou.pdf,日南町スポーツ協会年間行事予定,年間予定,○,
@@ -424,84 +1182,250 @@
 32201,松江市,https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/8333.html,鹿島グラウンドゴルフ場,,○,
 32201,松江市,https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/8343.html,松江市ニュースポーツ公園グラウンドゴルフ場,,○,
 32201,松江市,https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/8352.html,東出雲グラウンドゴルフ場,,○,
+32201,松江市,https://www.city.matsue.lg.jp/material/files/group/36/higashiizumo-gg_kensyushitsu_ryoukin.pdf,東出雲グラウンドゴルフ場クラブハウス利用料金 (PDFファイル: 35.3KB),料金表,○,
+32201,松江市,https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/index.html,運動施設/松江市ホームページ,施設案内,×,施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした
+32201,松江市,https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/index.html,運動施設/松江市ホームページ,施設案内,×,施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした
+32201,松江市,https://www.city.matsue.lg.jp/shisetsuwosagasu/12074.html,スポーツ施設一覧(地区分け)/松江市ホームページ,施設案内,○,
+32201,松江市,https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/95.html,スポーツ施設一覧(地区分け)/松江市ホームページ,施設案内,○,
+32201,松江市,https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/8326.html,スポーツ施設一覧(地区分け)/松江市ホームページ,施設案内,○,
+32201,松江市,https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/141.html,鹿島グラウンドゴルフ場/松江市ホームページ,施設案内,○,
+32201,松江市,https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/166.html,東出雲グラウンドゴルフ場/松江市ホームページ,施設案内,○,
+32201,松江市,https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/9844.html,スポーツ施設の紹介/松江市ホームページ,施設案内,×,施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした
+32201,松江市,https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2809.html,スポーツ施設の紹介/松江市ホームページ,施設案内,×,施設名の一覧のみ。施設一覧のみ・同内容は個別施設ページで行にした
+32201,松江市,https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportsshisetsuka/2/100.html,松江市ニュースポーツ公園グラウンドゴルフ場、ターゲット・バードゴルフ場/松江市ホームページ,施設案内,○,
+32201,松江市,https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/8329.html,スポーツ用具の貸出/松江市ホームページ,その他,×,用具の貸出一覧のみで、GGのプレー場所・日時が確定できない
+32201,松江市,https://www.city.matsue.lg.jp/soshikikarasagasu/bunkasportsbu_sportska/138.html,スポーツ用具の貸出/松江市ホームページ,その他,×,用具の貸出一覧のみで、GGのプレー場所・日時が確定できない
+32201,松江市,https://www.matsue-sposhin.jp/business/sports/recreation,松江市レクリエーション団体連合会|スポーツ振興受託事業|主な事業|松江市スポーツ・文化振興財団 公益財団法人 松江市スポーツ・文化振興財団,大会要項,○,
 32202,浜田市,https://www.city.hamada.shimane.jp/www/contents/1001000002124/simple/kaisaiitirann.pdf,浜田市総合スポーツ大会競技別開催一覧,,○,
+32202,浜田市,https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html,浜田市スポーツ施設|浜田市,施設案内,○,
+32202,浜田市,https://fureaigym-kanagi.jp/imahuku/,今福スポーツ広場 - ふれあいジム・かなぎ -金城総合運動公園・今福スポーツ広場-,施設案内,○,
+32203,出雲市,https://www.city.izumo.shimane.jp/www/contents/1607076886764/index.html,平成スポーツ公園 | 出雲市,施設案内,○,
+32203,出雲市,https://www.city.izumo.shimane.jp/www/contents/1763452399665/index.html,ニュースポーツ用品等の貸出 | 出雲市,その他,×,用具の貸出一覧のみで、GGのプレー場所・日時が確定できない
 32206,安来市,https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_chiku-sports-kyokai.pdf,各地区スポーツ協会,施設案内,○,
+32206,安来市,https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_4.pdf,令和8年度 安来市スポーツ協会 各部事業計画 4月,年間予定,○,
+32206,安来市,https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_5.pdf,令和8年度 安来市スポーツ協会 各部事業計画 5月,年間予定,○,
+32206,安来市,https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_6.pdf,令和8年度 安来市スポーツ協会 各部事業計画 6月,年間予定,○,
+32206,安来市,https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_10.pdf,令和8年度 安来市スポーツ協会 各部事業計画 10月,年間予定,○,
+32206,安来市,https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_11.pdf,令和8年度 安来市スポーツ協会 各部事業計画 11月,年間予定,○,
 32505,吉賀町,https://www.town.yoshika.lg.jp/about/zaiseijohou/shisetsumanejimento.data/202203shisetsukanri_zentai.pdf,吉賀町公共施設等総合管理計画,施設案内,○,
+32505,吉賀町,https://www.town.yoshika.lg.jp/kurashi/kyouiku/supotsushisetsu/supotsu.html,水とすむまち 吉賀町:スポーツ施設,施設案内,○,
 33100,岡山市,https://www.city.okayama.jp/shisei/cmsfiles/contents/0000046/46493/1-3keikakuzenntai.pdf,(3)第2章,施設案内,○,
 33100,岡山市,https://www.city.okayama.jp/life/0000041450.html,御津グラウンドゴルフ場,,○,
+33100,岡山市,https://www.city.okayama.jp/life/category/18-2-2-8-0-0-0-0-0-0.html,グラウンドゴルフ場 | 岡山市,施設案内,○,
+33100,岡山市,https://www.city.okayama.jp/life/0000041460.html,建部町総合スポーツセンター | 岡山市,施設案内,○,
+33100,岡山市,https://www.city.okayama.jp/shisei/0000013416.html,その他(フットサル、パークゴルフ場など) | 岡山市,施設案内,○,
+33100,岡山市,https://www.city.okayama.jp/life/category/18-2-2-0-0-0-0-0-0-0.html,施設種別から選ぶ | 岡山市,その他,×,施設種別のカテゴリ一覧のみで、場所・施設の個別情報なし
 33202,倉敷市,https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/102/course_heimennzu.pdf,コース平面図,施設案内,○,
 33202,倉敷市,https://www.city.kurashiki.okayama.jp/culture/sports/1005100/1005102.html,倉敷市グラウンド・ゴルフ場,,○,
+33202,倉敷市,https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/084/shisetuseibikeikaku_ver2.pdf,倉敷市スポーツ施設整備計画(個別施設計画)(令和5年度から令和14年度),計画,×,施設整備計画。施設一覧・劣化度・整備費の表にグラウンド・ゴルフ場の名が出るだけ
+33202,倉敷市,http://www.k-sports.or.jp/facilities/28089,倉敷市グラウンド・ゴルフ場 | 倉敷市スポーツ情報サイト,施設案内,○,
 33204,玉野市,https://www.city.tamano.lg.jp/uploaded/attachment/37060.pdf,令和8年度地域交流グラウンドゴルフ大会の様子,,○,
 33204,玉野市,https://www.city.tamano.lg.jp/site/community/15991.html,令和8年度地域交流グラウンドゴルフ大会を開催しました,,○,
+33204,玉野市,https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf,令和7年度 地域交流グラウンドゴルフ大会の様子・結果発表【令和7年11月8日開催】,大会要項,○,
+33204,玉野市,https://www.city.tamano.lg.jp/uploaded/attachment/27532.pdf,令和6年度 地域交流グラウンドゴルフ大会の様子・結果発表【令和6年11月9日開催】,大会要項,×,過去(2024年)の大会結果
+33204,玉野市,https://www.city.tamano.lg.jp/uploaded/attachment/23702.pdf,令和5年度 地域交流グラウンドゴルフ大会の様子・結果発表【令和5年11月11日開催】,大会要項,×,過去(2023年)の大会結果
+33204,玉野市,https://www.city.tamano.lg.jp/uploaded/attachment/11224.pdf,元年度グラウンドゴルフ大会の様子【令和元年10月26日開催】,大会要項,×,過去(2019年)の大会結果
+33204,玉野市,https://www.city.tamano.lg.jp/uploaded/attachment/11237.pdf,平成30年度グラウンドゴルフ大会の様子【平成30年10月27日開催】,大会要項,×,過去(2018年)の大会結果
 33207,井原市,https://www.city.ibara.okayama.jp/map/22.html,井原市グラウンド・ゴルフ場,,○,
 33207,井原市,https://www.city.ibara.okayama.jp/ground_golf/,井原市グラウンド・ゴルフ場,,○,
+33207,井原市,https://www.city.ibara.okayama.jp/soshiki/38/1589.html,井原市グラウンド・ゴルフ場 - 井原市役所,施設案内,○,
 33208,総社市,https://www.city.soja.okayama.jp/soshiki/17/2686.html,グラウンドゴルフコース案内(総社市),,○,
+33208,総社市,https://www.city.soja.okayama.jp/soshiki/17/2683.html,清音ふるさとふれあい広場_利用案内 - 総社市ホームページ(スポーツ振興課),施設案内,○,
 33209,高梁市,https://www.city.takahashi.lg.jp/site/kyouikuiinkai/sports9.html,有漢スポーツパーク/グラウンドゴルフ場,,○,
 33210,新見市,https://www.city.niimi.okayama.jp/media_images/files/ryokinhyo_ikoi_to_hureai_no_koen.pdf,料金表(いこいとふれあいの公園),施設案内,○,
 33210,新見市,https://www.city.niimi.okayama.jp/media_images/files/ryokinhyo_shimin_undou_koen.pdf,料金表<新見市民運動公園>,施設案内,○,
+33213,赤磐市,https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/groundgolf/index.html,赤磐市グラウンド・ゴルフ場/赤磐市,施設案内,×,見出しと画像名のみで本文が無く、場所・日時を確定できない(施設の行は別資料で作成)
+33213,赤磐市,https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/2235.html,スポーツイベントの報告/赤磐市,広報誌,○,
+33214,真庭市,https://www.city.maniwa.lg.jp/soshiki/60/2667.html,湯原温泉スポーツ公園 - 真庭市公式ホームページ,施設案内,○,
+33216,浅口市,https://www.city.asakuchi.lg.jp/page/2561.html,三ツ山スポーツ公園 - 浅口市公式ホームページ(寄島分室),施設案内,○,
 33423,早島町,https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3566.html,矢尾グラウンド・ゴルフ場の利用,,○,
+33423,早島町,https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html,グランド・スポーツ施設/早島町ホームページ,施設案内,○,
+33423,早島町,https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/shisetsu/2/1842.html,矢尾グラウンド・ゴルフ場の利用/早島町ホームページ,施設案内,○,
+33423,早島町,https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3488.html,早島町スポーツ施設のご利用案内/早島町ホームページ,料金表,○,
+33423,早島町,https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/shisetsu/2/1766.html,早島町スポーツ施設のご利用案内/早島町ホームページ,料金表,○,
+33623,奈義町,https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/sougou_undoukouen.html,奈義町/奈義町総合運動公園(B&G海洋センター),施設案内,○,
 33663,久米南町,https://www.town.kumenan.lg.jp/shisetsu/documents/utsukushimori_leaflet.pdf,美しい森リーフレット,施設案内,○,
 33663,久米南町,https://www.town.kumenan.lg.jp/news/living/2026groundgolf_sports.html,第11回グラウンドゴルフ大会参加者募集!,,○,
 33681,吉備中央町,https://www.town.kibichuo.lg.jp/soshiki/27/19540.html,令和8年度吉備中央町グラウンドゴルフ場年間利用者募集,,○,
+33681,吉備中央町,https://www.town.kibichuo.lg.jp/site/kanko/5313.html,かもがわ総合スポーツ公園 - 吉備中央町ホームページ,施設案内,○,
 34202,呉市,https://www.city.kure.lg.jp/uploaded/attachment/113340.pdf,テニスコート・弓道場整備用地(呉昭和高校跡地グラウンド等)のスポーツ使用に関わる資料,施設案内,○,
 34202,呉市,https://www.city.kure.lg.jp/uploaded/attachment/95505.pdf,まちづくりイベント情報(9月),,○,
+34203,竹原市,https://www.city.takehara.lg.jp/material/files/group/19/R7groundgolfkyoukai.pdf,竹原市グラウンド・ゴルフ協会(PDFファイル:278.5KB),団体紹介,○,
+34203,竹原市,https://www.city.takehara.lg.jp/material/files/group/12/20240501004.pdf,第2章-1 第3次健康たけはら21,計画,×,計画の中の団体取組の一言のみ
 34204,三原市,https://www.city.mihara.hiroshima.jp/site/kyouiku/hongou-groundgolf.html,北方グラウンド・ゴルフ場,,○,
+34204,三原市,https://www.city.mihara.hiroshima.jp/map/kitagataggzyou.html,北方グラウンドゴルフ場 - 三原市ホームページ,施設案内,○,
 34205,尾道市,https://www.city.onomichi.hiroshima.jp/site/kyoiku/3087.html,御調グラウンド・ゴルフ場,,○,
+34205,尾道市,https://www.city.onomichi.hiroshima.jp/site/kyoiku/3090.html,向島運動公園 - 教育委員会 - 尾道市ホームページ,施設案内,○,
+34205,尾道市,https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html,【募集】令和9年度尾道市スポーツ施設利用調整 - 教育委員会 - 尾道市ホームページ,施設案内,○,
+34205,尾道市,https://www.city.onomichi.hiroshima.jp/map/m281.html,御調グラウンド・ゴルフ場 - 地図でさがす - 尾道市ホームページ,施設案内,○,
 34207,福山市,https://www.city.fukuyama.hiroshima.jp/site/sports/415922.html,沼隈グラウンド・ゴルフ交歓会,,○,
 34207,福山市,https://www.city.fukuyama.hiroshima.jp/soshiki/sports/4705.html,福山市グラウンド・ゴルフ場,,○,
 34207,福山市,https://www.city.fukuyama.hiroshima.jp/soshiki/sports/17117.html,福山市芦田川グラウンド・ゴルフ場,,○,
 34207,福山市,https://www.city.fukuyama.hiroshima.jp/soshiki/sports/67689.html,福山市沼隈グラウンド・ゴルフ場,,○,
+34207,福山市,https://www.city.fukuyama.hiroshima.jp/site/sports/5944.html,スポーツ・公園施設等 - 福山市ホームページ,施設案内,○,
+34207,福山市,https://www.city.fukuyama.hiroshima.jp/site/sports/408865.html,沼隈グラウンドゴルフ場 芝生散水について - 福山市ホームページ,施設案内,○,
 34210,庄原市,https://www.city.shobara.hiroshima.jp/main/%E2%91%A1%E5%B1%8B%E5%A4%96%E4%BD%93%E8%82%B2%E6%96%BD%E8%A8%AD%E3%80%90344KB%E3%80%91.pdf,庄原市戸宇スポーツ広場,施設案内,○,
+34210,庄原市,https://www.city.shobara.hiroshima.jp/main/files/9-4.pdf,グラウンド・ゴルフ,その他,×,ルール解説のみ(場所・日時なし)
+34210,庄原市,https://www.city.shobara.hiroshima.jp/main/2019/07/5e3923f6932de7c350e9991d0ffcbda3.pdf,ニュースポーツ等用具リスト.pdf,その他,×,用具貸出リスト(平成29年更新)。GGができる場所・日時の記述なし
+34210,庄原市,https://www.city.shobara.hiroshima.jp/main/files/10-1-1.pdf,庄原地域1,その他,×,用具貸出リスト。GG用具の所有施設で、GGができる場所とは確定できない
+34210,庄原市,https://www.city.shobara.hiroshima.jp/main/files/10-1-2.pdf,庄原地域2,その他,×,用具貸出リスト。施設名と用具の対応も表が崩れて確定できない
+34212,東広島市,https://higashihiroshima-sp.com/intro,施設紹介(東広島運動公園),施設案内,○,
+34212,東広島市,https://higashihiroshima-sp.com/intro/,施設紹介(東広島運動公園),施設案内,○,同内容(末尾スラッシュ違いの別URL)
+34212,東広島市,https://higashihiroshima-sp.com/%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%e3%82%b4%e3%83%ab%e3%83%95-12%e6%9c%88%e3%82%b9%e3%82%b1%e3%82%b8%e3%83%a5%e3%83%bc%e3%83%ab/,【グラウンドゴルフ】12月利用スケジュールのご案内,その他,○,
 34213,廿日市市,https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/30682.pdf,第1章 計画策定にあたって,施設案内,○,
+34304,海田町,https://www.town.kaita.lg.jp/soshiki/22/147588.html,公園利用のルール・マナーについて,その他,×,公園利用ルール・マナーの注意事項のみ。GGの場所・日時は本文になし(令和8年度利用一覧表はPDFリンクのみ)
 34369,北広島町,https://www.town.kitahiroshima.lg.jp/uploaded/attachment/20560.pdf,千代田地域イベントチラシ,施設案内,○,
 34369,北広島町,https://www.town.kitahiroshima.lg.jp/uploaded/attachment/20563.pdf,豊平地域イベントチラシ,,○,
 34545,神石高原町,http://www.jinsekigun.jp/user/filer_public/91/9c/919cb521-c4ab-49e9-8c8a-1d3b24fd515c/04guraundogoruhuchang-02_li-song-shan-cun-guang-chang-ggchang-shi-yong-ri-zhi.pdf,山村広場グラウンドゴルフ場使用日誌,施設案内,○,
+34545,神石高原町,https://www.jinsekigun.jp/town/gyousei/public/sport/,主な体育施設の使用申込・お問い合わせ先,料金表,○,
+34545,神石高原町,http://www.jinsekigun.jp/town/gyousei/public/sport/,主な体育施設の使用申込・お問い合わせ先,料金表,○,同内容(httpの別URL)
+35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf,2025年(萩市週間スケジュール表 2025年3月),年間予定,○,
+35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/28948.pdf,2024年(萩市週間スケジュール表),年間予定,×,過去(2024年以前)の資料のため
+35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/24302.pdf,2023年(萩市週間スケジュール表),年間予定,×,過去(2024年以前)の資料のため
+35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/21931.pdf,2022年(萩市週間スケジュール表),年間予定,×,過去(2024年以前)の資料のため
+35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/20749.pdf,2021年(萩市週間スケジュール表),年間予定,×,過去(2024年以前)の資料のため
+35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/20751.pdf,2019年(萩市週間スケジュール表),年間予定,×,過去(2024年以前)の資料のため
 35206,防府市,https://www.city.hofu.yamaguchi.jp/uploaded/attachment/145746.pdf,防府市スポーツ行事主要予定表,,○,
+35207,下松市,https://www.city.kudamatsu.lg.jp/chiiki/sports/newsports.html,ニュースポーツ,その他,×,用具貸出(団体向け)の案内のみ。GGができる場所・日時は本文になし
 35208,岩国市,https://www.city.iwakuni.lg.jp/map/7537.html,玖珂運動総合公園 グラウンドゴルフ場,,○,
+35208,岩国市,https://www.city.iwakuni.lg.jp/soshiki/19/2729.html,岩国市の主なスポーツ施設 - 岩国市,施設案内,○,
+35208,岩国市,http://www.mizuno.jp/facility/yamaguchi/kuga-sogo.aspx,玖珂総合公園|彩りと安らぎのスポーツガーデン,施設案内,○,
+35208,岩国市,https://kuga-taiku.com/park/,玖珂総合公園|彩りと安らぎのスポーツガーデン,施設案内,○,
+35208,岩国市,https://kuga-taiku.com/park/guide,施設紹介・料金 | 玖珂総合公園,料金表,○,
+35210,光市,https://www.city.hikari.lg.jp/material/files/group/115/yousupo96.pdf,youゆうスポーツ96号,広報誌,×,過去(2021年12月発行)の広報。GGは2021年の体験種目の言及のみ
+35211,長門市,https://www.city.nagato.yamaguchi.jp/soshiki/73/17920.html,ながとスポーツ公園 - 長門市ホームページ,施設案内,○,
+35211,長門市,https://www.city.nagato.yamaguchi.jp/soshiki/42/1388.html,令和3年度三隅スポーツ振興会事業|三隅公民館,その他,×,過去(2022年)の大会延期のお知らせ
 35215,周南市,https://www.city.shunan.lg.jp/uploaded/attachment/121964.pdf,スポーツ・健康,,○,
+35305,周防大島町,https://www.town.suo-oshima.lg.jp/soshiki/27/2101.html,スポーツ施設の利用について - 周防大島町公式ホームページ,施設案内,×,施設名が複数並ぶ表で、どの施設がGG可か確定できない
 36201,徳島市,https://www.city.tokushima.tokushima.jp/kurashi/sports/20220822.files/15_ground.pdf,第21回徳島市民スポ・レクフェスティバル GG大会要項,,○,
+36202,鳴門市,https://www.city.naruto.lg.jp/news/2026120300033/,「ライフ親子グラウンド・ゴルフ大会 in 鳴門」に参加しよう! | 鳴門市,大会要項,○,
 36203,小松島市,https://www.city.komatsushima.lg.jp/fs/6/1/0/3/8/3/_/%E5%A4%A7%E4%BC%9A_%E7%AB%8B%E6%B1%9F%E5%9D%82%E9%87%8E.pdf,坂野運動広場の大会予定案,その他,×,グランドゴルフ練習の言及のみ
 36207,美馬市,https://www.city.mima.lg.jp/fs/1/1/0/5/6/4/_/ggorufushiyou.pdf,美馬市穴吹グラウンド・ゴルフ場使用許可申請書,施設案内,○,
+36207,美馬市,https://www.city.mima.lg.jp/fs/1/1/0/5/6/2/_/ggorufhenkou.pdf,美馬市穴吹グラウンド・ゴルフ場許可変更(取消し)申請書,その他,×,様式のみ
+36207,美馬市,https://www.city.mima.lg.jp/fs/1/1/0/5/6/5/_/ggourufugenmen.pdf,美馬市穴吹グラウンド・ゴルフ場使用料減免申請書,その他,×,様式のみ
+36207,美馬市,https://www.city.mima.lg.jp/gyosei/docs/30039.html,体育・スポーツ施設 - 【美馬市】行政サイト,施設案内,○,
+36321,佐那河内村,https://www.vill.sanagochi.lg.jp/docs/2020102700026/,第3回佐那河内村長杯グラウンドゴルフ大会 | 佐那河内村,その他,×,過去(2020年)の大会結果
+36402,北島町,https://www.town.kitajima.lg.jp/docs/1200.html,第27回北島町グラウンドゴルフ大会開催要項 - 北島町,大会要項,×,過去(平成26年=2014年)の大会要項
+37204,善通寺市,https://www.city.zentsuji.kagawa.jp/site/sports-zentsuji/r6groundgolf.html,グラウンド・ゴルフ大会が開催されました - 善通寺市,その他,×,過去(2024年5月)の開催報告
 38201,松山市,https://www.city.matsuyama.ehime.jp/kanko/event/bunka/38ggenki.html,第38回松山市民グラウンド・ゴルフ大会を延期します,,○,
+38201,松山市,https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/groundgolf.html,グラウンド・ゴルフができる施設 松山市公式ホームページ,施設案内,○,
+38201,松山市,https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/hojosportscenter.html,北条スポーツセンター 松山市公式ホームページ,施設案内,○,
+38205,新居浜市,https://www.ehime-np.co.jp/special/egao_sports/enjoy/facility/,愛媛県内のスポーツ施設一覧|スポーツ|愛媛新聞ONLINE,施設案内,×,新居浜市の施設にGG記載なし(GG語は他市町の施設名のみ)
 38206,西条市,https://www.city.saijo.ehime.jp/soshiki/sportskenko/0032-00.html,西条市小松中央公園グラウンドゴルフ場,,○,
+38386,久万高原町,https://www.kumakogen.jp/uploaded/attachment/5995.pdf,久万高原町スポーツ推進計画,計画,×,計画。アンケート選択肢と、えひめ国体(2017年)公開競技の一言のみで過去・場所日付なし
 38401,松前町,https://www.town.masaki.ehime.jp/soshiki/38/37038.html,令和8年度第3回北伊予小学校放課後子ども教室【グラウンドゴルフ】,,○,
+38488,鬼北町,https://www.town.kihoku.ehime.jp/site/kanko-e/811.html,鬼北総合公園 - 観光イベント情報 - 鬼北町ホームページ,施設案内,○,
+40100,北九州市,https://www.city.kitakyushu.lg.jp/kokuraminami/w3100238.html,小倉南区の市民センター推しイベント3選!(令和8年3月前半),広報誌,○,
 40130,福岡市,https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/documents/R7.9hisayamaGG.pdf,久山グラウンドゴルフ場のご利用について,施設案内,○,
+40130,福岡市,https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf,【身近な地域の運動・遊び場一覧】 (220kbyte),施設案内,○,
+40130,福岡市,https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/hisayamaguraundogoruhuzyou.html,福岡市 久山グラウンドゴルフ場,施設案内,○,
 40202,大牟田市,https://www.city.omuta.lg.jp/kiji00321387/3_21387_134247_up_dx3rpseb.pdf,令和8年10月の行事,年間予定,○,
 40202,大牟田市,https://www.city.omuta.lg.jp/kiji00321387/3_21387_129542_up_3ihlwjin.pdf,令和8年6月の行事,,○,
 40202,大牟田市,https://www.city.omuta.lg.jp/kiji00321387/3_21387_130938_up_njg687is.pdf,令和8年7月の行事,,○,
 40202,大牟田市,https://www.city.omuta.lg.jp/kiji00321387/3_21387_131675_up_7asmjom2.pdf,令和8年8月の行事,,○,
 40202,大牟田市,https://www.city.omuta.lg.jp/kiji00321387/3_21387_127650_up_imm4h6zg.pdf,令和8年4月の行事,,○,
 40202,大牟田市,https://www.city.omuta.lg.jp/kiji00320319/3_20319_124304_up_vusm8tzo.pdf,令和8年1月の行事,,○,
+40202,大牟田市,https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf,令和7年10月の行事,年間予定,○,
 40203,久留米市,https://www.city.kurume.fukuoka.jp/1500soshiki/9044fukushi/3010oshirase/hureai_sports.html,障害者ふれあいスポーツ グラウンド・ゴルフ大会開催のお知らせ,,○,
 40205,飯塚市,https://www.city.iizuka.lg.jp/soshiki/17/13927.html,飯塚市グラウンドゴルフ場,,○,
+40205,飯塚市,https://www.city.iizuka.lg.jp/soshiki/17/1278.html,ニュースポーツ教室の開催について(グラウンドゴルフ教室中止),大会要項,○,
 40211,筑後市,https://www.city.chikugo.lg.jp/var/rev0/0059/0186/2013218151528.pdf,市民の森公園のご案内2,施設案内,○,
 40211,筑後市,https://www.city.chikugo.lg.jp/var/rev0/0059/7802/126102393645.pdf,ちっごスポーツフェスティバル大会結果一覧,大会要項,○,
 40213,行橋市,https://www.city.yukuhashi.fukuoka.jp/soshiki/14/33909.html,第36回いきいき健康づくりグラウンド・ゴルフ大会成績,,○,
 40224,福津市,https://www.city.fukutsu.lg.jp/material/files/group/28/teikiitiranR8.pdf,令和8年度学校施設 定期利用団体,団体紹介,○,
+40224,福津市,https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf,R8年度スポーツ協会所属団体練習会場,団体紹介,○,
 40226,宮若市,https://www.city.miyawaka.lg.jp/kiji003444498/3_444498_2734_up_ykrixgy8.pdf,西鞍の丘総合運動公園 利用案内,施設案内,○,
+40230,糸島市,https://www.city.itoshima.lg.jp/s005/010/010/020/18kizontaiikusisetu.pdf,(別紙18)市内の既存施設の概要(体育施設の諸元及び利用実態),計画,×,計画の別紙(平成29年度データの諸元表)。現行の施設一覧で確認できる施設のみ行にした
+40230,糸島市,https://www.city.itoshima.lg.jp/s005/010/010/020/050/020/9719-1.pdf,運動公園等の整備に関する方針,計画,×,整備方針・計画(利用実態の言及のみ)
+40230,糸島市,https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html,体育施設一覧 - 糸島市,施設案内,○,
+40230,糸島市,https://www.city.itoshima.lg.jp/c006/040/060/011/20261115145441.html,校区グラウンドゴルフ大会(令和8年11月22日) - 加布里コミュニティセンター,その他,○,
 40345,新宮町,https://www.town.shingu.fukuoka.jp/material/files/group/20/012.pdf,新体育館建設基本構想資料編,計画,×,整備構想(計画)の資料
 40383,岡垣町,https://www.town.okagaki.lg.jp/s021/20260701114725.html,令和8年6月21日 グラウンドゴルフ大会,,○,
+40383,岡垣町,https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_itiran.pdf,令和7・8年度岡垣町体育施設定期利用団体一覧,団体紹介,○,
+40383,岡垣町,https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_ninteikijun.pdf,岡垣町体育施設定期利用団体登録認定基準,施設案内,○,
 40421,桂川町,https://www.town.keisen.fukuoka.jp/shisetsu/taiiku/golf.php,グラウンド・ゴルフ場(桂川町),,○,
 40503,大刀洗町,https://www.town.tachiarai.fukuoka.jp/kiji0031541/index.html,春季グラウンドゴルフ大会(大刀洗町),,○,
+40602,添田町,https://www.town.soeda.fukuoka.jp/page/3426.html,スポーツ施設案内 - 添田町公式ホームページ(社会教育課),施設案内,○,
 40605,川崎町,https://www.town-kawasaki.com/wp-content/uploads/2026/05/R8.健康ポイント予定表　最終版-　印刷用　.pdf,川崎町健康ポイント制度の概要,,○,
 40605,川崎町,https://www.town-kawasaki.com/wp-content/uploads/2017/03/K402_R010620_shisetsu_undokoen.pdf,施設概要(運動公園),施設案内,○,
+40605,川崎町,https://www.town-kawasaki.com/machiannai/shisetsu/773,川崎町大島運動場(大島グラウンド),施設案内,○,
+40610,福智町,https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html,グラウンド/福智町,施設案内,○,
+40610,福智町,https://www.town.fukuchi.lg.jp/life/shisetsu/sport/1077.html,グラウンド/福智町,施設案内,○,同内容の別URL(166.htmlと同一本文)
 40625,みやこ町,https://www.town.miyako.lg.jp/syougaigakusyuu/sisetsu/taiikusisetu/groundgolf.html,みやこ町犀川運動公園グラウンドゴルフ場,,○,
 40625,みやこ町,https://www.town.miyako.lg.jp/syougaigakusyuu/sisetsu/taiikusisetu/groundgolf_irahara.html,みやこ町犀川伊良原グラウンドゴルフ場,,○,
+40647,築上町,https://www.town.chikujo.fukuoka.jp/s046/030/010/010/110/110/sports_festival.html,築上町ふれあいスポーツフェスティバル2026【9月11日締切】,大会要項,○,
+41201,佐賀市,https://www.city.saga.lg.jp/material/files/group/62/guraunndo.pdf,15.グラウンド・ゴルフ (PDFファイル: 41.0KB),大会要項,○,
 41202,唐津市,https://www.city.karatsu.lg.jp/page/3856.html,唐津市相知天徳の丘運動公園グラウンド・ゴルフ場,,○,
+41203,鳥栖市,https://www.city.tosu.lg.jp/soshiki/13/52728.html,こくさいカフェ(グラウンド・ゴルフ)を開きました(令和4年11月6日),その他,×,過去(2022年)の実施報告で会場も無い
+41203,鳥栖市,https://www.city.tosu.lg.jp/soshiki/13/32992.html,こくさいカフェ(グラウンド・ゴルフ)を開きました(令和3年11月23日),その他,×,過去(2021年)の実施報告で会場も無い
+41204,多久市,https://www.city.taku.lg.jp/soshiki/20/24688.html,多久市グリーンパーク オープニング記念 多久市民グラウンド・ゴルフ大会が開催されました,その他,×,過去(2023年5月)の開催報告で本文に会場名・GGの語が無い
+41204,多久市,https://www.city.taku.lg.jp/soshiki/20/32000.html,グリーンパークグラウンドゴルフ大会が開催されました,施設案内,○,
+41204,多久市,https://www.city.taku.lg.jp/soshiki/12/38064.html,多久市グラウンド・ゴルフ協会が県民スポーツ大会準優勝の報告をされました,団体紹介,○,
 41205,伊万里市,https://www.city.imari.lg.jp/secure/34336/★使用料一覧（社会体育施設）R6.4.1.pdf,使用料一覧(社会体育施設),施設案内,○,
+41205,伊万里市,https://www.city.imari.lg.jp/5411.htm,野球、ソフトボール、サッカーなどの球技をしたいときは/伊万里市,施設案内,○,
+41205,伊万里市,https://www.city.imari.lg.jp/6357.htm,松浦コミュニティセンター利用案内/伊万里市,施設案内,○,
 41207,鹿島市,https://www.city.saga-kashima.lg.jp/main/33459.html,グラウンド・ゴルフ(公開競技),,○,
+41207,鹿島市,https://www.city.saga-kashima.lg.jp/site_files/file/syougai/kokuspo/ggyoukou.pdf,pdf_icon(SAGA2024国スポ グラウンド・ゴルフ競技 要項),大会要項,×,2024年9月の過去の大会要項
+41207,鹿島市,https://www.city.saga-kashima.lg.jp/main/30437.html,グラウンド・ゴルフ競技リハーサル大会,大会要項,×,令和5年(2023年)の過去の大会で終了済み
+41207,鹿島市,https://www.city.saga-kashima.lg.jp/main/24.html,文化・スポーツ・生涯学習,その他,×,ページ見出しの一覧のみで日時・場所が分からない
+41207,鹿島市,https://www.city.saga-kashima.lg.jp/main/362.html,蟻尾山公園,施設案内,○,
+41207,鹿島市,https://www.city.saga-kashima.lg.jp/main/26236.html,スポーツ競技体験会,その他,×,2022〜2024年の過去の体験会報告
+41207,鹿島市,http://www.saga-groundgolf.jp/news/000114.php,「第33回佐賀県グラウンド・ゴルフ交歓大会」のお知らせ,大会要項,×,令和5年(2023年)の過去の大会
+41207,鹿島市,https://www.saga-groundgolf.jp/index.php,佐賀県グラウンド・ゴルフ協会 トップ,団体紹介,×,お知らせの見出しのみで、日付・会場が分かる行事が無い
+41207,鹿島市,https://www.saga-groundgolf.jp/groundgolf.html,グラウンド・ゴルフとは,その他,×,競技の紹介・ルール解説のみ
+41207,鹿島市,https://www.saga-groundgolf.jp/schedule.html,大会スケジュール(佐賀県グラウンド・ゴルフ協会),年間予定,○,
+41207,鹿島市,https://www.city.saga-kashima.lg.jp/main/31617.html,SAGA2024デモスポ『さわやかグラウンド・ゴルフ』参加者募集,大会要項,×,令和6年(2024年)の過去の大会で中止
+41208,小城市,https://www.city.ogi.lg.jp/main/5456.html,小城市:牛津総合公園,施設案内,○,
 41209,嬉野市,https://www.city.ureshino.lg.jp/var/rev0/0040/9056/12472911229.pdf,AED設置施設一覧,施設案内,○,
+41209,嬉野市,https://www.city.ureshino.lg.jp/var/rev0/0040/1492/miyuki_pamphlet_201211_a.pdf,パンフレット(表面),施設案内,○,
+41209,嬉野市,https://www.city.ureshino.lg.jp/shisetsu/miyuki.html,嬉野市|嬉野総合運動公園(みゆき公園),施設案内,○,
+41210,神埼市,https://www.city.kanzaki.saga.jp/main/457.html,グラウンド|神埼市,料金表,○,
+41346,みやき町,https://www.town.miyaki.lg.jp/kanko/shisetsu/_1279.html,みやき町 町内スポーツ施設について,施設案内,○,
+41425,白石町,https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html,白石町ホームページ |スポーツ施設,施設案内,○,
+41425,白石町,https://www.town.shiroishi.lg.jp/jyuumin/manabu/shougai_gakushuu/hotto_ariake.html,白石町ホームページ |ほっと白石クラブ(総合型地域スポーツクラブ),団体紹介,○,
+42204,諫早市,https://www.city.isahaya.nagasaki.jp/soshiki/24/28107.html,ニュースポーツ教室 - 諫早市,年間予定,○,
+42205,大村市,https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2026shiminsportstaikai.html,第60回大村市民スポーツ大会を開催します,大会要項,○,
+42205,大村市,https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2025shiminsportstaikai.html,第59回大村市民スポーツ大会を開催します,大会要項,○,
+42205,大村市,https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2024shiminsportstaikai.html,第58回大村市民スポーツ大会を開催します,大会要項,×,2024年の大会(過去)
 42209,対馬市,https://www.city.tsushima.nagasaki.jp/material/files/group/70/r6touminkyugi.pdf,第70回対馬島民体育大会 球技・武道大会,その他,×,成績表で、開催日・会場が無い
 42211,五島市,https://www.city.goto.nagasaki.jp/s057/010/010/020/R8sportskamihanki.pdf,R8スポーツカレンダー(上半期),年間予定,○,
 42211,五島市,https://www.city.goto.nagasaki.jp/s057/010/010/020/R8sportsshimohanki.pdf,R8スポーツカレンダー(下半期),年間予定,○,
 42213,雲仙市,https://www.city.unzen.nagasaki.jp/kiji0038543/3_8543_23059_up_vqpm8wl3.pdf,吾妻農村広場,施設案内,○,
 42213,雲仙市,https://www.city.unzen.nagasaki.jp/kiji0038543/3_8543_23068_up_o5rbasj0.pdf,愛野運動公園,施設案内,○,
 42213,雲仙市,https://www.city.unzen.nagasaki.jp/kiji0034779/index.html,雲仙市みずほすこやかランド グラウンド・ゴルフ場,,○,
+42213,雲仙市,https://www.city.unzen.nagasaki.jp/kiji0038543/3_8543_23054_up_caducyhz.pdf,みずほすこやかランド(PDF),施設案内,○,
+42411,新上五島町,https://official.shinkamigoto.net/goto_kurashi_full.php?eid=05826&wcid=i00003x2z1,第15回 町長杯グラウンド・ゴルフ大会を開催しました。,その他,×,2022年10月の結果報告(過去)
+42411,新上五島町,https://official.shinkamigoto.net/goto_culture_full.php?eid=04010&wcid=j00003,第38回有川地区球技大会が行なわれました。,その他,×,2019年9月の結果報告(過去)
+42411,新上五島町,https://official.shinkamigoto.net/goto_culture_full.php?eid=01658&wcid=j00003,第34回有川地区球技大会が開催されました。,その他,×,2015年10月の結果報告(過去)
+42411,新上五島町,https://official.shinkamigoto.net/goto_culture_full.php?eid=05174&wcid=j00001x1,第14回町長杯グラウンド・ゴルフ大会開催!,その他,×,2021年10月の結果報告(過去)
 43100,熊本市,https://www.city.kumamoto.jp/kiji00348308/3_48308_up_vlocrvd5.pdf,R8スポーツフェスタ開催日程,,○,
+43100,熊本市,https://www.city.kumamoto.jp/kiji003639/Bun_14346_22gb.pdf,グラウンド・ゴルフ(PDF),その他,×,ルール解説のみ(場所・日時なし)
+43100,熊本市,https://www.city.kumamoto.jp/kiji003639/5_639_403228_up_YV3CCU36.pdf,スポーツ用具無料貸出一覧(R6),その他,×,用具貸出一覧のみ(GGセットの数量)・R6年度
+43100,熊本市,https://www.city.kumamoto.jp/kiji00348308/3_48308_up_b1pxwm10.pdf,令和8年度(2026年度)熊本市民スポーツフェスタ秋季大会について,大会要項,○,
+43100,熊本市,https://www.city.kumamoto.jp/kiji00315359/3_15359_up_5tvs5lgj.pdf,各クラブ実施予定プログラム,年間予定,○,
+43100,熊本市,https://www.city.kumamoto.jp/kiji00324574/index.html,スポーツ振興課所管の施設(グラウンド) / 熊本市公式サイト,施設案内,○,
 43208,山鹿市,https://www.city.yamaga.kumamoto.jp/kiji003959/3_959_4_yunosegawahaiti.pdf,湯の瀬川公園施設配置図,施設案内,○,
+43208,山鹿市,https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_11534_up_onqcijbb.pdf,三岳地区グラウンドゴルフ大会、ウォーキング大会(PDF),広報誌,○,
+43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1248/18650.html,令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催します!,大会要項,○,
+43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1249/18650.html,令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催します!,大会要項,○,同一ページの別URL(行は view/1248/18650.html に代表)
+43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1444/18650.html,令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催します!,大会要項,○,同一ページの別URL(行は view/1248/18650.html に代表)
+43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1163/15298.html,「九州身体障害者グラウンド・ゴルフ大会」に初出場,広報誌,○,
+43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1164/15298.html,「九州身体障害者グラウンド・ゴルフ大会」に初出場,広報誌,○,同一ページの別URL(行は view/1163/15298.html に代表)
+43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1024/1214.html,菊池市営都市公園,施設案内,○,
+43211,宇土市,https://uto-sc.jp/school.php,開催教室|うとスポーツクラブ|宇土市 総合型地域スポーツクラブ,団体紹介,○,
+43212,上天草市,https://www.city.kamiamakusa.kumamoto.jp/q/aview/342/13301.html,上天草市松島総合運動公園,施設案内,○,
+43212,上天草市,https://www.city.kamiamakusa.kumamoto.jp/q/aview/99/13301.html,上天草市松島総合運動公園,施設案内,○,同一ページの別URL(行は342に代表)
+43212,上天草市,https://www.city.kamiamakusa.kumamoto.jp/q/aview/18/13301.html,上天草市松島総合運動公園,施設案内,○,同一ページの別URL(行は342に代表)
 43213,宇城市,https://www.city.uki.kumamoto.jp/2008868,宇城市松橋グラウンドゴルフ場,,○,
 43213,宇城市,https://www.city.uki.kumamoto.jp/2008899,豊野グラウンドゴルフ場,,○,
+43404,菊陽町,https://www.town.kikuyo.lg.jp/kiji0034625/3_4625_18867_up_3vte44p0.pdf,貸出スポーツ用具一覧,その他,×,貸出用具の備品一覧(施設・日時なし)
+43404,菊陽町,https://www.town.kikuyo.lg.jp/kiji0034750/3_4750_17832_up_vcp6u8d7.pdf,スポーツにおける暴力・ハラスメント等相談窓口一覧,その他,×,競技団体の相談窓口一覧(全国組織の連絡先のみ)
+43442,嘉島町,https://www.town.kumamoto-kashima.lg.jp/q/list/253.html,公園|嘉島町,施設案内,○,
 43444,甲佐町,https://www.town.kosa.lg.jp/q/aview/125/24.html,グリーンパル甲佐でグラウンドゴルフを楽しみませんか?,,○,
+43447,山都町,https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf,県民スポーツ大会実施要項,大会要項,○,
+43482,芦北町,https://www.town.ashikita.lg.jp/chosei/shokai/shisetsu_annai/2009216,芦北町営岩崎グラウンド,料金表,○,
+43482,芦北町,https://www.town.ashikita.lg.jp/kosodate_kyoiku/sports/shisetsu/2009216,芦北町営岩崎グラウンド,料金表,○,同一ページの別URL(行は chosei 側に代表)
+43484,津奈木町,https://www.town.tsunagi.lg.jp/page3737.html,南興 K.K 杯グランドゴルフ大会 / 津奈木町,広報誌,○,
 43501,錦町,https://www.town.kumamoto-nishiki.lg.jp/kiji0031241/3_1241_3122_up_xlwl240a.pdf,01_要項,,○,
 43501,錦町,https://www.town.kumamoto-nishiki.lg.jp/kiji0031241/index.html,第12回分館対抗グラウンド・ゴルフ大会の開催について,,○,
 43531,苓北町,https://reihoku-kumamoto.jp/kiji0031566/3_1566_3625_up_u1punr1y.pdf,イベント予定,年間予定,○,
@@ -509,30 +1433,72 @@
 44203,中津市,https://www.city-nakatsu.jp/doc/2026102900015/,第6回「いつも心に交通安全」グラウンド・ゴルフ大会が開催されました,,○,
 44203,中津市,https://www.city-nakatsu.jp/doc/2026111900037/,第21回中津市長杯親善グラウンド・ゴルフ大会が開催されました,,○,
 44205,佐伯市,https://www.city.saiki.oita.jp/kiji0033658/3_3658_45423_up_sm6tmt84.pdf,佐伯市スポーツ協会加盟団体一覧,団体紹介,○,
+44207,津久見市,https://www.city.tsukumi.oita.jp/soshiki/7/12562.html,子どもたちのために グラウンド・ゴルフ協会から贈呈 - 津久見市公式ホームページ,その他,×,2019年のマット贈呈の記事で、場所・日時の案内なし(過去)
+44209,豊後高田市,https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html,郷土の詩人の功績を称えて~第19回章子祭開催~ - 今日の出来事 - 豊後高田市ホームページ,広報誌,○,
 44211,宇佐市,https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/2_1/14680.html,はちまんの郷グラウンド・ゴルフ場,,○,
+44211,宇佐市,https://www.city.usa.oita.jp/material/files/group/66/15004.pdf,市のスポーツ施設等の状況(スポーツ施設整備計画),計画,○,
+44211,宇佐市,https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/35248/2088.html,軽スポーツ用具の貸出場所が変更になりました!/宇佐市,その他,×,用具貸出の案内のみ(GGスティック13セット等)。施設・日時なし
 44213,由布市,https://www.city.yufu.oita.jp/wp-content/uploads/2021/02/syounaisisetu.pdf,庄内地域社会体育施設概要,施設案内,○,
+45201,宮崎市,https://www.city.miyazaki.miyazaki.jp/fs/8/8/0/1/1/4/_/__8________________________.pdf,令和8年度宮崎県総合型地域スポーツクラブ パンフレット,団体紹介,×,総合型クラブ一覧。グラウンドゴルフは種目・イベント名の言及のみで、日時・会場が確定できない(段組みが崩れて活動場所との対応も不明)
+45201,宮崎市,https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/8/_/_58_.pdf,第58号 スポーツ推進委員協議会だより,広報誌,○,
+45201,宮崎市,https://www.m-hsc.com/大会-イベント/大会-イベントの報告/,2026年度大会・イベント報告・要綱 - 東大宮スポーツクラブ,大会要項,○,
+45204,日南市,https://www.city.nichinan.lg.jp/material/files/group/86/35631703.pdf,スポーツパンフレット,施設案内,○,
+45204,日南市,https://www.city.nichinan.lg.jp/material/files/group/86/e879f10afd5f21e76258e43e2aede8e2.pdf,日南市スポーツ推進計画,計画,○,
+45204,日南市,https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/shisetsujoho/4/2545.html,公園利用の申し込みについて/日南市ホームページ,施設案内,○,
 45205,小林市,https://www.city.kobayashi.lg.jp/kanko_bunka_sports/event/11450.html,新市誕生20周年小林市グラウンド・ゴルフ大会参加チーム募集,,○,
+45209,えびの市,https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html,永山運動公園・永山河川敷運動公園/えびの市,施設案内,○,
+45209,えびの市,https://www.city.ebino.lg.jp/benri_service/shisetsuannai/2897.html,永山運動公園・永山河川敷運動公園/えびの市,施設案内,○,
+45209,えびの市,https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/1/1/732.html,永山運動公園・永山河川敷運動公園/えびの市,施設案内,○,
+45361,高原町,https://www.town.takaharu.lg.jp/uploaded/life/305628_13475433_misc.pdf,ご意見の概要及び本町の考え方,その他,×,パブリックコメントの意見と回答。グランドゴルフ場整備・全国大会誘致への言及のみで、施設・大会の確定情報なし
+45401,高鍋町,https://www.town.takanabe.lg.jp/soshiki/shakaikyoiku/4/1/1/445.html,高鍋町スポーツ大会の結果について/高鍋町,その他,×,フレッシュグラウンド・ゴルフ大会の結果一覧だが、平成27年度〜令和元年度(2019年以前)の過去分のみ。会場記載なし
 45431,美郷町,https://www.town.miyazaki-misato.lg.jp/kiji003561/3_561_1209_up_zdl0xkz1.pdf,美郷町社会体育施設一覧,施設案内,○,
 45441,高千穂町,https://www.town-takachiho.jp/material/files/group/8/11216743.pdf,アンケート調査結果,その他,×,アンケートの集計
 46201,鹿児島市,https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/044_50025_329.html,グラウンドゴルフ場(鹿児島市),,○,
 46203,鹿屋市,https://www.city.kanoya.lg.jp/kouhou/shisetsu/sports/015.html,かのやグラウンド・ゴルフ場,,○,
 46203,鹿屋市,https://www.city.kanoya.lg.jp/shisupo/guraundogoruhu.html,親子でグラウンド・ゴルフ体験,,○,
 46203,鹿屋市,https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/minaminihon.html,南日本新聞社杯グラウンド・ゴルフ鹿屋大会,,○,
+46203,鹿屋市,https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/gg.html,かごしま国体開催記念(グラウンド・ゴルフ大会)/鹿屋市,大会要項,×,2024年開催済みの大会報告(過去)。開催日の記載も5月25日と6月25日で食い違う
+46203,鹿屋市,https://www.city.kanoya.lg.jp/shisupo/bunka/sport/shisetsu/golf.html,かのやグラウンド・ゴルフ場/鹿屋市,施設案内,○,
+46210,指宿市,https://www.city.ibusuki.lg.jp/main/uploads/sport/docs/%E2%98%85%E7%A2%BA%E5%AE%9A%E7%89%88%E2%98%85%E7%AC%AC%E4%B8%89%E6%9C%9F%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%8E%A8%E9%80%B2%E8%A8%88%E7%94%BB.pdf,指宿市スポーツ推進計画(改訂版)「市民一人1スポーツ」,計画,×,計画・アンケート結果。グラウンド・ゴルフは実施種目・要望施設としての言及のみで、施設名・大会日程・団体の記載なし
 46214,垂水市,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/guraunndogoruhujyou.html,中央地区多目的広場兼グラウンドゴルフ場,,○,
+46214,垂水市,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/guraunndogoruhujyou.html,鹿児島県垂水市/中央地区多目的広場兼グラウンドゴルフ場,施設案内,○,
+46214,垂水市,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/kashidashi.html,鹿児島県垂水市/ニュースポーツ用品無料貸出,その他,×,用具貸出の案内(グラウンドゴルフ用具26組)。場所・種目の施設情報ではない
+46214,垂水市,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/kashidashi.html,鹿児島県垂水市/ニュースポーツ用品無料貸出,その他,×,同上(httpの重複URL)
 46215,薩摩川内市,https://www.city.satsumasendai.lg.jp/material/files/group/29/1011_3.pdf,スポーツフェスタチラシ1,,○,
 46215,薩摩川内市,https://www.city.satsumasendai.lg.jp/material/files/group/26/sougouundou.pdf,総合運動公園パンフレット,施設案内,○,
 46215,薩摩川内市,http://ichihino.com/blog/gg/gg,樋脇 グラウンド・ゴルフ場,,○,
+46215,薩摩川内市,https://www.city.satsumasendai.lg.jp/material/files/group/29/20260401.pdf,第2期薩摩川内市スポーツ推進計画,計画,×,計画。GGは人気種目・大会参加数の統計の言及のみ
+46215,薩摩川内市,https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/16635.html,樋脇グラウンド・ゴルフ場が利用者30万人を達成しました,施設案内,○,
+46215,薩摩川内市,http://ichihino.com/blog/category/gg,樋脇 グラウンド・ゴルフ場 | 市比野温泉ガイド,施設案内,○,同じ樋脇GG場の紹介(u2の施設行に集約)
 46216,日置市,https://www.city.hioki.kagoshima.jp/shakyo02/shisetsu/taiku/030.html,小正醸造日吉運動公園グラウンドゴルフ場,,○,
 46216,日置市,https://www.city.hioki.kagoshima.jp/sposhin/shisetsu/taiku/021.html,日置市伊集院総合運動公園グラウンドゴルフ場,,○,
+46216,日置市,https://www.city.hioki.kagoshima.jp/kouho/home/shisetsu/shakaitaiku/index.html,社会体育施設|鹿児島県日置市,施設案内,○,
+46216,日置市,https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html,日置市で強くなれ!スポーツ・文化合宿補助金について,施設案内,○,補助金案内だが施設一覧表にGG場の所在地・電話あり
 46218,霧島市,https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/groundgolf.html,溝辺グラウンドゴルフ場,,○,
+46218,霧島市,https://www.city-kirishima.jp/hoken-taiiku/shisetsu/sports/049.html,溝辺グラウンドゴルフ場,施設案内,○,
+46218,霧島市,https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/sposiyouryou2023.html,霧島市社会体育施設使用料,料金表,○,溝辺グラウンドゴルフ場の使用料(施設行に集約)
 46221,志布志市,https://www.city.shibushi.lg.jp/soshiki/22/35693.html,高齢者学級合同グラウンド・ゴルフ大会が開催されました!,,○,
+46221,志布志市,https://www.city.shibushi.lg.jp/soshiki/22/2336.html,志布志市地域女性団体連絡協議会グラウンド・ゴルフ大会を開催,大会要項,○,
+46221,志布志市,https://www.city.shibushi.lg.jp/soshiki/35/31496.html,令和7年度志布志市地域コミュニティ連絡協議会グラウンド・ゴルフ大会,大会要項,○,
+46221,志布志市,https://www.city.shibushi.lg.jp/soshiki/22/27139.html,志布志市高齢者学級等合同グラウンド・ゴルフ大会,大会要項,○,
+46221,志布志市,https://www.city.shibushi.lg.jp/soshiki/35/26769.html,志布志市地域コミュニティ連絡協議会グラウンド・ゴルフ大会(令和6年度),大会要項,○,
 46222,奄美市,https://www.city.amami.lg.jp/ksangyo/shisetsu/leisure/015.html,あやまる岬多目的広場(グラウンドゴルフ場),,○,
+46223,南九州市,https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html,こおりDeマーケット☆一般募集イベント☆,大会要項,○,
+46223,南九州市,https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/event/2/12116.html,こおりDeマーケット☆一般募集イベント☆,大会要項,○,m1と同内容(1行に集約)
+46225,姶良市,https://www.city.aira.lg.jp/sports/documents/katarogu.pdf,レクリエーション貸出要領・用具一覧,その他,×,用具貸出(グラウンドゴルフ用具セットの貸出)の案内で、施設・大会・団体の行にならない
+46225,姶良市,https://www.city.aira.lg.jp/sports/documents/20230327dai2ki.pdf,第2期姶良市スポーツ推進計画,計画,○,計画だが、スポーツ施設一覧の種別にGG場の記載あり
 46392,さつま町,https://www.satsuma-net.jp/material/files/group/25/zissiyoukou.pdf,第22回区公民館対抗グラウンド・ゴルフ大会実施要項,,○,
 46392,さつま町,https://www.satsuma-net.jp/event/10329.html,第22回区公民館対抗グラウンド・ゴルフ大会,,○,
+46392,さつま町,https://www.satsuma-net.jp/material/files/group/25/taikaisaisoku.pdf,第22回区公民館対抗グラウンド・ゴルフ大会 大会細則,大会要項,×,ルール解説(大会細則)のみで日付・会場なし(開催情報はt3/t4)
+46392,さつま町,https://www.satsuma-net.jp/material/files/group/25/ho-mupe-zikekka.pdf,第22回区公民館対抗グラウンド・ゴルフ大会結果,その他,×,成績表のみ(個人名・チーム名の表)で日付・会場の記載なし
+46392,さつま町,https://www.satsuma-net.jp/event_boshu/10329.html,第22回区公民館対抗グラウンド・ゴルフ大会【結果】,大会要項,○,
+46392,さつま町,https://www.satsuma-net.jp/soshiki/yakuba/1024/1/event_calendar/93.html,第22回区公民館対抗グラウンド・ゴルフ大会【結果】,大会要項,○,t3と同内容(1行に集約)
 46404,長島町,https://www.town.nagashima.lg.jp/wp-content/uploads/2026/03/2026花フェスタポスターメール校正用05.pdf,花フェスタ(2026年)ポスター,その他,×,GG会場の案内図の記載のみで、日時・名称が確定できない
 46482,東串良町,https://www.higashikushira.com/docs/2025061800015/,マルマリンカップ(グラウンドゴルフ)延期開催について,,○,
 46505,屋久島町,https://www.town.yakushima.kagoshima.jp/material/files/group/19/20260810_68kumagetaikaiseiseki.pdf,第67回県民スポーツ大会熊毛地区大会 競技別成績表,その他,×,成績表で、開催日・会場が無い
 46524,宇検村,http://www.uken.net/shougaigakushu/shisetsu/kyoiku/027.html,グランドゴルフ場(宇検村),,○,
+46525,瀬戸内町,https://www.town.setouchi.lg.jp/syakyou/spofes.html,町制施行70周年記念第2回せとうちスポーツフェスティバル2026,大会要項,○,
+46525,瀬戸内町,http://www.town.setouchi.lg.jp/syakyou/spofes.html,町制施行70周年記念第2回せとうちスポーツフェスティバル2026,大会要項,○,e1と同内容(http版・1行に集約)
 46529,喜界町,http://www.town.kikai.lg.jp/koho/eventcalendar/2026100403.html,年代別大会【グラウンドゴルフ協会】,,○,
 46529,喜界町,http://www.town.kikai.lg.jp/koho/eventcalendar/2026102505.html,早町校区壮年・女性グラウンドゴルフ大会,,○,
 46529,喜界町,http://www.town.kikai.lg.jp/koho/eventcalendar/2026110104.html,集落グラウンドゴルフ大会【塩道】,,○,
@@ -543,8 +1509,15 @@
 46529,喜界町,http://www.town.kikai.lg.jp/koho/eventcalendar/2026112902.html,ファミリー大会【グラウンドゴルフ協会】,,○,
 46529,喜界町,http://www.town.kikai.lg.jp/koho/eventcalendar/2026120604.html,集落グラウンドゴルフ大会【上東】,,○,
 46529,喜界町,http://www.town.kikai.lg.jp/koho/eventcalendar/2026121402.html,集落グラウンドゴルフ大会【荒木、羽里】,,○,
+46529,喜界町,http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=11,イベントカレンダー(カレンダー表示・2026年11月),年間予定,○,c2(一覧表示)と同内容。日付との対応はc2で確認
+46529,喜界町,http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2026&month=11,イベントカレンダー(一覧表示・2026年11月),年間予定,○,
 46530,徳之島町,http://www.tokunoshima-town.org/omotenashikanko/gyoujiyotei/2026guraunndogoruhu.html,どんどん祭りグラウンド・ゴルフ大会,,○,
+46531,天城町,https://www.town.amagi.lg.jp/fs/3/1/7/0/8/_/____________.pdf,グラウンドゴルフ大会案内,大会要項,○,
+46531,天城町,https://www.town.amagi.lg.jp/docs/6142.html,第12回 天城町商工会杯 グラウンド・ゴルフ大会の開催について,大会要項,○,n1への案内ページ(n1の行に集約)
+46531,天城町,https://www.town.amagi.lg.jp/docs/628.html,令和元年度高齢者学級・中央女性学級合同グランドゴルフ,その他,×,過去(令和元年=2019年)の実施報告で、今後の予定ではない
+47207,石垣市,https://www.city.ishigaki.okinawa.jp/material/files/group/12/ishigakicity_sports_suishinkeikaku.pdf,石垣市スポーツ推進計画,計画,×,計画。アンケート結果・団体の加盟名簿での言及のみ
 47213,うるま市,https://www.city.uruma.lg.jp/documents/683/sougoutaiikukan_kihonkousou.pdf,具志川総合体育館等建替基本構想,その他,×,整備構想(計画)
 47350,南風原町,https://www.town.haebaru.lg.jp/site/haetopi/15924.html,「はえトピ」南風原中学校同窓会グラウンドゴルフ大会,,○,
+47350,南風原町,https://www.town.haebaru.lg.jp/soshiki/17/3358.html,第23回南風原町シニアスポーツ大会結果報告!,その他,×,過去(平成27年5月15日=2015年)の大会結果報告
 47360,伊是名村,https://vill.izena.okinawa.jp/userfiles/files/autoupload/2020/12/1607655435.pdf,地域包括支援センターだより No.20,広報誌,×,住民の意見の中の一言で、施設・イベント・団体の記述ではない
 47361,久米島町,https://www.town.kumejima.okinawa.jp/docs/2025092900043/file_contents/r81004.pdf,町民運動会プログラム,その他,×,運動会の種目の一文のみ

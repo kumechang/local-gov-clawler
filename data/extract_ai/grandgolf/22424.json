@@ -1,0 +1,29 @@
+{
+  "municipality_code": "22424",
+  "municipality_name": "吉田町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yoshida.shizuoka.jp/item/14334.htm",
+      "title": "広報よしだ10月号を発行しました/ようこそ吉田町へ ホットニュース",
+      "relevant": false,
+      "skip_reason": "町内会コミュニティグラウンドゴルフ大会の開催報告(9月10日、県営吉田公園)だが、年の記載がなく4年ぶり・駅伝12月2日(土)等から2023年と読める過去の記事",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.yoshida.shizuoka.jp/item/14204.htm",
+      "title": "広報よしだ9月号を発行しました/ようこそ吉田町へ ホットニュース",
+      "relevant": false,
+      "skip_reason": "同上(同じ内容の別URL)。2023年と読める過去の開催報告",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.yoshida.shizuoka.jp/item/14334.htm",
+      "note": "吉田町町内会コミュニティグラウンドゴルフ大会(9月10日、県営吉田公園)の記事は年の記載がない。『4年ぶりの開催』『しずおか市町対抗駅伝は12月2日』から2023年の報告と読めるため行にしなかった(期間外)"
+    }
+  ]
+}

@@ -15,6 +15,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/1/kasenjiki_map.pdf",
+      "title": "野洲川河川敷共同利用マップ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/72/siryou4.pdf",
+      "title": "令和元年度第1回会議結果 資料4 第79回国民スポーツ大会公開競技会場地について",
+      "relevant": false,
+      "skip_reason": "2019年の国スポ公開競技の会場地の依頼文書。GGは野洲市の会場ではなく甲賀市の記載のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/3/taisyo_sports_itiran.pdf",
+      "title": "対象スポーツ施設一覧",
+      "relevant": false,
+      "skip_reason": "令和2年の4市の施設一覧。野洲市のグランドゴルフ24ホールの所属施設が表の崩れで確定できない・過去資料",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/soshiki/kouhouhisho/yasu_shisetsu/1450924208494.html",
+      "title": "野洲市野洲川河川公園/野洲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www5f.biglobe.ne.jp/~hohoemi-club/kasen/",
+      "title": "ホームページ|野洲川河川公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/kanko-bunka-sports/yasushinoshisetsu/yochien-hoikushisetsu/4200.html",
+      "title": "野洲市野洲川河川公園/野洲市(別URL・同内容)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,6 +71,17 @@
       "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/1/kasenjiki_ryoukin_041001.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "野洲市野洲川河川公園 グラウンドゴルフ場",
+      "address": "野洲市三上2224",
+      "phone": "077-586-0800",
+      "inquiry_dept": "NPO法人YASUほほえみクラブ(野洲川河川公園管理事務所)",
+      "inquiry_phone": "077-586-0800",
+      "usage_note": "個人使用: 土日祝 市内の人等370円・上記以外600円、その他の日 市内の人等300円・上記以外450円、1箇月定期券(市内の人等に限る)1,500円。1コース(16ホール)単位。開園時間8時30分~16時30分(夏期5月~9月の土日祝は6時~19時)、休園日 月曜日、年末年始等",
+      "gg_evidence": "ク.グラウンドゴルフ場(個人使用)",
+      "pdf_url": "https://www.city.yasu.lg.jp/soshiki/kouhouhisho/yasu_shisetsu/1450924208494.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -55,5 +108,14 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/1/kasenjiki_map.pdf",
+      "note": "野洲川河川公園・野洲川立入河川公園(守山市)・野洲川運動公園(栗東市)それぞれにグラウンドゴルフ場の表記があるが、地図の文字が崩れていてどの公園のものか確定できないため行にしない"
+    },
+    {
+      "pdf_url": "http://www5f.biglobe.ne.jp/~hohoemi-club/kasen/",
+      "note": "「グラウンド・ゴルフ月例会 2026年度年間予定表」の題名のみで日付・会場が本文にないため、イベント行にしない"
+    }
+  ]
 }

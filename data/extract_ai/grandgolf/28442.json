@@ -1,0 +1,22 @@
+{
+  "municipality_code": "28442",
+  "municipality_name": "市川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ichikawa.lg.jp/Info/215",
+      "title": "兵庫県市川町 グラウンドゴルフ協会",
+      "relevant": false,
+      "skip_reason": "本文なし(文字数0)",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.ichikawa.lg.jp/Info/215",
+      "note": "題名は市川町グラウンドゴルフ協会の紹介だが、本文が空で内容を確認できない"
+    }
+  ]
+}

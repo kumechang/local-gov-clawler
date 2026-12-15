@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/ogasa_groundgolf_ba.html",
+      "title": "菊川市/小笠グラウンドゴルフ場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/obanaundoukouen.html",
+      "title": "菊川市/尾花運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "title": "菊川市/運動場・公園一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,6 +62,83 @@
       "pdf_url": "http://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "小笠グラウンドゴルフ場",
+      "address": "菊川市下平川506番地の1",
+      "phone": "0537-73-5600",
+      "inquiry_dept": "菊川市教育文化部社会教育課 スポーツ振興係",
+      "inquiry_phone": "0537-73-1118",
+      "usage_note": "貸出時間 午前8時から午後5時。予約はインターネット・窓口・電話。指定管理者NPO法人菊川市スポーツ協会(窓口は市民総合体育館内)。時間外・年末年始・土日祝は受付不可",
+      "gg_evidence": "主な設備 グラウンドゴルフ場 主な競技 グラウンドゴルフ",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/ogasa_groundgolf_ba.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "尾花運動公園",
+      "address": "静岡県菊川市加茂1300番地の12",
+      "phone": "0537-73-5600",
+      "inquiry_dept": "菊川市教育文化部社会教育課 スポーツ振興係",
+      "inquiry_phone": "0537-73-1118",
+      "usage_note": "貸出時間 午前8時から午後9時30分(夜間照明あり)。予約はインターネット・窓口・電話。主な競技 テニス、グラウンドゴルフ",
+      "gg_evidence": "休日にはグラウンドゴルフを楽しむ人々でにぎわいます。",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/obanaundoukouen.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "菊川公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊川市教育文化部社会教育課 スポーツ振興係",
+      "inquiry_phone": "0537-73-1114",
+      "usage_note": "",
+      "gg_evidence": "菊川公園 | 野球場 | 野球、ソフトボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "和田公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊川市教育文化部社会教育課 スポーツ振興係",
+      "inquiry_phone": "0537-73-1114",
+      "usage_note": "",
+      "gg_evidence": "和田公園 | 多目的、テニスコート、プール | ソフトボール、サッカー、ゲートボール、テニスコート、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "仲島広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊川市教育文化部社会教育課 スポーツ振興係",
+      "inquiry_phone": "0537-73-1114",
+      "usage_note": "",
+      "gg_evidence": "仲島広場 | グラウンドゴルフ | グラウンドゴルフほか",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "菊川運動公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊川市教育文化部社会教育課 スポーツ振興係",
+      "inquiry_phone": "0537-73-1114",
+      "usage_note": "",
+      "gg_evidence": "菊川運動公園 | 野球場、多目的(陸上)、グラウンドゴルフ、サッカー",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "河川防災ステーション多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊川市教育文化部社会教育課 スポーツ振興係",
+      "inquiry_phone": "0537-73-1114",
+      "usage_note": "",
+      "gg_evidence": "河川防災ステーション多目的広場 | 多目的 | グラウンドゴルフ、ゲートボール、ほか",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
+      "confidence": "medium"
     }
   ],
   "events": [],

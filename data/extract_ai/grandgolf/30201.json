@@ -1,0 +1,17 @@
+{
+  "municipality_code": "30201",
+  "municipality_name": "和歌山市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.wakayama.wakayama.jp/_res/projects/default_project/_page_/001/002/146/dainiki.pdf",
+      "title": "第2期和歌山市スポーツ推進計画",
+      "relevant": false,
+      "skip_reason": "計画書。GGは障害者スポーツ教室の実施種目(令和2~3年度)と生涯スポーツ交流大会の種目一覧に出るのみで、日付・会場なし",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

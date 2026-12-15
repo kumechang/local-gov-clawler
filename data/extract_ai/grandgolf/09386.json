@@ -1,0 +1,94 @@
+{
+  "municipality_code": "09386",
+  "municipality_name": "高根沢町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/petanque/2023-0421-1058-99.html",
+      "title": "ペタンク、カローリング、グラウンド・ゴルフ出前講座 | 高根沢町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/2024-0528-1517-99.html",
+      "title": "ニュースポーツ大会 | 高根沢町 ニュースポーツ大会結果",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "高根沢町グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年4月22日(水)開催",
+      "date_start": "2026-04-22",
+      "date_end": "2026-04-22",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "高根沢町教育委員会事務局 生涯学習課",
+      "contact_phone": "028-675-3175",
+      "evidence": "令和8年4月22日(水)開催 高根沢町グラウンド・ゴルフ大会結果",
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/2024-0528-1517-99.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "いちご一会とちぎ国体記念グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和7年5月13日(火)開催",
+      "date_start": "2025-05-13",
+      "date_end": "2025-05-13",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "高根沢町教育委員会事務局 生涯学習課",
+      "contact_phone": "028-675-3175",
+      "evidence": "令和7年5月13日(火)開催 いちご一会とちぎ国体記念グラウンド・ゴルフ大会結果",
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/2024-0528-1517-99.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ出前講座",
+      "event_kind": "教室",
+      "date_text": "5月から随時募集(申込受付後に開催日時・場所を調整)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "高根沢町グラウンド・ゴルフ協会(講師派遣)",
+      "target": "町内のグループで10名~20名程度(例:自治公民館等)",
+      "fee": "無料",
+      "entry": "出前講座申込書を記入の上、生涯学習課へお申込み",
+      "deadline": "",
+      "contact_dept": "高根沢町教育委員会事務局 生涯学習課",
+      "contact_phone": "028-675-3175",
+      "evidence": "グラウンド・ゴルフ出前講座申込書(word:30KB)",
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/petanque/2023-0421-1058-99.html",
+      "confidence": "low"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/petanque/2023-0421-1058-99.html",
+      "note": "出前講座は開催日時・場所が未定の随時募集。ページは2023年のURLで、年の記載がなく期間は日付不明。講師に『高根沢町グラウンド・ゴルフ協会』とあるが活動場所・日は不明のため団体行にしない"
+    },
+    {
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/2024-0528-1517-99.html",
+      "note": "大会の会場は本文に記載なし"
+    }
+  ]
+}

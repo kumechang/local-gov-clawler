@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/kaihou_oshirase.files/r8list0915syougaku.pdf",
+      "title": "【R8学校開放】小学校利用団体一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0402gohonmatukeikakuzentai.pdf",
+      "title": "五本松運動広場整備基本計画(全体版)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "title": "総合型地域スポーツクラブ:我孫子市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -22,9 +43,133 @@
       "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran08.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "五本松運動広場",
+      "address": "我孫子市岡発戸 1433−2",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "我孫子市直営。スポーツ広場(クレイ)とみどりの広場(天然芝)。令和4年度のグラウンドゴルフ利用者数5,500人。",
+      "gg_evidence": "主な利用種目 サッカー、野球、陸上、グラウンドゴルフ 等",
+      "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0402gohonmatukeikakuzentai.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "つくし野多目的運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会 生涯学習部 文化・スポーツ課",
+      "inquiry_phone": "04-7185-1604",
+      "usage_note": "あびこ根戸エンジョイクラブが毎週火曜日 9時15分から11時30分にグラウンドゴルフを実施(クラブ活動)。",
+      "gg_evidence": "毎週火曜日 9時15分から11時30分 | つくし野多目的運動広場 | グラウンドゴルフ | 飲み物、タオル",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "あびこ根戸エンジョイクラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "中央学院大学サッカー場(利用不可日はつくし野多目的運動広場)、つくし野多目的運動広場",
+      "activity_schedule": "毎週月曜日 9時15分から11時30分(中央学院大学サッカー場)、毎週火曜日 9時15分から11時30分(つくし野多目的運動広場)",
+      "contact_dept": "教育委員会 生涯学習部 文化・スポーツ課",
+      "contact_phone": "04-7185-1604",
+      "evidence": "毎週火曜日 9時15分から11時30分 | つくし野多目的運動広場 | グラウンドゴルフ | 飲み物、タオル",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため電話番号は省略"
+    },
+    {
+      "org_name": "あびこ三小健康クラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "五本松運動広場、我孫子第三小学校 校庭、川村学園女子大学 グラウンド",
+      "activity_schedule": "毎週木曜日 9時15分から11時30分(五本松運動広場)、毎月第1・3・5土曜日 9時15分から11時30分(我孫子第三小学校 校庭)、毎月第2・4土曜日と毎週日曜日 9時15分から11時30分(川村学園女子大学 グラウンド)",
+      "contact_dept": "教育委員会 生涯学習部 文化・スポーツ課",
+      "contact_phone": "04-7185-1604",
+      "evidence": "毎週木曜日 9時15分から11時30分 | 五本松運動広場 | グラウンドゴルフ、ターゲットバードゴルフ | 飲み物、タオル",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため電話番号は省略"
+    },
+    {
+      "org_name": "湖北はつらつクラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "湖北台西小学校 体育館・校庭",
+      "activity_schedule": "毎週第土曜日 9時30分から13時(原文のまま)",
+      "contact_dept": "教育委員会 生涯学習部 文化・スポーツ課",
+      "contact_phone": "04-7185-1604",
+      "evidence": "湖北台西小学校 体育館・校庭 | 健康体操、自彊術、ショートテニス、グラウンドゴルフ、ペタンク",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "medium",
+      "note": "個人の連絡先のため電話番号は省略"
+    },
+    {
+      "org_name": "四小元気会(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "つつじ荘グラウンド",
+      "activity_schedule": "平日(月2回) 10時から12時30分",
+      "contact_dept": "教育委員会 生涯学習部 文化・スポーツ課",
+      "contact_phone": "04-7185-1604",
+      "evidence": "平日(月2回) 10時から12時30分 | つつじ荘グラウンド | グランドゴルフ | 飲み物、タオル",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため電話番号は省略"
+    },
+    {
+      "org_name": "布佐健康クラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "布佐南小学校 体育館・校庭",
+      "activity_schedule": "毎月第1・3・5土曜日、第2・4日曜日 10時から正午",
+      "contact_dept": "教育委員会 生涯学習部 文化・スポーツ課",
+      "contact_phone": "04-7185-1604",
+      "evidence": "布佐南小学校 体育館・校庭 | 簡単ヨガ、健康体操、ショートテニス、グラウンドゴルフ",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため電話番号は省略"
+    },
+    {
+      "org_name": "あびこ湖北悠遊クラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "千葉県立湖北特別支援学校 グラウンド",
+      "activity_schedule": "毎月第1・3・5土曜日 9時30分から正午",
+      "contact_dept": "教育委員会 生涯学習部 文化・スポーツ課",
+      "contact_phone": "04-7185-1604",
+      "evidence": "毎月第1・3・5土曜日 9時30分から正午 | 千葉県立湖北特別支援学校 グラウンド | グラウンドゴルフ",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため電話番号は省略"
+    },
+    {
+      "org_name": "久寺家グランドゴルフサークル",
+      "org_kind": "同好会",
+      "activity_place": "並木小学校 校庭",
+      "activity_schedule": "土曜日 第1・3・5 09:00~11:00",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "並木小学校 校庭 土曜日 第1・3・5 09:00~11:00 久寺家グランドゴルフサークル グラウンドゴルフ",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/kaihou_oshirase.files/r8list0915syougaku.pdf",
+      "confidence": "medium",
+      "note": "令和8年度の小学校開放の利用団体一覧"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "note": "湖北はつらつクラブの日程が「毎週第土曜日」と原文で崩れており、第何土曜日か確定できない。"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "note": "中央学院大学サッカー場・川村学園女子大学 グラウンド・つつじ荘グラウンド・千葉県立湖北特別支援学校 グラウンド・各小学校校庭は、クラブの活動場所として記載されているだけで、一般のGG施設かどうか確定できないため施設の行にしていない。"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/kaihou_oshirase.files/r8list0915syougaku.pdf",
+      "note": "小学校利用団体一覧の抜粋にはあびこ三小健康クラブ(三小校庭 土曜 第1・3・5 13:00-17:00)のGG利用もあるが、クラブ紹介ページの行にまとめた。表の抜粋は他校分が途切れている。"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0402gohonmatukeikakuzentai.pdf",
+      "note": "五本松運動広場の整備計画で、整備後もGGは実施できるようにする方針。計画書のため行事・予約情報は無い。"
+    }
+  ]
 }

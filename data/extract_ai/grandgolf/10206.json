@@ -22,9 +22,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/shisetsu/taiiku/1001645.html",
+      "title": "施設案内 ニュースポーツ広場|沼田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/index.html",
+      "title": "スポーツ振興課(行事一覧)|沼田市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "行事名の一覧のみ(日付・会場なし)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ニュースポーツ広場",
+      "address": "沼田市発知新田町19-1",
+      "phone": "0278-23-9275",
+      "inquiry_dept": "教育部 スポーツ振興課 スポーツ振興係",
+      "inquiry_phone": "0278-23-2111",
+      "usage_note": "開場期間 4月1日~11月30日(冬季閉鎖)、開場時間 9時00分から17時00分、休場日 毎月第1と第3月曜日。申請: ZACROSアリーナぬまた(市民体育館)の窓口で申請書に記入して許可を受ける(使用料が必要)。施設: GG8コース、共用練習コース2コース、ゲートボール場2面ほか",
+      "gg_evidence": "グラウンドゴルフコース8コース、ターゲットバードゴルフコース8コース(グラウンドゴルフと共用)",
+      "pdf_url": "https://www.city.numata.gunma.jp/shisetsu/taiiku/1001645.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第32回沼田市民グラウンド・ゴルフ大会",
@@ -91,5 +117,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/index.html",
+      "note": "『令和8年度 第34回沼田市民グラウンド・ゴルフ大会』『【中止】令和7年度 第33回沼田市民グラウンド・ゴルフ大会』は題名のみで、日付・会場が確定できないため行にしていない"
+    }
+  ]
 }

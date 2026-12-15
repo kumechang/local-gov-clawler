@@ -1,0 +1,22 @@
+{
+  "municipality_code": "28585",
+  "municipality_name": "香美町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/material/files/group/20/2keikaku.pdf",
+      "title": "第2期香美町スポーツ振興計画 (PDFファイル: 1.4MB)",
+      "relevant": false,
+      "skip_reason": "計画。グラウンドゴルフ協会の人数・大会数(令和3年度調査)とGG推進の方針のみで、大会名・日付・会場が無い",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/material/files/group/20/2keikaku.pdf",
+      "note": "体育協会の種目協会にグラウンドゴルフ協会(100人、大会開催16、練習会)があるが、令和3年度の実態調査の数値で場所・日が無いため行にしていない"
+    }
+  ]
+}

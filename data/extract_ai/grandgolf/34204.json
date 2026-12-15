@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/map/kitagataggzyou.html",
+      "title": "北方グラウンドゴルフ場 - 三原市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -38,5 +45,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/map/kitagataggzyou.html",
+      "note": "題名は北方グラウンドゴルフ場(所在地 広島県三原市本郷町上北方1001番地1、電話 0848-86-0920)だが、本文にグラウンドゴルフの記述がなく根拠を引用できないため行にしない"
+    }
+  ]
 }

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kitaibaraki.lg.jp/docs/2023060900019/",
+      "title": "北茨城市華川スポーツパーク | 北茨城市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +29,17 @@
       "pdf_url": "https://shisetsu.mizuno.jp/m-7622/guide",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "北茨城市華川スポーツパーク グラウンドゴルフ場",
+      "address": "北茨城市華川町下相田109",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0293-43-1111",
+      "usage_note": "グラウンドゴルフ場の利用料金: 市民は無料。市民以外は午前9時〜12時1,100円/午後13時〜17時1,650円/全日2,750円。休館日は毎週月曜日(月曜が休日の場合は翌日)、12月29日から1月3日。利用申請はいばらき公共施設予約システム",
+      "gg_evidence": "(1) グラウンドゴルフ場の利用料金",
+      "pdf_url": "https://www.city.kitaibaraki.lg.jp/docs/2023060900019/",
+      "confidence": "high"
     }
   ],
   "events": [],

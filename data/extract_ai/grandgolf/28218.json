@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/12672.html",
+      "title": "グラウンドゴルフのできる公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/10952.html",
+      "title": "堀井城跡ふれあい公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/kokokan/iseki/10071.html",
+      "title": "堀井城跡ふれあい公園",
+      "relevant": true,
+      "skip_reason": "同内容(10952.htmlに集約)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -65,9 +86,36 @@
       "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/shizen_koen_seibutsu/onoshinokoen/12673.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "堀井城跡ふれあい公園",
+      "address": "小野市河合西町字構46-1",
+      "phone": "",
+      "inquiry_dept": "小野八ヶ池自然公園管理事務所(予約/申請)",
+      "inquiry_phone": "0794-66-5550",
+      "usage_note": "芝生広場(グラウンドゴルフコース)8ホール(天然芝)。休園日 月曜日(祝休日の場合は翌日)。グラウンドゴルフ場使用料 小野市民200円(減免申請により無料)、市外在住で市内へ通勤通学の方200円、上記以外400円、小中学生は半額",
+      "gg_evidence": "芝生広場(グラウンドゴルフコース)8ホール(天然芝)",
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/10952.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "こだまの森",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "地域振興部 まちづくり課 まちなみ景観係",
+      "inquiry_phone": "0794-63-2182",
+      "usage_note": "",
+      "gg_evidence": "市内でグラウンドゴルフが楽しめる公園を紹介します。",
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/12672.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/12672.html",
+      "note": "こだまの森は「グラウンドゴルフのできる公園」の一覧に名前があるのみ。所在地・料金は本文になし"
+    }
+  ]
 }

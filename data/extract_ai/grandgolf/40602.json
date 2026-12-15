@@ -1,0 +1,40 @@
+{
+  "municipality_code": "40602",
+  "municipality_name": "添田町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.soeda.fukuoka.jp/page/3426.html",
+      "title": "スポーツ施設案内 - 添田町公式ホームページ(社会教育課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "そえだサン・スポーツランド グラウンドゴルフ場",
+      "address": "福岡県田川郡添田町大字庄933",
+      "phone": "",
+      "inquiry_dept": "社会教育課社会教育係",
+      "inquiry_phone": "0947-82-2559",
+      "usage_note": "8ホールのコース。利用時間 9時から22時まで、休館日 月曜日・年末年始(月曜が祝日の場合は火曜日)。申請は電話で空き状況を確認のうえ申請書を事前提出",
+      "gg_evidence": "8ホールのコースを持ち、幼児から高齢者まで楽しめるグラウンドゴルフ場です。",
+      "pdf_url": "https://www.town.soeda.fukuoka.jp/page/3426.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "そえだドーム 屋内ゲートボール場",
+      "address": "福岡県田川郡添田町大字庄942-9",
+      "phone": "",
+      "inquiry_dept": "社会教育課社会教育係",
+      "inquiry_phone": "0947-82-2559",
+      "usage_note": "雨天時も利用できる屋内ゲートボール3面。利用時間 9時から22時まで、休館日 月曜日・年末年始",
+      "gg_evidence": "ゲートボールだけでなく、グラウンドゴルフやモルックなどのスポーツでも利用できます。",
+      "pdf_url": "https://www.town.soeda.fukuoka.jp/page/3426.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

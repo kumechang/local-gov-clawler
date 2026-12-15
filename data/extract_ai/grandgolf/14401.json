@@ -8,10 +8,128 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/2024AIKAWASPORTS47.pdf",
+      "title": "愛川町スポーツ協会情報誌「Sports Aikawa」No.47(2024年3月15日発行)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/20241013spo998.pdf",
+      "title": "2024あいかわスポーツ・レクリエーション・フェスティバルチラシ",
+      "relevant": true,
+      "skip_reason": "2024年10月13日開催の同イベント。GGの行は2024年ギャラリーページに集約。チラシはOCRで会場の対応が不確実",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/2024aikawasportschirashi.pdf",
+      "title": "あいかわスポーツ・レクリエーション・フェスティバルチラシ",
+      "relevant": true,
+      "skip_reason": "同上(2024年開催のチラシ)。行は集約",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/event/19082.html",
+      "title": "2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/sports_event/19084.html",
+      "title": "2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー",
+      "relevant": true,
+      "skip_reason": "同内容の別URL。行は最初のURLに集約",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/19080.html",
+      "title": "2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー",
+      "relevant": true,
+      "skip_reason": "同内容の別URL。行は最初のURLに集約",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/event/19083.html",
+      "title": "2026あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー",
+      "relevant": true,
+      "skip_reason": "同内容の別URL。行は最初のURLに集約",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/sports_event/16941.html",
+      "title": "2024あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/16311.html",
+      "title": "2024あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー",
+      "relevant": true,
+      "skip_reason": "同内容の別URL。行は最初のURLに集約",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/event/16315.html",
+      "title": "2024あいかわスポーツ・レクリエーション・フェスティバル実施種目写真ギャラリー",
+      "relevant": true,
+      "skip_reason": "同内容の別URL。行は最初のURLに集約",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/saposen/member/4/graundgolfkyoukai/1427422844742.html",
+      "title": "愛川町グラウンド・ゴルフ協会/愛川町ホームページ",
+      "relevant": false,
+      "skip_reason": "本文は『資料等をそのまま掲載』とPDFリンクのみで、内容なし",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフを楽しもう(2026あいかわスポーツ・レクリエーション・フェスティバルの体験種目)",
+      "event_kind": "体験会",
+      "date_text": "10月11日(日曜日)",
+      "date_start": "2026-10-11",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "第1号公園多目的広場",
+      "organizer": "愛川町グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "スポーツ・文化振興課 スポーツ・文化振興班",
+      "contact_phone": "046-285-6958",
+      "evidence": "16.グラウンド・ゴルフを楽しもう",
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/event/19082.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフを楽しもう(2024あいかわスポーツ・レクリエーション・フェスティバルの体験種目)",
+      "event_kind": "体験会",
+      "date_text": "10月13日(日曜日)",
+      "date_start": "2024-10-13",
+      "date_end": "",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "第1号公園野球場",
+      "organizer": "愛川町グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "スポーツ・文化振興課 スポーツ・文化振興班",
+      "contact_phone": "046-285-6958",
+      "evidence": "16.グラウンド・ゴルフを楽しもう",
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/sports_event/16941.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [
     {
       "org_name": "愛川町グラウンド・ゴルフ協会",
@@ -24,7 +142,27 @@
       "pdf_url": "https://www.town.aikawa.kanagawa.jp/saposen/member/4/graundgolfkyoukai/index.html",
       "confidence": "high",
       "note": "公益活動団体として平成23年9月登録、会員40人。代表者の住所・電話・メールは個人のため省略"
+    },
+    {
+      "org_name": "愛川町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "中津小学校のグラウンド、小沢の松林内",
+      "activity_schedule": "週2回(曜日・時間の記載なし)",
+      "contact_dept": "スポーツ・文化振興課内 愛川町スポーツ協会事務局",
+      "contact_phone": "046-285-6958",
+      "evidence": "愛川町グラウンド・ゴルフ協会は、今年で創立20",
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/2024AIKAWASPORTS47.pdf",
+      "confidence": "medium"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/2024AIKAWASPORTS47.pdf",
+      "note": "情報誌は2024年3月発行(過去資料)だが、団体の活動場所・頻度の紹介として団体行のみ採用(medium)。会長名は個人名のため記載しない"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/20241013spo998.pdf",
+      "note": "2024年チラシ(OCR)はGG体験の会場が表の崩れで確定できないため、会場はギャラリーページ記載の『第1号公園野球場』を採用"
+    }
+  ]
 }

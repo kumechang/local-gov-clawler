@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kouho/home/shisetsu/shakaitaiku/index.html",
+      "title": "社会体育施設|鹿児島県日置市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html",
+      "title": "日置市で強くなれ!スポーツ・文化合宿補助金について",
+      "relevant": true,
+      "skip_reason": "補助金案内だが施設一覧表にGG場の所在地・電話あり",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,6 +55,50 @@
       "pdf_url": "https://www.city.hioki.kagoshima.jp/sposhin/shisetsu/taiku/021.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "日置市伊集院総合運動公園グラウンドゴルフ場",
+      "address": "日置市伊集院町野田1792",
+      "phone": "",
+      "inquiry_dept": "伊集院総合運動公園(施設管理事務所)",
+      "inquiry_phone": "099-272-2525",
+      "usage_note": "住所・電話は伊集院総合運動公園(施設管理事務所)のもの",
+      "gg_evidence": "日置市伊集院総合運動公園グラウンドゴルフ場",
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kouho/home/shisetsu/shakaitaiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "小正醸造日吉運動公園グラウンドゴルフ場(日置市日吉グラウンドゴルフ場)",
+      "address": "日置市日吉町日置5218",
+      "phone": "",
+      "inquiry_dept": "小正醸造日吉運動公園(施設管理事務所)",
+      "inquiry_phone": "099-292-2056",
+      "usage_note": "住所・電話は日吉運動公園(施設管理事務所)のもの",
+      "gg_evidence": "小正醸造日吉運動公園グラウンドゴルフ場(日置市日吉グラウンドゴルフ場)",
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kouho/home/shisetsu/shakaitaiku/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東市来屋内レクリエーション施設(こけけドーム・グラウンドゴルフ場)",
+      "address": "日置市東市来町湯田700-1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "099-274-9211",
+      "usage_note": "",
+      "gg_evidence": "東市来屋内レクリエーション施設 (こけけドーム・グラウンドゴルフ場) | 899-2201 | 日置市東市来町湯田700-1 | 099-274-9211",
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "吹上浜公園 グラウンドゴルフ",
+      "address": "日置市吹上町中原1353-5",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "099-296-3077",
+      "usage_note": "吹上浜公園の施設の一つとして『グラウンドゴルフ』が列挙。住所・電話は公園の施設管理事務所のもの",
+      "gg_evidence": "弓道場、相撲場、グラウンドゴルフ、ゲートボール場、クロスカントリー) | 899-3301 | 日置市吹上町中原1353-5 | 099-296-3077",
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html",
+      "confidence": "medium"
     }
   ],
   "events": [],

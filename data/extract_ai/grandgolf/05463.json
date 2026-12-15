@@ -1,0 +1,36 @@
+{
+  "municipality_code": "05463",
+  "municipality_name": "羽後町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ugo.lg.jp/life/detail.html?id=375&category_id=106",
+      "title": "五輪坂スポーツガーデン | 羽後町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.ugo.lg.jp/sightseeing/detail.html?id=375&category_id=211",
+      "title": "五輪坂スポーツガーデン | 羽後町(別URL)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "五輪坂スポーツガーデン",
+      "address": "",
+      "phone": "0183-62-0180",
+      "inquiry_dept": "みらい産業交流課 観光交流班",
+      "inquiry_phone": "0183-62-2111",
+      "usage_note": "グラウンドゴルフ5コース40ホール(コース・ホールは随時設定)。一般200円/一人、中学生以下100円/一人、用具(クラブ・ボール)無料貸出。営業時間9時~17時、定休日毎週月曜日、営業期間4月中旬~11月末(天候により若干変更あり)。期間外の問い合わせはみらい産業交流課(内線223~225)",
+      "gg_evidence": "グラウンドゴルフを楽しめる施設です。",
+      "pdf_url": "https://www.town.ugo.lg.jp/life/detail.html?id=375&category_id=106",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

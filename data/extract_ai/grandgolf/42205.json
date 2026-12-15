@@ -1,0 +1,84 @@
+{
+  "municipality_code": "42205",
+  "municipality_name": "大村市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2026shiminsportstaikai.html",
+      "title": "第60回大村市民スポーツ大会を開催します",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2025shiminsportstaikai.html",
+      "title": "第59回大村市民スポーツ大会を開催します",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2024shiminsportstaikai.html",
+      "title": "第58回大村市民スポーツ大会を開催します",
+      "relevant": false,
+      "skip_reason": "2024年の大会(過去)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大村市陸上競技場",
+      "address": "玖島1丁目15番地",
+      "phone": "",
+      "inquiry_dept": "市民環境部スポーツ振興課",
+      "inquiry_phone": "0957-53-4111(内線:187)",
+      "usage_note": "大村市民スポーツ大会のグラウンド・ゴルフ会場",
+      "gg_evidence": "グラウンド・ゴルフ:市陸上競技場(玖島1丁目15番地)",
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2026shiminsportstaikai.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第60回大村市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月11日(日曜日)",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市陸上競技場(玖島1丁目15番地)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "申込書に必要事項を記入の上、提出(申込先 スポーツ振興課・各出張所・グラウンドゴルフ協会)",
+      "deadline": "9月1日(火曜日)~18日(金曜日)",
+      "contact_dept": "市民環境部スポーツ振興課",
+      "contact_phone": "0957-53-4111(内線:187)",
+      "evidence": "グラウンド・ゴルフ:市陸上競技場(玖島1丁目15番地)",
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2026shiminsportstaikai.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第59回大村市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月12日(日曜日)",
+      "date_start": "2025-10-12",
+      "date_end": "2025-10-12",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "市陸上競技場(玖島1丁目15番地)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "申込書に必要事項を記入の上、提出(申込先 スポーツ振興課・各出張所・グラウンドゴルフ協会)",
+      "deadline": "9月1日(月曜日)~19日(金曜日)",
+      "contact_dept": "市民環境部スポーツ振興課",
+      "contact_phone": "0957-53-4111(内線:187)",
+      "evidence": "グラウンド・ゴルフ:市陸上競技場(玖島1丁目15番地)",
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2025shiminsportstaikai.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

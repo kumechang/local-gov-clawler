@@ -1,0 +1,48 @@
+{
+  "municipality_code": "14321",
+  "municipality_name": "寒川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/material/files/group/11/78946930.pdf",
+      "title": "寒川町スポーツ推進計画 [中期] (資料編)",
+      "relevant": false,
+      "skip_reason": "計画・アンケート集計(平成29年度ごろ)。GGは回答結果・要望の言及のみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/material/files/group/11/koukikeikaku.pdf",
+      "title": "寒川町スポーツ推進計画(後期)",
+      "relevant": false,
+      "skip_reason": "計画。施設利用状況表にGG他の記載はあるが過去(平成28年度まで)のデータ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sports/info/sportskannkeisosikisyoukai/17745.html",
+      "title": "寒川町レクリエーション協会/寒川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "寒川町レクリエーション協会 グラウンドゴルフの部",
+      "org_kind": "その他",
+      "activity_place": "青少年広場 川とのふれあい公園サッカー場",
+      "activity_schedule": "毎週 火・水・木・金曜日 (時間は開催日により変動有あり)",
+      "contact_dept": "スポーツ課スポーツ推進担当",
+      "contact_phone": "0467-37-3733",
+      "evidence": "グラウンドゴルフ | 毎週 火・水・木・金曜日 (時間は開催日により変動有あり) | 青少年広場 川とのふれあい公園サッカー場",
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sports/info/sportskannkeisosikisyoukai/17745.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sports/info/sportskannkeisosikisyoukai/17745.html",
+      "note": "場所欄『青少年広場 川とのふれあい公園サッカー場』が1か所か2か所かは本文から確定できないため原文のまま記載"
+    }
+  ]
+}

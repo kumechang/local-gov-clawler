@@ -1,0 +1,17 @@
+{
+  "municipality_code": "08546",
+  "municipality_name": "境町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ibaraki-sakai.lg.jp/page/page000615.html",
+      "title": "グラウンドゴルフ大会 | 境町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2016年掲載の写真ページで、会場・日付(年)なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

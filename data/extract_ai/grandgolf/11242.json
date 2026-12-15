@@ -1,0 +1,47 @@
+{
+  "municipality_code": "11242",
+  "municipality_name": "日高市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hidaka.lg.jp/culture_sports/1/3591.html",
+      "title": "体育施設開放/日高市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hidaka.lg.jp/soshiki/kyoiku/shogaigakushu/shiminsupotsu/supotsu/1098.html",
+      "title": "体育施設開放/日高市ホームページ(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "北平沢運動場",
+      "address": "日高市大字北平沢地内",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 市民スポーツ担当",
+      "inquiry_phone": "042-989-2111",
+      "usage_note": "利用できる種目はグラウンドゴルフ、ゲートボールなど。使用日1か月前の月初めから受け付け。団体登録が必要",
+      "gg_evidence": "グラウンドゴルフ、ゲートボールなどの練習場として、市内2か所に運動場があり",
+      "pdf_url": "https://www.city.hidaka.lg.jp/culture_sports/1/3591.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "巾着田多目的広場",
+      "address": "日高市大字高麗本郷地内",
+      "phone": "",
+      "inquiry_dept": "巾着田管理事務所",
+      "inquiry_phone": "042-982-0268",
+      "usage_note": "利用できる種目はグラウンドゴルフ、ゲートボール、ソフトボール、サッカーなど。利用日の3か月前から受け付け。団体登録が必要",
+      "gg_evidence": "グラウンドゴルフ、ゲートボールなどの練習場として、市内2か所に運動場があり",
+      "pdf_url": "https://www.city.hidaka.lg.jp/culture_sports/1/3591.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -22,10 +22,78 @@
       "relevant": false,
       "skip_reason": "運動会の種目の一文のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.hanyu-gym.com/",
+      "title": "ホーム - 羽生市体育館 What's New",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
-  "events": [],
-  "organizations": [],
-  "unsure": []
+  "events": [
+    {
+      "event_name": "グランドゴルフ交歓GG大会",
+      "event_kind": "大会",
+      "date_text": "12月16日・17日",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-17",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "16日 グランドゴルフ交歓GG大会",
+      "pdf_url": "http://www.hanyu-gym.com/",
+      "confidence": "low",
+      "note": "年間行事(Event)の12月の予定。年は同ページの11月29日開催報告(2026年)と3月14日マラソン(令和9年)の並びから補った。会場の記載なし"
+    },
+    {
+      "event_name": "交歓グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月17日・18日",
+      "date_start": "2027-03-17",
+      "date_end": "2027-03-18",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "17日 交歓グラウンドゴルフ大会",
+      "pdf_url": "http://www.hanyu-gym.com/",
+      "confidence": "low",
+      "note": "年間行事(Event)の3月の予定。同じ月の14日マラソン大会が令和9年3月14日(日)と本文にあるため2027年と補った。会場の記載なし"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "羽生市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "http://www.hanyu-gym.com/",
+      "confidence": "low",
+      "note": "体育館サイトのメニュー(スポーツ団体紹介のレクリエーション協会の下)に名前があるだけ。活動場所・日は不明"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "http://www.hanyu-gym.com/",
+      "note": "年間行事の表は羽生市体育館のサイトの予定だが、各行の会場(体育館か中央公園か)が行ごとには書かれていないため、GG交歓大会の会場は空欄。年は本文の他の日付から補ったので要確認。"
+    }
+  ]
 }

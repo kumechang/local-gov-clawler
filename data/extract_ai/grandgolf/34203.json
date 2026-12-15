@@ -1,0 +1,41 @@
+{
+  "municipality_code": "34203",
+  "municipality_name": "竹原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.takehara.lg.jp/material/files/group/19/R7groundgolfkyoukai.pdf",
+      "title": "竹原市グラウンド・ゴルフ協会(PDFファイル:278.5KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takehara.lg.jp/material/files/group/12/20240501004.pdf",
+      "title": "第2章-1 第3次健康たけはら21",
+      "relevant": false,
+      "skip_reason": "計画の中の団体取組の一言のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "竹原市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "各地域別大会(週1回)、竹原市内グラウンド・ゴルフ交流会(年3回)、中部地区(年2回)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "団体名: 竹原市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.takehara.lg.jp/material/files/group/19/R7groundgolfkyoukai.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.takehara.lg.jp/material/files/group/19/R7groundgolfkyoukai.pdf",
+      "note": "代表者・各地域申込先は個人名・個人の連絡先のため省略。交流会・市民スポーツ大会・市長杯親睦大会は日付・会場の記載がなくイベント行にしない。活動場所の記載なし。会員115名・6地域"
+    }
+  ]
+}

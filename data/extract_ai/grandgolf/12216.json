@@ -1,0 +1,17 @@
+{
+  "municipality_code": "12216",
+  "municipality_name": "習志野市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.narashino.lg.jp/material/files/group/29/09879232.pdf",
+      "title": "グラウンドゴルフ(PDFファイル:122.9KB)",
+      "relevant": false,
+      "skip_reason": "競技の説明と貸出セットの一覧のみ。場所・日時・団体の記載がない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

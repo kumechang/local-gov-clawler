@@ -1,0 +1,36 @@
+{
+  "municipality_code": "13228",
+  "municipality_name": "あきる野市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/(R7-8).pdf",
+      "title": "ヒアリングシート(R7-8)",
+      "relevant": false,
+      "skip_reason": "施策評価のヒアリングシート。グラウンドゴルフは活動例・大会開催の一言のみ(日付・会場なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/ghiarinngu.pdf",
+      "title": "ヒアリングシート(ghiarinngu)",
+      "relevant": false,
+      "skip_reason": "施策評価のヒアリングシート。グラウンドゴルフは活動例・大会開催の一言のみ(日付・会場なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/hearingsheet.pdf",
+      "title": "ヒアリングシート(hearingsheet)",
+      "relevant": false,
+      "skip_reason": "施策評価のヒアリングシート。グラウンドゴルフは活動例・大会開催の一言のみ(日付・会場なし)",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/(R7-8).pdf",
+      "note": "あきる野市高齢者クラブ連合会が10月にグラウンドゴルフ大会を開催し延べ79チームが参加、とあるが、年・日付・会場が書かれていないため行にしない"
+    }
+  ]
+}

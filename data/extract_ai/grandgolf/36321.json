@@ -1,0 +1,17 @@
+{
+  "municipality_code": "36321",
+  "municipality_name": "佐那河内村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.sanagochi.lg.jp/docs/2020102700026/",
+      "title": "第3回佐那河内村長杯グラウンドゴルフ大会 | 佐那河内村",
+      "relevant": false,
+      "skip_reason": "過去(2020年)の大会結果",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

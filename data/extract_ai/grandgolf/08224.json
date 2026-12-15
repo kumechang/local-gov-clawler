@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://sports-moriya.com/",
+      "title": "ホーム | 一般社団法人 守谷市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "お知らせ一覧に大会名が出るだけ。内容は個別ページの行に集約",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://sports-moriya.com/information",
+      "title": "お知らせ・イベント情報 | 一般社団法人 守谷市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "お知らせ一覧に大会名が出るだけ。内容は個別ページの行に集約",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://sports-moriya.com/information/20260928/2302/",
+      "title": "9/28(月)守谷市グラウンドゴルフ大会 開催について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -32,8 +53,33 @@
       "pdf_url": "https://www.city.moriya.ibaraki.jp/bunka_sports_shiminkatsudou/sports/1008050/1009252.html",
       "confidence": "high",
       "note": "9/28に雨天のため中止、今年度の大会は中止(守谷市スポーツ協会の告知)"
+    },
+    {
+      "event_name": "守谷市グラウンドゴルフ大会(令和8年度・雨天中止)",
+      "event_kind": "大会",
+      "date_text": "9/28(月)",
+      "date_start": "2026-09-28",
+      "date_end": "2026-09-28",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "一般社団法人 守谷市スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "本日開催を予定しておりました、守谷市グラウンドゴルフ大会は、雨天のため中止となります。",
+      "pdf_url": "https://sports-moriya.com/information/20260928/2302/",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://sports-moriya.com/information/20260928/2302/",
+      "note": "9/27(日)開催予定が延期され9/28(月)に再設定されたが雨天中止、今年度の大会は中止。会場は本文から確定できない"
+    }
+  ]
 }

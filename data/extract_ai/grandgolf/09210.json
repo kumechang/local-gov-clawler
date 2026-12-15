@@ -1,0 +1,117 @@
+{
+  "municipality_code": "09210",
+  "municipality_name": "大田原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773432/file_contents/file_20263264134750_1.pdf",
+      "title": "R08各種学級案内",
+      "relevant": false,
+      "skip_reason": "表が崩れ、GG講座がどの学級のものか・日時・会場が確定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+      "title": "令和8年度公民館だより号外",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "佐良土グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "6月20日(土)開催 佐良土グラウンド・ゴフル場【9チーム41名参加】",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "大田原グリーンパーク",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "☆市大会が9月26日(土)大田原グリーンパークで開催されます。",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "湯津上地区自治公民館対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月20日(土)開催",
+      "date_start": "2026-06-20",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "佐良土グラウンド・ゴルフ場",
+      "organizer": "",
+      "target": "自治公民館対抗(9チーム)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "湯津上地区公民館",
+      "contact_phone": "0287-98-3425",
+      "evidence": "★「湯津上地区自治公民館対抗グラウンド・ゴルフ大会」",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "市公連グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "9月26日(土)",
+      "date_start": "2026-09-26",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "大田原グリーンパーク",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "湯津上地区公民館",
+      "contact_phone": "0287-98-3425",
+      "evidence": "9月26日(土) 市公連グラウンド・ゴルフ大会(品川・佐良土西)",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "高齢者学級女性セミナー合同グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "15日(木)",
+      "date_start": "2026-10-15",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "湯津上地区公民館",
+      "target": "高齢者学級・女性セミナー",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "湯津上地区公民館",
+      "contact_phone": "0287-98-3425",
+      "evidence": "15日(木) 高齢者学級女性セミナー合同グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773432/file_contents/file_20263264134750_1.pdf",
+      "note": "『スポーツ講座「グラウンド・ゴルフ大会」』『グラウンドゴルフ(雨天順延)』が各学級の講座表にあるが、表が崩れてどの学級か・実施月・会場が確定できない。"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
+      "note": "10月15日の合同GG大会は『今後の行事(予定)』の月日のみ。年は号外の発行日(令和8年9月1日)から補った。会場の記載なし。"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "municipality_code": "33216",
+  "municipality_name": "浅口市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.asakuchi.lg.jp/page/2561.html",
+      "title": "三ツ山スポーツ公園 - 浅口市公式ホームページ(寄島分室)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "三ツ山スポーツ公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局寄島分室",
+      "inquiry_phone": "0865-54-3110",
+      "usage_note": "コースの設定はしていない。利用時間 午前8時30分から午後5時。グラウンドゴルフ場 1人1時間 市内在住者は無料、市外在住者は高校生50円・一般100円。申込は寄島分室(サンパレア内)窓口",
+      "gg_evidence": "多目的広場、多目的シェルター、グラウンドゴルフ場、子ども広場等が整備されています。",
+      "pdf_url": "https://www.city.asakuchi.lg.jp/page/2561.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.asakuchi.lg.jp/page/2561.html",
+      "note": "ページ掲載の住所(寄島町16091-23)は寄島分室のもので、公園自体の所在地の記載がないため address は空"
+    }
+  ]
+}

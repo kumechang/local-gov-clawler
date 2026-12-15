@@ -1,0 +1,17 @@
+{
+  "municipality_code": "14218",
+  "municipality_name": "綾瀬市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/material/files/group/26/kasidashiitirann.pdf",
+      "title": "ニュースポーツ貸出用具一覧",
+      "relevant": false,
+      "skip_reason": "備品台帳(貸出用具の数量一覧のみ。場所・日時なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

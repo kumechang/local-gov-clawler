@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,951,c,html/951/20261201-103233.pdf",
+      "title": "小学校(校庭)予定表.pdf",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [],
@@ -67,6 +74,10 @@
     {
       "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261102-114024.pdf",
       "note": "『シルバー人材センター グラウンドゴルフ大会 ~11月18日 シルバー人材センター 048-982-7720』は、日付が申込期限か開催かが確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,951,c,html/951/20261201-103233.pdf",
+      "note": "北谷小学校 校庭 利用予定表(令和9年1〜4月)に「グラウンド・ゴルフ教室」の語が並ぶが、表が崩れていて日付・時間帯との対応が確定できない。教室の主催・対象も不明のため行にしない"
     }
   ]
 }

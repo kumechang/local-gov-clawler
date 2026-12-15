@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/files/9-4.pdf",
+      "title": "グラウンド・ゴルフ",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/2019/07/5e3923f6932de7c350e9991d0ffcbda3.pdf",
+      "title": "ニュースポーツ等用具リスト.pdf",
+      "relevant": false,
+      "skip_reason": "用具貸出リスト(平成29年更新)。GGができる場所・日時の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/files/10-1-1.pdf",
+      "title": "庄原地域1",
+      "relevant": false,
+      "skip_reason": "用具貸出リスト。GG用具の所有施設で、GGができる場所とは確定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/files/10-1-2.pdf",
+      "title": "庄原地域2",
+      "relevant": false,
+      "skip_reason": "用具貸出リスト。施設名と用具の対応も表が崩れて確定できない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -26,5 +54,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/files/10-1-2.pdf",
+      "note": "GG用具の貸出リスト(自治振興センター等)。施設名の見出しと用具表の対応が崩れており、GGができる施設とは確定できないため行にしない"
+    }
+  ]
 }

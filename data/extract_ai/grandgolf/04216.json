@@ -8,9 +8,63 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf",
+      "title": "総合運動公園予定表(6月分)(2026年5月28日現在)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/77773989d33ca92844683b4109d70bc71e5d46d2.pdf",
+      "title": "総合運動公園予定表(5月分)(2026年4月24日現在)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/4a7d259865283b37a45ec7b2fde89f4a720e4c85.pdf",
+      "title": "総合運動公園予定表(10月分)(2025年9月18日現在)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/49b6ca0cb323901f9162a4183f89f08f9d30b5db.pdf",
+      "title": "総合運動公園予定表(5月分)(2025年4月17日現在)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/b0c1b21ebe5d8e792dc9b440d1ece4e6eb59289d.pdf",
+      "title": "総合運動公園予定表(6月分)(2024年5月24日現在)",
+      "relevant": false,
+      "skip_reason": "2024年の予定表(期間外)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/81466602d126acf4ef6eea8c98d9cb018baf4afb.pdf",
+      "title": "総合運動公園予定表(5月分)(2024年5月14日現在)",
+      "relevant": false,
+      "skip_reason": "2024年の予定表(期間外)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "総合運動公園(グランド・C面)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "月間予定表で富谷市グランドゴルフ協会が(C)を使用、予備日の記載あり。専用コースかどうかは本文から不明",
+      "gg_evidence": "富谷市グランドゴルフ協会(C)予備日",
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [
     {
@@ -24,7 +78,23 @@
       "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.10souunyoteihyou.pdf",
       "confidence": "medium",
       "note": "総合運動公園予定表(令和8年10月分)。曜日・時間は表の崩れで確定できない"
+    },
+    {
+      "org_name": "富谷市グランドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "総合運動公園(予定表の(C)面)",
+      "activity_schedule": "予定表では水曜日の使用が中心(2026年6月24日(水)など)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "富谷市グランドゴルフ協会(C)",
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf",
+      "confidence": "medium"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf",
+      "note": "予定表の表が崩れており、『富谷市グランドゴルフ協会(C)』がグランドのC面か、どの日の枠かは確定できない(予備日の記載から屋外使用と推測されるが本文に明記なし)。大会・教室としての開催案内の記載はない。2025年5月・10月分、2026年5月分にも同じ協会の使用記載あり"
+    }
+  ]
 }

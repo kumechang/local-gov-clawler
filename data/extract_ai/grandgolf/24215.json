@@ -1,0 +1,43 @@
+{
+  "municipality_code": "24215",
+  "municipality_name": "志摩市",
+  "documents": [
+    {
+      "pdf_url": "https://www.shima-sportsclub.com/activity-report/",
+      "title": "イベント・スポーツ大会 | NPO法人志摩スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第12回SSC杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月19日(水)",
+      "date_start": "2025-11-19",
+      "date_end": "2025-11-19",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "NPO法人志摩スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "11月19日(水)に第12回SSC杯グラウンドゴルフ大会を開催しました。",
+      "pdf_url": "https://www.shima-sportsclub.com/activity-report/",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.shima-sportsclub.com/activity-report/",
+      "note": "開催報告で年の記載なし。11月19日が水曜になる直近の年は2025年のため補った(medium)。会場は本文になく空欄"
+    }
+  ]
+}

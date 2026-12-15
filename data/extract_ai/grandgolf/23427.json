@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/002/030/r1_soukai_shiryou_.pdf",
+      "title": "令和元年度 総会資料",
+      "relevant": false,
+      "skip_reason": "過去(令和元年度=2019-2020年)の総会資料。大会参加実績の一覧のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

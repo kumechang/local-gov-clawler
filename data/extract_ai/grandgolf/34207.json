@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/5944.html",
+      "title": "スポーツ・公園施設等 - 福山市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/408865.html",
+      "title": "沼隈グラウンドゴルフ場 芝生散水について - 福山市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -91,6 +105,39 @@
       "pdf_url": "https://www.city.fukuyama.hiroshima.jp/soshiki/sports/67689.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "福山市グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公益財団法人福山市スポーツ協会 福山通運ローズアリーナ 総務企画第1課",
+      "inquiry_phone": "084-927-9910",
+      "usage_note": "ページの「グラウンド・ゴルフ場」の項に列挙。所在地・利用条件の記載なし",
+      "gg_evidence": "福山市グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/5944.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "福山市芦田川グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公益財団法人福山市スポーツ協会 福山通運ローズアリーナ 総務企画第1課",
+      "inquiry_phone": "084-927-9910",
+      "usage_note": "ページの「グラウンド・ゴルフ場」の項に列挙。所在地・利用条件の記載なし",
+      "gg_evidence": "福山市芦田川グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/5944.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "福山市沼隈グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公益財団法人福山市スポーツ協会 ゲタリンピック松永健康スポーツセンター 総務企画第1課",
+      "inquiry_phone": "084-934-7717",
+      "usage_note": "2コースあり。2026年8月1日~8月30日(予定)は芝枯れ防止の散水作業のため2コースの内1コースが使用不可(過去のお知らせ)",
+      "gg_evidence": "日頃より沼隈グラウンド・ゴルフ場をご利用いただき誠にありがとうございます。",
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/408865.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -138,5 +185,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/5944.html",
+      "note": "3つのグラウンド・ゴルフ場は施設一覧の項目名のみ。所在地・料金・時間は本文にない"
+    }
+  ]
 }

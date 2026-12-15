@@ -1,0 +1,17 @@
+{
+  "municipality_code": "08521",
+  "municipality_name": "八千代町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ibaraki-yachiyo.lg.jp/data/doc/1617932457_doc_85_0.pdf",
+      "title": "R04社会体育事業予定表",
+      "relevant": false,
+      "skip_reason": "2022年度の予定表(過去の資料)",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

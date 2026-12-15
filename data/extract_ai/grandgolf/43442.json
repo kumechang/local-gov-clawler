@@ -1,0 +1,34 @@
+{
+  "municipality_code": "43442",
+  "municipality_name": "嘉島町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/list/253.html",
+      "title": "公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "高田みんなの広場公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "緑川河川敷の蓍町橋下流にある芝生の公園。2025年10月15日より一部利用再開、園路は利用禁止の案内あり(詳細は別記事)",
+      "gg_evidence": "緑川河川敷の蓍町橋下流にあり、芝生に覆われた公園です。多目的広場、グラウンドゴルフ場(8ホール×3",
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/list/253.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/list/253.html",
+      "note": "宮ノ前公園・金畑公園・上仲間公園・北甘木公園・上川原公園・下仲間公園は一覧の紹介文に『ゲートボールやグラウンドゴルフを楽しむお年寄り』とあるが、本文が切れていて利用種目・場所の詳細が確定できないため行にしない。"
+    }
+  ]
+}

@@ -43,10 +43,97 @@
       "relevant": false,
       "skip_reason": "成績表で、大会名・日付・会場が本文に無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "title": "鉾田市スポーツレクリエーション | 鉾田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "旭スポーツセンター 多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "種目:グラウンドゴルフ 会場:旭スポーツセンター 多目的グラウンド 開催日:令和8年4月21日(火)",
+      "pdf_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "鉾田総合公園(陸上競技場・多目的グラウンド・野球場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "種目:グラウンドゴルフ 会場:鉾田総合公園陸上競技場・多目的グラウンド・野球場 開催日:令和7年4月22日(火)",
+      "pdf_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "大洋運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "種目:グラウンドゴルフ 会場:大洋運動場 開催日:令和6年4月16日(火)",
+      "pdf_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "鉾田市スポーツレクリエーション大会(グラウンドゴルフ)令和8年度",
+      "event_kind": "大会",
+      "date_text": "令和8年4月21日(火)",
+      "date_start": "2026-04-21",
+      "date_end": "2026-04-21",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "旭スポーツセンター 多目的グラウンド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習課 スポーツ振興係",
+      "contact_phone": "0291-37-4342",
+      "evidence": "種目:グラウンドゴルフ 会場:旭スポーツセンター 多目的グラウンド 開催日:令和8年4月21日(火)",
+      "pdf_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "鉾田市スポーツレクリエーション大会(グラウンドゴルフ)令和7年度",
+      "event_kind": "大会",
+      "date_text": "令和7年4月22日(火)",
+      "date_start": "2025-04-22",
+      "date_end": "2025-04-22",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "鉾田総合公園陸上競技場・多目的グラウンド・野球場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習課 スポーツ振興係",
+      "contact_phone": "0291-37-4342",
+      "evidence": "種目:グラウンドゴルフ 会場:鉾田総合公園陸上競技場・多目的グラウンド・野球場 開催日:令和7年4月22日(火)",
+      "pdf_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hokota.lg.jp/page/page000819.html",
+      "note": "令和8年度は悪天候で一部のみ実施(結果欄の注記)。令和6年度以前の大会(期間外)は行にしていない。大会の主催者・申込方法はこのページに書かれていない"
+    }
+  ]
 }

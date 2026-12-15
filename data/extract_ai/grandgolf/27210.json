@@ -1,0 +1,22 @@
+{
+  "municipality_code": "27210",
+  "municipality_name": "枚方市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000037395.html",
+      "title": "地域のスポーツを進める!支える!スポーツ推進委員 | 枚方市ホームページ",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の活動紹介。GG大会の名前は出るが日付・会場なし。GGは道具貸出・体験コーナーの言及のみ",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000037395.html",
+      "note": "「ライフ 親子グラウンド・ゴルフ大会」(年1回、スポーツ推進委員の主催)の記載はあるが、日付・会場が無いため行にしない。ふれあいマラソン内のグラウンドゴルフ体験・ニュースポーツ貸出の言及も日時・場所が確定できない。"
+    }
+  ]
+}

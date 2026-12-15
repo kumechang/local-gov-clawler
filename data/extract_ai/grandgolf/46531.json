@@ -1,0 +1,52 @@
+{
+  "municipality_code": "46531",
+  "municipality_name": "天城町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.amagi.lg.jp/fs/3/1/7/0/8/_/____________.pdf",
+      "title": "グラウンドゴルフ大会案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.amagi.lg.jp/docs/6142.html",
+      "title": "第12回 天城町商工会杯 グラウンド・ゴルフ大会の開催について",
+      "relevant": true,
+      "skip_reason": "n1への案内ページ(n1の行に集約)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.amagi.lg.jp/docs/628.html",
+      "title": "令和元年度高齢者学級・中央女性学級合同グランドゴルフ",
+      "relevant": false,
+      "skip_reason": "過去(令和元年=2019年)の実施報告で、今後の予定ではない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第12回 天城町商工会杯 グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年12月19日(土曜日)",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "B&G海洋センター 天城町総合運動公園(陸上競技場)",
+      "organizer": "天城町商工会",
+      "target": "各集落チーム、各事業所、その他団体等(1チーム6名、女性1名以上、先着32チーム)",
+      "fee": "1,200円/1チーム(一人当たり200円)",
+      "entry": "天城町商工会へ申込(参加申込書)",
+      "deadline": "令和8年12月17日(水曜日)必着",
+      "contact_dept": "天城町商工会",
+      "contact_phone": "0997-85-2037",
+      "evidence": "1.開 催 期 日 令和8年12月19日(土曜日)",
+      "pdf_url": "https://www.town.amagi.lg.jp/fs/3/1/7/0/8/_/____________.pdf",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

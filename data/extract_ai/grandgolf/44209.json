@@ -1,0 +1,55 @@
+{
+  "municipality_code": "44209",
+  "municipality_name": "豊後高田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
+      "title": "郷土の詩人の功績を称えて~第19回章子祭開催~ - 今日の出来事 - 豊後高田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "香々地グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "また、香々地グラウンドゴルフ場では、章子祭グラウンドゴルフ大会も開催され、",
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "章子祭グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年2月22日",
+      "date_start": "2026-02-22",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "香々地グラウンドゴルフ場",
+      "organizer": "章子祭実行委員会",
+      "target": "シニア世代の方々",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "また、香々地グラウンドゴルフ場では、章子祭グラウンドゴルフ大会も開催され、",
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
+      "note": "主催の章子祭実行委員会は章子祭全体の主催で、GG大会の主催と断定はできない。令和8年2月22日(日)は記事の開催日。"
+    }
+  ]
+}

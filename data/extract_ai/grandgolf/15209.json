@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kamo.niigata.jp/fs/1/5/8/6/8/4/_/(GG)R5%E8%A6%81%E9%A0%85%E3%83%BB%E7%94%B3%E8%BE%BC%E6%9B%B8.pdf",
+      "title": "R5要項・申込書 (グラウンド・ゴルフ)",
+      "relevant": false,
+      "skip_reason": "過去(令和5年=2023年10月)の大会要項",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kamo.niigata.jp/docs/65965.html",
+      "title": "第66回加茂市総合体育大会 開催一覧",
+      "relevant": false,
+      "skip_reason": "過去(令和5年度)の総合体育大会一覧",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -95,5 +109,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kamo.niigata.jp/fs/1/5/8/6/8/4/_/(GG)R5%E8%A6%81%E9%A0%85%E3%83%BB%E7%94%B3%E8%BE%BC%E6%9B%B8.pdf",
+      "note": "第66回加茂市総合体育大会グラウンド・ゴルフ大会は令和5年10月7日(2023年)でリバーサイド加茂グラウンド・ゴルフコース開催。期間外のため行にしない(コースはGG専用施設の可能性)。"
+    }
+  ]
 }

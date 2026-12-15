@@ -1,0 +1,29 @@
+{
+  "municipality_code": "41208",
+  "municipality_name": "小城市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ogi.lg.jp/main/5456.html",
+      "title": "小城市:牛津総合公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "牛津総合公園 グラウンドゴルフ場",
+      "address": "小城市牛津町勝1136番地1",
+      "phone": "0952-51-5515",
+      "inquiry_dept": "小城市健康スポーツセンター「アイル」",
+      "inquiry_phone": "0952-51-5515",
+      "usage_note": "グラウンドゴルフ場の使用料は1時間440円。開園時間8時30分から21時まで、休園日は毎週月曜日と年末年始。事前にアイルへ予約。多目的グラウンドもゲートボール、グラウンドゴルフで1時間440円。",
+      "gg_evidence": "グラウンドゴルフ場 | 1時間 | グラウンドゴルフ | 440円 | -",
+      "pdf_url": "https://www.city.ogi.lg.jp/main/5456.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

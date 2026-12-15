@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kotoura.tottori.jp/docs/2022091300010/file_contents/kaitou_3.pdf",
+      "title": "個別質問および回答3(令和4年11月18日掲載)(2MB)",
+      "relevant": false,
+      "skip_reason": "掲載されている行事表は平成31年度・令和2年度(2024年以前)の過去資料",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -35,5 +42,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kotoura.tottori.jp/docs/2022091300010/file_contents/kaitou_3.pdf",
+      "note": "琴浦町のスポーツ行事表(GG大会の日付・会場あり)だが、平成31年度・令和2年度のもの。3つ目の行事表(抜粋の後半)は年度表記が本文にない。2025年以降の資料ではないため行にしない"
+    }
+  ]
 }

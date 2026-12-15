@@ -1,0 +1,17 @@
+{
+  "municipality_code": "45401",
+  "municipality_name": "高鍋町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/soshiki/shakaikyoiku/4/1/1/445.html",
+      "title": "高鍋町スポーツ大会の結果について/高鍋町",
+      "relevant": false,
+      "skip_reason": "フレッシュグラウンド・ゴルフ大会の結果一覧だが、平成27年度〜令和元年度(2019年以前)の過去分のみ。会場記載なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

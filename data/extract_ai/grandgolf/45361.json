@@ -1,0 +1,17 @@
+{
+  "municipality_code": "45361",
+  "municipality_name": "高原町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.takaharu.lg.jp/uploaded/life/305628_13475433_misc.pdf",
+      "title": "ご意見の概要及び本町の考え方",
+      "relevant": false,
+      "skip_reason": "パブリックコメントの意見と回答。グランドゴルフ場整備・全国大会誘致への言及のみで、施設・大会の確定情報なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

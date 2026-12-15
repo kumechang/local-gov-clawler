@@ -1,0 +1,67 @@
+{
+  "municipality_code": "13218",
+  "municipality_name": "福生市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "title": "福生市スポーツ推進計画2022(第2章)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "ネッツ多摩S&Dフィールド(市営競技場)",
+      "address": "福生 3232",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用可能時間 8:30~21:30。陸上競技場兼サッカー場 1面",
+      "gg_evidence": "サッカー、アルティメット、ソフトボール、陸上競技、グラウンドゴルフ",
+      "pdf_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "福東グランド",
+      "address": "熊川 1610",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用可能時間 8:30~17:00。グランド 1面",
+      "gg_evidence": "8 福東グランド 熊川 1610 グランド 1面 少年軟式野球、ソフトボール、 グラウンドゴルフ",
+      "pdf_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "福生野球場",
+      "address": "牛浜 162",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用可能時間 8:30~21:30。野球場 1面。硬式野球は制限有り",
+      "gg_evidence": "ソフトボール、少年サッカー(外野部分)、グラウンドゴルフ",
+      "pdf_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "南公園グランド",
+      "address": "南田園1-1-1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用可能時間 8:30~17:00。グランド 1面",
+      "gg_evidence": "南公園グランド 南田園1-1-1 グランド 1面 軟式野球、ソフトボール、 少年サッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
+      "note": "体育協会加盟団体の一覧に「グラウンドゴルフ協会 5チーム 86人(令和3年度)」とあるが、活動場所・日の記載が無いため団体の行にしない。施設表は列が崩れており、各施設と利用種目の対応は表の並び順から読んだ"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "municipality_code": "28219",
+  "municipality_name": "三田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/material/files/group/16/annnaitirasi.pdf",
+      "title": "市民スポーツ教室「グラウンド・ゴルフ」(PDFファイル:162.4KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/material/files/group/16/r8sc21katsudouichiran8.pdf",
+      "title": "令和8年度スポーツクラブ21さんだ各クラブ活動状況一覧表",
+      "relevant": false,
+      "skip_reason": "表が崩れ、グラウンドゴルフのクラブ名・場所が確定できない",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/11263.html",
+      "title": "三田市グラウンド・ゴルフ協会/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/35247.html",
+      "title": "令和8年度市民スポーツ教室/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容(PDFの教室と同じ行。PDFを代表にした)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/event/35246.html",
+      "title": "令和8年度市民スポーツ教室/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容(35247と重複)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/sports/3/1838.html",
+      "title": "三田市グラウンド・ゴルフ協会/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容(11263と重複)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/sports/3/34838.html",
+      "title": "令和8年度市民スポーツ教室/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容(35247と重複)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "市民スポーツ教室「グラウンド・ゴルフ」",
+      "event_kind": "教室",
+      "date_text": "2026年10月7日~11月11日(雨天順延) 10時~12時(10月7日のみ9時30分集合)",
+      "date_start": "2026-10-07",
+      "date_end": "2026-11-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "DOVER 駒ケ谷運動公園 多目的広場",
+      "organizer": "三田市グラウンド・ゴルフ協会(協賛 三田市・三田市スポーツ協会)",
+      "target": "三田市在住の未経験者・初心者(約50名、先着順)",
+      "fee": "2,000円(ルールブック、傷害保険料含む)",
+      "entry": "三田市グラウンド・ゴルフ協会へ申込",
+      "deadline": "9月24日木曜日(定員になり次第締切)",
+      "contact_dept": "三田市グラウンド・ゴルフ協会",
+      "contact_phone": "",
+      "evidence": "※この教室は市民スポーツ教室グラウンド・ゴルフの部として実施します",
+      "pdf_url": "https://www.city.sanda.lg.jp/material/files/group/16/annnaitirasi.pdf",
+      "confidence": "high",
+      "note": "会長の携帯電話は個人の連絡先のため省略"
+    },
+    {
+      "event_name": "三田市長杯",
+      "event_kind": "大会",
+      "date_text": "2026年 5月1日",
+      "date_start": "2026-05-01",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "三田市グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化スポーツ課(スポーツ担当)",
+      "contact_phone": "079-559-5022",
+      "evidence": "2026年 5月1日 三田市長杯",
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/11263.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "三田市総合スポーツ大会",
+      "event_kind": "その他",
+      "date_text": "2026年11月6日",
+      "date_start": "2026-11-06",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化スポーツ課(スポーツ担当)",
+      "contact_phone": "079-559-5022",
+      "evidence": "2026年11月6日 三田市総合スポーツ大会",
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/11263.html",
+      "confidence": "low"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "三田市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "毎週木曜日 交歓大会、毎月第3金曜日 三田杯、毎月第4金曜日 三田杯合同練習日(1月・8月は活動休止)",
+      "contact_dept": "文化スポーツ課(スポーツ担当)",
+      "contact_phone": "079-559-5022",
+      "evidence": "毎週木曜日 交歓大会 毎月第3金曜日 三田杯 毎月第4金曜日 三田杯合同練習日",
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/11263.html",
+      "confidence": "high",
+      "note": "協会の電話・住所は個人の連絡先のため省略。無料体験会実施中(協会PR)"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/material/files/group/16/r8sc21katsudouichiran8.pdf",
+      "note": "スポーツクラブ21さんだの活動表にグラウンドゴルフの行が複数あるが、表が崩れて地区・場所との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/11263.html",
+      "note": "三田市総合スポーツ大会(2026-11-06)がグラウンド・ゴルフの部の開催か、会場がどこかは本文から確定できない。協会の活動場所も記載なし"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/material/files/group/16/annnaitirasi.pdf",
+      "note": "教室会場は駒ケ谷運動公園(PDFでは多目的広場)。施設行にはせずイベントの会場にのみ記載"
+    }
+  ]
+}

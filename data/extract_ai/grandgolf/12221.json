@@ -8,9 +8,200 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/4057.html",
+      "title": "保品近隣公園 - 八千代市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "title": "都市公園内行為および団体利用について - 八千代市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "保品近隣公園(球技場)",
+      "address": "八千代市保品1772-19ほか",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツで球技場を利用する場合は、利用日の1か月前より電話にて予約(都市公園使用申請専用番号 047-487-5121、午前8時30分受付開始)。利用時間は早朝・午前・午後・夕方の単位(早朝・夕方は6〜8月のみ)。団体登録の届出が必須。",
+      "gg_evidence": "団体スポーツ(軟式野球、ソフトボール、サッカー、グラウンドゴルフ、ゲートボール等)が利用できます。",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/4057.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "スポーツの杜公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。広場やグラウンドの利用は半面まで(全面の使用はできません)。",
+      "gg_evidence": "スポーツの杜公園※ | 少年野球、少年サッカー、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "八千代総合運動公園(多目的広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。広場やグラウンドの利用は半面まで(全面の使用はできません)。",
+      "gg_evidence": "八千代総合運動公園(多目的広場)※ | 少年サッカー、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北東部近隣公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。広場やグラウンドの利用は半面まで(全面の使用はできません)。",
+      "gg_evidence": "北東部近隣公園※ | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "桑納川公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。",
+      "gg_evidence": "桑納川公園 | 少年野球、少年サッカー、ソフトボール、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "村上グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。",
+      "gg_evidence": "村上グランド | 少年野球、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "八千代台近隣公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。",
+      "gg_evidence": "八千代台近隣公園 | 少年野球、少年サッカー、ソフトボール、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "勝田台中央公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "勝田台中央公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "八千代台第1公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "八千代台第1公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "台町公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "台町公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大和田児童公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "大和田児童公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "萱田第3緑地",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "萱田第3緑地〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "栄町公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "栄町公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大和田南第1公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "大和田南第1公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "佐山児童公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "佐山児童公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "高津東第1公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部公園緑地課公園緑地班",
+      "inquiry_phone": "047-421-6777",
+      "usage_note": "団体スポーツは事前の団体登録が必要。利用日の1か月前から専用電話(047-487-5121)で予約。ゲートボールおよびグラウンドゴルフは平日の午前のみ。",
+      "gg_evidence": "高津東第1公園〇 | グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "阿蘇公民館主催講座「楽しく体を動かそう」グラウンドゴルフ体験(全3回)",
@@ -35,5 +226,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
+      "note": "公園表の記号(※は半面まで、〇はGG・ゲートボールが平日午前のみ)は各公園名の直後に付いているものを採用した。更新日は2023年10月で、最新の利用可否は要確認。"
+    }
+  ]
 }

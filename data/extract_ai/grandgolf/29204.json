@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.tenri.nara.jp/material/files/group/72/4894685.pdf",
+      "title": "グラウンドゴルフ利用料金",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/groundgolfjou/index.html",
+      "title": "グラウンド・ゴルフ場/天理市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,9 +48,29 @@
       "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/groundgolfjou/1401355004476.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "午前9時~13時・午後13時~17時・全日9時~17時。一般410円/410円/730円。独占利用 1コース3,130円/3,130円/5,750円、2コース6,280円/6,280円/11,000円。市外在住者は2倍相当額、独占利用は30名以上の利用時のみ。用具レンタル クラブ1本/1回100円、ボール1個/1回50円",
+      "gg_evidence": "グラウンド・ゴルフ利用料金",
+      "pdf_url": "https://www.city.tenri.nara.jp/material/files/group/72/4894685.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tenri.nara.jp/material/files/group/72/4894685.pdf",
+      "note": "表が崩れ、『200円 200円 360円』の行(16歳未満及び65歳以上の個人利用と思われる)の対応が確定できないため usage_note に入れていない。施設の所在地・問合せ先は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/groundgolfjou/index.html",
+      "note": "HTMLページは見出しのみで内容が取れていない"
+    }
+  ]
 }

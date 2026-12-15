@@ -8,9 +8,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html",
+      "title": "総合型地域スポーツクラブについて 横浜市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html",
+      "title": "青葉区スポーツ推進委員連絡協議会 横浜青葉区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/sakae/kurashi/kyodo_manabi/manabi/shogaigakushu/sports/sakaekesportsreaders.html",
+      "title": "栄区スポーツ推進委員連絡協議会 横浜市栄区",
+      "relevant": false,
+      "skip_reason": "地区の活動紹介の一言のみ(上郷東地区でGG実施、日付・会場なし)。令和元年度の記事を含む",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "青葉スポーツプラザ",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "区民グラウンドゴルフ大会(6月中旬の日曜日)の会場",
+      "gg_evidence": "6月中旬(日曜日) | 【主催】区民グラウンドゴルフ大会 | 青葉スポーツプラザ",
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "青葉区民グラウンドゴルフ大会",
@@ -32,8 +65,82 @@
       "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/aobagolf.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "区民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月中旬(日曜日)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "青葉スポーツプラザ",
+      "organizer": "青葉区スポーツ推進委員連絡協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "6月中旬(日曜日) | 【主催】区民グラウンドゴルフ大会 | 青葉スポーツプラザ",
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "(特非)若葉台スポーツ・文化クラブ",
+      "org_kind": "クラブ",
+      "activity_place": "旧若葉台西中学校 他",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "(特非)若葉台スポーツ・文化クラブ(外部サイト) | 旧若葉台西中学校 他 | 健康体操 グラウンドゴルフ 剣道",
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "鶴見スポーツ&カルチャークラブ",
+      "org_kind": "クラブ",
+      "activity_place": "三ツ池公園",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "鶴見スポーツ&カルチャークラブ(外部サイト) | 三ツ池公園 | グラウンドゴルフ ボッチャ モルック",
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "クローバースポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "汲沢小学校",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "クローバースポーツクラブ(外部サイト) | 汲沢小学校 | 卓球 バドミントン グラウンドゴルフ",
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "弘明寺くらぶ",
+      "org_kind": "クラブ",
+      "activity_place": "大岡公園 大岡地区センター",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "弘明寺くらぶ(外部サイト) | 大岡公園 大岡地区センター | スポーツ吹矢 体操 ターゲットバードゴルフ グラウンドゴルフ",
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html",
+      "note": "総合型クラブの『主な活動場所』は団体全体の場所で、グラウンドゴルフの活動場所・日とは限らない(若葉台・クローバーは特に)。活動日は記載なし"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html",
+      "note": "区民グラウンドゴルフ大会は年間スケジュールの『6月中旬(日曜日)』のみで年・日付が確定できないため period は日付不明。参加者募集のリンク見出しの下に並ぶ『青葉スポーツプラザ』『新石川スポーツ会館』は別項目のため会場に使っていない"
+    }
+  ]
 }

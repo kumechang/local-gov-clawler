@@ -1,0 +1,63 @@
+{
+  "municipality_code": "14301",
+  "municipality_name": "葉山町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R812hashou.pdf",
+      "title": "【12月分】葉山小学校1115現在",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812nagaeshou.pdf",
+      "title": "【12月分】長柄小学校1115現在",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.hayama-sports.com/about/",
+      "title": "協会について - 葉山町スポーツ協会",
+      "relevant": false,
+      "skip_reason": "加盟団体としてGGの紹介文のみ。団体名・活動場所・日がなく、連絡先は個人",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフフレンド葉山",
+      "org_kind": "クラブ",
+      "activity_place": "葉山小学校 グラウンド",
+      "activity_schedule": "令和8年(2026)12月: 5日(土)8:00~12:00(優先予約)、12日(土)8:00~12:00(予備日)、13日(日)10:00~12:00、20日(日)10:00~12:00(予約一覧表より)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド 10:00~12:00 グラウンド・ゴルフフレンド葉山 301001951 レクリエーション活動 20 人",
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R812hashou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンドゴルフ・フレンズ長柄",
+      "org_kind": "クラブ",
+      "activity_place": "長柄小学校 グラウンド",
+      "activity_schedule": "令和8年(2026)12月: 5日(土)8:00~12:00、6日(日)10:00~12:00、12日(土)8:00~12:00、13日(日)10:00~12:00、19日(土)8:00~12:00、20日(日)10:00~12:00(予約一覧表より)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド 10:00~12:00 グラウンドゴルフ・フレンズ長柄 301001908 レクリエーション活動 20 人",
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812nagaeshou.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.hayama-sports.com/about/",
+      "note": "葉山町スポーツ協会の加盟団体『グラウンドゴルフ』の紹介文はあるが団体名・活動場所・日時の記載なし(連絡先の電話は個人のものと思われるため記載しない)。行にしない"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R812hashou.pdf",
+      "note": "小学校の施設予約一覧表。GGを名乗る団体が校庭を予約している記録で、施設としてGG利用可かは未確認のため facilities は出していない(団体の行のみ)"
+    }
+  ]
+}

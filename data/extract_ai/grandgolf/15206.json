@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.5.pdf",
+      "title": "令和6年5月 スポーツ大会予定と個人利用可能日",
+      "relevant": false,
+      "skip_reason": "過去(2024年5月)の施設予定表。GG協会の行は会場列が確定できない",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -111,5 +118,10 @@
       "note": "新発田市スポーツ協会の加盟団体一覧"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.5.pdf",
+      "note": "2024年5月20日『グラウンドゴルフ協会春の定期大会』、5月24日・30日『グラウンドゴルフ協会定例会』が中央公園スポーツ施設の予定表にあるが、表が崩れて会場列(アリーナ/柔・剣道場/人工芝グラウンド)が確定できず、期間外(2024年)のため行にしない。"
+    }
+  ]
 }

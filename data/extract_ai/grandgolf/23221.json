@@ -1,0 +1,34 @@
+{
+  "municipality_code": "23221",
+  "municipality_name": "新城市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/sibafu.html",
+      "title": "芝生広場(鬼久保ふれあい広場):新城市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "芝生広場(鬼久保ふれあい広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "新城市 教育部 生涯共育課 B&G海洋センター",
+      "inquiry_phone": "0536-38-1431",
+      "usage_note": "休業日 毎週月曜日と12月29日~1月3日。使用時間 午前9時~午後5時。使用料 市内100円/市外150円(1人・4時間、グラウンド・ゴルフコース使用者のみ)。貸出備品あり。占有は事前予約(新城市施設予約システム)",
+      "gg_evidence": "平面側の広場にはグラウンド・ゴルフのコースが常設してあります。",
+      "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/sibafu.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/sibafu.html",
+      "note": "ページ末尾の住所(作手白鳥字鬼久保5番地23)は問い合わせ先(B&G海洋センター)のもので、芝生広場の所在地と確定できないため address は空"
+    }
+  ]
+}

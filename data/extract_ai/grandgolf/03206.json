@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://kitakami-sports.com/event/",
+      "title": "イベント情報 | 公益財団法人北上市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://city-kitakami.sports-town.jp/",
+      "title": "スポーツタウン北上市",
+      "relevant": false,
+      "skip_reason": "競技カテゴリ名にグラウンドゴルフが出るだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -87,8 +101,33 @@
       "pdf_url": "https://www.city.kitakami.iwate.jp/material/files/group/12/R805.pdf",
       "confidence": "medium",
       "note": "会場は空(同上)"
+    },
+    {
+      "event_name": "第36回北上市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "7/18(土)",
+      "date_start": "2026-07-18",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "公益財団法人北上市スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北上市スポーツ協会",
+      "contact_phone": "67-6720",
+      "evidence": "グラウンド・ゴルフ | 7/18(土) | グラウンド・ゴルフ結果",
+      "pdf_url": "https://kitakami-sports.com/event/",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://kitakami-sports.com/event/",
+      "note": "市民スポーツ大会の会場がGGの行では示されていない(venue空)。年は2026年度総合成績・令和8年の表記と曜日(7/18=土)から2026年と判断。電話は市外局番なしの『67-6720』"
+    }
+  ]
 }

@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "貸出用具の一覧",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tokoname.aichi.jp/_res/projects/default_project/_page_/001/003/952/guraunndogoruhu.pdf",
+      "title": "グラウンドゴルフ",
+      "relevant": false,
+      "skip_reason": "ルール解説のみで、場所・日時・団体の記述が無い(OCR)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

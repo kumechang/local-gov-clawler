@@ -15,6 +15,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/syogaigakusyu_sports/moshikomi/index.html",
+      "title": "グラウンド・ゴルフ場の申込",
+      "relevant": false,
+      "skip_reason": "見出しとリンク文のみで施設・日時などの内容なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/syogaigakusyu_sports/moshikomi/902.html",
+      "title": "最上川中山緑地(ひまわり)グラウンド・ゴルフ場「年間使用券購入」「コース独占使用」の申込受付について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/sightseeing/miru_taiken/1758.html",
+      "title": "最上川中山緑地(せせらぎ公園・各広場・ひまわりグラウンド・ゴルフ場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/265.html",
+      "title": "最上川中山緑地グラウンド・ゴルフ場(ひまわりグラウンド・ゴルフ場)の利用再開について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/161.html",
+      "title": "中山町スポーツ協会専門部紹介(中山町グラウンド・ゴルフ協会)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -29,9 +64,41 @@
       "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/shizen/1245.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "最上川中山緑地グラウンド・ゴルフ場(ひまわりグラウンド・ゴルフ場)",
+      "address": "山形県東村山郡中山町大字長崎7750-2",
+      "phone": "023-662-7577",
+      "inquiry_dept": "中山町 教育委員会 教育課 生涯学習グループ",
+      "inquiry_phone": "023-662-2235",
+      "usage_note": "1日使用券 高校生以上260円・中学生以下130円、年間使用券 高校生以上7,860円・中学生以下3,670円、独占使用 1コース1日10,480円・半日6,600円。使用期間4月1日~11月30日(時間帯は季節で異なる)。予約先は中山町総合体育館 023-662-2300。無料貸出クラブ・ボールあり",
+      "gg_evidence": "グラウンドゴルフ場 6コース 48ホール 25,700平方メートル 〔公益社団法人日本グラウンドゴルフ協会認定コース〕",
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/265.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "全国ひまわり杯グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "毎年秋",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "また、毎年秋には全国ひまわり杯グラウンド・ゴルフ大会を開催しています。",
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/265.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "中山町グラウンド・ゴルフ協会",
@@ -44,7 +111,27 @@
       "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/817.html",
       "confidence": "high",
       "note": "設立平成14年9月、会員123名。代表者・問合せは個人名のため省略"
+    },
+    {
+      "org_name": "中山町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "ひまわりグラウンド・ゴルフ場",
+      "activity_schedule": "4月~11月(月1回の月例大会含む)",
+      "contact_dept": "教育委員会教育課 生涯学習グループ",
+      "contact_phone": "023-662-2235",
+      "evidence": "活動日 4月~11月 活動場所 ひまわりグラウンド・ゴルフ場",
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/161.html",
+      "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/161.html",
+      "note": "問合せ先は個人名・個人の電話番号のため省略。代表者の氏名・住所も省略"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/265.html",
+      "note": "全国ひまわり杯の開催日・会場の記載はなし(毎年秋とのみ)"
+    }
+  ]
 }

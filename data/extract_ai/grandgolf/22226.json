@@ -1,0 +1,29 @@
+{
+  "municipality_code": "22226",
+  "municipality_name": "牧之原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.makinohara.shizuoka.jp/soshiki/26/2005.html",
+      "title": "油田の里公園 - 牧之原市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "油田の里公園",
+      "address": "〒421-0514 牧之原菅ケ谷2525-1",
+      "phone": "0548-87-2525",
+      "inquiry_dept": "相良油田資料館(予約・問い合わせ) / 公園公共建築課公園緑化係",
+      "inquiry_phone": "0548-53-2629",
+      "usage_note": "グランドゴルフは事前予約が必要(相良油田資料館、または公共施設予約システム)。4月中は芝生養生期間のためグラウンドゴルフはできない",
+      "gg_evidence": "バーベキューやグラウンドゴルフなど大自然の中でアウトドアを楽しめます。",
+      "pdf_url": "https://www.city.makinohara.shizuoka.jp/soshiki/26/2005.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,107 @@
+{
+  "municipality_code": "06204",
+  "municipality_name": "酒田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sakata.lg.jp/bunka/sports/sportskatsudo/sports022020041.files/20250508kaihou.pdf",
+      "title": "会報「みんなでスポーツNo.47」",
+      "relevant": false,
+      "skip_reason": "GGの記述は地区の活動報告の断片で、地区名・年・会場が確定できない(縦書き崩れ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/kouengaido.html",
+      "title": "公園ガイド:酒田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "title": "公園の使用及び占用の手続き:酒田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "九木原公園",
+      "address": "酒田市宮野浦1丁目617番2",
+      "phone": "",
+      "inquiry_dept": "建設部 整備課 公園緑地係",
+      "inquiry_phone": "0234-26-5745",
+      "usage_note": "スポーツでの使用はスポーツ振興課(0234-43-6658)へ申込。使用料金は原則無料",
+      "gg_evidence": "松林に囲まれた公園で、グラウンドゴルフができる広場があります。",
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/kouengaido.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "最上川下流緑地(河川公園)",
+      "address": "酒田市落野目地内",
+      "phone": "",
+      "inquiry_dept": "建設部 整備課 公園緑地係",
+      "inquiry_phone": "0234-26-5745",
+      "usage_note": "スポーツでの使用はスポーツ振興課(0234-43-6658)へ申込。使用料金は原則無料",
+      "gg_evidence": "グラウンドゴルフ場やドッグラン、スワンパークがあり、",
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/kouengaido.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "亀ケ崎公園",
+      "address": "酒田市亀ケ崎3丁目514番",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0234-43-6658",
+      "usage_note": "使用料金は原則無料。申込はスポーツ振興課",
+      "gg_evidence": "亀ケ崎公園 | 亀ケ崎三丁目514番(外部サイト) | ソフトボール、ゲートボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北部公園",
+      "address": "酒田市東泉町2丁目8番1",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0234-43-6658",
+      "usage_note": "使用料金は原則無料。申込はスポーツ振興課",
+      "gg_evidence": "北部公園 | 東泉町二丁目8番1(外部サイト) | ゲートボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "松山河川運動公園",
+      "address": "竹田及び中牧田河川地内",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0234-43-6658",
+      "usage_note": "使用料金は原則無料。申込はスポーツ振興課",
+      "gg_evidence": "松山河川運動公園 | 竹田及び中牧田河川地内(外部サイト) | グラウンドゴルフ",
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "酒田北港緑地多目的広場",
+      "address": "高砂地内",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0234-43-6658",
+      "usage_note": "使用料金は原則無料。申込はスポーツ振興課",
+      "gg_evidence": "酒田北港緑地多目的広場 | 高砂地内(外部サイト) | サッカー、ラグビー、ソフトボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sakata.lg.jp/bunka/sports/sportskatsudo/sports022020041.files/20250508kaihou.pdf",
+      "note": "世代間グラウンドゴルフ大会(7月)の記述があるが、どの地区の記事か・年が確定できない(縦書きが崩れている)ため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
+      "note": "最上川下流緑地の所在地が、公園ガイドは『落野目地内』、手続きページの表は『堤町地内外』で食い違う"
+    }
+  ]
+}

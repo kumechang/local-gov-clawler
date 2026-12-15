@@ -1,0 +1,17 @@
+{
+  "municipality_code": "35210",
+  "municipality_name": "光市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/115/yousupo96.pdf",
+      "title": "youゆうスポーツ96号",
+      "relevant": false,
+      "skip_reason": "過去(2021年12月発行)の広報。GGは2021年の体験種目の言及のみ",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

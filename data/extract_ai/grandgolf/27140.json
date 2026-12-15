@@ -1,0 +1,74 @@
+{
+  "municipality_code": "27140",
+  "municipality_name": "堺市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/kanrenshiryo/SakaiSportsPromotionPlan.files/honpen.pdf",
+      "title": "第3次スポーツ推進プラン(PDF:4,467KB)",
+      "relevant": false,
+      "skip_reason": "計画。堺市民オリンピックにGG種目がある旨のみで日付・会場が確定できない",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/sports_shisetsu/seibi/baraike.html",
+      "title": "原池公園第3期整備基本計画案及び(仮称)原池公園野球場基本計画案についてのご意見の要旨と本市の考え方 堺市",
+      "relevant": false,
+      "skip_reason": "2015年の意見募集結果(過去資料・計画)。GG専用コースの要望と堺市グラウンドゴルフ協会の言及のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html",
+      "title": "総合型地域スポーツクラブ 堺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "一般社団法人Escorde野田SC",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "サッカー、 ゴールキーパースクール 、 陸上、 走り方教室、 ソフトテニス、グラウンド・ゴルフ、卓球、ダンス、 軟式野球",
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "特定非営利活動法人 オーキック",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "サッカー、グラウンド・ゴルフ、モルック",
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "ウマクスクール設立準備委員会",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "サッカー、幼児体操、ダンス、陸上、グラウンド・ゴルフ、バレーボール、アスリートのための食育",
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html",
+      "confidence": "low"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/club/index.html",
+      "note": "錦綾健康づくりクラブ(活動種目にグラウンド・ゴルフ)は「令和7年度末で活動終了」とあるため行にしない。総合型クラブ3件は活動種目の一つにGGがあるだけで、活動場所・日時は本文に無い(住所はクラブの所在地で、GGの活動場所とは確定できない)。"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/sports_shisetsu/seibi/baraike.html",
+      "note": "「堺市グラウンドゴルフ協会の会員数は、平成25年度で1,556人」の記述があるが2015年の資料のため団体行にしていない(協会の活動場所・連絡先の記載なし)。"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "municipality_code": "43447",
+  "municipality_name": "山都町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf",
+      "title": "県民スポーツ大会実施要項",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "熊本県民総合運動公園 補助競技場",
+      "address": "熊本市",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第81回熊本県民スポーツ大会グラウンドゴルフの会場(令和8年9月5日)",
+      "gg_evidence": "24 グラウンドゴルフ 9/5(土) ― 計1日間 熊本県民総合運動公園 補助競技場 熊本市(県有)",
+      "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第81回熊本県民スポーツ大会 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "9/5(土) 計1日間(令和8年9月5日(土)~11月22日(日)の大会期間中)",
+      "date_start": "2026-09-05",
+      "date_end": "2026-09-05",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "熊本県民総合運動公園 補助競技場(熊本市)",
+      "organizer": "熊本県教育委員会、公益財団法人熊本県スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "熊本県スポーツ協会 実行委員会事務局",
+      "contact_phone": "096-388-1582",
+      "evidence": "24 グラウンドゴルフ 9/5(土) ― 計1日間 熊本県民総合運動公園 補助競技場 熊本市(県有)",
+      "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf",
+      "note": "年は総則の『令和8年9月5日(土)~11月22日(日)』と(土)の曜日一致から2026年とした。申込方法・参加料は本文抜粋に無い。"
+    }
+  ]
+}

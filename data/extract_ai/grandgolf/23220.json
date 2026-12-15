@@ -1,0 +1,78 @@
+{
+  "municipality_code": "23220",
+  "municipality_name": "稲沢市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",
+      "title": "公園等のスポーツ利用 | 稲沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "小沢菅原公園",
+      "address": "〒492-8212 稲沢市小沢二丁目6番",
+      "usage_note": "利用時間 午前8時~午後6時、使用料 無料。団体によるスポーツ利用(市内在住・在勤・在学10人以上の団体登録が必要)",
+      "gg_evidence": "ソフトボール(一般男子不可)グラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",
+      "confidence": "high",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "phone": ""
+    },
+    {
+      "facility_name": "吹上公園",
+      "address": "〒492-8145 稲沢市正明寺一丁目21番",
+      "usage_note": "利用時間 午前8時~午後6時、使用料 無料。団体によるスポーツ利用(市内在住・在勤・在学10人以上の団体登録が必要)",
+      "gg_evidence": "ソフトボール(一般男子不可)グラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",
+      "confidence": "high",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "phone": ""
+    },
+    {
+      "facility_name": "駅前公園",
+      "address": "〒492-8143 稲沢市駅前三丁目10番",
+      "usage_note": "利用時間 午前8時~午後6時、使用料 無料。団体によるスポーツ利用(市内在住・在勤・在学10人以上の団体登録が必要)",
+      "gg_evidence": "ソフトボール(一般男子不可)グラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",
+      "confidence": "high",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "phone": ""
+    },
+    {
+      "facility_name": "小正中央公園",
+      "address": "〒492-8144 稲沢市小池二丁目20番",
+      "usage_note": "利用時間 午前8時~午後6時、使用料 無料。団体によるスポーツ利用(市内在住・在勤・在学10人以上の団体登録が必要)",
+      "gg_evidence": "ソフトボール(一般男子不可)グラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",
+      "confidence": "high",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "phone": ""
+    },
+    {
+      "facility_name": "込野農村広場",
+      "address": "〒492-8444 稲沢市込野町元屋敷84番地",
+      "usage_note": "利用時間 午前8時~午後6時、使用料 無料。団体によるスポーツ利用(市内在住・在勤・在学10人以上の団体登録が必要)",
+      "gg_evidence": "ソフトボールグラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",
+      "confidence": "high",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "phone": ""
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",
+      "note": "祖父江ワイルドネイチャー緑地は利用種目が野球・ソフトボールのみでGGの記載なし(行にしていない)。更新日は2024年6月だが施設情報として採用"
+    }
+  ]
+}

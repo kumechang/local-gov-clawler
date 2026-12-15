@@ -1,0 +1,74 @@
+{
+  "municipality_code": "33213",
+  "municipality_name": "赤磐市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/groundgolf/index.html",
+      "title": "赤磐市グラウンド・ゴルフ場/赤磐市",
+      "relevant": false,
+      "skip_reason": "見出しと画像名のみで本文が無く、場所・日時を確定できない(施設の行は別資料で作成)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/2235.html",
+      "title": "スポーツイベントの報告/赤磐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "赤磐市グラウンド・ゴルフ場",
+      "address": "中島1022-3",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "子ども用クラブを用意している(2024年の記事)",
+      "gg_evidence": "赤磐市グラウンド・ゴルフ場(中島1022-3)で「第16回ジュニアグラウンド・ゴルフ教室」を開催しました。",
+      "pdf_url": "https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/2235.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第17回ジュニアグラウンド・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "令和7年7月21日(海の日)",
+      "date_start": "2025-07-21",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "赤磐市グラウンド・ゴルフ協会",
+      "target": "市内の小学生と家族",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和7年7月21日(海の日)にジュニアグラウンド・ゴルフ教室が行われ、市内約40名の小学生と家族がスポーツを一緒に楽しみました。",
+      "pdf_url": "https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/2235.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "赤磐市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "赤磐市グラウンド・ゴルフ協会のベテランプレーヤーによる指導のもと",
+      "pdf_url": "https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/2235.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/2235.html",
+      "note": "2025年7月21日のジュニア教室の記事には会場名の記載がなく(2024年・2023年の記事のみ赤磐市グラウンド・ゴルフ場)、venue は空。2024年以前の大会・教室は期間外のため行にしていない。団体の活動場所・日の記載なし"
+    }
+  ]
+}

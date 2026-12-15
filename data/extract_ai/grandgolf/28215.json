@@ -1,0 +1,22 @@
+{
+  "municipality_code": "28215",
+  "municipality_name": "三木市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.miki.lg.jp/uploaded/life/49890_110805_misc.pdf",
+      "title": "三木市スポーツ振興ビジョン",
+      "relevant": false,
+      "skip_reason": "計画(平成20年度実績を含む古い資料)。施設・行事の記述は一言のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.miki.lg.jp/uploaded/life/49890_110805_misc.pdf",
+      "note": "計画中に「三木総合防災公園(…グランドゴルフ場)」の記述があるが、計画資料(平成20年度時点)のため行にしていない。現行の案内ページで確認要"
+    }
+  ]
+}

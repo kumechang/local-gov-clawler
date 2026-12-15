@@ -1,0 +1,34 @@
+{
+  "municipality_code": "06461",
+  "municipality_name": "遊佐町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-284",
+      "title": "遊佐町総合運動公園「鳥海パノラマパーク」",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "鳥海パノラマパーク多目的運動広場(芝生)",
+      "address": "遊佐町増穂字大坪地内旧稲川小学校跡地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ場ではないがコースを設営(公園東側から多目的運動場の東側金網の延長線まで)。利用無料、4~11月。GG用具の無料貸出あり(稲川まちづくりセンター)",
+      "gg_evidence": "利用者の利便性を考慮してグラウンドゴルフコースを設営している",
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-284",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-284",
+      "note": "公園の問合せ先電話の記載なし。掲載更新日は2021年5月"
+    }
+  ]
+}

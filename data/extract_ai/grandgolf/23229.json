@@ -1,0 +1,159 @@
+{
+  "municipality_code": "23229",
+  "municipality_name": "豊明市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "title": "レクリエーション協会/豊明市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "市長杯争奪大会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "令和8年6月3日(水曜日)開催",
+      "date_start": "2026-06-03",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "evidence": "【グラウンド・ゴルフ】 令和8年6月3日(水曜日)開催",
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "confidence": "high",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0562-92-8317"
+    },
+    {
+      "event_name": "レクリエーション協会長杯争奪大会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "令和8年12月9日(水曜日)開催",
+      "date_start": "2026-12-09",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "evidence": "【グラウンド・ゴルフ】 令和8年12月9日(水曜日)開催",
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "confidence": "high",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0562-92-8317"
+    },
+    {
+      "event_name": "市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "令和8年11月4日(水曜日)開催",
+      "date_start": "2026-11-04",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "evidence": "【グラウンド・ゴルフ】 令和8年11月4日(水曜日)開催",
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "confidence": "high",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0562-92-8317"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ大会 理事長杯",
+      "event_kind": "大会",
+      "date_text": "令和8年1月14日開催",
+      "date_start": "2026-01-14",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "evidence": "令和8年1月14日開催 グラウンド・ゴルフ大会 理事長杯大会結果",
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "confidence": "high",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0562-92-8317"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ大会 2026TGGA会長杯",
+      "event_kind": "大会",
+      "date_text": "令和8年4月8日",
+      "date_start": "2026-04-08",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "evidence": "令和8年4月8日_グラウンド・ゴルフ大会 2026TGGA会長杯大会結果",
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "confidence": "high",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0562-92-8317"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ大会 レクリエーション協会長杯",
+      "event_kind": "大会",
+      "date_text": "令和7年9月3日開催",
+      "date_start": "2025-09-03",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "evidence": "令和7年9月3日開催 グラウンド・ゴルフ大会レクリエーション協会長杯結果",
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "confidence": "high",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0562-92-8317"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "豊明市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "evidence": "グラウンドゴルフ協会 グラウンド・ゴルフ協会活動案内(pdf 426KB)",
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "confidence": "medium",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0562-92-8317"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "note": "市長杯争奪大会のGGは大会案内が令和8年6月3日だが、結果欄は『令和8年6月5日開催 グラウンド・ゴルフ大会 豊明市長杯結果』で日付が食い違う。案内の6/3を採用"
+    },
+    {
+      "pdf_url": "https://www.city.toyoake.lg.jp/3409.htm",
+      "note": "会場は本文に書かれていない(詳細は大会案内PDFや各競技団体への問い合わせ)ため venue は空"
+    }
+  ]
+}

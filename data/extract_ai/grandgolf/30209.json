@@ -1,0 +1,46 @@
+{
+  "municipality_code": "30209",
+  "municipality_name": "岩出市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1446.html",
+      "title": "さぎのせ公園 - 岩出市(保険介護課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "さぎのせ公園 多目的広場",
+      "address": "中島1183",
+      "phone": "",
+      "inquiry_dept": "保険介護課 高齢者福祉担当",
+      "inquiry_phone": "0736-62-2141",
+      "usage_note": "老人クラブの活動として毎週金曜日 午前8時30分~9時30分にグラウンドゴルフ(一般利用の可否・料金は不明)",
+      "gg_evidence": "山崎楽生会グラウンドゴルフ(老人クラブ) 場所 さぎのせ公園 多目的広場",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1446.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "山崎楽生会グラウンドゴルフ(老人クラブ)",
+      "org_kind": "その他",
+      "activity_place": "さぎのせ公園 多目的広場(中島1183)",
+      "activity_schedule": "毎週金曜日 午前8時30分~9時30分(対象は山崎楽生会老人クラブ会員)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "山崎楽生会グラウンドゴルフ(老人クラブ) 場所 さぎのせ公園 多目的広場",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1446.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1446.html",
+      "note": "団体の問合せ先は個人の氏名・携帯電話のため省略(個人の連絡先のため省略)。さぎのせ公園の他の団体(あじさい・日の出会)はGGではない"
+    }
+  ]
+}

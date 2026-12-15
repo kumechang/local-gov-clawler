@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254326.html",
+      "title": "大井川河川敷スポーツ広場・グラウンドゴルフ場/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,9 +48,25 @@
       "pdf_url": "https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/1447731254326.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "大井川河川敷スポーツ広場・グラウンドゴルフ場",
+      "address": "藤枝市善左衛門地先",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "054-643-3126",
+      "usage_note": "開場時間 半日:午前8時~正午・午後1時~5時、全日:午前8時~午後5時。休場日 月曜日(祝日・振替休日の場合は翌日)、12月28日~1月3日ほか芝養生期間。料金(令和元年10月以降) 一般・学生 当日券 半日200円・全日400円、児童・生徒 半日100円・全日200円。スティック・ボールのレンタル有り(有料)",
+      "gg_evidence": "グラウンドゴルフ場『高麗芝』10,200平方メートル 12ホール3コース合計36ホール",
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254326.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254326.html",
+      "note": "施設情報表の電話番号(管理事務所)は携帯番号の形式のため個人の連絡先の可能性があり省略"
+    }
+  ]
 }

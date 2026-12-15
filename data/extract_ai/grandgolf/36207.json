@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mima.lg.jp/fs/1/1/0/5/6/2/_/ggorufhenkou.pdf",
+      "title": "美馬市穴吹グラウンド・ゴルフ場許可変更(取消し)申請書",
+      "relevant": false,
+      "skip_reason": "様式のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.mima.lg.jp/fs/1/1/0/5/6/5/_/ggourufugenmen.pdf",
+      "title": "美馬市穴吹グラウンド・ゴルフ場使用料減免申請書",
+      "relevant": false,
+      "skip_reason": "様式のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.mima.lg.jp/gyosei/docs/30039.html",
+      "title": "体育・スポーツ施設 - 【美馬市】行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +43,17 @@
       "pdf_url": "https://www.city.mima.lg.jp/fs/1/1/0/5/6/4/_/ggorufushiyou.pdf",
       "confidence": "high",
       "note": "使用許可申請書の様式"
+    },
+    {
+      "facility_name": "美馬市穴吹グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "美馬市教育委員会",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "1.美馬市穴吹グラウンド・ゴルフ場使用許可申請書 | グラウンド・ゴルフ場を使いたいとき",
+      "pdf_url": "https://www.city.mima.lg.jp/gyosei/docs/30039.html",
+      "confidence": "medium"
     }
   ],
   "events": [],

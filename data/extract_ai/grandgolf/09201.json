@@ -1,0 +1,34 @@
+{
+  "municipality_code": "09201",
+  "municipality_name": "宇都宮市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/015/893/hokuseibukihonhousin2.pdf",
+      "title": "北西部地域体育施設整備基本方針",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "下荒針運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "下荒針 運動場 テニスコート グラウンドゴルフ場",
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/015/893/hokuseibukihonhousin2.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/015/893/hokuseibukihonhousin2.pdf",
+      "note": "施設名と設備の表が崩れており、下荒針運動場の設備としてテニスコートとグラウンドゴルフ場が並ぶ(行の対応は並び順からの判断)。所在地・利用方法の記載なし。計画資料"
+    }
+  ]
+}

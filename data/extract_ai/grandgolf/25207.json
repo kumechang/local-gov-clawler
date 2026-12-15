@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013707.html",
+      "title": "ビッグレイク 令和7年11月度開催イベント|滋賀県守山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -24,7 +31,68 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)",
+      "event_kind": "その他",
+      "date_text": "2025年11月20日",
+      "date_start": "2025-11-20",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "18歳以上、市民",
+      "fee": "不要",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)(外部リンク)",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013707.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "BUNTAIビッグレイクCUPグラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2025年11月5日",
+      "date_start": "2025-11-05",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "市民、高齢者、18歳以上",
+      "fee": "必要",
+      "entry": "必要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "BUNTAIビッグレイクCUPグラウンド・ゴルフ大会(外部リンク)",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013707.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "エンジョイ!グラウンド・ゴルフ(ビッグレイク自由開放)",
+      "event_kind": "その他",
+      "date_text": "2025年11月12日",
+      "date_start": "2025-11-12",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "市民、高齢者、その他",
+      "fee": "必要",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "エンジョイ!グラウンド・ゴルフ(ビッグレイク自由開放)(外部リンク)",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013707.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

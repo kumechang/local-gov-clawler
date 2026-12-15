@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.2.pdf",
+      "title": "スポーツ三川 2月号(No.358)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -53,7 +60,23 @@
       "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.2.pdf",
       "confidence": "high",
       "note": "令和8年度の会員募集(広報2月号)"
+    },
+    {
+      "org_name": "三川町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "かっぱつ広場(冬期間はアスレなの花)",
+      "activity_schedule": "毎週月・水・金曜日 午後1時から",
+      "contact_dept": "三川町教育委員会教育課社会教育係(テオトル)",
+      "contact_phone": "64-8310",
+      "evidence": "毎週月・水・金曜日の午後1時からかっぱつ広場(冬期間はアスレなの花)で練習していますので",
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.2.pdf",
+      "confidence": "medium"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.2.pdf",
+      "note": "かっぱつ広場・アスレなの花は練習場所として出るのみで、GG専用か利用種目かは不明のため施設の行にしていない。連絡先電話は市外局番なし(64-8310)。会員募集の申込先は担当理事(個人)のため省略"
+    }
+  ]
 }

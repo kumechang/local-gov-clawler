@@ -1,0 +1,63 @@
+{
+  "municipality_code": "12203",
+  "municipality_name": "市川市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/4758.html",
+      "title": "市川市スポーツ推進委員による軽スポーツ教室開催!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "8地区 軽スポーツ教室(グラウンドゴルフ他)",
+      "event_kind": "教室",
+      "date_text": "第2土曜日 13時~15時(午後の部は不定期)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "若宮小学校 校庭",
+      "organizer": "スポーツ推進委員",
+      "target": "小学生以上",
+      "fee": "参加費は必要ありません",
+      "entry": "事前申込は必要ありません",
+      "deadline": "",
+      "contact_dept": "スポーツ部スポーツ推進課",
+      "contact_phone": "047-318-2013",
+      "evidence": "13時~ 15時※ | 若宮小学校 校庭 | グラウンドゴルフ他",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/4758.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "11地区グラウンドゴルフ",
+      "event_kind": "教室",
+      "date_text": "毎週金曜日 9時~12時",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "原木公園ソフトボール場",
+      "organizer": "スポーツ推進委員",
+      "target": "一般",
+      "fee": "参加費は必要ありません",
+      "entry": "事前申込は必要ありません",
+      "deadline": "",
+      "contact_dept": "スポーツ部スポーツ推進課",
+      "contact_phone": "047-318-2013",
+      "evidence": "毎週金曜日 | 9時~ 12時 | 原木公園ソフトボール場 | グラウンドゴルフ | 一般",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/4758.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/4758.html",
+      "note": "8地区の第2土曜日13時~15時の行は日付セルが上の行と共通と読んだ(備考「午後の部は、不定期」)。年が書かれていないため date_start は空。"
+    }
+  ]
+}

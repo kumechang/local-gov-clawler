@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kamon310.com/home",
+      "title": "NPO法人カモンスポーツクラブ",
+      "relevant": false,
+      "skip_reason": "新着情報の題名に「お出かけグラウンドゴルフ」「グラウンドゴルフ秋季大会」等があるが、掲載日のみで開催日・会場が本文にない",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4812.html",
+      "title": "いぶきスポーツクラブ(伊吹地区)/米原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -25,6 +39,27 @@
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "いぶきスポーツクラブ",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "いぶきスポーツクラブ事務局",
+      "contact_phone": "0749-58-1155",
+      "evidence": "通年リーグの「グラウンドゴルフ」",
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4812.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.kamon310.com/home",
+      "note": "「グラウンドゴルフ秋季大会」(2025年10月1日掲載)、「お出かけグラウンドゴルフ」(2024年10月23日・2025年10月21日・2026年6月26日掲載)、「カモン理事長杯GG大会」(2024年8月27日掲載)の題名のみで、開催日・会場が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4812.html",
+      "note": "総合型クラブで、活動場所・曜日の記載がないため activity_place は空。ふれあい伊吹グラウンドゴルフリーグの日程・会場も本文に無い"
+    }
+  ]
 }

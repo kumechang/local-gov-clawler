@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.iizuka.lg.jp/soshiki/17/1278.html",
+      "title": "ニュースポーツ教室の開催について(グラウンドゴルフ教室中止)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -22,9 +29,41 @@
       "pdf_url": "https://www.city.iizuka.lg.jp/soshiki/17/13927.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "飯塚市グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "飯塚市グラウンドゴルフ場 | グラウンドゴルフ 参加無料",
+      "pdf_url": "https://www.city.iizuka.lg.jp/soshiki/17/1278.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ教室(中止)",
+      "event_kind": "教室",
+      "date_text": "令和8年10月25日(日曜日) ※中止 14時00分~",
+      "date_start": "2026-10-25",
+      "date_end": "2026-10-25",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "飯塚市グラウンドゴルフ場",
+      "organizer": "",
+      "target": "どなたでも参加できます",
+      "fee": "無料",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "",
+      "evidence": "10月25日(日曜日)のグラウンドゴルフ教室については、大雨の影響を考慮し中止といたします。",
+      "pdf_url": "https://www.city.iizuka.lg.jp/soshiki/17/1278.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

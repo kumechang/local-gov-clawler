@@ -29,9 +29,88 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/3/10219.html",
+      "title": "【終了しました】令和8年度藤岡市民初心者グラウンドゴルフ教室/藤岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/index.html",
+      "title": "その他のスポーツ/藤岡市",
+      "relevant": false,
+      "skip_reason": "大会名の一覧のみで日付・会場が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/11042.html",
+      "title": "第35回藤岡市民秋季グラウンドゴルフ大会(結果)/藤岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/10088.html",
+      "title": "第55回藤岡市民総合体育大会兼第33回藤岡市民秋季グラウンドゴルフ大会(結果)/藤岡市",
+      "relevant": false,
+      "skip_reason": "過去(2024年)の大会結果",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9474.html",
+      "title": "第17回藤岡市長杯グラウンドゴルフ大会(結果)/藤岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9446.html",
+      "title": "第35回藤岡市民春季グラウンドゴルフ大会(結果)/藤岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/kanko_bunka_sports/sports/3/1/3/index.html",
+      "title": "その他のスポーツに関して/藤岡市",
+      "relevant": false,
+      "skip_reason": "大会名の一覧のみで日付・会場が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9561.html",
+      "title": "【終了しました】第23回藤岡市ふれあいスポーツフェスティバル/藤岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "保美憩いの広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会スポーツ課",
+      "inquiry_phone": "0274-50-8213",
+      "usage_note": "市長杯・春季・秋季・ふれあいスポーツフェスティバルのグラウンドゴルフの会場として記載",
+      "gg_evidence": "第17回藤岡市長杯グラウンドゴルフ大会(結果)",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9474.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "藤岡市中央公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会スポーツ課",
+      "inquiry_phone": "0274-50-8213",
+      "usage_note": "初心者グラウンドゴルフ教室の会場(初日および雨天時は地域づくりセンター藤岡)",
+      "gg_evidence": "令和8年度藤岡市民初心者グラウンドゴルフ教室",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/3/10219.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "令和8年度藤岡市民初心者グラウンドゴルフ教室",
@@ -116,6 +195,106 @@
       "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9600.html",
       "confidence": "high",
       "note": "結果ページ(11/2)では84名参加"
+    },
+    {
+      "event_name": "令和8年度藤岡市民初心者グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "令和8年4月6日から5月11日までの全10回",
+      "date_start": "2026-04-06",
+      "date_end": "2026-05-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "藤岡市中央公園(初日および雨天時は地域づくりセンター藤岡)",
+      "organizer": "藤岡市教育委員会(主管:藤岡市グラウンドゴルフ協会)",
+      "target": "市内在住・在勤・在学者",
+      "fee": "600円(スポーツ傷害保険料等)",
+      "entry": "参加申込書に必要事項を記入の上、参加費を添えてスポーツ課へ",
+      "deadline": "令和8年3月23日(月曜日)まで",
+      "contact_dept": "教育委員会スポーツ課",
+      "contact_phone": "0274-50-8213",
+      "evidence": "令和8年度藤岡市民初心者グラウンドゴルフ教室",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/3/10219.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第35回藤岡市民秋季グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年10月18日(日曜日)",
+      "date_start": "2026-10-18",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "保美憩いの広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会スポーツ課",
+      "contact_phone": "0274-50-8213",
+      "evidence": "第35回藤岡市民秋季グラウンドゴルフ大会(結果)",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/11042.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第17回藤岡市長杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年6月10日(水曜日)",
+      "date_start": "2026-06-10",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "保美憩いの広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会スポーツ課",
+      "contact_phone": "0274-50-8213",
+      "evidence": "第17回藤岡市長杯グラウンドゴルフ大会(結果)",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9474.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第35回藤岡市民春季グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年5月17日(日曜日)",
+      "date_start": "2026-05-17",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "保美憩いの広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会スポーツ課",
+      "contact_phone": "0274-50-8213",
+      "evidence": "第35回藤岡市民春季グラウンドゴルフ大会(結果)",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9446.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第23回藤岡市ふれあいスポーツフェスティバル(グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年9月6日(日曜日)(予備日:令和8年9月7日(月曜日))",
+      "date_start": "2026-09-06",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "保美憩いの広場",
+      "organizer": "藤岡市教育委員会(主管:藤岡市ふれあいスポーツフェスティバル実施委員会・藤岡市グラウンドゴルフ協会ほか)",
+      "target": "市内在住・在勤・在クラブの方",
+      "fee": "1人 500円",
+      "entry": "参加料を持ってスポーツ課へ",
+      "deadline": "令和8年8月14日(金曜日)まで",
+      "contact_dept": "教育委員会スポーツ課",
+      "contact_phone": "0274-50-8213",
+      "evidence": "グラウンドゴルフ 日時 令和8年9月6日(日曜日)",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9561.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],

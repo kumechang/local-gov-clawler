@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/5/3/index.html",
+      "title": "パークゴルフ・グラウンドゴルフ/高岡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "高岡市グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "高岡市グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/5/3/index.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第21回高岡市民スポーツ大会 グラウンド・ゴルフ",
@@ -35,5 +54,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/5/3/index.html",
+      "note": "施設名のリンク一覧のみ(『パークゴルフ・グラウンドゴルフ』ページ配下)で、住所・料金・詳細は本文に無い。"
+    }
+  ]
 }

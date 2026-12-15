@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.omitama.lg.jp/manage/contents/upload/642e44dd58dd8.pdf",
+      "title": "第4章 基本施策と基本方向",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画。GGは高齢者向け教室の一言のみで日付・会場なし",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [],

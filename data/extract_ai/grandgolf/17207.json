@@ -1,0 +1,34 @@
+{
+  "municipality_code": "17207",
+  "municipality_name": "羽咋市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/6/8129.html",
+      "title": "体育施設使用料/羽咋市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "眉丈台地スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進室",
+      "inquiry_phone": "0767-22-3312",
+      "usage_note": "グラウンドゴルフ個人使用: 8:30-17:00 市内一般100円・小中高生50円、市外一般200円・小中高生100円。専用使用: 午前または午後 市内一般1,040円・小中高生510円、市外一般2,090円・小中高生1,040円。12月1日から2月末まで冬季閉鎖",
+      "gg_evidence": "グラウンドゴルフでの眉丈台地スポーツ広場使用料一覧(個人)",
+      "pdf_url": "https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/6/8129.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/6/8129.html",
+      "note": "屋内ゲートボール場 すぱーく羽咋などはGGの記載なく対象外。問い合わせ先はページ末尾のスポーツ推進室"
+    }
+  ]
+}

@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/39690.html",
+      "title": "グラウンドゴルフ大塚忠良選手 第14回三島市長杯優勝 - 三島市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -64,8 +71,33 @@
       "pdf_url": "https://www.city.mishima.shizuoka.jp/page/35897.html",
       "confidence": "high",
       "note": "雨天で11/17・18とも実施できない場合は中止(返金なし)"
+    },
+    {
+      "event_name": "第14回三島市長杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "三島市南二日町多目的グラウンド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツまちづくり課",
+      "contact_phone": "055-987-7571",
+      "evidence": "11月に三島市南二日町多目的グラウンドで開催された「第14回三島市長杯グラウンドゴルフ大会」",
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/39690.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/39690.html",
+      "note": "優勝報告のページ。大会は2026年11月開催(報告が12月2日(水)=2026年)だが日は不明。団体『三島グラウンドゴルフ愛好会』は活動場所・日が無いため団体の行にしていない"
+    }
+  ]
 }

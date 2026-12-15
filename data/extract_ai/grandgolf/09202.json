@@ -1,0 +1,111 @@
+{
+  "municipality_code": "09202",
+  "municipality_name": "足利市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "title": "総合型地域スポーツクラブ | 足利市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000538.html",
+      "title": "きたごうスポーツクラブ(北郷地区)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "きたごうスポーツクラブ(北郷地区)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ記録会",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000538.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "スポーツコミュニティとうこう(東校地区)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "フォークダンス グラウンドゴルフ スポーツイベント ウォーキング大会 体力つくり相談室",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "三和やまびこスポーツクラブ(三和地区)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "事業 ペタンク グラウンドゴルフ ウォーキング 年会費 なし",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "みくりやスポーツクラブ(御厨地区)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "ソフトボール グラウンドゴルフ ターゲットバードゴルフ ペタンク 少女バドミントン 少年野球",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "やまべスポーツクラブ(山辺地区)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "スポーツ交流大会 グラウンドゴルフ 大会 太極拳交流会 バレーボールナイターリーグ",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "千歳さくら倶楽部(千歳地区)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "バドミントン グラウンドゴルフ 卓球 学童野球 学童サッカー 学童バドミントン",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "さいこうふれあいスポーツクラブ(西小地区)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "吹矢・輪投げ・グラウンドゴルフ 少年野球 イベント ミニバスケットボール",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000538.html",
+      "note": "きたごうのグラウンドゴルフ記録会・グラウンドゴルフ大会、やまべの『グラウンドゴルフ 大会』は日付・会場の記載がなく、event行にしなかった。"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
+      "note": "一覧ページでは各クラブの名称行と事業説明が別行に並ぶ(名称→課名→事業の順)。団体行の対応はこの並びと北郷ページの一致から読んだ。活動場所・日は記載なし。"
+    }
+  ]
+}

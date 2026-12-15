@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/entry_284/",
+      "title": "野田川森林公園|レジャー施設|…|与謝野町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,6 +36,17 @@
       "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/165076/",
       "confidence": "high",
       "note": "ページの更新は2016年"
+    },
+    {
+      "facility_name": "野田川森林公園 グラウンド・ゴルフ場",
+      "address": "京都府与謝郡与謝野町字三河内",
+      "phone": "0772-42-4411",
+      "inquiry_dept": "産業観光課",
+      "inquiry_phone": "0772-43-9012",
+      "usage_note": "受付9-17時。休館日木曜日、12-2月は休館。予約は6ヵ月前から3日前まで、空きがあれば当日可。個人4時間以内 一般200円・高校生以下100円(4時間超 400円/200円)。団体(50人以上)4時間以内 一般8,000円・高校生以下4,000円。クラブ・ボール貸出 1組1日200円",
+      "gg_evidence": "天然芝と傾斜があるトリッキーな16ホールのグラウンドゴルフ場が人気です",
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/entry_284/",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -55,5 +73,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/entry_284/",
+      "note": "関連リンクに『阿蘇シーサイドパークグラウンド・ゴルフ場の使用』の題名のみがあり、内容がないため行にしない"
+    }
+  ]
 }

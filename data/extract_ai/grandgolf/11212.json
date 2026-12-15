@@ -15,10 +15,72 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
+      "title": "令和8年度スポーツイベント写真集 - 東松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "都幾川リバーサイドパーク",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ課スポーツ推進グループ",
+      "inquiry_phone": "0493-21-1439",
+      "usage_note": "4コース32ホールのグラウンド・ゴルフ大会の会場",
+      "gg_evidence": "都幾川リバーサイドパークにて4コース32ホールのグラウンド・ゴルフ大会を開催しました",
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第33回東松山市グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "4月14日",
+      "date_start": "2026-04-14",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "都幾川リバーサイドパーク",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課スポーツ推進グループ",
+      "contact_phone": "0493-21-1439",
+      "evidence": "都幾川リバーサイドパークにて4コース32ホールのグラウンド・ゴルフ大会を開催しました",
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
+      "confidence": "medium",
+      "note": "令和8年度の写真集(開催報告)。年は題名の令和8年度から補った。4コース32ホール、参加121人"
+    },
+    {
+      "event_name": "きらめき出前講座「ニュースポーツ入門」(グラウンド・ゴルフ)",
+      "event_kind": "教室",
+      "date_text": "5月28日",
+      "date_start": "2026-05-28",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課スポーツ推進グループ",
+      "contact_phone": "0493-21-1439",
+      "evidence": "「グラウンド・ゴルフ」の出前講座の御依頼をいただき、きらめき出前講座「ニュースポーツ入門」を行いました",
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
+      "confidence": "medium",
+      "note": "依頼を受けた出前講座の開催報告。公園内で実施とあるが公園名は不明。年は題名の令和8年度から補った"
+    }
+  ],
   "organizations": [
     {
       "org_name": "平野グラウンド・ゴルフクラブ",
@@ -69,5 +131,10 @@
       "note": "会員の約60%以上が女性"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
+      "note": "出前講座(5月28日)の会場は『公園内』とあるだけで公園名が確定できないため空欄。施設行は大会会場の都幾川リバーサイドパークのみ。"
+    }
+  ]
 }

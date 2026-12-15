@@ -1,0 +1,34 @@
+{
+  "municipality_code": "38488",
+  "municipality_name": "鬼北町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kihoku.ehime.jp/site/kanko-e/811.html",
+      "title": "鬼北総合公園 - 観光イベント情報 - 鬼北町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "鬼北総合公園 グランドゴルフ場",
+      "address": "愛媛県北宇和郡鬼北町永野市1290番地1",
+      "phone": "0895-45-3956",
+      "inquiry_dept": "教育課",
+      "inquiry_phone": "0895-45-1111",
+      "usage_note": "ページに「現在使用を中止しています」と記載。コース無料(道具の貸し出し有り:事務所で問合せ)。休園日:第1、第3月曜日",
+      "gg_evidence": "ニュースポーツコート、ゲートボール場、グラウンドゴルフ場、ふれあい広場です。",
+      "pdf_url": "https://www.town.kihoku.ehime.jp/site/kanko-e/811.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kihoku.ehime.jp/site/kanko-e/811.html",
+      "note": "グランドゴルフ場は現在使用中止と記載(2025-11-26更新のページ)。再開時期は書かれていない"
+    }
+  ]
+}

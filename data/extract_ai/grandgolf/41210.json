@@ -1,0 +1,67 @@
+{
+  "municipality_code": "41210",
+  "municipality_name": "神埼市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "title": "グラウンド|神埼市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "神埼中央公園グラウンド",
+      "address": "神埼市神埼町鶴3456番地1",
+      "phone": "0952-52-3750",
+      "inquiry_dept": "神埼中央公園体育館",
+      "inquiry_phone": "0952-52-3750",
+      "usage_note": "グラウンドゴルフ使用料は1面あたり1時間100円、照明料は使用場所により異なる。利用時間は午前6時~午後10時、休日は毎週水曜日(祝日の場合は翌日)と12月28日~翌年1月4日。",
+      "gg_evidence": "グラウンドゴルフ | 100円 | 使用場所により異なる",
+      "pdf_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "千代田グラウンド",
+      "address": "神埼市千代田町姉1231番地1",
+      "phone": "0952-44-2731",
+      "inquiry_dept": "千代田公民館",
+      "inquiry_phone": "0952-44-2731",
+      "usage_note": "グラウンドゴルフ使用料は1面あたり1時間100円、照明料は使用場所により異なる。利用時間は午前6時~日没(夜間照明4月1日~10月31日は午後9時30分まで)、休日は毎週月曜日(祝日の場合は翌日)と12月28日~翌年1月4日。",
+      "gg_evidence": "グラウンドゴルフ | 100円 | 使用場所により異なる",
+      "pdf_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "筑後川運動公園グラウンド",
+      "address": "神埼市千代田町迎島2765番地先",
+      "phone": "0952-44-2731",
+      "inquiry_dept": "千代田公民館",
+      "inquiry_phone": "0952-44-2731",
+      "usage_note": "グラウンドゴルフ使用料は1面あたり1時間100円。照明設備なし。利用時間は午前6時~日没、休日は毎週月曜日(祝日の場合は翌日)と12月28日~翌年1月4日。",
+      "gg_evidence": "グラウンドゴルフ | 100円",
+      "pdf_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "脊振グラウンド",
+      "address": "神埼市脊振町広滝79番地160",
+      "phone": "0952-59-2131",
+      "inquiry_dept": "脊振公民館",
+      "inquiry_phone": "0952-59-2131",
+      "usage_note": "グラウンドゴルフ使用料は1面あたり1時間100円、照明料は使用場所により異なる。利用時間は日の出から日没まで、休日は毎週月曜日(祝日の場合は翌日)と12月28日~翌年1月4日。",
+      "gg_evidence": "グラウンドゴルフ | 100円 | 使用場所により異なる",
+      "pdf_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kanzaki.saga.jp/main/457.html",
+      "note": "日の隈公園グラウンドの料金表はA〜Dコートのみで利用種目にグラウンドゴルフの記載がないため行にしていない"
+    }
+  ]
+}

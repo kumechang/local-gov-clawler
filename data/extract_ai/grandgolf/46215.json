@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/material/files/group/29/20260401.pdf",
+      "title": "第2期薩摩川内市スポーツ推進計画",
+      "relevant": false,
+      "skip_reason": "計画。GGは人気種目・大会参加数の統計の言及のみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/16635.html",
+      "title": "樋脇グラウンド・ゴルフ場が利用者30万人を達成しました",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://ichihino.com/blog/category/gg",
+      "title": "樋脇 グラウンド・ゴルフ場 | 市比野温泉ガイド",
+      "relevant": true,
+      "skip_reason": "同じ樋脇GG場の紹介(u2の施設行に集約)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -48,6 +69,17 @@
       "pdf_url": "http://ichihino.com/blog/gg/gg",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "樋脇グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "0996-37-3877",
+      "inquiry_dept": "経済シティセールス部 経済政策課 施設管理グループ",
+      "inquiry_phone": "0996-23-5111",
+      "usage_note": "指定管理者は株式会社市比野温泉。管理事務所の電話0996-37-3877。別資料(市比野温泉ガイド)に『全面天然芝でアンジュレーションのある本格的なグラウンド・ゴルフ専用施設』『最大8コース 64ホール』『プレー道具の貸出あり』とある",
+      "gg_evidence": "樋脇グラウンド・ゴルフ場は、令和7年5月に平成29年4月の施設オープンからの累積の利用者が30万人を達成しました",
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/16635.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -71,6 +103,26 @@
       "pdf_url": "https://www.city.satsumasendai.lg.jp/material/files/group/29/1011_3.pdf",
       "confidence": "medium",
       "note": "1ホール(30m)対決の勝ち上がり方式。日付は確定できない"
+    },
+    {
+      "event_name": "樋脇グラウンド・ゴルフ場 利用者30万人達成感謝イベント(温泉入浴券プレゼント)",
+      "event_kind": "その他",
+      "date_text": "令和7年5月26日(月曜日)から300枚配布終了まで",
+      "date_start": "2025-05-26",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "樋脇グラウンド・ゴルフ場",
+      "organizer": "指定管理者 株式会社市比野温泉",
+      "target": "グラウンド・ゴルフ場利用者(個人利用に限る)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "樋脇グラウンド・ゴルフ場管理事務所",
+      "contact_phone": "0996-37-3877",
+      "evidence": "令和7年5月26日(月曜日)から300枚配布終了まで",
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/16635.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],

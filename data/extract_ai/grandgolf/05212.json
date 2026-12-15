@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "title": "施設案内 | 大仙市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-14292",
+      "title": "米ヶ森公園 | 大仙市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -86,6 +100,61 @@
       "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-14157",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "米ヶ森公園(グラウンド・ゴルフ場)",
+      "address": "大仙市協和荒川字新田表 地内(道の駅協和となり)",
+      "phone": "",
+      "inquiry_dept": "道の駅「協和」",
+      "inquiry_phone": "018-881-6646",
+      "usage_note": "グラウンドゴルフ場は要予約(道の駅「協和」TEL:018-881-6646)。日本グラウンド・ゴルフ協会認定の4コース",
+      "gg_evidence": "公益社団法人日本グラウンド・ゴルフ協会の認定を受けた4コースの本格的なグラウンド・ゴルフ場を備えた公園です。",
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-14292",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南外ふれあいパーク(グラウンド・ゴルフ場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "南外ふれあいパーク(グラウンド・ゴルフ場)",
+      "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "太田ふれあいの里(秋田太田奥羽グラウンド・ゴルフ場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "太田ふれあいの里(秋田太田奥羽グラウンド・ゴルフ場)",
+      "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中川原運動公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ施設の『グラウンドゴルフ』区分の一覧に掲載",
+      "gg_evidence": "グラウンドゴルフ中川原運動公園",
+      "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "西仙北緑地運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ施設の『グラウンドゴルフ』区分の一覧に掲載",
+      "gg_evidence": "西仙北緑地運動広場",
+      "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -112,5 +181,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
+      "note": "中川原運動公園・西仙北緑地運動広場は、スポーツ施設の『グラウンドゴルフ』見出し下の一覧に名前があるだけ(括弧書きのGG場の表記なし)。区分見出しに基づくためconfidence=medium"
+    }
+  ]
 }

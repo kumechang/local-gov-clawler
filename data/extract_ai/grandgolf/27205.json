@@ -1,0 +1,43 @@
+{
+  "municipality_code": "27205",
+  "municipality_name": "吹田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040803.html",
+      "title": "【南山田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ・モルック教室(南山田小学校 学校体育施設開放運営委員会スポーツ教室)",
+      "event_kind": "教室",
+      "date_text": "日曜(月1回程度) 4/5 5/24 6/7 7/5 9/27 10/11 11/22 12/20 1/31 3/14 (8月と2月は無し) グランドゴルフ教室 9時~10時40分",
+      "date_start": "2026-04-05",
+      "date_end": "2027-03-14",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "南山田小学校(題名の【南山田小学校】より。本文に会場の明記なし)",
+      "organizer": "学校体育施設開放運営委員会",
+      "target": "グラウンドゴルフ教室:一般",
+      "fee": "",
+      "entry": "直接、開催日時に開催場所へお越しください。",
+      "deadline": "",
+      "contact_dept": "都市魅力部 文化スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グランドゴルフ教室 9時~10時40分",
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040803.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040803.html",
+      "note": "日付は年なし(4/5〜3/14)。更新日2026年8月5日で、4/5・5/24・6/7・7/5・9/27・10/11・11/22・12/20は2026年、1/31・3/14は2027年とすると全て日曜日になるため令和8年度(2026年度)と判断。1行にまとめ date_start=初回、date_end=最終日とした。問い合わせ電話は窓口が複数(施設管理/推進事業/スタジアム)でどれか確定できないため空。"
+    }
+  ]
+}

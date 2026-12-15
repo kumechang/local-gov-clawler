@@ -1,0 +1,29 @@
+{
+  "municipality_code": "25213",
+  "municipality_name": "東近江市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003331.html",
+      "title": "総合運動公園布引陸上競技場(布引グリーンスタジアム)|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "布引グラウンドゴルフ場",
+      "address": "東近江市芝原町1503番地",
+      "phone": "0748-20-1230",
+      "inquiry_dept": "東近江スポーツみらい創発パートナーズ(指定管理者)(総合運動公園布引陸上競技場)",
+      "inquiry_phone": "0748-20-1230",
+      "usage_note": "8ホール。個人利用のみ(有料)。午前9時~午後6時(ただし6月~8月は午後7時まで)。プレー開始前に申し込み。休園日 毎週水曜日(水曜日が休日の場合は開園)、休日の翌日、年末年始(12月28日~翌年1月3日)",
+      "gg_evidence": "布引グラウンドゴルフ場(8ホール)",
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003331.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

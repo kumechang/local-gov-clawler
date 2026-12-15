@@ -1,0 +1,17 @@
+{
+  "municipality_code": "09208",
+  "municipality_name": "小山市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.oyama.tochigi.jp/kurashi/sports-shogaigakushu/sports/page000406.html",
+      "title": "ニュースポーツ用具貸出しのご案内",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内で、GGの場所・日時・団体の記載なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

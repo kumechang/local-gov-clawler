@@ -1,0 +1,48 @@
+{
+  "municipality_code": "34212",
+  "municipality_name": "東広島市",
+  "documents": [
+    {
+      "pdf_url": "https://higashihiroshima-sp.com/intro",
+      "title": "施設紹介(東広島運動公園)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://higashihiroshima-sp.com/intro/",
+      "title": "施設紹介(東広島運動公園)",
+      "relevant": true,
+      "skip_reason": "同内容(末尾スラッシュ違いの別URL)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://higashihiroshima-sp.com/%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%e3%82%b4%e3%83%ab%e3%83%95-12%e6%9c%88%e3%82%b9%e3%82%b1%e3%82%b8%e3%83%a5%e3%83%bc%e3%83%ab/",
+      "title": "【グラウンドゴルフ】12月利用スケジュールのご案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "グラウンドゴルフ場(東広島運動公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "8ホール×2面。標準コース15m×2、25m×2、30m×2、50m×2。料金は別ページ。2026/12/04の案内で年内の営業は12月27日(日)まで、年始は1月5日(火)から(12月スケジュール表は画像のため日別の営業日は本文なし)",
+      "gg_evidence": "グラウンドゴルフ場 【面数】 8ホール×2面",
+      "pdf_url": "https://higashihiroshima-sp.com/intro",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://higashihiroshima-sp.com/%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%e3%82%b4%e3%83%ab%e3%83%95-12%e6%9c%88%e3%82%b9%e3%82%b1%e3%82%b8%e3%83%a5%e3%83%bc%e3%83%ab/",
+      "note": "12月の営業日はスケジュール表(画像・リンク)で、本文に日別の日付がない。イベント行にはしない"
+    }
+  ]
+}

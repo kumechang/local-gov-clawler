@@ -1,0 +1,29 @@
+{
+  "municipality_code": "21202",
+  "municipality_name": "大垣市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ogaki.lg.jp/0000009551.html",
+      "title": "大垣市かみいしづ緑の村公園・大垣市山村体験宿泊施設奥養老",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大垣市かみいしづ緑の村公園",
+      "address": "大垣市上石津町上多良前ヶ瀬入会1-1",
+      "phone": "",
+      "inquiry_dept": "指定管理者 (株)パークアクスル",
+      "inquiry_phone": "0584-45-2287",
+      "usage_note": "開園時間 午前9時~午後5時、休園日 12月28日~1月3日",
+      "gg_evidence": "テニスコート、アスレチック、サイクリングコース、グラウンドゴルフ、シルクの里工房",
+      "pdf_url": "https://www.city.ogaki.lg.jp/0000009551.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

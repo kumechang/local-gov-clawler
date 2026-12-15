@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/30/2069.html",
+      "title": "心の森総合福祉公園 - 宇陀市公式ホームページ(公園課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,6 +41,17 @@
       "pdf_url": "https://www.city.uda.lg.jp/soshiki/30/13208.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "心の森総合福祉公園 グラウンド・ゴルフ場(Aあきのコース・Bかぎろひコース)",
+      "address": "奈良県宇陀市大宇陀拾生250番地の1外",
+      "phone": "",
+      "inquiry_dept": "建設部公園課",
+      "inquiry_phone": "0745-82-3674",
+      "usage_note": "利用時間 午前9時~午後5時、休場日 毎月第3木曜日(祝祭日除く)。個人 16歳以上65歳未満1回(16ホールまたは2時間まで)200円、16歳未満または65歳以上100円。団体(大会または30人以上) 16ホール6,280円・8ホール3,140円(午前9時~午後1時/午後1時~午後5時)。用具 クラブ100円/本・ボール50円/個。市外の者は2倍。団体は利用日の3ヵ月前から7日前までに申請書を提出。受付は大宇陀温泉あきののゆ(0745-83-4126)",
+      "gg_evidence": "園内を一望できる散策遊歩道や野外ステージ、グラウンド・ゴルフ場が設置されています",
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/30/2069.html",
+      "confidence": "high"
     }
   ],
   "events": [],

@@ -8,9 +8,63 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
+      "title": "第39回富津市新春グラウンド・ゴルフ大会 要項",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000006336.html",
+      "title": "第39回富津市新春グラウンド・ゴルフ大会 | 富津市",
+      "relevant": true,
+      "skip_reason": "要項PDFと同じ大会(1行にまとめ、代表はPDF)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000008549.html",
+      "title": "富津市ふれあいスポーツフェスタ2026 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000006237.html",
+      "title": "令和6年度スポーツ・イベント結果 | 富津市",
+      "relevant": false,
+      "skip_reason": "過去(2024年)の結果報告",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000007152.html",
+      "title": "令和4年度富津市スポーツイベント | 富津市",
+      "relevant": false,
+      "skip_reason": "過去(2022年)の実施報告",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000006607.html",
+      "title": "令和3年度スポーツイベント | 富津市",
+      "relevant": false,
+      "skip_reason": "過去(2021〜2022年)の実施報告",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "市民ふれあい公園 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第39回富津市新春グラウンド・ゴルフ大会の会場(令和9年1月10日)",
+      "gg_evidence": "5 会 場 市民ふれあい公園 多目的広場",
+      "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "富津市ふれあいスポーツフェスタ2026 グラウンド・ゴルフ",
@@ -32,8 +86,65 @@
       "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000008/8549/ggyoukou.pdf",
       "confidence": "high",
       "note": "8ホール×2回の16ホール・ストロークプレイ。日本グラウンド・ゴルフ協会の競技規則に準じる"
+    },
+    {
+      "event_name": "第39回富津市新春グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和9年 1 月10日(日) 雨天時、順延11日(月・祝)",
+      "date_start": "2027-01-10",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市民ふれあい公園 多目的広場",
+      "organizer": "富津市教育委員会(主催)、富津市グラウンド・ゴルフ協会(主管)",
+      "target": "富津市在住(小学4年生以上)の方や富津市グラウンド・ゴルフ協会に加入されている方",
+      "fee": "一般・高校生 700円 小中学生 無料",
+      "entry": "参加申込書に参加費を添えて持参・郵送・FAX",
+      "deadline": "12月14日(月)まで",
+      "contact_dept": "富津市教育委員会 生涯学習課 スポーツ振興係",
+      "contact_phone": "0439-80-1344",
+      "evidence": "第39回富津市新春グラウンド・ゴルフ大会要項",
+      "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "富津市ふれあいスポーツフェスタ2026(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月12日(月曜日)スポーツの日に開催",
+      "date_start": "2026-10-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "野球場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "事前申込(事前申込フォームまたは申込用紙を郵便・ファックス・持参)",
+      "deadline": "令和8年10月2日(金曜日)まで",
+      "contact_dept": "富津市役所教育部(教育委員会)生涯学習課",
+      "contact_phone": "0439-80-1345",
+      "evidence": "グラウンド・ゴルフ | 8時30分から9時00分 | 野球場 | 16ホール(8×2)のコース",
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000008549.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "富津市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3 主 管 富津市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000008549.html",
+      "note": "スポーツフェスタのグラウンド・ゴルフの会場は表で「野球場」とあるのみ。「NIPPON STEEL野球場前」はキッチンカーの場所なので会場名は確定しない。"
+    }
+  ]
 }

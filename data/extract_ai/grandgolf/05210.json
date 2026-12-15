@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/index.html",
+      "title": "パークゴルフ場・グランドゴルフ場|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +29,25 @@
       "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/1006409.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "ぽぽろっこグラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ぽぽろっこグラウンドゴルフ場",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/index.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/index.html",
+      "note": "ページ名は『パークゴルフ場・グランドゴルフ場』。名称にグラウンドゴルフとあるのはぽぽろっこのみ。他4か所(芋川桜づつみ・鳥海高原子供の国・新鶴潟公園・八塩いこいの森)はパークゴルフ場の名で、GGができるか不明のため行にしない。所在地等は一覧に無い"
+    }
+  ]
 }

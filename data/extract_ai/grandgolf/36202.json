@@ -1,0 +1,38 @@
+{
+  "municipality_code": "36202",
+  "municipality_name": "鳴門市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/news/2026120300033/",
+      "title": "「ライフ親子グラウンド・ゴルフ大会 in 鳴門」に参加しよう! | 鳴門市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "令和8年度 ライフ親子グラウンド・ゴルフ大会in 鳴門",
+      "event_kind": "大会",
+      "date_text": "令和9年3月7日(日)午前9時00分~12時00分 ※雨天順延 3月21日(日)",
+      "date_start": "2027-03-07",
+      "date_end": "2027-03-07",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "鳴門ウチノ海総合公園",
+      "organizer": "",
+      "target": "幼稚園児から小学生を1人以上含む家族(先着100人程度)",
+      "fee": "1人100円(保険料を含む)",
+      "entry": "参加申込はこちらから⇒ https://logoform.jp/form/ZpQE/1744650",
+      "deadline": "令和9年2月21日(日)",
+      "contact_dept": "市スポーツ推進委員会事務局(スポーツ推進課)",
+      "contact_phone": "088-684-1181",
+      "evidence": "令和8年度「ライフ親子グラウンド・ゴルフ大会in 鳴門」を下記日程のとおり開催します。",
+      "pdf_url": "https://www.city.naruto.lg.jp/news/2026120300033/",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

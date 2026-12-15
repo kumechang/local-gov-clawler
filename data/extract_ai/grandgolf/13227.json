@@ -1,0 +1,67 @@
+{
+  "municipality_code": "13227",
+  "municipality_name": "羽村市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hamura.tokyo.jp/prsite/0000006941.html",
+      "title": "団体・サークルガイド(スポーツ・レクリエーション部門) | 羽村市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "友住フィールド・グラウンドゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "あさひ公園",
+      "activity_schedule": "火 午前10時0分から正午",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "友住フィールド・グラウンドゴルフクラブ | フィールドゴルフ・グランドゴルフ | あさひ公園 | 火 午前10時0分から正午",
+      "pdf_url": "https://www.city.hamura.tokyo.jp/prsite/0000006941.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "グランドゴルフ 東台",
+      "org_kind": "クラブ",
+      "activity_place": "S&Dスポーツパーク富士見",
+      "activity_schedule": "火 午前10時0分から正午",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グランドゴルフ 東台 | グランドゴルフ | S&Dスポーツパーク富士見 | 火 午前10時0分から正午",
+      "pdf_url": "https://www.city.hamura.tokyo.jp/prsite/0000006941.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "グラウンドゴルフフライデークラブ",
+      "org_kind": "クラブ",
+      "activity_place": "S&Dスポーツパーク富士見、あさひ公園",
+      "activity_schedule": "金 10時0分から12時0分",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフフライデークラブ | グラウンドゴルフ | S&Dスポーツパーク富士見、あさひ公園 | 金 10時0分から12時0分",
+      "pdf_url": "https://www.city.hamura.tokyo.jp/prsite/0000006941.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "GGゴールド会",
+      "org_kind": "同好会",
+      "activity_place": "S&Dスポーツパーク富士見",
+      "activity_schedule": "金 午前10時0分から正午",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "GGゴールド会 | グラウンドゴルフ | S&Dスポーツパーク富士見 | 金 午前10時0分から正午",
+      "pdf_url": "https://www.city.hamura.tokyo.jp/prsite/0000006941.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hamura.tokyo.jp/prsite/0000006941.html",
+      "note": "各団体の問合せ先は個人名・個人の電話のため省略。フィールドゴルフの団体(バーディークラブ等)はグラウンドゴルフではないため行にしない。S&Dスポーツパーク富士見・あさひ公園は団体の活動場所として出るのみで、施設としてのGG利用可否の記載は無いので施設の行にしない"
+    }
+  ]
+}

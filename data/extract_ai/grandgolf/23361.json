@@ -1,0 +1,43 @@
+{
+  "municipality_code": "23361",
+  "municipality_name": "大口町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.oguchi.lg.jp/7371.htm",
+      "title": "大口町スポーツ大賞について/大口町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "地区別グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月15日開催(令和7年度)",
+      "date_start": "2025-11-15",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "大口町スポーツ協会",
+      "target": "11行政区",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0587-95-3155",
+      "evidence": "地区別グラウンド・ゴルフ (11月15日開催)",
+      "pdf_url": "https://www.town.oguchi.lg.jp/7371.htm",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.oguchi.lg.jp/7371.htm",
+      "note": "地区別グラウンドゴルフ大会の会場は本文に無く空欄。令和7年度の結果報告で、開催案内ではない"
+    }
+  ]
+}

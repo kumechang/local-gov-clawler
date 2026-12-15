@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf",
+      "title": "R8年度スポーツ協会所属団体練習会場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -24,7 +31,45 @@
       "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/teikiitiranR8.pdf",
       "confidence": "medium",
       "note": "学校施設の定期利用団体の一覧。活動場所・曜日は表の崩れで確定できない"
+    },
+    {
+      "org_name": "末広グラウンドゴルフ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "末広グラウンドゴルフ",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf",
+      "confidence": "low"
+    },
+    {
+      "org_name": "花見区GG同好会",
+      "org_kind": "同好会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "水・土曜日 8:30~10:30 花見区GG同好会",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf",
+      "confidence": "low"
+    },
+    {
+      "org_name": "久末グラウンドゴルフ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "久末グラウンドゴルフ",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf",
+      "confidence": "low"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf",
+      "note": "福津市スポーツ協会加盟団体の練習会場表(令和8年度)。表が崩れ、グラウンドゴルフ欄の会場(あんずの里公園・福間海浜公園・なまずの郷総合グランド等)・時間・クラブ名の対応が確定できないため、活動場所・日時は空にした。同欄に水曜会クラブ、若木台ニコニコクラブ、游友クラブ、福間グリーンクラブも並ぶがGGの団体と確定できず行にしない。問合せ先はスポーツ協会事務局 42-0770"
+    }
+  ]
 }

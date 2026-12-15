@@ -1,0 +1,43 @@
+{
+  "municipality_code": "40100",
+  "municipality_name": "北九州市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kitakyushu.lg.jp/kokuraminami/w3100238.html",
+      "title": "小倉南区の市民センター推しイベント3選!(令和8年3月前半)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "三世代グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年3月15日(日曜日)9時00分から11時00分",
+      "date_start": "2026-03-15",
+      "date_end": "2026-03-15",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "城野小学校運動場(小倉南区富士見三丁目2番1号)",
+      "organizer": "",
+      "target": "子どもから高齢者まで、三世代",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "093-951-0231",
+      "evidence": "子どもから高齢者まで、三世代が気軽に参加できるグラウンドゴルフ大会です。",
+      "pdf_url": "https://www.city.kitakyushu.lg.jp/kokuraminami/w3100238.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kitakyushu.lg.jp/kokuraminami/w3100238.html",
+      "note": "問い合わせ先093-951-0231は、項の末尾のリンク名から城野市民センターと推定されるが本文に明記なし。contact_deptは空"
+    }
+  ]
+}

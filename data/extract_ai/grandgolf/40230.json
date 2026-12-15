@@ -1,0 +1,106 @@
+{
+  "municipality_code": "40230",
+  "municipality_name": "糸島市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/s005/010/010/020/18kizontaiikusisetu.pdf",
+      "title": "(別紙18)市内の既存施設の概要(体育施設の諸元及び利用実態)",
+      "relevant": false,
+      "skip_reason": "計画の別紙(平成29年度データの諸元表)。現行の施設一覧で確認できる施設のみ行にした",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/s005/010/010/020/050/020/9719-1.pdf",
+      "title": "運動公園等の整備に関する方針",
+      "relevant": false,
+      "skip_reason": "整備方針・計画(利用実態の言及のみ)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "title": "体育施設一覧 - 糸島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/c006/040/060/011/20261115145441.html",
+      "title": "校区グラウンドゴルフ大会(令和8年11月22日) - 加布里コミュニティセンター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "曽根運動場",
+      "address": "糸島市曽根68番地1",
+      "phone": "092-332-2092",
+      "inquiry_dept": "地域振興部 生涯学習課 スポーツ係",
+      "inquiry_phone": "092-332-2092",
+      "usage_note": "利用時間 日出から日没まで。屋外施設の休館日 12月29日から翌年1月3日まで",
+      "gg_evidence": "曽根運動場 (糸島市曽根68番地1) | 日出から日没まで | 軟式野球・ソフトボール・サッカー グラウンドゴルフなど",
+      "pdf_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "引津運動公園グラウンド",
+      "address": "糸島市志摩御床2211番地",
+      "phone": "092-332-2092",
+      "inquiry_dept": "地域振興部 生涯学習課 スポーツ係",
+      "inquiry_phone": "092-332-2092",
+      "usage_note": "利用時間 日出から日没まで。屋外施設の休館日 12月29日から翌年1月3日まで",
+      "gg_evidence": "引津運動公園グラウンド (糸島市志摩御床2211番地) | 日出から日没まで | 軟式野球・ソフトボール・サッカー グラウンドゴルフなど",
+      "pdf_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "福吉しおさい運動場",
+      "address": "糸島市二丈吉井4232番地20",
+      "phone": "092-332-2092",
+      "inquiry_dept": "地域振興部 生涯学習課 スポーツ係",
+      "inquiry_phone": "092-332-2092",
+      "usage_note": "利用時間 8時から日没まで。屋外施設の休館日 12月29日から翌年1月3日まで",
+      "gg_evidence": "福吉しおさい運動場 (糸島市二丈吉井4232番地20) | 8時から日没まで | 軟式野球・ソフトボール・サッカー グラウンドゴルフなど",
+      "pdf_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "加布里校区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月22日日曜日(11月15日から雨天のため1週間延期)",
+      "date_start": "2026-11-22",
+      "date_end": "2026-11-22",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "加布里校区グラウンドゴルフ大会が、雨天のため1週間延期となり11月22日日曜日に、開催されました",
+      "pdf_url": "https://www.city.itoshima.lg.jp/c006/040/060/011/20261115145441.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/c006/040/060/011/20261115145441.html",
+      "note": "加布里校区グラウンドゴルフ大会の会場が本文にない(開催報告)。グラウンドゴルフ協会・体育委員会が運営と書かれるが団体名・場所は不明"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/s005/010/010/020/18kizontaiikusisetu.pdf",
+      "note": "別紙18(平成29年度の諸元)の表で多久野球場・雷山運動広場がグラウンドゴルフ対応と読めるが、現行の体育施設一覧に無く古い資料のため行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/s005/010/010/020/050/020/9719-1.pdf",
+      "note": "整備方針に二丈コミュニティプラザ・志摩中央公園(予約で占用しグラウンドゴルフ団体が使用)の記述があるが、計画の中の記述で住所・利用条件が確定できないため行にしていない"
+    }
+  ]
+}

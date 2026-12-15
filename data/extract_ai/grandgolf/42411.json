@@ -1,0 +1,38 @@
+{
+  "municipality_code": "42411",
+  "municipality_name": "新上五島町",
+  "documents": [
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_kurashi_full.php?eid=05826&wcid=i00003x2z1",
+      "title": "第15回 町長杯グラウンド・ゴルフ大会を開催しました。",
+      "relevant": false,
+      "skip_reason": "2022年10月の結果報告(過去)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=04010&wcid=j00003",
+      "title": "第38回有川地区球技大会が行なわれました。",
+      "relevant": false,
+      "skip_reason": "2019年9月の結果報告(過去)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=01658&wcid=j00003",
+      "title": "第34回有川地区球技大会が開催されました。",
+      "relevant": false,
+      "skip_reason": "2015年10月の結果報告(過去)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=05174&wcid=j00001x1",
+      "title": "第14回町長杯グラウンド・ゴルフ大会開催!",
+      "relevant": false,
+      "skip_reason": "2021年10月の結果報告(過去)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

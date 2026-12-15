@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.konan.lg.jp/shisetsu/kouen/1002997/1003000.html",
+      "title": "施設案内 江南緑地公園(草井)|江南市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,6 +48,17 @@
       "pdf_url": "https://www.city.konan.lg.jp/shisetsu/sports/1003417.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "江南緑地公園(草井) グラウンド・ゴルフ場",
+      "address": "江南市草井町中270",
+      "phone": "",
+      "inquiry_dept": "都市整備部 都市計画課 公園緑地グループ",
+      "inquiry_phone": "0587-50-0272",
+      "usage_note": "芝生広場の1/6程度の広さ。駐車場あり、トイレ(仮設)あり",
+      "gg_evidence": "芝生広場の1/6程度の広さで、主にグラウンド・ゴルフ場として使用できます。",
+      "pdf_url": "https://www.city.konan.lg.jp/shisetsu/kouen/1002997/1003000.html",
+      "confidence": "high"
     }
   ],
   "events": [],

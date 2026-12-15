@@ -1,0 +1,17 @@
+{
+  "municipality_code": "07521",
+  "municipality_name": "三春町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.miharu.fukushima.jp/uploaded/attachment/16893.pdf",
+      "title": "グラウンドゴルフやり方",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(施設・日時・団体なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

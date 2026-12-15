@@ -8,10 +8,142 @@
       "relevant": false,
       "skip_reason": "推進委員の紹介記事(個人の経歴)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo20.pdf",
+      "title": "ひのスポ第20号",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo9.pdf",
+      "title": "ひのスポ第9号",
+      "relevant": false,
+      "skip_reason": "2021年1月発行で令和2年の報告(過去)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo12.pdf",
+      "title": "ひのスポ第12号",
+      "relevant": false,
+      "skip_reason": "2022年6月発行で令和4年度の予定(過去)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo13.pdf",
+      "title": "ひのスポ第13号",
+      "relevant": false,
+      "skip_reason": "2023年2月発行で令和4年度の活動報告(過去)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/bunka/sports/1018250.html",
+      "title": "スポーツ用具等の貸出について",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内(GG用具の貸出場所のみ。GGができる場所・日時の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://hino-playground.com/facility/ballfield",
+      "title": "球技場 - 日野市立多摩川グラウンドほか13施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "多摩平第一公園グラウンド",
+      "address": "日野市多摩平4-2",
+      "phone": "",
+      "inquiry_dept": "多摩平第一公園管理事務所",
+      "inquiry_phone": "042-583-9299",
+      "usage_note": "利用時間8時~16時(6月~8月のみ8時~18時)/年末年始休場/利用料金無料/日野市施設予約システムで事前予約。毎月第一日曜日及び3月下旬~4月上旬は地域開放日のため貸切不可",
+      "gg_evidence": "利用可能種目 ソフトボール、少年軟式野球、グラウンドゴルフ",
+      "pdf_url": "https://hino-playground.com/facility/ballfield",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "旭が丘中央公園グラウンド",
+      "address": "日野市旭が丘5-1-1",
+      "phone": "",
+      "inquiry_dept": "旭が丘中央公園地区センター管理事務所",
+      "inquiry_phone": "042-514-9229",
+      "usage_note": "利用時間8時~16時(6月~8月のみ8時~18時)/年末年始休場/利用料金無料/日野市施設予約システムで事前予約。毎月第一日曜日及び3月下旬~4月上旬は地域開放日のため貸切不可",
+      "gg_evidence": "利用可能種目 軟式野球、ソフトボール、グラウンドゴルフ",
+      "pdf_url": "https://hino-playground.com/facility/ballfield",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浅川スポーツ公園グラウンド",
+      "address": "日野市万願寺5-3-7",
+      "phone": "",
+      "inquiry_dept": "浅川スポーツ公園グラウンド管理事務所",
+      "inquiry_phone": "042-587-7745",
+      "usage_note": "利用時間8時~16時(4月~8月のみ8時~18時)/年末年始休場/利用料金4,000円/2時間/設備 多目的広場(人工芝68m×105m)/日野市施設予約システムで事前予約",
+      "gg_evidence": "利用可能種目 少年サッカー、一般サッカー、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://hino-playground.com/facility/ballfield",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北川原公園グラウンド",
+      "address": "日野市石田1-236",
+      "phone": "",
+      "inquiry_dept": "フクシ・エンタープライズ多摩支店",
+      "inquiry_phone": "042-514-9178",
+      "usage_note": "貸切利用は土日・祝日のみ9時~17時(10月~3月のみ9時~16時)、貸切利用できるのは日野市サッカー連盟所属の少年サッカー団体のみ/平日は公園施設として一般開放/利用料金無料/設備 少年サッカー場1面(40m×60m)",
+      "gg_evidence": "利用可能種目 少年サッカー、グラウンドゴルフ",
+      "pdf_url": "https://hino-playground.com/facility/ballfield",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東光寺グラウンド",
+      "address": "日野市栄町3-15(多摩川河川敷→堤内地)",
+      "phone": "",
+      "inquiry_dept": "フクシ・エンタープライズ多摩支店",
+      "inquiry_phone": "042-514-9178",
+      "usage_note": "利用時間8時~16時(6月~8月のみ8時~18時)/年末年始休場/利用料金無料/設備 軟式野球場1面/日野市施設予約システムで事前予約",
+      "gg_evidence": "利用可能種目 グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://hino-playground.com/facility/ballfield",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ、モルックの体験(平山小学校 校庭)",
+      "event_kind": "その他",
+      "date_text": "令和8年11月1日(日) 広報10月号",
+      "date_start": "2026-11-01",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "日野市立平山小学校 校庭",
+      "organizer": "日野市スポーツ推進委員会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "日野市産業スポーツ部 文化スポーツ課 スポーツ係",
+      "contact_phone": "042-514-8465",
+      "evidence": "令和8年11月1日(日) 広報10月号 会場:日野市立平山小学校 校庭 種目:グラウンド・ゴルフ、モルック",
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo20.pdf",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo20.pdf",
+      "note": "令和8年11月1日の平山小学校校庭の行は、見出し(体験会など)が本文から抜けていて行事名が確定できない。行事名・種別は会場・種目から付けた仮のもの"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo20.pdf",
+      "note": "スポーツ推進委員の自己紹介欄に「日野市グラウンド・ゴルフ協会理事」とあるが、団体の活動場所・日の記述は無く団体行にしない"
+    },
+    {
+      "pdf_url": "https://hino-playground.com/facility/ballfield",
+      "note": "同じ施設一覧の多摩川グラウンドの利用可能種目にグラウンドゴルフは無く行にしない。北川原公園グラウンドは貸切が少年サッカー団体のみで、利用可能種目にGGと書かれているが、実際の利用形態は施設へ要確認"
+    }
+  ]
 }

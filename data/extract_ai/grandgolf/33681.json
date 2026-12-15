@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kibichuo.lg.jp/site/kanko/5313.html",
+      "title": "かもがわ総合スポーツ公園 - 吉備中央町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,6 +41,17 @@
       "pdf_url": "https://www.town.kibichuo.lg.jp/soshiki/27/19540.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "かもがわ総合スポーツ公園 グラウンド・ゴルフ場",
+      "address": "吉備中央町上田東2360-3(かもがわ総合スポーツ公園管理事務所・町民体育館内)",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局総合スポーツ公園",
+      "inquiry_phone": "0867-34-1165",
+      "usage_note": "個人利用 1日あたり 町内一般210円・高校生以下110円、町外一般310円・高校生以下210円。年間利用 町内一般5,240円・高校生以下2,100円、町外一般5,240円・高校生以下3,140円。定休日 年末年始(12月28日~1月4日)・祝祭日・毎週月曜日",
+      "gg_evidence": "公認8ホールのグランドゴルフ場。",
+      "pdf_url": "https://www.town.kibichuo.lg.jp/site/kanko/5313.html",
+      "confidence": "high"
     }
   ],
   "events": [],

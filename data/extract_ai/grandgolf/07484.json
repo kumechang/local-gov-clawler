@@ -1,0 +1,22 @@
+{
+  "municipality_code": "07484",
+  "municipality_name": "鮫川村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.samegawa.fukushima.jp/kosodate-kyoiku/sports/sports-dantai/page001063.html",
+      "title": "特定非営利活動法人さめがわスポーツクラブ",
+      "relevant": false,
+      "skip_reason": "総合型スポーツクラブの紹介で、GG教室・GG大会は名前のみ(日時・場所なし)。2018年更新",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.vill.samegawa.fukushima.jp/kosodate-kyoiku/sports/sports-dantai/page001063.html",
+      "note": "定期教室に「グラウンドゴルフ教室」、イベントに「グラウンドゴルフ大会」とあるが、日時・場所の記載なし"
+    }
+  ]
+}

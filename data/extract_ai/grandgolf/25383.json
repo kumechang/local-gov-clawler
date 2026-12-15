@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000009046.html",
+      "title": "令和8年11月の行事予定(一覧表)|日野町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000008507.html",
+      "title": "令和7年11月の行事予定(一覧表)|日野町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -29,6 +43,28 @@
       "pdf_url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000004/4873/shiori.pdf",
       "confidence": "medium",
       "note": "大谷公園しおりの説明。施設の正式名称は本文の抜粋では確定できない"
+    },
+    {
+      "facility_name": "日野川ダムグラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "7日 | 土曜日 | 8時30分 | 日野川ダムグラウンド | 西大路地区 グラウンドゴルフ大会 | 西大路公民館",
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000009046.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "原グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "19日 | 木曜日 | 13時30分 | 原グラウンドゴルフ場 | 東桜谷地区 グラウンドゴルフ大会 | 東桜谷公民館",
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000009046.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -73,8 +109,97 @@
       "pdf_url": "https://www.town.shiga-hino.lg.jp/cmsfiles/contents/0000008/8727/11.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "event_name": "西大路地区 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月7日 土曜日 8時30分",
+      "date_start": "2026-11-07",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "日野川ダムグラウンド",
+      "organizer": "西大路公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "7日 | 土曜日 | 8時30分 | 日野川ダムグラウンド | 西大路地区 グラウンドゴルフ大会 | 西大路公民館",
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000009046.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "東桜谷地区 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月19日 木曜日 13時30分",
+      "date_start": "2026-11-19",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "原グラウンドゴルフ場",
+      "organizer": "東桜谷公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "19日 | 木曜日 | 13時30分 | 原グラウンドゴルフ場 | 東桜谷地区 グラウンドゴルフ大会 | 東桜谷公民館",
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000009046.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "西大路地区 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月8日 土曜日 9時00分",
+      "date_start": "2025-11-08",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "西大路公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "8日 | 土曜日 | 9時00分 | 西大路地区 グラウンドゴルフ大会 | 西大路公民館",
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000008507.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "東桜谷地区 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月22日 土曜日 9時30分",
+      "date_start": "2025-11-22",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "原区グラウンドゴルフ場",
+      "organizer": "東桜谷公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "22日 | 土曜日 | 9時30分 | 原区グラウンドゴルフ場 | 東桜谷地区 グラウンドゴルフ大会 | 東桜谷公民館",
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000008507.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000008507.html",
+      "note": "西大路地区GG大会(2025-11-08)の行は場所の列が欠けており(時間の次が内容)、会場が確定できないため venue は空"
+    },
+    {
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000008507.html",
+      "note": "「西桜谷地区 健康ゴルフ」(朝日野カントリー倶楽部)はグラウンドゴルフではないため行にしない"
+    }
+  ]
 }

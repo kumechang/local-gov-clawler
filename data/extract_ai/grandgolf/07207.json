@@ -8,9 +8,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawa_groundgolf.pdf",
+      "title": "【開催要項】グラウンドゴルフ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/sports/1014939/1016460.html",
+      "title": "第59回(令和8年度)須賀川市民スポーツ大会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "須賀川市民スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第59回須賀川市民スポーツ大会グラウンド・ゴルフの会場",
+      "gg_evidence": "グラウンド・ゴルフ | 10月16日(金曜) | 一般(男子・女子) | 市民スポーツ広場",
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/sports/1014939/1016460.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第59回須賀川市民スポーツ大会 グラウンド・ゴルフ",
@@ -32,8 +58,33 @@
       "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawasportstaikai_kyougiitiran2.pdf",
       "confidence": "medium",
       "note": "開催競技一覧の表。申込先の担当者の携帯電話は個人の連絡先のため省略。令和8年度(第59回)"
+    },
+    {
+      "event_name": "第59回須賀川市民スポーツ大会 グラウンドゴルフ競技",
+      "event_kind": "大会",
+      "date_text": "令和8年10月16日(金) 予備日20日(火)",
+      "date_start": "2026-10-16",
+      "date_end": "2026-10-16",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "須賀川市民スポーツ広場",
+      "organizer": "須賀川市・須賀川市スポーツ協会(主管 須賀川グラウンド・ゴルフ協会)",
+      "target": "須賀川市民",
+      "fee": "1人600円",
+      "entry": "別紙申込書に記入し郵送または持参",
+      "deadline": "令和8年9月17日必着",
+      "contact_dept": "須賀川市スポーツ協会(生涯学習スポーツ課内)",
+      "contact_phone": "0248-88-9176",
+      "evidence": "4、 日 時 令和8年10月16日金 予備日20日(火)",
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawa_groundgolf.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawa_groundgolf.pdf",
+      "note": "PDFはOCRで誤字あり(日付・会場は2回出る本文と市のHTML一覧の表の「10月16日(金曜)|市民スポーツ広場」で一致)。申込先は個人名のため省略"
+    }
+  ]
 }

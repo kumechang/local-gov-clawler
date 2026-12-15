@@ -1,0 +1,43 @@
+{
+  "municipality_code": "20212",
+  "municipality_name": "大町市",
+  "documents": [
+    {
+      "pdf_url": "https://omachi-sports.jp/event/",
+      "title": "大会・教室情報 – 大町市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第8回さつき杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月9日(火) 9:00~11:30",
+      "date_start": "2026-06-09",
+      "date_end": "2026-06-09",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "第二屋内運動場他",
+      "organizer": "大町市スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第8回さつき杯グラウンドゴルフ大会 | 6月9日(火) 9:00~11:30 | 第二屋内運動場他",
+      "pdf_url": "https://omachi-sports.jp/event/",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://omachi-sports.jp/event/",
+      "note": "『グラウンドゴルフ教室』の項目は日付が2023年4月10日(過去)で日程の記載なし。さつき杯の年は『2026年度スポーツ大会(予定)』の見出しと曜日(6/9=火)から2026年と補った"
+    }
+  ]
+}

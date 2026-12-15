@@ -15,9 +15,56 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf",
+      "title": "令和7年度 地域交流グラウンドゴルフ大会の様子・結果発表【令和7年11月8日開催】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/27532.pdf",
+      "title": "令和6年度 地域交流グラウンドゴルフ大会の様子・結果発表【令和6年11月9日開催】",
+      "relevant": false,
+      "skip_reason": "過去(2024年)の大会結果",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/23702.pdf",
+      "title": "令和5年度 地域交流グラウンドゴルフ大会の様子・結果発表【令和5年11月11日開催】",
+      "relevant": false,
+      "skip_reason": "過去(2023年)の大会結果",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/11224.pdf",
+      "title": "元年度グラウンドゴルフ大会の様子【令和元年10月26日開催】",
+      "relevant": false,
+      "skip_reason": "過去(2019年)の大会結果",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/11237.pdf",
+      "title": "平成30年度グラウンドゴルフ大会の様子【平成30年10月27日開催】",
+      "relevant": false,
+      "skip_reason": "過去(2018年)の大会結果",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "玉原総合運動公園 芝生運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和7年11月8日 地域交流グラウンドゴルフ大会の会場",
+      "gg_evidence": "玉原総合運動公園 芝生運動場にて、玉野市コミュニティ協議会主催の地域交流グラウンドゴルフ大会が開催されました。",
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "令和8年度地域交流グラウンドゴルフ大会",
@@ -81,8 +128,33 @@
       "pdf_url": "https://www.city.tamano.lg.jp/site/community/15991.html",
       "confidence": "high",
       "note": "開催報告。230名参加。会場は抜粋に無い"
+    },
+    {
+      "event_name": "令和7年度 玉野市コミュニティ協議会 地域交流グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月8日(土)",
+      "date_start": "2025-11-08",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "玉原総合運動公園 芝生運動場",
+      "organizer": "玉野市コミュニティ協議会",
+      "target": "各地域間・世代間(参加者256名)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "玉野市コミュニティ協議会主催の地域交流グラウンドゴルフ大会が開催されました。",
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf",
+      "note": "結果発表の資料で、開催済みの大会(2025-11-08)。申込・締切・料金の記載なし。入賞者名は個人名のため載せていない"
+    }
+  ]
 }

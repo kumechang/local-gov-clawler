@@ -1,0 +1,22 @@
+{
+  "municipality_code": "13210",
+  "municipality_name": "小金井市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.koganei.lg.jp/kurashi/455/040420sportkaigi.files/040214zenpen.pdf",
+      "title": "令和3年度第1回資料 前編(令和4年2月14日開催分)",
+      "relevant": false,
+      "skip_reason": "会議資料。平成30・令和元年度の実績表(グラウンドゴルフ大会 上水公園運動施設グラウンド)で過去、表も崩れている",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.koganei.lg.jp/kurashi/455/040420sportkaigi.files/040214zenpen.pdf",
+      "note": "過去(2018〜2019年度)の市民体育祭等の実績表に「グラウンドゴルフ大会」と上水公園運動施設グラウンドが並ぶが、行と会場の対応が崩れていて確定できず、期間外でもあるため行にしない"
+    }
+  ]
+}

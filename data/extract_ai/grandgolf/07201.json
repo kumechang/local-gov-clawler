@@ -1,0 +1,67 @@
+{
+  "municipality_code": "07201",
+  "municipality_name": "福島市",
+  "documents": [
+    {
+      "pdf_url": "https://www.sportspc.jp/",
+      "title": "福島市スポーツ振興公社",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "十六沼公園",
+      "address": "福島市大笹生字爼板山341番地",
+      "phone": "024-558-6151",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間9時~21時。休館日は施設ごとに異なる(スポーツ広場は12月1日~3月19日など)",
+      "gg_evidence": "軟式野球 グランドゴルフ 木球 ゲートボール テニス フットサル ハンドボール 住所 福島市大笹生字爼板山341番地",
+      "pdf_url": "https://www.sportspc.jp/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "荒川運動公園",
+      "address": "福島市柳町先ほか",
+      "phone": "024-539-5500",
+      "inquiry_dept": "国体記念体育館",
+      "inquiry_phone": "024-539-5500",
+      "usage_note": "休館日 12月1日~3月31日",
+      "gg_evidence": "ソフトボール サッカー 軟式野球 グランドゴルフ 木球 ゲートボール ドローン 住所 福島市柳町先ほか",
+      "pdf_url": "https://www.sportspc.jp/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "須川運動公園",
+      "address": "福島市笹木野字表屋敷12番地の4先ほか",
+      "phone": "024-539-5500",
+      "inquiry_dept": "国体記念体育館",
+      "inquiry_phone": "024-539-5500",
+      "usage_note": "休館日 12月1日~3月31日",
+      "gg_evidence": "サッカー グランドゴルフ 木球 ゲートボール 住所 福島市笹木野字表屋敷12番地の4先ほか",
+      "pdf_url": "https://www.sportspc.jp/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "蓬莱中央公園",
+      "address": "福島市蓬莱町48番地ほか",
+      "phone": "024-567-5617",
+      "inquiry_dept": "南体育館",
+      "inquiry_phone": "024-567-5617",
+      "usage_note": "休館日 12月1日~3月31日",
+      "gg_evidence": "軟式野球 グランドゴルフ 木球 ゲートボール サッカー 住所 福島市蓬莱町48番地ほか",
+      "pdf_url": "https://www.sportspc.jp/",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.sportspc.jp/",
+      "note": "施設の利用種目一覧にグランドゴルフがある4施設を行にした(GG専用コースかは不明)。施設ごとの利用種目は名称の次に並ぶ一覧で対応を確認"
+    }
+  ]
+}

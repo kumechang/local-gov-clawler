@@ -8,6 +8,24 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/page/35046.html",
+      "title": "令和8年度 第69回鳥取市民スポーツ大会",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6136.html",
+      "title": "令和7年度 第68回鳥取市民スポーツ大会",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "title": "スポーツ施設の利用可能時間等について",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +40,103 @@
       "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/5786.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "市民スポーツ広場グラウンドゴルフ場",
+      "address": "千代川緑地",
+      "phone": "",
+      "inquiry_dept": "美保球場管理事務所",
+      "inquiry_phone": "(0857)26-0888",
+      "usage_note": "2面。6時~19時。一般300円/時間、小・中学生・高齢者150円/時間、障がい者等無料。12月29日~1月3日休場",
+      "gg_evidence": "グラウンドゴルフ場 | 市民スポーツ広場グラウンドゴルフ場 | 千代川緑地 | 2面 | 6時~19時",
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "白兎グラウンドゴルフ場",
+      "address": "伏野",
+      "phone": "",
+      "inquiry_dept": "白兎グラウンドゴルフ場",
+      "inquiry_phone": "(0857)59-2220",
+      "usage_note": "多目的広場兼用コース3コース。8時15分~17時。12月31日~1月3日休場",
+      "gg_evidence": "グラウンドゴルフ場 | 白兎グラウンドゴルフ場 | 伏野 | 多目的広場兼用コース3コース | 8時15分~17時",
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "湖山池公園「お花畑ゾーン」グラウンドゴルフ場",
+      "address": "湖山町南三丁目",
+      "phone": "",
+      "inquiry_dept": "鳥取グリーン",
+      "inquiry_phone": "(0857)28-5090",
+      "usage_note": "8コース。9時~19時。無料",
+      "gg_evidence": "グラウンドゴルフ場 | 湖山池公園「お花畑ゾーン」グラウンドゴルフ場 | 湖山町南三丁目 | 8コース | 9時~19時 | 無料",
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "青谷町グラウンドゴルフ場",
+      "address": "青谷町善田34-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会青谷町分室",
+      "inquiry_phone": "(0857)30-8697",
+      "usage_note": "野外施設。7時~19時。料金は「別紙の4参照」。12月29日~1月3日休場",
+      "gg_evidence": "グラウンドゴルフ場 | 青谷町グラウンドゴルフ場 | 青谷町善田34-1 | 野外施設 | 7時~19時",
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第69回鳥取市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "6月21日 (日曜日) 9時00分(予備日 6月28日(日曜日))",
+      "date_start": "2026-06-21",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "白兎グラウンド・ゴルフ場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会生涯学習・スポーツ課鳥取市スポーツ協会",
+      "contact_phone": "0857-20-3363",
+      "evidence": "グラウンド・ゴルフ | 白兎グラウンド・ゴルフ場 | 6月21日 (日曜日) | 9時00分",
+      "pdf_url": "https://www.city.tottori.lg.jp/page/35046.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第68回鳥取市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "6月22日(日曜日) 9時00分(予備日 6月29日(日曜日))",
+      "date_start": "2025-06-22",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "白兎グラウンド・ゴルフ場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会生涯学習・スポーツ課鳥取市スポーツ協会",
+      "contact_phone": "0857-20-3363",
+      "evidence": "グラウンド・ゴルフ | 白兎グラウンド・ゴルフ場 | 6月22日(日曜日) | 9時00分",
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6136.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/page/35046.html",
+      "note": "第69回ページ(令和8年度)の日程表の見出しに『第68回鳥取市民スポーツ大会 大会結果』『令和8年度第68回』と回の表記ゆれがある。日付と曜日(2026年6月21日=日)は令和8年度に合うため第69回の行にしたが、念のため確認が要る。"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
+      "note": "施設一覧は本文の抜粋。『運動場』『スポーツ広場』などの表の利用種目欄にGGがあるかは抜粋からは確認できないため、GG専用の表(グラウンドゴルフ場)の4行だけを行にした。"
+    }
+  ]
 }

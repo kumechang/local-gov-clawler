@@ -1,0 +1,55 @@
+{
+  "municipality_code": "12409",
+  "municipality_name": "芝山町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shibayama.lg.jp/0000006678.html",
+      "title": "「グラウンドゴルフ大会」開催 | 千葉県芝山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "芝山町スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ大会の会場(2026年11月18日開催)",
+      "gg_evidence": "11月18日、芝山町スポーツ広場において「グラウンドゴルフ大会」が開催。",
+      "pdf_url": "https://www.town.shibayama.lg.jp/0000006678.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月18日",
+      "date_start": "2026-11-18",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "芝山町スポーツ広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "芝山町役場 総務課情報公聴係",
+      "contact_phone": "0479-77-3921",
+      "evidence": "11月18日、芝山町スポーツ広場において「グラウンドゴルフ大会」が開催。",
+      "pdf_url": "https://www.town.shibayama.lg.jp/0000006678.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.shibayama.lg.jp/0000006678.html",
+      "note": "日付は『11月18日』のみ。ページの初版公開日が2026年11月18日のため2026年と判断(開催報告ページ)。"
+    }
+  ]
+}

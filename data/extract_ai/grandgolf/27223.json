@@ -1,0 +1,145 @@
+{
+  "municipality_code": "27223",
+  "municipality_name": "門真市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/material/files/group/50/guraundo.pdf",
+      "title": "大会要項 (PDFファイル: 577.2KB)",
+      "relevant": false,
+      "skip_reason": "2023年度(令和5年度)の大会要項(過去資料)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/material/files/group/50/guraundogoruhu.pdf",
+      "title": "大会要項 (PDFファイル: 235.8KB)",
+      "relevant": false,
+      "skip_reason": "2024年度(令和6年度)の大会要項(過去資料)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/event/36556.html",
+      "title": "令和7(2025)年度 かどま市スポーツレクリエーションフェスティバル2025/門真市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/event/40418.html",
+      "title": "🍁かどま市スポーツレクリエーションフェスティバル2026/門真市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/24680.html",
+      "title": "令和5(2023)年度 かどま市スポーツレクリエーションフェスティバル2023/門真市",
+      "relevant": false,
+      "skip_reason": "2023・2024年度のフェスティバル(過去資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/32015.html",
+      "title": "令和6(2024)年度 かどま市スポーツレクリエーションフェスティバル2024/門真市",
+      "relevant": false,
+      "skip_reason": "2023・2024年度のフェスティバル(過去資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/36315.html",
+      "title": "令和7(2025)年度 かどま市スポーツレクリエーションフェスティバル2025/門真市",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(行は代表URLに記載)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/40419.html",
+      "title": "🍁かどま市スポーツレクリエーションフェスティバル2026/門真市",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(行は代表URLに記載)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/36314.html",
+      "title": "令和7(2025)年度 かどま市スポーツレクリエーションフェスティバル2025/門真市",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(行は代表URLに記載)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/31835.html",
+      "title": "令和6(2024)年度 かどま市スポーツレクリエーションフェスティバル2024/門真市",
+      "relevant": false,
+      "skip_reason": "2023・2024年度のフェスティバル(過去資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/24596.html",
+      "title": "令和5(2023)年度 かどま市スポーツレクリエーションフェスティバル2023/門真市",
+      "relevant": false,
+      "skip_reason": "2023・2024年度のフェスティバル(過去資料)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ体験(かどま市スポーツ・レクリエーションフェスティバル)",
+      "event_kind": "体験会",
+      "venue": "門真市民プラザ(門真市大字北島546)",
+      "organizer": "門真市グラウンドゴルフ連盟",
+      "target": "なし",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民文化部 生涯学習課 スポーツ振興グループ",
+      "contact_phone": "06-6902-7195",
+      "confidence": "high",
+      "date_text": "令和7(2025)年11月9日(日曜日) 午前10時~午後3時(グラウンドゴルフ体験は午後1時から)",
+      "date_start": "2025-11-09",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "evidence": "グラウンドゴルフ体験 午後1時から | なし | なし | 門真市グラウンドゴルフ連盟",
+      "pdf_url": "https://www.city.kadoma.osaka.jp/event/36556.html"
+    },
+    {
+      "event_name": "グラウンドゴルフ体験(かどま市スポーツ・レクリエーションフェスティバル)",
+      "event_kind": "体験会",
+      "venue": "門真市民プラザ(門真市大字北島546)",
+      "organizer": "門真市グラウンドゴルフ連盟",
+      "target": "なし",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民文化部 生涯学習課 スポーツ振興グループ",
+      "contact_phone": "06-6902-7195",
+      "confidence": "high",
+      "date_text": "令和8(2026)年11月8日(日曜日) 午前10時~午後3時(グラウンドゴルフ体験は午後1時から)",
+      "date_start": "2026-11-08",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "evidence": "グラウンドゴルフ体験 午後1時から | なし | なし | 門真市グラウンドゴルフ連盟",
+      "pdf_url": "https://www.city.kadoma.osaka.jp/event/40418.html"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "門真市グラウンドゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ体験 午後1時から | なし | なし | 門真市グラウンドゴルフ連盟",
+      "pdf_url": "https://www.city.kadoma.osaka.jp/event/40418.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/event/36556.html",
+      "note": "2025年は雨天のため「グラウンド種目は中止」とあり、グラウンドゴルフ体験が実施されたか本文から確定できない(体験の会場が体育館かグラウンドかも不明)。"
+    }
+  ]
+}

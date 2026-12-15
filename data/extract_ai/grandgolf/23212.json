@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/1gatsugyojiyotei.pdf",
+      "title": "総合運動公園内行事予定表(1月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "title": "総合運動公園内行事予定表(12月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -74,6 +88,28 @@
       "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/anjo-west-gg.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "多目的グラウンド(安城市体育施設)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "行事予定表に安城市グラウンドゴルフ協会の月例会等が入っている",
+      "gg_evidence": "月例会 8:00 12:30 多目的グラウンド 全面 安城市グラウンドゴルフ協会 100",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "野球場(安城市体育施設)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "行事予定表にJAあいち中央年金友の会のグラウンド・ゴルフ大会が入っている",
+      "gg_evidence": "JAあいち中央年金友の会第30回グラウンド・ゴルフ中央大会(予備日12/24)",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -160,8 +196,156 @@
       "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/11gatsugyojiyotei.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "event_name": "JAあいち中央年金友の会第30回グラウンド・ゴルフ中央大会",
+      "event_kind": "大会",
+      "date_text": "4 金 7:00〜15:00(予備日12/24)",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-04",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "野球場",
+      "organizer": "JAあいち中央年金友の会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "JAあいち中央年金友の会第30回グラウンド・ゴルフ中央大会(予備日12/24)",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "郵友グラウンド・ゴルフ大会(11/23の予備日)",
+      "event_kind": "大会",
+      "date_text": "6 日 8:00〜12:30",
+      "date_start": "2026-12-06",
+      "date_end": "2026-12-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "多目的グラウンド",
+      "organizer": "安城グラウンドゴルフ郵友会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "郵友グラウンド・ゴルフ大会(11/23の予備日)",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "安城市グラウンドゴルフ協会 月例会",
+      "event_kind": "大会",
+      "date_text": "9 水 8:00〜12:30",
+      "date_start": "2026-12-09",
+      "date_end": "2026-12-09",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "多目的グラウンド",
+      "organizer": "安城市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "月例会 8:00 12:30 多目的グラウンド 全面 安城市グラウンドゴルフ協会 100",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "安城市グラウンドゴルフ協会 後期協会杯",
+      "event_kind": "大会",
+      "date_text": "16 水 8:00〜12:30(予備日1/6)",
+      "date_start": "2026-12-16",
+      "date_end": "2026-12-16",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "多目的グラウンド",
+      "organizer": "安城市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "後期協会杯(予備日1/6) 8:00 12:30 多目的グラウンド 全面 安城市グラウンドゴルフ協会 100",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "安城市グラウンドゴルフ協会 碧信杯か月例会(予備日)",
+      "event_kind": "大会",
+      "date_text": "23 水 8:00〜12:30(10/21か12/9の予備日)",
+      "date_start": "2026-12-23",
+      "date_end": "2026-12-23",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "多目的グラウンド",
+      "organizer": "安城市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "碧信杯か月例会(10/21か12/9の予備日) 8:00 12:30 多目的グラウンド 全面 安城市グラウンドゴルフ協会 100",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "安城市グラウンドゴルフ協会 月例会",
+      "event_kind": "大会",
+      "date_text": "13 水 8:00〜12:30(予備日1/27)",
+      "date_start": "2027-01-13",
+      "date_end": "2027-01-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "多目的グラウンド",
+      "organizer": "安城市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "月例会(予備日1/27) 8:00 12:30 多目的グラウンド 全面 安城市グラウンドゴルフ協会 100",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/1gatsugyojiyotei.pdf",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "安城市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "多目的グラウンド",
+      "activity_schedule": "月例会(例: 12/9、1/13 水曜 8:00〜12:30)、後期協会杯",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "月例会 8:00 12:30 多目的グラウンド 全面 安城市グラウンドゴルフ協会 100",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "high"
+    },
+    {
+      "org_name": "安城グラウンドゴルフ郵友会",
+      "org_kind": "クラブ",
+      "activity_place": "多目的グラウンド",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "多目的グラウンド 全面 安城グラウンドゴルフ郵友会 100",
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
+      "note": "1/6の「後期協会杯(12/16の予備日)」・12/24の「JA…グラウンド・ゴルフ中央大会(12/4の予備日)」・1/27の「月例会(1/13の予備日)」は予備日の記載のため、元の開催日の行にまとめた。12/23「碧信杯か月例会(10/21か12/9の予備日)」と12/6「郵友…大会(11/23の予備日)」は、元の日が過ぎた予備日の枠で、実際に開催されたかは不明。施設の正式名(総合運動公園内か)は表題以外に記載がなく、施設の行は名称のみ"
+    }
+  ]
 }

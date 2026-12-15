@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sayama.saitama.jp/shisei/shisetsu/kominkan/sayamadai/kakonodayori/tayori202005.html",
+      "title": "2014~2019年度の狭山台公民館・地区センターだより",
+      "relevant": false,
+      "skip_reason": "2014〜2019年度の過去の公民館だより目次(2024年以前)。GG大会・実習会の記載はあるが過去",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

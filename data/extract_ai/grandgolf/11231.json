@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/sposuidayori43.pdf",
+      "title": "スポーツ推進委員だより 第43号(令和5年3月発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "過去(2022年度)の資料。シルバーレク大会2022-09-25・シルバーニュースポーツ教室の実施報告"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/dai34.pdf",
+      "title": "スポーツ推進委員だより 第34号(平成29年3月発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "過去(2016年度)の資料"
     }
   ],
   "facilities": [

@@ -1,0 +1,152 @@
+{
+  "municipality_code": "43210",
+  "municipality_name": "菊池市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1248/18650.html",
+      "title": "令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催します!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1249/18650.html",
+      "title": "令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催します!",
+      "relevant": true,
+      "skip_reason": "同一ページの別URL(行は view/1248/18650.html に代表)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1444/18650.html",
+      "title": "令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催します!",
+      "relevant": true,
+      "skip_reason": "同一ページの別URL(行は view/1248/18650.html に代表)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1163/15298.html",
+      "title": "「九州身体障害者グラウンド・ゴルフ大会」に初出場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1164/15298.html",
+      "title": "「九州身体障害者グラウンド・ゴルフ大会」に初出場",
+      "relevant": true,
+      "skip_reason": "同一ページの別URL(行は view/1163/15298.html に代表)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1024/1214.html",
+      "title": "菊池市営都市公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "菊池ふれあい清流公園 芝生広場(A・B・C)",
+      "address": "〒861-1307 菊池市片角",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会社会体育課",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "グラウンドゴルフ1面 1時間につき100円(別途消費税、市外在住者は2倍)。開放時間 7時から19時まで(4月~9月)、8時から17時まで(10月~3月)(原則として火曜日・木曜日・土曜日・日曜日)",
+      "gg_evidence": "菊池ふれあい清流公園 〒861-1307 菊池市片角 | 芝生広場(A・B・C) | グラウンドゴルフ",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1024/1214.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "憩いの森公園 集いの広場(芝生広場)",
+      "address": "〒861-1201 菊池市泗水町吉富317-4",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会泗水公民館",
+      "inquiry_phone": "0968-38-2258",
+      "usage_note": "グラウンドゴルフ1面 1時間につき100円(別途消費税、市外在住者は2倍)。開放時間 7時から19時まで(4月~9月)、8時から17時まで(10月~3月)(原則として火曜日・木曜日・土曜日・日曜日)",
+      "gg_evidence": "憩いの森公園(※) 〒861-1201 菊池市泗水町吉富317-4 | 集いの広場(芝生広場) | グラウンドゴルフ",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1024/1214.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "菊池公園 多目的広場",
+      "address": "〒861-1308 菊池市亘493番地2",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会社会体育課",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "菊池公園の利用料金表に「グラウンドゴルフ1面 1時間につき100円」(別途消費税、市外在住者は2倍)。多目的グラウンドの開放時間 8時から22時まで",
+      "gg_evidence": "野球場1面 | 1時間につき | 500円 グラウンドゴルフ1面 | 1時間につき | 100円",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1024/1214.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "令和8年度菊池市民スポーツフェスティバル グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月12日(月・祝) 受付:8:30~ 開会:9:00",
+      "date_start": "2026-10-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "多目的グラウンド・七城グラウンド・泗水グラウンド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "菊池市教育委員会社会体育課もしくは各公民館までご持参のうえお申込みください。",
+      "deadline": "令和8年9月25日(金)まで",
+      "contact_dept": "菊池市教育委員会社会体育課内 菊池市スポーツ協会",
+      "contact_phone": "0968-25-7234",
+      "evidence": "1グラウンドゴルフ(多目的グラウンド・七城グラウンド・泗水グラウンド)",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1248/18650.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第21回熊本県障がい者グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月23日",
+      "date_start": "2025-05-23",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "県民運動公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "去る5月23日に県民運動公園で開催された「第21回熊本県障がい者グラウンド・ゴルフ大会」において、",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1163/15298.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第18回九州身体障害者グラウンド・ゴルフ大会(大分大会)",
+      "event_kind": "大会",
+      "date_text": "11月28日",
+      "date_start": "2025-11-28",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "大分県別府市",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "九州大会は11月28日に大分県別府市で開催され、各県から勝ち抜いたチームによる熱戦が繰り広げられます。",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1163/15298.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1163/15298.html",
+      "note": "2件の大会の年は本文に書かれていない。記事の日付(2025年09月25日)と『去る5月23日』『11月28日に…開催され(今後)』から2025年と補った(曜日の記載なし)。"
+    }
+  ]
+}

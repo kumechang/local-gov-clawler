@@ -1,0 +1,112 @@
+{
+  "municipality_code": "41425",
+  "municipality_name": "白石町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "title": "白石町ホームページ |スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/manabu/shougai_gakushuu/hotto_ariake.html",
+      "title": "白石町ホームページ |ほっと白石クラブ(総合型地域スポーツクラブ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "ふくどみマイランド公園(イベント広場)",
+      "address": "佐賀県杵島郡白石町大字八平432番地及び434番地",
+      "phone": "0952-87-2262",
+      "inquiry_dept": "福富公民館",
+      "inquiry_phone": "0952-87-2149",
+      "usage_note": "芝生でグラウンドゴルフなどができるイベント広場。予約受付は福富公民館。",
+      "gg_evidence": "芝生でグラウンドゴルフなどができるイベント広場があります。",
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "河口堰運動広場",
+      "address": "佐賀県杵島郡白石町大字福富2863番地",
+      "phone": "",
+      "inquiry_dept": "福富公民館",
+      "inquiry_phone": "0952-87-2149",
+      "usage_note": "六角川河口堰のそばの広場。グラウンドゴルフの練習や大会に利用されている。予約受付は福富公民館。",
+      "gg_evidence": "グラウンドゴルフの練習や大会に利用されています。",
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "有明ふれあい運動公園",
+      "address": "佐賀県杵島郡白石町大字坂田327番地",
+      "phone": "",
+      "inquiry_dept": "有明公民館",
+      "inquiry_phone": "0954-65-3135",
+      "usage_note": "有明中学校南側の照明完備のグラウンド。野球(硬式不可)、ソフトボールまたはグラウンドゴルフの利用が盛ん。予約受付は有明公民館。",
+      "gg_evidence": "野球(硬式不可)、ソフトボールまたは、グラウンドゴルフの利用が盛んです。",
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "新明グラウンド",
+      "address": "佐賀県杵島郡白石町大字新明2812番地",
+      "phone": "",
+      "inquiry_dept": "有明公民館",
+      "inquiry_phone": "0954-65-3135",
+      "usage_note": "むつごろうカントリークラブ西側のグラウンド。野球(硬式不可)、ソフトボールまたはグラウンドゴルフの利用が盛ん。予約受付は有明公民館。",
+      "gg_evidence": "野球(硬式不可)、ソフトボールまたはグラウンドゴルフの利用が盛んです。",
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "稲佐山運動公園",
+      "address": "佐賀県杵島郡白石町大字辺田",
+      "phone": "",
+      "inquiry_dept": "有明公民館",
+      "inquiry_phone": "0954-65-3135",
+      "usage_note": "稲佐山中腹のグラウンド。野球(硬式可)又はグラウンドゴルフの利用が盛ん。予約受付は有明公民館。",
+      "gg_evidence": "野球(硬式可)又はグラウンドゴルフの利用が盛んです。",
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "白石中央公園多目的運動広場(白石町総合運動場)",
+      "address": "",
+      "phone": "0952-84-6925",
+      "inquiry_dept": "白石公民館(総合センター内)",
+      "inquiry_phone": "0952-84-6925",
+      "usage_note": "陸上競技、サッカー、ソフトボール、グラウンドゴルフ、少年野球などに使用できる。利用予約は白石公民館で1ヵ月前の1日からできる。ソフトボール1面につき1時間200円。",
+      "gg_evidence": "陸上競技、サッカー(大人用1面、もしくは子ども用3面)、ソフトボール(4面)、グラウンドゴルフ、少年野球などに使用できます。",
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "ほっと白石クラブ グラウンドゴルフサークル",
+      "org_kind": "その他",
+      "activity_place": "ふれあい郷 芝広場",
+      "activity_schedule": "8:30~11:00 毎週水・土曜日(夏休みあり)",
+      "contact_dept": "ほっと白石クラブ事務局(白石町交流館 有明公民館係)",
+      "contact_phone": "0954-65-3135",
+      "evidence": "●ふれあい郷 芝広場 8:30~11:00 (毎週水・土曜日)※夏休みあり",
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/manabu/shougai_gakushuu/hotto_ariake.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/shisetsu/_1743.html",
+      "note": "白石中央公園多目的運動広場は項目内に住所の記載がなく address を空にした。ふれあい郷の芝広場(ほっと白石クラブの活動場所)は施設としての所在地・利用案内がこのページに無く、施設の行にしていない"
+    },
+    {
+      "pdf_url": "https://www.town.shiroishi.lg.jp/jyuumin/manabu/shougai_gakushuu/hotto_ariake.html",
+      "note": "「グラウンドゴルフ交流大会」の参加費の記載はあるが、日付・会場が無く行事の行にしていない"
+    }
+  ]
+}

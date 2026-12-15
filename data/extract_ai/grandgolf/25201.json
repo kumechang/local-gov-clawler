@@ -15,6 +15,69 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/gennmennpdf.pdf",
+      "title": "大津大石淀グラウンド・ゴルフ場使用料減免申請書",
+      "relevant": false,
+      "skip_reason": "様式(申請書)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/shiyoryonogenmen.pdf",
+      "title": "大津市グラウンド・ゴルフ場使用料の減免",
+      "relevant": false,
+      "skip_reason": "審査基準整理票(条例の条文)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/shiyonokyoka.pdf",
+      "title": "大津市グラウンド・ゴルフ場の使用の許可",
+      "relevant": false,
+      "skip_reason": "審査基準整理票(条例の条文)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/shiyoryonofukanpu.pdf",
+      "title": "大津市グラウンド・ゴルフ場使用料の不還付",
+      "relevant": false,
+      "skip_reason": "審査基準整理票(条例の条文)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/siyouryouhayami.pdf",
+      "title": "使用料早見表",
+      "relevant": false,
+      "skip_reason": "料金表のみ(施設の行は施設ページに集約)",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/kashikiri20261207.pdf",
+      "title": "専用使用(貸切)の予約状況表",
+      "relevant": false,
+      "skip_reason": "予約状況表(予約システム的な資料・イベント情報でない)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/soshiki/010/2405/g/shisetsu/c/63158.html",
+      "title": "大津大石淀グラウンド・ゴルフ場/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/soshiki/010/2405/g/kokai/1387689701704.html",
+      "title": "審査基準・標準処理期間の公表 スポーツ課/大津市",
+      "relevant": false,
+      "skip_reason": "条例・審査基準の一覧",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/shisei/c/s/f/ps/g/63395.html",
+      "title": "大津大石淀グラウンド・ゴルフ場/大津市(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(施設行は上のURLに集約)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,6 +104,17 @@
       "pdf_url": "https://www.city.otsu.lg.jp/sc/s/sh/c/67776.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "大津大石淀グラウンド・ゴルフ場",
+      "address": "大津市大石淀町737番地の6",
+      "phone": "077-536-3200",
+      "inquiry_dept": "大津大石淀グラウンド・ゴルフ場管理棟",
+      "inquiry_phone": "077-536-3200",
+      "usage_note": "4コース32ホール。9時~17時まで(16時最終受付)、休館日は毎週水曜・年末年始(12月29日から1月3日まで)。専用使用(貸切)は事前予約、個人・グループは申込不要。使用料は個人使用で一般700円・中学生等350円(大津市民)",
+      "gg_evidence": "大津大石淀グラウンド・ゴルフ場をご案内します。全コース天然芝で整備されたコースとなっています。",
+      "pdf_url": "https://www.city.otsu.lg.jp/soshiki/010/2405/g/shisetsu/c/63158.html",
+      "confidence": "high"
     }
   ],
   "events": [],

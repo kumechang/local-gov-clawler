@@ -1,0 +1,45 @@
+{
+  "municipality_code": "18483",
+  "municipality_name": "おおい町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ohi.fukui.jp/object/object13/p25970.html",
+      "title": "【大島公民館】グラウンドゴルフ教室の開催について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.ohi.fukui.jp/object/object13/p25970_d/fil/1.pdf",
+      "title": "グラウンドゴルフ教室チラシ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "大島公民館 グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "令和9年2月7日(日) 13:30~16:30",
+      "date_start": "2027-02-07",
+      "date_end": "2027-02-07",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "はまかぜ交流センター し~まいる",
+      "organizer": "大島公民館",
+      "target": "おおい町にお住まいの方。",
+      "fee": "100円",
+      "entry": "大島公民館(はまかぜ交流センター内)まで電話等で申込みください。",
+      "deadline": "令和9年1月22日(金)",
+      "contact_dept": "おおい町立大島公民館",
+      "contact_phone": "0770-77-3011",
+      "evidence": "大島公民館の「グラウンドゴルフ教室」が",
+      "pdf_url": "https://www.town.ohi.fukui.jp/object/object13/p25970.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

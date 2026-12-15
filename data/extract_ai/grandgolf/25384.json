@@ -1,0 +1,36 @@
+{
+  "municipality_code": "25384",
+  "municipality_name": "竜王町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ryuoh.shiga.jp/life/sports/shakai_taiiku_bihin/01ground_golf.pdf",
+      "title": "グラウンド・ゴルフ",
+      "relevant": false,
+      "skip_reason": "ルール解説(日本グラウンド・ゴルフ協会監修)。場所・日時の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.ryuoh.shiga.jp/life/education/sofugawakouen_riyou.html",
+      "title": "竜王町祖父川公園の利用",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "竜王町祖父川公園",
+      "address": "竜王町薬師地先(祖父川河川敷)",
+      "phone": "0748-58-3711",
+      "inquiry_dept": "竜王町教育委員会事務局 生涯学習課",
+      "inquiry_phone": "0748-58-3711",
+      "usage_note": "グラウンド・ゴルフコース(常設)24ホール(8ホール×3コース)、トイレ、駐車場(約15台分)。利用料無料。利用時間 午前8時30分〜午後5時。休園日 木曜日、および12月29日〜翌年1月3日。事前に使用許可申請が必要(使用月の前月1日から使用日の7日前まで、生涯学習課へ)。スティック、ボールのレンタルは事前申請",
+      "gg_evidence": "グラウンド・ゴルフコース(常設)24ホール(8ホール×3コース)",
+      "pdf_url": "https://www.town.ryuoh.shiga.jp/life/education/sofugawakouen_riyou.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

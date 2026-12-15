@@ -1,0 +1,170 @@
+{
+  "municipality_code": "08232",
+  "municipality_name": "神栖市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/002/360/ggkekka.pdf",
+      "title": "グラウンド・ゴルフ競技結果",
+      "relevant": false,
+      "skip_reason": "都道府県対抗の順位表のみ(大会名・日付・会場なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf",
+      "title": "かみすスポーツクラブ会報2026年12月号",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202611.pdf",
+      "title": "かみすスポーツクラブ会報2026年11月号",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/002/360/gaido.pdf",
+      "title": "神栖市観戦ガイド",
+      "relevant": false,
+      "skip_reason": "2019年の国体観戦ガイド(過去の資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/002/360/shiryouhen.pdf",
+      "title": "資料編",
+      "relevant": false,
+      "skip_reason": "2019年国体の大会報告書の資料編(過去の資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://k-bssk-budoukan.sakura.ne.jp/event.html",
+      "title": "事業/大会 | 神栖市武道館",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "神之池グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "第25回神栖市長杯グラウンド・ゴルフ大会 | 神之池グラウンド・ゴルフ場",
+      "pdf_url": "https://k-bssk-budoukan.sakura.ne.jp/event.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第25回神栖市長杯グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "R8.9.27 開催",
+      "date_start": "2026-09-27",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "神之池グラウンド・ゴルフ場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第25回神栖市長杯グラウンド・ゴルフ大会 R8.9.27 開催",
+      "pdf_url": "https://k-bssk-budoukan.sakura.ne.jp/event.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "かみすスポーツクラブ グラウンド・ゴルフ交流大会",
+      "event_kind": "交流会",
+      "date_text": "令和9年2月13日 (土) 9:00 ~ 13:00",
+      "date_start": "2027-02-13",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "神之池 グラウンド・ゴルフ場",
+      "organizer": "かみすスポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "かみすスポーツクラブ クラブ事務局",
+      "contact_phone": "0299-93-0040",
+      "evidence": "かみすスポーツクラブ グラウンド・ゴルフ交流大会 日 時 : 令和9年2月13日 (土)",
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202611.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "ライフ親子グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月17日(土)",
+      "date_start": "2026-10-17",
+      "date_end": "2026-10-17",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "神之池陸上競技場",
+      "organizer": "かみすスポーツクラブ",
+      "target": "親子",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "かみすスポーツクラブ クラブ事務局",
+      "contact_phone": "0299-93-0040",
+      "evidence": "10月17日(土)に神之池陸上競技場で、ライフ親子グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "神栖市スポーツレクリエーション祭2026 グラウンド・ゴルフ体験教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "神栖市スポーツレクリエーション祭2026において、グラウンド・ゴルフ、スポーツ吹矢",
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "かみすスポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "クラブ事務所横",
+      "activity_schedule": "8:30~12:00",
+      "contact_dept": "クラブ事務局",
+      "contact_phone": "0299-93-0040",
+      "evidence": "*グラウンド・ゴルフ* 8:30~12:00 (クラブ事務所横)",
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf",
+      "note": "月間カレンダーが崩れており、グラウンド・ゴルフ(クラブ事務所横 8:30~12:00)がどの曜日か確定できないため、activity_scheduleは時刻のみ。総合型クラブで、GG以外の種目も多い"
+    },
+    {
+      "pdf_url": "https://k-bssk-budoukan.sakura.ne.jp/event.html",
+      "note": "第25回神栖市長杯GG大会の日付R8.9.27は、表が崩れた後半の一覧で直後に並ぶ表記から対応づけた(9月の行事と月は合う)。軟式野球大会の行は日付が欠けている"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf",
+      "note": "スポーツレクリエーション祭2026のGG体験教室は、期間(10月3日~18日、11月号)は分かるがGG教室の日付・会場は本文から確定できない"
+    }
+  ]
+}

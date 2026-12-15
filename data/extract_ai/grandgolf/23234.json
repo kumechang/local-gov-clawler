@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004093.html",
+      "title": "運動広場|北名古屋市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,9 +41,36 @@
       "pdf_url": "https://www.city.kitanagoya.lg.jp/_res/projects/default_project/_page_/001/004/093/unndouhirobakasyozu.pdf",
       "confidence": "high",
       "note": "運動広場の箇所図に載る名前"
+    },
+    {
+      "facility_name": "北名古屋市鹿田運動広場",
+      "address": "北名古屋市鹿田栄183番地",
+      "phone": "",
+      "inquiry_dept": "総合体育館",
+      "inquiry_phone": "0568-24-0661",
+      "usage_note": "専用使用のみ。専用使用は総合体育館受付窓口へ申請(毎月1日に翌々月分まで)。市スポーツ協会加盟団体・市補助団体でGG・ゲートボール等を目的とする団体、または自治会の行事に限る。開場 9月~4月 午前9時~午後5時、5月~8月 午前8時30分~午後6時30分。冬季は水道の元栓が閉まり使用不可",
+      "gg_evidence": "北名古屋市鹿田運動広場 (グラウンドゴルフ場)",
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004093.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北名古屋市高田寺運動広場",
+      "address": "北名古屋市高田寺北の川65番地",
+      "phone": "",
+      "inquiry_dept": "総合体育館",
+      "inquiry_phone": "0568-24-0661",
+      "usage_note": "専用使用のみ。専用使用は総合体育館受付窓口へ申請(毎月1日に翌々月分まで)。市スポーツ協会加盟団体・市補助団体でGG・ゲートボール等を目的とする団体、または自治会の行事に限る。開場 9月~4月 午前9時~午後5時、5月~8月 午前8時30分~午後6時30分。冬季は水道の元栓が閉まり使用不可",
+      "gg_evidence": "北名古屋市高田寺運動広場 (グラウンドゴルフ場)",
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004093.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004093.html",
+      "note": "全運動広場に『バット・ゴルフクラブの使用はできません』の注意があるが、グラウンドゴルフ場と明記された2か所を行にした。専用使用の運用は本文どおり"
+    }
+  ]
 }

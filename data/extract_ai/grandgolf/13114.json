@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.html",
+      "title": "中野区スポーツ推進委員会について | 中野区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -43,7 +50,53 @@
       "note": "複数公園の一覧。個別の公園名はOCRが崩れ確定できない"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "中部スポコミDAY",
+      "event_kind": "その他",
+      "date_text": "10時00分~11時30分(実施日は本文に記載なし)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "中部スポーツ・コミュニティプラザ",
+      "organizer": "中野区スポーツ推進委員",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "中部スポーツ・コミュニティプラザ",
+      "contact_phone": "",
+      "evidence": "実施内容:主にボッチャ、モルック、ショートテニス、グラウンド・ゴルフ、ピックルボール等",
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "鷺宮スポコミDAY",
+      "event_kind": "その他",
+      "date_text": "10時00分~11時30分(実施日は本文に記載なし)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "鷺宮スポーツ・コミュニティプラザ",
+      "organizer": "中野区スポーツ推進委員",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "鷺宮スポーツ・コミュニティプラザ",
+      "contact_phone": "",
+      "evidence": "(※月によっては、グラウンド・ゴルフやピックルボールも実施しています)",
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.html",
+      "note": "スポコミDAYの実施日(日付)が本文にないため date_start は空。実施内容は予定で変わる旨の注記あり。"
+    }
+  ]
 }

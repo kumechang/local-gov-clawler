@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",
+      "title": "天童市スポーツセンター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,9 +48,47 @@
       "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/sports_shisetsu.html",
       "confidence": "high",
       "note": "管理棟の電話は携帯番号のため省略"
+    },
+    {
+      "facility_name": "天童市スポーツセンター 屋内コート",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用種目等: テニス2面、ソフトテニス2面、ゲートボール2面、グラウンドゴルフ1面、サッカー、野球(コート面積972m2、砂入人工芝)",
+      "gg_evidence": "ゲートボール2面、グラウンドゴルフ1面、サッカー、野球",
+      "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "天童市スポーツセンター 多目的運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積21,600m2。トラック/化粧砂、フィールド/天然芝",
+      "gg_evidence": "陸上、サッカー1面、少年サッカー2面、ソフトボール3面、ゲートボール8面、グラウンドゴルフ2面",
+      "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "老野森運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積4,151m2。冬期間(12月から3月)は照明の利用不可",
+      "gg_evidence": "少年サッカー1面、ソフトボール1面、ゲートボール8面、グラウンドゴルフ1面",
+      "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",
+      "note": "所在地・料金・問い合わせ先は抜粋に無いため空欄"
+    }
+  ]
 }

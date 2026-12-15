@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1774337449.pdf",
+      "title": "年間の行事予定(令和8年4月~令和9年3月:いきいき生活カレンダー)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=2ef4646e2d1aa880e3e55718ed822663",
+      "title": "カップイングラウンドゴルフが出来るようになりました!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=detail&page_id=c47ccc0b17868bad27b1f54c458f4103",
+      "title": "浜坂多目的公園グラウンドゴルフ場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,9 +55,101 @@
       "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=c47ccc0b17868bad27b1f54c458f4103",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "多目的グラウンド(カップイングラウンドゴルフ)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "新温泉町体育協会",
+      "inquiry_phone": "0796-82-1616",
+      "usage_note": "利用時間 午前9時~午後4時、休所日 毎週月曜日・年末年始。町内者 団体貸切2コース4,000円・1コース2,000円(午前・午後とも)、個人1人200円。町外者は団体貸切2コース8,000円・1コース4,000円、個人1人400円。申込は問合せ先へ連絡。貸し出し用のスティックとボールあり",
+      "gg_evidence": "このたび、多目的グラウンドをリニューアルして、カップイングラウンドゴルフができるようにしました。",
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=2ef4646e2d1aa880e3e55718ed822663",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "浜坂多目的公園グラウンドゴルフ場",
+      "address": "兵庫県美方郡新温泉町浜坂字下タ山61",
+      "phone": "",
+      "inquiry_dept": "新温泉町スポーツ協会(浜坂B&G海洋センター内)",
+      "inquiry_phone": "0796-82-1616",
+      "usage_note": "2コース16ホール(9,400m2)。使用時間 午前8時30分~午後5時、休場日 月曜日・年末年始。町内者 貸切2コース4,000円・1コース2,000円(午前・午後とも)、個人1人200円。町外者は貸切2コース8,000円・1コース4,000円、個人1人400円。申込は新温泉町体育協会(浜坂B&G海洋センター内)",
+      "gg_evidence": "平成20年3月に「浜坂多目的公園グラウンドゴルフ場」が完成しました",
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=detail&page_id=c47ccc0b17868bad27b1f54c458f4103",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "八田地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "八田防災広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ハ田地区グラウンドゴルフ",
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1774337449.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会団体戦",
+      "event_kind": "大会",
+      "date_text": "6月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "山村広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "■グラウンドゴルフ",
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1774337449.pdf",
+      "confidence": "low"
+    },
+    {
+      "event_name": "春来グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "8月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "■春来グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1774337449.pdf",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1774337449.pdf",
+      "note": "カレンダーの表が崩れており、3件のGG大会とも日にちが確定できないため date_start は空(月のみ記載: 5月・6月・8月)。6月の『■グラウンドゴルフ』と『大会団体戦 (山村)』は別行に分かれており、会場(山村=山村広場)は凡例から推定(確定でない)。春来GG大会は会場が書かれていない。八田地区GG大会は『ハ田地区グラウンドゴルフ』と『大会(八田防災広場)』の間に別項目の行が挟まる(OCR版では隣り合う)ため、会場は medium"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=2ef4646e2d1aa880e3e55718ed822663",
+      "note": "『多目的グラウンド』の所在地が本文に無い(問合せ先の住所は体育協会のもの)。浜坂多目的公園グラウンドゴルフ場と同一かは不明"
+    }
+  ]
 }

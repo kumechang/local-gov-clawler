@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/site/itoigawa-sports/28716.html",
+      "title": "国民スポーツ大会【グラウンド・ゴルフ】",
+      "relevant": false,
+      "skip_reason": "本文が空(題名のみ・GG語0)で内容が確認できない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

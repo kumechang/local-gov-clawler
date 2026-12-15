@@ -1,0 +1,51 @@
+{
+  "municipality_code": "21209",
+  "municipality_name": "羽島市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hashima.lg.jp/1685.html",
+      "title": "木曽川・長良川堤外施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "羽島市木曽川堤外正木運動場",
+      "address": "羽島市正木町大浦地先(木曽川右岸)",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "058-393-4622",
+      "usage_note": "",
+      "gg_evidence": "テニス場(6面 全天候型)・グラウンドゴルフ場",
+      "pdf_url": "https://www.city.hashima.lg.jp/1685.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "リバーウォッチングゾーン(ふれあいの里みどりの広場)",
+      "address": "羽島市下中町石田地先(木曽川右岸)",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "058-393-4622",
+      "usage_note": "",
+      "gg_evidence": "施設の内容 常設グラウンドゴルフ場・運動広場",
+      "pdf_url": "https://www.city.hashima.lg.jp/1685.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "長良川南部多目的広場",
+      "address": "羽島市桑原町東方地先(長良川左岸)",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "058-393-4622",
+      "usage_note": "",
+      "gg_evidence": "インラインスケートコース・グラウンドゴルフ場・サッカー場",
+      "pdf_url": "https://www.city.hashima.lg.jp/1685.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

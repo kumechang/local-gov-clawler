@@ -1,0 +1,74 @@
+{
+  "municipality_code": "26407",
+  "municipality_name": "京丹波町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "title": "京丹波町内スポーツ施設案内(平成31年制作)(令和2年3月改訂)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/kouseizu.pdf",
+      "title": "京丹波町スポーツ関係組織構成図",
+      "relevant": false,
+      "skip_reason": "令和5年度の組織図。GG協会・GG交流会の名前のみで場所・日時なし",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/nihinitiran.pdf",
+      "title": "スポーツ備品貸出一覧",
+      "relevant": false,
+      "skip_reason": "備品台帳(令和5年4月)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "グリーンランドみずほ グラウンド・ゴルフ場",
+      "address": "京都府船井郡京丹波町大朴皿引1-4",
+      "phone": "0771-86-1512",
+      "inquiry_dept": "グリーンランドみずほ(株) 瑞穂B&G海洋センター内",
+      "inquiry_phone": "0771-86-1512",
+      "usage_note": "公認2コースを含む32ホール",
+      "gg_evidence": "グラウンド・ゴルフ4コース",
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "わちグラウンド",
+      "address": "京都府船井郡京丹波町安栖里寺田37",
+      "phone": "",
+      "inquiry_dept": "教育委員会社会教育課",
+      "inquiry_phone": "0771-84-0028",
+      "usage_note": "",
+      "gg_evidence": "硬式野球、軟式野球、ソフトボール、グラウンド・ゴルフ、",
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "三ノ宮農村公園グラウンド",
+      "address": "京都府船井郡京丹波町三ノ宮今宮90",
+      "phone": "",
+      "inquiry_dept": "京丹波町教育委員会瑞穂分室",
+      "inquiry_phone": "0771-86-1150",
+      "usage_note": "",
+      "gg_evidence": "軟式野球、グラウンド・ゴルフ、ゲートボール",
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/2021.pdf",
+      "note": "表が崩れて施設名と説明が離れている。わちグラウンド・三ノ宮農村公園グラウンドは、説明文中の『和知町民』『旧瑞穂町』と施設名の並び順から対応づけた(medium)。グラウンド・ゴルフ場の利用時間・料金(9-17時、昼間300円/500円)も対応が確かでないため空にした。"
+    },
+    {
+      "pdf_url": "https://www.town.kyotamba.kyoto.jp/material/files/group/16/kouseizu.pdf",
+      "note": "令和5年度の組織図に『グラウンド・ゴルフ協会』『グラウンドゴルフ交流会』があるが、活動場所・日時の記載がなく行にしない"
+    }
+  ]
+}

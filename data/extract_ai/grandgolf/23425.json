@@ -1,0 +1,34 @@
+{
+  "municipality_code": "23425",
+  "municipality_name": "蟹江町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kanie.aichi.jp/soshiki/18/supokyou-kanie.html",
+      "title": "蟹江町スポーツ協会 - 愛知県蟹江町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "蟹江町スポーツ協会事務局(生涯学習課)",
+      "contact_phone": "0567-95-1111",
+      "evidence": "10 | グラウンドゴルフ協会 | 町民グラウンドゴルフ大会 | グラウンドゴルフ教室",
+      "pdf_url": "https://www.town.kanie.aichi.jp/soshiki/18/supokyou-kanie.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kanie.aichi.jp/soshiki/18/supokyou-kanie.html",
+      "note": "町民グラウンドゴルフ大会・グラウンドゴルフ教室は加盟団体一覧に名前があるだけで、日時・会場が無いため行にしない"
+    }
+  ]
+}

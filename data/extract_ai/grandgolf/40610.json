@@ -1,0 +1,63 @@
+{
+  "municipality_code": "40610",
+  "municipality_name": "福智町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html",
+      "title": "グラウンド/福智町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukuchi.lg.jp/life/shisetsu/sport/1077.html",
+      "title": "グラウンド/福智町",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(166.htmlと同一本文)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "赤池グラウンド",
+      "address": "福智町赤池970番地7",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "0947-75-9995",
+      "usage_note": "開場時間 9時から22時まで(利用申請書の受付は平日17時まで)、休場日 12月28日から翌年1月4日、ナイター利用期間 4月1日から10月31日(テニスコート側のみ)。硬式野球不可",
+      "gg_evidence": "グラウンドゴルフ、ソフトボール、軟式野球(硬式野球不可)、ウォーキングなどで利用されています。",
+      "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ふれあいスポーツ公園多目的広場",
+      "address": "福智町神崎1098番地1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "0947-75-9995",
+      "usage_note": "開場時間 9時から22時まで(利用申請書の受付は平日17時まで)、休場日 12月28日から翌年1月4日。ナイター設備あり。原則スパイクシューズ使用禁止",
+      "gg_evidence": "グラウンドゴルフ、サッカー、ウォーキングなどが楽しめる広場です。",
+      "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "方城グラウンド",
+      "address": "福智町伊方4478番地4",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "【利用停止中】と表示。開場時間 9時から22時まで、休場日 毎月第3日曜日・12月28日から翌年1月4日。ナイター設備あり",
+      "gg_evidence": "グラウンドゴルフ、ソフトボール、軟式野球(硬式野球不可)、サッカー、ウォーキングなどで利用されています。",
+      "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html",
+      "note": "方城グラウンドは見出しに【利用停止中】とあるため、現在使えない可能性(行には残し usage_note に記載)。ページ末尾の問い合わせ先は 生涯学習課 社会体育係 0947-22-1521(ページ全体の窓口)"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "municipality_code": "22213",
+  "municipality_name": "掛川市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/9384.html",
+      "title": "大東総合運動場 - 掛川市 くらし・行政情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大東総合運動場 グラウンドゴルフ場",
+      "address": "静岡県掛川市国安3300番地の1(管理棟の住所)",
+      "phone": "0537-72-5392",
+      "inquiry_dept": "掛川市南体育館「し~すぽ」(利用受付)",
+      "inquiry_phone": "0537-28-8710",
+      "usage_note": "社団法人日本グラウンド・ゴルフ協会認定コース。休場日は毎週月曜日と年末年始、グラウンドゴルフ場のみ毎週水曜日・木曜日も休場。駐車場400台(無料)。利用受付は南体育館「し~すぽ」",
+      "gg_evidence": "グラウンドゴルフ場 天然芝コート 2面(全32ホール・築山8カ所あり)",
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/9384.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/9384.html",
+      "note": "料金は別PDF(スポーツ施設使用料金表)で本文に無い"
+    }
+  ]
+}
