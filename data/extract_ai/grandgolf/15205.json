@@ -15,6 +15,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/material/files/group/47/2026suporekugg_flyer.pdf",
+      "title": "【チラシ】2026柏崎スポーツレクリエーショングランプリグラウンドゴルフ大会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/material/files/group/47/groundgolfrule.pdf",
+      "title": "グラウンドゴルフルール・審判マニュアル",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/material/files/group/47/newsportsrule.pdf",
+      "title": "ニュースポーツのルール・審判マニュアル【全競技】",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html",
+      "title": "2026柏崎スポーツレクリエーショングランプリ「グラウンドゴルフ大会」【開催中止】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/6392.html",
+      "title": "ニュースポーツの魅力と種類",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ紹介・用具貸出のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportstaikai_event/7/13530.html",
+      "title": "ニュースポーツの魅力と種類",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ紹介・用具貸出のみ(場所・日時なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -60,8 +102,33 @@
       "pdf_url": "https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportstaikai_event/7/48353.html",
       "confidence": "high",
       "note": "開催中止。スポレクGP第1回の競技"
+    },
+    {
+      "event_name": "2026柏崎スポーツレクリエーショングランプリ「グラウンドゴルフ大会」",
+      "event_kind": "大会",
+      "date_text": "2026年6月21日(日曜日)午前8時~受け付け",
+      "date_start": "2026-06-21",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "鯖石川改修記念公園",
+      "organizer": "柏崎市教育委員会(主管:柏崎市スポーツ推進委員協議会)",
+      "target": "市内在住・在勤・在学の小学生以上",
+      "fee": "1人200円(スポーツ傷害保険料含む。当日支払い)",
+      "entry": "オンライン申請フォーム",
+      "deadline": "6月3日(水曜日)午後5時",
+      "contact_dept": "教育委員会 スポーツ振興課",
+      "contact_phone": "0257-20-7010",
+      "evidence": "2026年6月21日(日曜日)午前8時~受け付け",
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html",
+      "note": "ページ題名に【開催中止】とあり、中止された大会の可能性が高い(中止の日付・理由は本文に無い)。チラシPDFはOCRで崩れており、同内容のHTMLページを根拠にした。"
+    }
+  ]
 }

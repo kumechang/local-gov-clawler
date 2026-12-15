@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "title": "紀北町スポーツ施設一覧 - 紀北町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,6 +48,72 @@
       "pdf_url": "https://www.town.mie-kihoku.lg.jp/assets25/pdf/05hajikamisakura.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "facility_name": "東長島スポーツ公園",
+      "address": "紀北町東長島769-1",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0597-46-3125",
+      "usage_note": "グラウンドの利用種目にグラウンドゴルフ",
+      "gg_evidence": "・グラウンド(野球、ソフトボール、サッカー、陸上、グラウンドゴルフ)",
+      "pdf_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "赤羽公園",
+      "address": "紀北町島原1402-55",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0597-46-3125",
+      "usage_note": "野球場・多目的グラウンドの利用種目にグラウンドゴルフ",
+      "gg_evidence": "・多目的グラウンド(野球、ソフトボール、サッカー、陸上、グラウンドゴルフ)",
+      "pdf_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "始神さくら広場",
+      "address": "紀北町三浦763-1",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0597-46-3125",
+      "usage_note": "多目的広場の利用種目にグラウンドゴルフ",
+      "gg_evidence": "・多目的広場(ソフトボール、陸上、グラウンドゴルフ)",
+      "pdf_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "島勝浦自然体験型イベント交流施設「けいちゅう」",
+      "address": "紀北町島勝浦321",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0597-46-3125",
+      "usage_note": "使用については、宿泊者限定",
+      "gg_evidence": "・グラウンド(グラウンドゴルフ)",
+      "pdf_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "熊野灘臨海公園「大白公園」",
+      "address": "紀北町矢口浦102-6",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0597-46-3125",
+      "usage_note": "グラウンドの利用種目にグラウンドゴルフ",
+      "gg_evidence": "・グラウンド(野球、ソフトボール、サッカー、陸上、グラウンドゴルフ)",
+      "pdf_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "海山グラウンド",
+      "address": "紀北町相賀954-4",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0597-46-3125",
+      "usage_note": "グラウンドの利用種目にグラウンドゴルフ",
+      "gg_evidence": "・グラウンド(野球、ソフトボール、サッカー、陸上、グラウンドゴルフ)",
+      "pdf_url": "https://www.town.mie-kihoku.lg.jp/2022/08/19/1034/",
+      "confidence": "high"
     }
   ],
   "events": [],

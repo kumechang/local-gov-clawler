@@ -1,0 +1,29 @@
+{
+  "municipality_code": "23424",
+  "municipality_name": "大治町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/3044.htm",
+      "title": "第31回町民グラウンドゴルフ大会/大治町",
+      "relevant": false,
+      "skip_reason": "過去(2021年)の結果報告",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/1652.htm",
+      "title": "第30回町民グラウンドゴルフ大会/大治町",
+      "relevant": false,
+      "skip_reason": "過去(2019年)の結果報告",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/3044.htm",
+      "note": "町民グラウンドゴルフ大会は大治西小学校運動場で毎年開催の様子だが、2021年・2019年の過去資料のみで最新の日程は無い"
+    }
+  ]
+}

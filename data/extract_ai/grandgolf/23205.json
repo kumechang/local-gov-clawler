@@ -8,9 +8,137 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "title": "令和8年度年間利用予定一覧 (PDF 67.5KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002852.html",
+      "title": "グラウンド照明施設(ナイター)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002787/1002802.html",
+      "title": "スポーツ用具無料貸出",
+      "relevant": false,
+      "skip_reason": "用具の貸出備品一覧とルール解説のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/kosodate/kosodate/1002015/1002016/1002021.html",
+      "title": "半田児童センター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "潮風の丘緑地(風の広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度 年間利用一覧表にグラウンドゴルフの利用枠あり(曜日と時間帯の対応は表が崩れており確定できない)",
+      "gg_evidence": "グラウンドゴルフ 潮風の丘緑地 (8:00~11:00)",
+      "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "横川公園グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度 年間利用一覧表にグラウンドゴルフの利用枠あり(曜日と時間帯の対応は表が崩れており確定できない)",
+      "gg_evidence": "グラウンドゴルフ ソフトボール 横川公園 (8:00~12:00)",
+      "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "みなと公園グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度 年間利用一覧表にグラウンドゴルフの利用枠あり(曜日と時間帯の対応は表が崩れており確定できない)",
+      "gg_evidence": "グラウンドゴルフ みなと公園 (9:00~12:00)",
+      "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "乙川公園グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度 年間利用一覧表にグラウンドゴルフの利用枠あり(曜日と時間帯の対応は表が崩れており確定できない)",
+      "gg_evidence": "グラウンドゴルフ 乙川公園 (8:00~11:30)",
+      "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "桐ヶ丘公園グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度 年間利用一覧表にグラウンドゴルフの利用枠あり(曜日と時間帯の対応は表が崩れており確定できない)",
+      "gg_evidence": "グラウンドゴルフ 桐ヶ丘公園 (8:00~11:00)",
+      "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "半田中学校グラウンド",
+      "address": "半田市岩滑東町5-80",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部 スポーツ課振興担当",
+      "inquiry_phone": "0569-22-1184",
+      "usage_note": "ナイター(照明)利用。利用時間 4月~9月 19:00~21:30、10月~3月 18:30~21:30。予約システムまたはスポーツ課窓口・電話で申込。中学校グラウンドは団体登録が必要",
+      "gg_evidence": "半田中学校グラウンド | 半田市岩滑東町5-80 | 野球・ソフトボール・サッカー・グラウンドゴルフ等",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002852.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "成岩中学校グラウンド",
+      "address": "半田市昭和町3-8",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部 スポーツ課振興担当",
+      "inquiry_phone": "0569-22-1184",
+      "usage_note": "ナイター(照明)利用。利用時間 4月~9月 19:00~21:30、10月~3月 18:30~21:30。予約システムまたはスポーツ課窓口・電話で申込。中学校グラウンドは団体登録が必要",
+      "gg_evidence": "成岩中学校グラウンド | 半田市昭和町3-8 | 野球・ソフトボール・サッカー・グラウンドゴルフ等",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002852.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "青山中学校グラウンド",
+      "address": "半田市青山5-6-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部 スポーツ課振興担当",
+      "inquiry_phone": "0569-22-1184",
+      "usage_note": "ナイター(照明)利用。利用時間 4月~9月 19:00~21:30、10月~3月 18:30~21:30。予約システムまたはスポーツ課窓口・電話で申込。中学校グラウンドは団体登録が必要",
+      "gg_evidence": "青山中学校グラウンド | 半田市青山5-6-1 | 野球・ソフトボール・サッカー・グラウンドゴルフ等",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002852.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "乙川中学校グラウンド",
+      "address": "半田市大池町3-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部 スポーツ課振興担当",
+      "inquiry_phone": "0569-22-1184",
+      "usage_note": "ナイター(照明)利用。利用時間 4月~9月 19:00~21:30、10月~3月 18:30~21:30。予約システムまたはスポーツ課窓口・電話で申込。中学校グラウンドは団体登録が必要",
+      "gg_evidence": "乙川中学校グラウンド | 半田市大池町3-1 | 野球・ソフトボール・サッカー・グラウンドゴルフ等",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002852.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "サマーニュースポーツフェスティバル",
@@ -34,6 +162,27 @@
       "note": "年は書かれていない。7月25日が土曜日になる直近の年(2026年)とした。予備日 7月26日"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "住吉高砂会",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "月・水・金曜日 午前(半田児童センター週間予定表)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "月曜日 | グラウンドゴルフ(住吉高砂会) | レッツトライ!",
+      "pdf_url": "https://www.city.handa.lg.jp/kosodate/kosodate/1002015/1002016/1002021.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/003/356/r8nenkan.pdf",
+      "note": "年間利用一覧表は表が崩れており、グラウンドゴルフの曜日・時間帯と施設行の対応は確定できないため、施設名のみ行にした(潮風の丘緑地の下の『風の広場(緑地西側)』の枠がGGかも不明)"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/kosodate/kosodate/1002015/1002016/1002021.html",
+      "note": "住吉高砂会のグラウンドゴルフは半田児童センターの週間予定表に載るが、活動場所(センター内か屋外か)が本文に明記されていない"
+    }
+  ]
 }

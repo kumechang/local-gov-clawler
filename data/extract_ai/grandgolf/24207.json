@@ -1,0 +1,17 @@
+{
+  "municipality_code": "24207",
+  "municipality_name": "鈴鹿市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/003/321/03.pdf",
+      "title": "グラウンド・ゴルフ 貸し出し用具 (PDF 252.5KB)",
+      "relevant": false,
+      "skip_reason": "貸出用具の案内のみ(施設名・場所・日時なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

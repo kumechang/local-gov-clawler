@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf",
+      "title": "令和8年度陸上競技場使用予定表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "陸上競技場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度使用予定表に昭島市グラウンド・ゴルフ協会(月例大会・ペアーマッチ大会・シニアGG研修会など)、昭島市老人クラブ連合会東部ブロック(グラウンドゴルフ大会)、昭島くじらスポーツクラブ(グラウンドゴルフ大会)の使用予定がある",
+      "gg_evidence": "昭島市グラウンド・ゴルフ協会 (月例大会)",
+      "pdf_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第73回昭島市民スポーツ大会 種目別大会 グラウンド・ゴルフ",
@@ -34,11 +53,27 @@
       "note": "年は書かれていない。9月30日が水曜日になる2026年とした。申込先の担当者の携帯電話は個人の連絡先のため省略"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "昭島市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "陸上競技場",
+      "activity_schedule": "月例大会、ペアーマッチ大会、シニアGG研修会、普及指導員研修会、交換大会などを令和8年度に予定(日付は表が崩れ確定できない)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "昭島市グラウンド・ゴルフ協会 (ペアーマッチ大会)",
+      "pdf_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/012/223/homepages.pdf",
       "note": "昭島市の別の月カレンダー表に『昭島市グラウンド・ゴルフ協会(交換大会予備日)』があるが、日付が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf",
+      "note": "月・日・曜日の列が崩れており、GG大会(月例大会・ペアーマッチ・老人クラブ東部ブロックのグラウンドゴルフ大会・昭島くじらスポーツクラブのグラウンドゴルフ大会など)の日付が確定できないため、イベント行にしない。施設名は表題の「陸上競技場」のみで正式名称・住所は本文に無い"
     }
   ]
 }

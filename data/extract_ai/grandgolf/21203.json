@@ -1,0 +1,56 @@
+{
+  "municipality_code": "21203",
+  "municipality_name": "高山市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf",
+      "title": "スポーツ推進課1(公共施設カルテ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "国府芝生広場",
+      "address": "高山市国府町木曽垣内650番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "主な利用形態 グラウンドゴルフやジョギング等",
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "大八グラウンド",
+      "address": "高山市漆垣内町1500番地1",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "主な利用形態 サッカー、グラウンドゴルフ、野球、ソフトボール等、様々な屋外スポーツ活動",
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "南部グラウンド",
+      "address": "高山市石浦町6丁目282番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "主な利用形態 野球、ソフトボール、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf",
+      "note": "公共施設カルテの抜粋で、カードのページが前後して並ぶ。施設名と所在地・主な利用形態の対応は『施設名 N』と同じページの記述で取ったが、所在地末尾の数字(列番号か番地の枝番か)は一部確定できない。"
+    }
+  ]
+}

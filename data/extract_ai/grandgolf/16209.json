@@ -1,0 +1,17 @@
+{
+  "municipality_code": "16209",
+  "municipality_name": "小矢部市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.oyabe.toyama.jp/bunkasports/1003093/1003103/1003104.html",
+      "title": "スポーツ用具の貸し出しについて",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名前が出るだけ(場所・日時なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

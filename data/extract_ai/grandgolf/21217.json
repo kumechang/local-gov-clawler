@@ -1,0 +1,29 @@
+{
+  "municipality_code": "21217",
+  "municipality_name": "飛騨市",
+  "documents": [
+    {
+      "pdf_url": "https://hida-sunsportsland.jp/",
+      "title": "飛驒市サン・スポーツランドふるかわ及び飛驒市古川町森林公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "飛驒市サン・スポーツランドふるかわ",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "野球場、陸上競技場、テニスコート、グラウンドゴルフ場など、様々なスポーツ施設を備えており",
+      "pdf_url": "https://hida-sunsportsland.jp/",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

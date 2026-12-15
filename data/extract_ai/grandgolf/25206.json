@@ -8,9 +8,64 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/kurashi/chikicommunity/yakudachi/0704-1.files/5020715yasusupo.pdf",
+      "title": "対象スポーツ施設一覧(令和2年7月15日時点)",
+      "relevant": false,
+      "skip_reason": "令和2年の湖南4市の料金格差一覧。表が崩れ、GGの記述がどの施設のものか確定できない",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/bunka/sports/shinko/bihinkashidashi.files/bihin-ichiran081105.pdf",
+      "title": "貸出一覧表",
+      "relevant": false,
+      "skip_reason": "備品の貸出一覧(備品台帳)で、場所・日時の記述が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/bunka/sports/shisetsu/shakaishisetsu.html",
+      "title": "スポーツ施設|草津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "草津市立野村運動公園グラウンド",
+      "address": "野村3丁目2番5号",
+      "phone": "077-563-1265",
+      "inquiry_dept": "",
+      "inquiry_phone": "077-563-1265",
+      "usage_note": "開館時間 9時から21時00分 休館日 水曜日、年末年始",
+      "gg_evidence": "軟式野球・ソフトボール・サッカー・グラウンドゴルフ 等",
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/bunka/sports/shisetsu/shakaishisetsu.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "草津市立ふれあい運動場",
+      "address": "草津町1486番地の1",
+      "phone": "077-564-0271",
+      "inquiry_dept": "",
+      "inquiry_phone": "077-564-0271",
+      "usage_note": "開館時間 9時から21時00分 休館日 火曜日、年末年始 高校生以上のサッカー、軟式野球は禁止",
+      "gg_evidence": "ソフトボール・グラウンドゴルフ 等 (高校生以上のサッカー、軟式野球は禁止)",
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/bunka/sports/shisetsu/shakaishisetsu.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "草津市立三ツ池運動公園",
+      "address": "西矢倉1丁目3番1号",
+      "phone": "077-561-8555",
+      "inquiry_dept": "",
+      "inquiry_phone": "077-561-8555",
+      "usage_note": "開館時間 9時から17時00分 休館日 木曜日、年末年始",
+      "gg_evidence": "サッカー・グラウンドゴルフ 等",
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/bunka/sports/shisetsu/shakaishisetsu.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "なごみ杯グランドゴルフ大会",
@@ -35,5 +90,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/kurashi/chikicommunity/yakudachi/0704-1.files/5020715yasusupo.pdf",
+      "note": "令和2年の表で、グランドゴルフ場の記述が他市(守山・野洲側)の欄にあり、草津市の施設との対応が確定できない"
+    }
+  ]
 }

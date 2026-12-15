@@ -1,0 +1,118 @@
+{
+  "municipality_code": "14213",
+  "municipality_name": "大和市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html",
+      "title": "大和市スポーツ関連施設一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/yamatoshiinfo/kokyoshisetsu/sports/13930.html",
+      "title": "大和市スポーツ関連施設一覧(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "u1と同内容。行はu1に集約",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://yamato-gg.blogspot.com/",
+      "title": "大和市グラウンド・ゴルフ協会 2018",
+      "relevant": false,
+      "skip_reason": "2018年のブログ(過去資料)。会員募集・お知らせ号数のみで場所/日時なし",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://yamato-gg.blogspot.com/2017/10/blog-post.html",
+      "title": "大和市グラウンド・ゴルフ協会 2018: 大和市グラウンド・ゴルフ協会",
+      "relevant": false,
+      "skip_reason": "2018年のブログ(過去資料)。お知らせ見出しのみ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/taikai_event/6712.html",
+      "title": "大和市民総合スポーツ選手権大会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "コスドンつきみ野ベースボールパーク",
+      "address": "大和市つきみ野5-6",
+      "phone": "",
+      "inquiry_dept": "スポーツ×ライフ課",
+      "inquiry_phone": "046-260-5762",
+      "usage_note": "利用料金: 2時間あたり1000円。休場: 12月29から3月31日。主な利用種目: 軟式野球・ソフトボール・グラウンドゴルフ。月曜開放あり",
+      "gg_evidence": "2時間あたり1000円 | 軟式野球・ソフトボール・グラウンドゴルフ",
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "宮久保野球場",
+      "address": "大和市上和田1320-1",
+      "phone": "",
+      "inquiry_dept": "スポーツ×ライフ課",
+      "inquiry_phone": "046-260-5762",
+      "usage_note": "利用料金: 2時間あたり1000円。休場: 12月29から3月31日。主な利用種目: 少年野球・ソフトボール・グラウンドゴルフ",
+      "gg_evidence": "2時間あたり1000円 | 少年野球・ソフトボール・グラウンドゴルフ",
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "深見歴史の森スポーツ広場",
+      "address": "大和市下鶴間2747-1",
+      "phone": "",
+      "inquiry_dept": "スポーツ×ライフ課",
+      "inquiry_phone": "046-260-5762",
+      "usage_note": "利用料金: 無料。休場: 12月29日~1月3日。主な利用種目: 少年野球・グラウンドゴルフ。月曜開放あり",
+      "gg_evidence": "無料 | 少年野球・グラウンドゴルフ",
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ゆとりの森芝生グラウンド",
+      "address": "大和市福田4112",
+      "phone": "",
+      "inquiry_dept": "スポーツ×ライフ課",
+      "inquiry_phone": "046-260-5762",
+      "usage_note": "利用料金: 表には「利用料金」とのみ記載(金額なし)。休場: 12月29から4月28日。主な利用種目: 少年サッカー・グラウンドゴルフ。月曜開放あり",
+      "gg_evidence": "利用料金 | 少年サッカー・グラウンドゴルフ",
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ゆとりの森大規模多目的スポーツ広場",
+      "address": "大和市福田4112",
+      "phone": "",
+      "inquiry_dept": "スポーツ×ライフ課",
+      "inquiry_phone": "046-260-5762",
+      "usage_note": "照明あり。利用料金: 表には「利用料金」とのみ記載(金額なし)。休場: 12月29から1月3日。主な利用種目: サッカー・ラグビー・グラウンドゴルフなど。月曜開放あり",
+      "gg_evidence": "利用料金 | サッカー・ラグビー・グラウンドゴルフなど",
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/sportsshisetsu/6178.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "大和市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ×ライフ課",
+      "contact_phone": "046-260-5762",
+      "evidence": "大和市グラウンド・ゴルフ協会(外部リンク)",
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/taikai_event/6712.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/taikai_event/6712.html",
+      "note": "令和8年度 第58回大和市民総合スポーツ選手権のグラウンド・ゴルフ大会要項(PDF)へのリンクはあるが、日付・会場は本文になく(会場は『大和スポーツセンター、市内公立小中学校、スキー場、その他市内スポーツ施設等』と全競技共通の記載のみ)、イベント行にしない"
+    }
+  ]
+}

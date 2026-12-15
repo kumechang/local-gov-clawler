@@ -1,0 +1,29 @@
+{
+  "municipality_code": "24212",
+  "municipality_name": "熊野市",
+  "documents": [
+    {
+      "pdf_url": "https://www.lsf.or.jp/josei/",
+      "title": "スポーツ事業助成金 | 公益財団法人ライフスポーツ財団",
+      "relevant": false,
+      "skip_reason": "全国向け助成金の制度案内(熊野市の開催・会場なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.lsf.or.jp/josei/golf/",
+      "title": "ライフ親子グラウンド・ゴルフ大会 | 公益財団法人ライフスポーツ財団",
+      "relevant": false,
+      "skip_reason": "全国向け助成事業の説明。事業一覧に三重県の団体なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.lsf.or.jp/josei/golf/",
+      "note": "ライフ親子グラウンド・ゴルフ大会の事業一覧(令和4〜8年度)に三重県・熊野市の団体は無く、熊野市との対応が確認できない"
+    }
+  ]
+}

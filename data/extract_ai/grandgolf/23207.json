@@ -8,9 +8,158 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/501082302.pdf",
+      "title": "第2回策定委員会 資料2",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画のアンケート結果。種目の集計に名前が出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/501102506.pdf",
+      "title": "第3回策定委員会 資料6",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画のアンケート結果。種目の集計に名前が出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/502020405.pdf",
+      "title": "第4回策定委員会 資料5",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画のアンケート結果。種目の集計に名前が出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/siryou4_1R6.pdf",
+      "title": "資料4 小・中学生の運動・スポーツ活動に関するアンケート",
+      "relevant": false,
+      "skip_reason": "アンケート様式の種目例に名前が出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "title": "都市公園等/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/360.html",
+      "title": "都市公園等/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/1/282.html",
+      "title": "豊川市市民スポーツ大会について/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "本野原第1公園広場",
+      "address": "本野ヶ原3丁目59",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。夜間照明有り(30分あたり1,850円)。予約は午前6時〜午後9時の5区分。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "小学生軟式野球、軟式野球、ソフトボール、グラウンド・ゴルフ、サッカー",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "礼通公園",
+      "address": "大堀町97",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。予約は午前6時〜午後6時の4区分。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "軟式野球、ソフトボール、グラウンド・ゴルフ、サッカー",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "弘法山公園野球場",
+      "address": "国府町岡本106-2",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。夜間照明有り(30分あたり1,780円)。昼間利用はコミュニティセンター国府市民館へ。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "小学生軟式野球、軟式野球、ソフトボール、グラウンド・ゴルフ、サッカー",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "曙グラウンド",
+      "address": "曙町4丁目19-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。野球場2面。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "少年軟式野球、ソフトボール、グラウンド・ゴルフ、サッカー",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大崎公園",
+      "address": "大崎町天神前176-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "少年軟式野球、ソフトボール、グラウンド・ゴルフ、サッカー",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "稲荷公園",
+      "address": "緑町32",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "ソフトボール、グラウンド・ゴルフ、サッカー",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "三上緑地A・B",
+      "address": "三上町東畑19",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。三上橋豊川河川敷。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "ソフトボール、サッカー、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "新道公園",
+      "address": "新道町2丁目42",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。駐車場は施錠されているため、利用時は豊川市総合体育館で鍵を借りる。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "少年軟式野球、ソフトボール、グラウンド・ゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南山グラウンドA・B",
+      "address": "伊奈町南山新田350",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "昼間無料。平日の予約は月10回まで、土日祝は月4回まで",
+      "gg_evidence": "軟式野球、小学生軟式野球、ソフトボール、グラウンド・ゴルフ、サッカー",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "市民交流グラウンド・ゴルフ大会(豊川市)",
@@ -32,8 +181,33 @@
       "pdf_url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/3/3/11531.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "豊川市市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "9月6日 (日曜)",
+      "date_start": "2026-09-06",
+      "date_end": "2026-09-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "かわしんビクトリースタジアム (豊川公園野球場)",
+      "organizer": "",
+      "target": "市内26小学校区対抗",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ課",
+      "contact_phone": "0533-88-8036",
+      "evidence": "9月6日 (日曜) | グラウンド・ゴルフ | グラウンド・ゴルフ | かわしんビクトリースタジアム (豊川公園野球場)",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/1/282.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/360.html",
+      "note": "都市公園等ページ(360.html)は16524.htmlと同内容のため、施設の行は16524.htmlに1行ずつまとめた"
+    }
+  ]
 }

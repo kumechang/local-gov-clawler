@@ -1,0 +1,45 @@
+{
+  "municipality_code": "21213",
+  "municipality_name": "各務原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin23.pdf",
+      "title": "スポーツ推進委員会広報紙 第23号(令和5年9月1日)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin22.pdf",
+      "title": "スポーツ推進委員会広報紙 第22号(令和5年3月1日)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suisin20.pdf",
+      "title": "スポーツ推進委員会広報紙 第20号(令和4年3月1日)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin14.pdf",
+      "title": "スポーツ推進委員会広報紙 第14号(平成31年3月1日)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin7.pdf",
+      "title": "スポーツ推進委員会広報紙 第7号(平成27年9月1日)",
+      "relevant": false,
+      "skip_reason": "過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

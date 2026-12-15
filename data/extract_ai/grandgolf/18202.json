@@ -1,0 +1,52 @@
+{
+  "municipality_code": "18202",
+  "municipality_name": "敦賀市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/28508.html",
+      "title": "敦賀きらめき温泉リラ・ポート及び敦賀市グランドゴルフ場の個別施設計画について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/1543.html",
+      "title": "市民スポーツ祭'26 大会記録集について",
+      "relevant": false,
+      "skip_reason": "全競技の記録集ページ。GG競技の日付・会場が本文から確定できない(全体日程のみ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/20382.html",
+      "title": "各種団体(中郷コミュニティセンター)",
+      "relevant": false,
+      "skip_reason": "中郷スポーツ協会・老人会の行事一覧にGG大会の名が出るだけで、日時・会場が無い",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "敦賀市グラウンド・ゴルフ場(リラ・グリーン)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "まちづくり観光部観光誘客課",
+      "inquiry_phone": "0770-22-8128",
+      "usage_note": "個別施設計画のページ。今後も同機能を存続する計画",
+      "gg_evidence": "敦賀市グラウンド・ゴルフ場(リラ・グリーン)について、現状の課題や施設の状態を踏まえ",
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/28508.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/1543.html",
+      "note": "市民スポーツ祭'26(令和8年9月23日・26日・27日、10月3日・4日)にグラウンド・ゴルフ競技があるが、GG競技の日付・会場はPDF内で本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/20382.html",
+      "note": "中郷スポーツ協会・中郷地区老人会がグラウンドゴルフ大会を開催とあるが日時・会場が書かれていない"
+    }
+  ]
+}

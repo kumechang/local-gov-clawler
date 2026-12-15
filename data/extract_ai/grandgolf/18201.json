@@ -1,0 +1,22 @@
+{
+  "municipality_code": "18201",
+  "municipality_name": "福井市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/situgioutou0116.pdf",
+      "title": "質疑応答概要(東公園再整備に関する地元説明会 第1回)",
+      "relevant": false,
+      "skip_reason": "会議の質疑応答概要。GGは設計上の空間確保や意見の言及のみで、現在のGG施設・大会・団体の案内ではない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/situgioutou0116.pdf",
+      "note": "東公園の再整備設計で「緑の広場」に公認コースに準ずる1コース8ホールを確保との市の回答あり(計画段階で未整備)。現在のGG施設としては行にしない"
+    }
+  ]
+}

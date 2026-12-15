@@ -15,10 +15,41 @@
       "relevant": false,
       "skip_reason": "成績表",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/006/863/festinval-2023.pdf",
+      "title": "スポーツフェスティバル案内チラシ",
+      "relevant": false,
+      "skip_reason": "2023年のチラシで開催日の記載が抜粋内になく、過去(2024年以前)の資料",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/sports/1004864/1003305.html",
+      "title": "スポーツ団体紹介制度登録団体一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "土岐市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "各町内クラブにより異なる",
+      "activity_schedule": "各町内クラブにより異なる",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "土岐市グラウンドゴルフ協会 | グラウンドゴルフ | 各町内クラブにより異なる | 各町内クラブにより異なる",
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/sports/1004864/1003305.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/006/863/festinval-2023.pdf",
+      "note": "ファイル名が2023で、日付・年が本文に無い。グラウンドゴルフ体験の会場はセラトピア土岐大ホールの区画だが、過去の行事のため行にしない。"
+    }
+  ]
 }

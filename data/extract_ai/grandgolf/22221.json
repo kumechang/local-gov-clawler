@@ -1,0 +1,22 @@
+{
+  "municipality_code": "22221",
+  "municipality_name": "湖西市",
+  "documents": [
+    {
+      "pdf_url": "https://kosai-taikyo.or.jp/event/general.html",
+      "title": "一般スポーツ団体大会予定 | 湖西市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの欄は見出し(開催日・大会名・会場)のみで大会の行が無い",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://kosai-taikyo.or.jp/event/general.html",
+      "note": "競技別の大会表が見出しだけで中身が保存されていない(表が動的に読み込まれる可能性)"
+    }
+  ]
+}

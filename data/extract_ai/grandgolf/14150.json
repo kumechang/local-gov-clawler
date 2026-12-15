@@ -1,0 +1,67 @@
+{
+  "municipality_code": "14150",
+  "municipality_name": "相模原市",
+  "documents": [
+    {
+      "pdf_url": "https://sagamihara-sport.or.jp/tournament",
+      "title": "公益財団法人相模原市スポーツ協会 市民選手権大会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "相模原ギオンフィールド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンド・ゴルフ 一般・シニア 9/12<予備日9/19> 相模原ギオンフィールド",
+      "pdf_url": "https://sagamihara-sport.or.jp/tournament",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ(一般・シニア)",
+      "event_kind": "大会",
+      "date_text": "9/12<予備日9/19>",
+      "date_start": "2026-09-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "相模原ギオンフィールド",
+      "organizer": "相模原市、公益財団法人相模原市スポーツ協会(主催)、相模原市グラウンド・ゴルフ協会(主管)",
+      "target": "一般・シニア",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ 一般・シニア 9/12<予備日9/19> 相模原ギオンフィールド",
+      "pdf_url": "https://sagamihara-sport.or.jp/tournament",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "相模原市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "●相模原市グラウンド・ゴルフ協会",
+      "pdf_url": "https://sagamihara-sport.or.jp/tournament",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://sagamihara-sport.or.jp/tournament",
+      "note": "年は書かれていないが、同ページの令和8年度表記(R9.3/6など、年齢は令和8年4月1日現在)から2026年と補った。曜日の記載は無い。"
+    }
+  ]
+}

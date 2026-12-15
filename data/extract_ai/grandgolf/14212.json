@@ -15,6 +15,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/material/files/group/73/0057_013778_gulandogolf.pdf",
+      "title": "グラウンドゴルフルール",
+      "relevant": false,
+      "skip_reason": "ルール解説のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/5/18505.html",
+      "title": "グラウンド・ゴルフ/厚木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/7/338.html",
+      "title": "グラウンド・ゴルフ/厚木市(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "title": "令和8年度厚木市で開催される大会・イベント情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/5/19861.html",
+      "title": "スポーツなじみDAYを開催します!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/27184.html",
+      "title": "スポーツなじみDAYを開催します!(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -41,9 +83,161 @@
       "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/3/1/35030.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "及川グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "産業文化スポーツ部 スポーツ魅力創造課 スポーツ振興係",
+      "inquiry_phone": "046-225-2531",
+      "usage_note": "",
+      "gg_evidence": "及川グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/5/18505.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "ツユキ及川球技場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンド・ゴルフ教室 | ツユキ及川球技場",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "4月23日 | 9時30分~12時",
+      "date_start": "2026-04-23",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ツユキ及川球技場",
+      "organizer": "公益財団法人厚木市スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4月23日 | 9時30分~12時 | グラウンド・ゴルフ教室 | ツユキ及川球技場",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第16回厚木市ペアグラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月24日 | 9時30分~14時30分",
+      "date_start": "2026-06-24",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ツユキ及川球技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ魅力創造課 スポーツ振興係",
+      "contact_phone": "046-225-2531",
+      "evidence": "第16回厚木市ペアグラウンド・ゴルフ大会 | ツユキ及川球技場",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第3回厚木市ファミリーグラウンド・ゴルフ選手権大会",
+      "event_kind": "大会",
+      "date_text": "6月27日 | 9時~13時",
+      "date_start": "2026-06-27",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ツユキ及川球技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ魅力創造課 スポーツ振興係",
+      "contact_phone": "046-225-2531",
+      "evidence": "第3回厚木市ファミリーグラウンド・ゴルフ選手権大会 | ツユキ及川球技場",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "スポーツなじみDAY(第1回)",
+      "event_kind": "体験会",
+      "date_text": "【第1回】令和8年5月16日(土曜日)午前10時から午後3時",
+      "date_start": "2026-05-16",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "厚木市荻野運動公園体育館メインアリーナ及び多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "事前申込み不要",
+      "deadline": "",
+      "contact_dept": "産業文化スポーツ部 スポーツ魅力創造課 スポーツ振興係",
+      "contact_phone": "046-225-2531",
+      "evidence": "多目的広場(モルック、グラウンド・ゴルフ、ターゲット・バードゴルフほか)",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/5/19861.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "スポーツなじみDAY(第2回)",
+      "event_kind": "体験会",
+      "date_text": "【第2回】令和8年9月19日(土曜日)午前10時から午後3時",
+      "date_start": "2026-09-19",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "厚木市荻野運動公園体育館メインアリーナ及び多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "事前申込み不要",
+      "deadline": "",
+      "contact_dept": "産業文化スポーツ部 スポーツ魅力創造課 スポーツ振興係",
+      "contact_phone": "046-225-2531",
+      "evidence": "多目的広場(モルック、グラウンド・ゴルフ、ターゲット・バードゴルフほか)",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/5/19861.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "スポーツなじみDAY(第3回)",
+      "event_kind": "体験会",
+      "date_text": "【第3回】令和9年3月13日(土曜日)午前10時から午後3時",
+      "date_start": "2027-03-13",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "厚木市荻野運動公園体育館メインアリーナ及び多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "事前申込み不要",
+      "deadline": "",
+      "contact_dept": "産業文化スポーツ部 スポーツ魅力創造課 スポーツ振興係",
+      "contact_phone": "046-225-2531",
+      "evidence": "多目的広場(モルック、グラウンド・ゴルフ、ターゲット・バードゴルフほか)",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/5/19861.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/5/18505.html",
+      "note": "及川グラウンド・ゴルフ場はリンク名のみで、所在地・利用条件の記載なし。ツユキ及川球技場と同一かは本文から確定できない。"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "note": "ペア大会・ファミリー選手権は共催・後援事業の表の行で、主催者の記載なし。年は見出しの令和8年度から2026年と補った。"
+    }
+  ]
 }

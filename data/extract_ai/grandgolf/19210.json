@@ -1,0 +1,29 @@
+{
+  "municipality_code": "19210",
+  "municipality_name": "甲斐市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/4597.html",
+      "title": "やはた公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "やはた公園 グラウンド・ゴルフ専用芝生広場",
+      "address": "甲斐市西八幡2994-2",
+      "phone": "",
+      "inquiry_dept": "まちづくり振興部都市計画課",
+      "inquiry_phone": "055-278-1669",
+      "usage_note": "利用時間 午前9時~午後5時、休館日 木曜日・金曜日・年末年始(12月29日~1月3日)、無料、利用には市が発行する許可書が必要",
+      "gg_evidence": "3,500平方メートルのグラウンド・ゴルフ専用芝生広場",
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/4597.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

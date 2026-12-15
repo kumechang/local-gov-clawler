@@ -1,0 +1,24 @@
+{
+  "municipality_code": "16204",
+  "municipality_name": "魚津市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=250&cdkb=ctg&cd=3201&topkb=D",
+      "title": "ニュースポーツ紹介",
+      "relevant": false,
+      "skip_reason": "用具貸出の紹介のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.uozu.toyama.jp/guide/svGuideDtl.aspx?servno=250",
+      "title": "ニュースポーツ紹介",
+      "relevant": false,
+      "skip_reason": "用具貸出の紹介のみ(場所・日時なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,17 @@
+{
+  "municipality_code": "19214",
+  "municipality_name": "中央市",
+  "documents": [
+    {
+      "pdf_url": "http://www.city.chuo.yamanashi.jp/kankou_bunka/keisupotu/8923.html",
+      "title": "グラウンドゴルフ",
+      "relevant": false,
+      "skip_reason": "GGの紹介・ルール解説のみで、施設・大会・団体の場所/日時が無い",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

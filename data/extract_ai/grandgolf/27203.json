@@ -1,0 +1,17 @@
+{
+  "municipality_code": "27203",
+  "municipality_name": "豊中市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/play_sports/event/groundgolf.html",
+      "title": "グラウンド・ゴルフ(現在、お知らせはありません) 豊中市",
+      "relevant": false,
+      "skip_reason": "「現在、お知らせはありません」。体育施設ページへの案内のみで大会・施設の記載なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

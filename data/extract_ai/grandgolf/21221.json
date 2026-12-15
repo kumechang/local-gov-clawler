@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/0000000834.html",
+      "title": "南濃グラウンド・ゴルフ場 | 海津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +29,17 @@
       "pdf_url": "https://www.city.kaizu.lg.jp/kanko/cmsfiles/contents/0000003/3968/camp_map.pdf",
       "confidence": "medium",
       "note": "駐車場の詳細の資料に載る名前"
+    },
+    {
+      "facility_name": "南濃グラウンド・ゴルフ場",
+      "address": "岐阜県海津市南濃町羽沢",
+      "phone": "0584-55-1199",
+      "inquiry_dept": "市民生活部 文化・スポーツ課",
+      "inquiry_phone": "0584-53-1536",
+      "usage_note": "利用可能時間 午前8時30分~午後5時00分。休館日 毎週月曜日(月曜が祝日の場合は次の平日)、12月29日~1月3日。受付窓口「森の駅」。利用料金 1人16ホール 市内450円・市外670円。用具貸出 1人1回110円",
+      "gg_evidence": "南濃グラウンド・ゴルフ場(公社日本グラウンド・ゴルフ協会認定コース)",
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/0000000834.html",
+      "confidence": "high"
     }
   ],
   "events": [],

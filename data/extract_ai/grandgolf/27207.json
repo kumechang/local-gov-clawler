@@ -8,9 +8,50 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
+      "title": "南大樋・牧田・庄所運動広場 - 高槻市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "南大樋運動広場",
+      "address": "南大樋町970",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "072-674-7649",
+      "usage_note": "4面。休日:毎月第2火曜日(祝日の場合は翌日)、12月28日から1月4日まで。駐車場:無料。施設利用はオーパス・スポーツ施設情報システム等を参照",
+      "gg_evidence": "軟式野球、ソフトボール、サッカー、ラグビー、ペタンク、ゲートボール、グラウンドゴルフ、レクリエーション",
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "牧田運動広場",
+      "address": "牧田町26-1",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "072-674-7649",
+      "usage_note": "1面。旧牧田小学校跡地。休日:毎月第2火曜日(祝日の場合は翌日)、12月28日から1月4日まで。駐車場:1日1回につき1時間まで100円、2時間まで200円、3時間まで300円、3時間を超える400円",
+      "gg_evidence": "軟式野球、ソフトボール、サッカー、ペタンク、ゲートボール、グラウンドゴルフ、レクリエーション等",
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "庄所運動広場",
+      "address": "南庄所町3-1",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "072-674-7649",
+      "usage_note": "1面。旧庄所小学校跡地。休日:毎月第2火曜日(祝日の場合は翌日)、12月28日から1月4日まで。駐車場:1日1回につき1時間まで100円、2時間まで200円、3時間まで300円、3時間を超える400円",
+      "gg_evidence": "小学生軟式野球、ソフトボール、少年サッカー、ペタンク、ゲートボール、グラウンドゴルフ、レクリエーション等",
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "堤コミュニティセンター グラウンドゴルフ教室(令和8年度)",

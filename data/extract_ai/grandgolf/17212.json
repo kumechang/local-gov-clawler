@@ -22,9 +22,46 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf",
+      "title": "野々市市体育施設整備実施計画",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "http://taikyo.nono1.jp/",
+      "title": "野々市市スポーツ協会 | 野々市市スポーツ協会に関する情報を発信しています",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "野々市中央公園運動広場",
+      "address": "下林三丁目 97 番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "月~土 日出から21時、日・祝 日出から日没。12月28日~1月4日使用不可。専用(団体)1時間600円、1日3,300円、照明1時間1,100円。ソフトボール場・夜間照明あり",
+      "gg_evidence": "日中はグラウンドゴルフ、夜間はソフトボールでの利用が多く",
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "押野中央公園運動広場",
+      "address": "押野一丁目 339 番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "日出から日没まで。12月28日~1月4日使用不可。専用(団体)1時間600円、1日3,300円",
+      "gg_evidence": "グラウンドゴルフやサッカーといったスポーツのほか、子ども会のラジオ体操や消防団の活動に",
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第27回本町地区グラウンドゴルフ大会",
@@ -90,6 +127,27 @@
       "note": ""
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "野々市市スポーツ協会 グラウンド・ゴルフ(協会グラウンドゴルフ)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "投稿者 協会グラウンドゴルフ",
+      "pdf_url": "http://taikyo.nono1.jp/",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "http://taikyo.nono1.jp/",
+      "note": "月例大会・ごくろうさん大会・優良プレーヤー大会・第2回エチケット大会(2026年R8)の結果投稿があるが、日付は投稿日のみで開催日・会場が不明のためイベント行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf",
+      "note": "整備計画の資料。施設説明文にGGの記載がある2施設のみ行にした。末尾の『グラウンドが狭く』の課題は対象施設が確定できない"
+    }
+  ]
 }

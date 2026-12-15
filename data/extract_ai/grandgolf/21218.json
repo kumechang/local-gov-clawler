@@ -1,0 +1,67 @@
+{
+  "municipality_code": "21218",
+  "municipality_name": "本巣市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.motosu.lg.jp/0000001120.html",
+      "title": "本巣市スポーツ協会ガイド | 本巣市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "本巣市スポーツ協会 グラウンドゴルフ(真正支部)",
+      "org_kind": "協会",
+      "activity_place": "真桑みどり公園",
+      "activity_schedule": "第1・2日曜日 8時30分~11時00分 水曜日・金曜日 8時00分~9時30分",
+      "contact_dept": "本巣市スポーツ協会 事務局",
+      "contact_phone": "058-227-6155",
+      "evidence": "グラウンドゴルフ | 真正 | 真桑みどり公園 | 第1・2日曜日 8時30分~11時00分 水曜日・金曜日 8時00分~9時30分",
+      "pdf_url": "https://www.city.motosu.lg.jp/0000001120.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "本巣市スポーツ協会 グラウンドゴルフ(糸貫支部)",
+      "org_kind": "協会",
+      "activity_place": "席田北部公園 他",
+      "activity_schedule": "水曜日・金曜日・日曜日 7時00分~9時00分",
+      "contact_dept": "本巣市スポーツ協会 事務局",
+      "contact_phone": "058-227-6155",
+      "evidence": "グラウンドゴルフ | 糸貫 | 席田北部公園 他 | 水曜日・金曜日・日曜日 7時00分~9時00分",
+      "pdf_url": "https://www.city.motosu.lg.jp/0000001120.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "本巣市スポーツ協会 グラウンドゴルフ(本巣支部)",
+      "org_kind": "協会",
+      "activity_place": "本巣多目的広場 かがやきドーム 本巣総合運動場",
+      "activity_schedule": "水曜日・日曜日 8時00分~10時30分 金曜日 8時00分~10時30分",
+      "contact_dept": "本巣市スポーツ協会 事務局",
+      "contact_phone": "058-227-6155",
+      "evidence": "グラウンドゴルフ | 本巣 | 本巣多目的広場 かがやきドーム 本巣総合運動場 | 水曜日・日曜日 8時00分~10時30分 金曜日 8時00分~10時30分",
+      "pdf_url": "https://www.city.motosu.lg.jp/0000001120.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "本巣市スポーツ協会 グラウンドゴルフ(根尾支部)",
+      "org_kind": "協会",
+      "activity_place": "淡墨グラウンド",
+      "activity_schedule": "毎日(晴天のみ) 8時30分~10時00分",
+      "contact_dept": "本巣市スポーツ協会 事務局",
+      "contact_phone": "058-227-6155",
+      "evidence": "グラウンドゴルフ | 根尾 | 淡墨グラウンド | 毎日(晴天のみ) 8時30分~10時00分",
+      "pdf_url": "https://www.city.motosu.lg.jp/0000001120.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.motosu.lg.jp/0000001120.html",
+      "note": "糸貫支部の「年間5回の大会開催」は日付・会場が無いため大会の行にしていない。代表者の個人名は省略"
+    }
+  ]
+}

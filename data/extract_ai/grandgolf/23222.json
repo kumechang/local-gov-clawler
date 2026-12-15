@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/006/159/honpen.pdf",
+      "title": "東海市スポーツ推進計画書(本編)",
+      "relevant": false,
+      "skip_reason": "計画書。令和元年度(2019年度)実績の地区事業一覧に大会名が並ぶのみで、日付・会場が確定できない過去資料",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -33,5 +40,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tokai.aichi.jp/_res/projects/default_project/_page_/001/006/159/honpen.pdf",
+      "note": "令和元年度の地区別事業表に平洲(清水)・明倫・船島・加木屋南でGG大会/体験会の名前があるが、年度が2019で期間外、日付・会場なし。行にしていない"
+    }
+  ]
 }

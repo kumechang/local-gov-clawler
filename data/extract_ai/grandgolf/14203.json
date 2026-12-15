@@ -1,0 +1,17 @@
+{
+  "municipality_code": "14203",
+  "municipality_name": "平塚市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hiratsuka.kanagawa.jp/sport/page-c_02968.html",
+      "title": "グラウンドゴルフ | 平塚市",
+      "relevant": false,
+      "skip_reason": "競技の概要と用具貸出(2セット)のみで、場所・日時・団体の記載なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

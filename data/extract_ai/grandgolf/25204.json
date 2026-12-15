@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.omihachiman.lg.jp/material/files/group/132/ishikicyousa2024.pdf",
+      "title": "スポーツ意識調査 結果報告書[令和5年12月]",
+      "relevant": false,
+      "skip_reason": "意識調査の集計(令和5年)。種目名の一覧にGGがあるだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html",
+      "title": "市内スポーツ施設のご案内/近江八幡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.omihachiman.lg.jp/soshiki/sports/shisetsu-riyou/1838.html",
+      "title": "市内スポーツ施設のご案内/近江八幡市",
+      "relevant": true,
+      "skip_reason": "上のURLと同内容の別URL(行は上のURLで代表)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +43,39 @@
       "pdf_url": "https://www.city.omihachiman.lg.jp/material/files/group/132/honpenR6.pdf",
       "confidence": "medium",
       "note": "計画の施設別の利用者数の表に載る名前(利用者数 30,080人など)"
+    },
+    {
+      "facility_name": "運動公園 グラウンドゴルフ場",
+      "address": "津田町18番地",
+      "phone": "0748-33-6303",
+      "inquiry_dept": "市スポーツ推進課",
+      "inquiry_phone": "0748-33-6303",
+      "usage_note": "全長596m 16ホール パー63 使用無料 道具の貸出あり 1セット100円(クラブ・ボール各6)",
+      "gg_evidence": "グラウンドゴルフ16ホール",
+      "pdf_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "健康ふれあい公園 グラウンド・ゴルフ場",
+      "address": "竹町1178番地",
+      "phone": "0748-37-0077",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "使用時間・使用料等は施設ホームページで案内",
+      "gg_evidence": "児童遊戯場、グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "日野川多目的広場グラウンドゴルフ場",
+      "address": "野村町",
+      "phone": "0748-33-6303",
+      "inquiry_dept": "市スポーツ課",
+      "inquiry_phone": "0748-33-6303",
+      "usage_note": "18ホール パー54 使用無料(必要な道具は持参)",
+      "gg_evidence": "日野川多目的広場グラウンドゴルフ場 野村町",
+      "pdf_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/15138.html",
+      "confidence": "high"
     }
   ],
   "events": [],

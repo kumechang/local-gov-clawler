@@ -1,9 +1,22 @@
 {
   "municipality_code": "14205",
   "municipality_name": "藤沢市",
-  "documents": [],
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fujisawa.kanagawa.jp/documents/10821/fujisawasportsfacilitiesmap2025.pdf",
+      "title": "藤沢市スポーツ施設マップ(2025年3月末)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
   "facilities": [],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fujisawa.kanagawa.jp/documents/10821/fujisawasportsfacilitiesmap2025.pdf",
+      "note": "野球場の利用種目に「軟式、ソフトボール、グラウンドゴルフ、ターゲット・バードゴルフ」と書かれた箇所が複数あるが、地図・表が崩れていて、どの施設(番号の公園・広場)の記述か確定できないため施設の行にしなかった。"
+    }
+  ]
 }

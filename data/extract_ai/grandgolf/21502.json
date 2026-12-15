@@ -1,0 +1,45 @@
+{
+  "municipality_code": "21502",
+  "municipality_name": "富加町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.tomika.gifu.jp/fs/3/3/1/8/8/1/_/R08_______.pdf",
+      "title": "R08健康チャレンジ事業登録団体一覧表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "名簿"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "富加町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4 富加町グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.town.tomika.gifu.jp/fs/3/3/1/8/8/1/_/R08_______.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "緑会グラウンドゴルフ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "8 緑会グラウンドゴルフ",
+      "pdf_url": "https://www.town.tomika.gifu.jp/fs/3/3/1/8/8/1/_/R08_______.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.tomika.gifu.jp/fs/3/3/1/8/8/1/_/R08_______.pdf",
+      "note": "団体名と右側の『内容』欄(『グラウンドゴルフ練習』『グラウンドゴルフ大会等』など)の対応が表の崩れで確定できないため、活動場所・日は空。令和8年度 健康チャレンジ事業登録団体"
+    }
+  ]
+}

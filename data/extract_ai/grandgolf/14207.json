@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.chigasaki.kanagawa.jp/sports/1054233/1054581.html",
+      "title": "8.グラウンド・ゴルフ|茅ヶ崎市",
+      "relevant": false,
+      "skip_reason": "競技の解説と団体へのリンクのみ(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/about_us/member-organization/ground-golf/",
+      "title": "グラウンドゴルフ協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -25,6 +39,23 @@
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "茅ヶ崎グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "年間実施内容 大会2回、旅行大会1回、地域交流大会2回、初心者のGG教室5日間、会報誌1回/年",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "年間実施内容 大会2回、旅行大会1回、地域交流大会2回、初心者のGG教室5日間、会報誌1回/年",
+      "pdf_url": "http://c-taikyo.org/about_us/member-organization/ground-golf/",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "http://c-taikyo.org/about_us/member-organization/ground-golf/",
+      "note": "会員数は平成29年6月時点の古い情報。連絡先は個人名・個人の電話のため省略。"
+    }
+  ]
 }

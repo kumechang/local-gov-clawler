@@ -8,9 +8,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf",
+      "title": "第47回富士宮市民スポーツ祭 大会実施要項(表紙・目次・役員・開催予定一覧)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1820/goruhuhiruhennkou.pdf",
+      "title": "令和8年度第3期スポーツ教室要項",
+      "relevant": false,
+      "skip_reason": "GG教室ではない(健康体操教室の備考に『グラウンドゴルフを行う際は会場が変更になる場合』とあるのみ)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "外神スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第47回富士宮市民スポーツ祭グラウンド・ゴルフの会場",
+      "gg_evidence": "グラウンド・ゴルフ 団体(区) 11/14(予備11/15) 外神スポーツ広場",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第47回富士宮市スポーツ祭 第20回グラウンド・ゴルフ大会(区対抗)",
@@ -32,8 +58,33 @@
       "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/303.pdf",
       "confidence": "high",
       "note": "18ホール×3ラウンド合計24ホールの団体戦。申込先の担当者名は個人のため省略"
+    },
+    {
+      "event_name": "第47回富士宮市民スポーツ祭 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "11/14(予備11/15)",
+      "date_start": "2026-11-14",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "外神スポーツ広場",
+      "organizer": "富士宮市教育委員会・NPO法人富士宮市スポーツ協会",
+      "target": "団体(区)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市教育委員会教育部スポーツ振興課",
+      "contact_phone": "22-1190",
+      "evidence": "グラウンド・ゴルフ 団体(区) 11/14(予備11/15) 外神スポーツ広場",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf",
+      "note": "開催予定表は年表記が無い月日だが、令和8年度の要項で同表に『2027/1/17』等の年表記があることから11/14は2026年とした(2026-11-14は土曜日)。『グラウンド・ゴルフ協会』は役員一覧に名前が出るだけで活動場所・日が無いため団体の行にしていない"
+    }
+  ]
 }

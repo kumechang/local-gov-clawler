@@ -15,15 +15,135 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "title": "美浜町のスポーツ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "布土グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフで利用している3団体(月・水・金に18人、火・土に30人、木に30人の利用)",
+      "gg_evidence": "※布土グランドについては、上記表の人数に加え、グラウンドゴルフで利用している3団体が",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "南部グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "学校開放事業として土曜に利用(令和7年4月現在の登録)",
+      "gg_evidence": "JA河和南部支店年金友の会GGクラブ グラウンドゴルフ グランド",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "総合公園グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "・その他スポーツ(グランド) ... ペタンク・グラウンドゴルフなど",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "奥田小学校グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "学校体育施設開放(令和7年4月現在の登録団体)",
+      "gg_evidence": "奥田ラッコクラブ グラウンドゴルフ グランド",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "上野間小学校グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "学校体育施設開放(令和7年4月現在の登録団体)",
+      "gg_evidence": "上野間グラウンドゴルフ愛好会 グラウンドゴルフ グランド",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ部(美浜町スポーツ協会)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ部",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "JA河和南部支店年金友の会GGクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "南部グランド",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "JA河和南部支店年金友の会GGクラブ グラウンドゴルフ グランド",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "奥田ラッコクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "奥田小学校グランド",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "奥田ラッコクラブ グラウンドゴルフ グランド",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "上野間グラウンドゴルフ愛好会",
+      "org_kind": "同好会",
+      "activity_place": "上野間小学校グランド",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "上野間グラウンドゴルフ愛好会 グラウンドゴルフ グランド",
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/0401.pdf",
       "note": "令和8年度のスポーツイベントカレンダー。春季町民グラウンドゴルフ大会・春季2町グラウンドゴルフ交流大会・秋季町民グラウンドゴルフ大会・グラウンドゴルフ部の月例会があるが、日付が本文で行事名と対応づけられない(カレンダーの崩れ)。日付が確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "note": "グラウンド・ゴルフ部の大会(令和6年度の春季5/4・秋季10/14・夏季7/6・3町ふれあい美浜大会9/21・冬季11/30、令和7年度計画の5/4・7/5・10/4・11/29、会場は総合公園グランド)は、表が崩れて部と大会の対応が確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "note": "施設一覧の「グラウンドゴルフ 等」(UENO SPORTS VILLAGE MIHAMA運動公園陸上競技場の近く、および別の施設の近くに2か所)は、どの施設の記述か確定できない"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
+      "note": "学校開放登録団体の曜日は、表が崩れて団体との対応が確定できないため空欄"
     }
   ]
 }

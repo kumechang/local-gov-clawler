@@ -15,6 +15,34 @@
       "relevant": false,
       "skip_reason": "過去の年のチラシ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/523/1-20171017161314.pdf",
+      "title": "スポーツの祭典2017パンフレット おもて面",
+      "relevant": false,
+      "skip_reason": "2017年の過去のイベント(2024年以前)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/528/1-20141110131220.pdf",
+      "title": "スポーツの祭典チラシ裏面",
+      "relevant": false,
+      "skip_reason": "2014年頃の過去のイベント(2024年以前)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1007163/1007167.html",
+      "title": "スポーツの祭典2019(第一運動公園野球場)",
+      "relevant": false,
+      "skip_reason": "2019年の過去のイベント(2024年以前)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1007165/1004527.html",
+      "title": "逗子市スポーツの祭典2015 イベント紹介",
+      "relevant": false,
+      "skip_reason": "2015年の過去のイベント(2024年以前)",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],

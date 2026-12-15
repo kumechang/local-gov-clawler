@@ -1,0 +1,34 @@
+{
+  "municipality_code": "15461",
+  "municipality_name": "湯沢町",
+  "documents": [
+    {
+      "pdf_url": "https://yuzawa-culture.com/?page_id=94",
+      "title": "湯沢中央公園:施設概要",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "湯沢中央公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "025-787-3388",
+      "inquiry_dept": "",
+      "inquiry_phone": "025-787-3388",
+      "usage_note": "料金:大人800円・子供500円(1ラウンド、用具代含む)。サブグラウンドに16コース。利用期間は4月第4土曜日から11月第2日曜日まで。予約は電話",
+      "gg_evidence": "芝生の上が適しているグラウンドゴルフコースを、陸上競技場隣接のサブグラウンドに16コース設置。",
+      "pdf_url": "https://yuzawa-culture.com/?page_id=94",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://yuzawa-culture.com/?page_id=94",
+      "note": "グラウンドゴルフ場の所在地(住所)は本文に無い。2026年度の屋外スポーツ施設の営業は終了との記載あり。"
+    }
+  ]
+}

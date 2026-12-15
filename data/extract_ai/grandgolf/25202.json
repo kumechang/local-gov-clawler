@@ -22,6 +22,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/25/houkokusyo.pdf",
+      "title": "報告書 (PDFファイル: 4.0MB)",
+      "relevant": false,
+      "skip_reason": "アンケート報告書(種目別の実施率にGGの語があるのみ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/12009.html",
+      "title": "荒神山公園運動施設(施設外観)/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://konkipark.org/",
+      "title": "彦根市金亀公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.koujinyama-park.com/about.html",
+      "title": "施設案内 | 彦根市荒神山公園",
+      "relevant": true,
+      "skip_reason": "同内容(荒神山公園GG場は市ページに集約)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.koujinyama-park.com/event.html",
+      "title": "イベント | 彦根市荒神山公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/sports/hikonesposui/event/hureaigroudgolf/index.html",
+      "title": "ふれあいグラウンドゴルフ交流会/彦根市",
+      "relevant": false,
+      "skip_reason": "題名と歴代結果リンクのみ(日付・会場なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -48,6 +90,28 @@
       "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/4292.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "荒神山公園運動施設 グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市政策部 都市計画課 公園緑地係",
+      "inquiry_phone": "0749-30-6124",
+      "usage_note": "平成26年12月に日本グラウンド・ゴルフ協会が定める認定コースに認定",
+      "gg_evidence": "AからDのコース、全32ホールあるグラウンド・ゴルフ場です。",
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/12009.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "彦根市金亀公園 フレンドリーの里",
+      "address": "滋賀県彦根市尾末町40番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設利用時間 午前6時から午後9時30分(金亀公園の運動施設)。予約は彦根市の施設予約システム",
+      "gg_evidence": "ピクニックやグラウンドゴルフ、モルックなど幅広くご利用いただけます。",
+      "pdf_url": "https://konkipark.org/",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -71,8 +135,145 @@
       "pdf_url": "http://www.koujinyama-park.com/posts/news22.html",
       "confidence": "high",
       "note": "結果掲載。月例の例会"
+    },
+    {
+      "event_name": "令和8年 第6回金亀公園グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "12/4金開催(令和8年)",
+      "date_start": "2026-12-04",
+      "date_end": "2026-12-04",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "金亀公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年 第6回グラウンドゴルフ大会結果について(12/4金開催)",
+      "pdf_url": "https://konkipark.org/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "令和8年 第5回金亀公園グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11/20金開催(令和8年)",
+      "date_start": "2026-11-20",
+      "date_end": "2026-11-20",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "金亀公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年 第5回グラウンドゴルフ大会結果について(11/20金開催)",
+      "pdf_url": "https://konkipark.org/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "令和8年 第4回金亀公園グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11/6金開催(令和8年)",
+      "date_start": "2026-11-06",
+      "date_end": "2026-11-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "金亀公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年 第4回グラウンドゴルフ大会結果について(11/6金開催)",
+      "pdf_url": "https://konkipark.org/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第40回指定管理者杯グラウンドゴルフ(荒神山公園)",
+      "event_kind": "大会",
+      "date_text": "2026年9月16日(水)(9月15日予定を雨予報のため延期)",
+      "date_start": "2026-09-16",
+      "date_end": "2026-09-16",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "グラウンド・ゴルフ場(荒神山公園)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年9月16日(水)に『第40回指定管理者杯グラウンドゴルフを開催しました。』",
+      "pdf_url": "http://www.koujinyama-park.com/event.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "指定管理者杯グラウンド・ゴルフ大会(4月)",
+      "event_kind": "大会",
+      "date_text": "4月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "グラウンド・ゴルフ場(荒神山公園)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4月 | 指定管理者杯グラウンド・ゴルフ大会 | グラウンド・ゴルフ場",
+      "pdf_url": "http://www.koujinyama-park.com/event.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ例会(荒神山公園)",
+      "event_kind": "その他",
+      "date_text": "通年",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "グラウンド・ゴルフ場(荒神山公園)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "通年 | グラウンド・ゴルフ例会 | グラウンド・ゴルフ場",
+      "pdf_url": "http://www.koujinyama-park.com/event.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "http://www.koujinyama-park.com/event.html",
+      "note": "年間予定表の年は不明のため4月の指定管理者杯・通年の例会は日付不明。9月の指定管理者杯は2026-09-16の第40回の行に集約"
+    },
+    {
+      "pdf_url": "http://www.koujinyama-park.com/event.html",
+      "note": "彦根市グラウンド・ゴルフ協会は大会への協力の謝辞のみで、活動場所・日の記載がなく団体の行にしていない"
+    },
+    {
+      "pdf_url": "https://konkipark.org/",
+      "note": "金亀公園の大会の会場は『金亀公園』と大会名から推定(本文に会場の明記なし、medium)"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/sports/hikonesposui/event/hureaigroudgolf/index.html",
+      "note": "ふれあいグラウンドゴルフ交流会は題名のみで日付・会場が確定できない"
+    }
+  ]
 }

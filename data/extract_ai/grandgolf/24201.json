@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
+      "title": "津市総合型地域文化・スポーツクラブの紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -34,6 +41,56 @@
       "note": "河芸第一・第二グラウンド予約状況表の1行。月・年は確定できない"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "西橋内文化・スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "津市東古河町7-1 西橋内中学校内(クラブの所在地)",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "059-246-5524",
+      "evidence": "ソフトボール、バドミントン、ソフトテニス、バスケットボール、グラウンドゴルフ、卓球、太極拳",
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "橋南スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "津市上弁財町津興2537-4 橋南中学校内(クラブの所在地)",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "059-227-5155",
+      "evidence": "絵手紙、グラウンドゴルフ、ヨガ、サッカー、各種イベント など",
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "ひさい文化・スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ヨガ、卓球、テニス、バレーボール、グラウンドゴルフ、ダンス、パソコン など",
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "ひさい総合型地域スポーツ・レクリエーションクラブ FAN・fun",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "バレーボール、バドミントン、ユニカール、グラウンドゴルフ、ペタンク、シャフルボード など",
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
+      "note": "ひさい文化・スポーツクラブとFAN・fun(住所・電話は担当者宅)の連絡先は個人の連絡先のため省略。各クラブの活動場所・曜日は本文にグラウンドゴルフの場所として書かれていない(所在地はクラブの拠点)"
+    }
+  ]
 }

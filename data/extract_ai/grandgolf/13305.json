@@ -1,0 +1,22 @@
+{
+  "municipality_code": "13305",
+  "municipality_name": "日の出町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000002/2055/sportshiroba46.pdf",
+      "title": "日の出町スポーツ推進委員だより第46号",
+      "relevant": false,
+      "skip_reason": "令和6年3月発行。GG教室は令和4年12月18日・令和5年5月21日の過去事業(2024年以前)",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000002/2055/sportshiroba46.pdf",
+      "note": "過去事業の報告のみ(スキップ)。参考: 令和4年12月18日にグランドゴルフ連盟の指導でグランドゴルフ教室(会場の記載なし、子ども15名)、令和5年5月21日に日の出町民グラウンドでグランドゴルフ教室(小中学生9名)。令和6年度の予定表にGGの事業は無い"
+    }
+  ]
+}

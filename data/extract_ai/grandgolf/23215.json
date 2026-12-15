@@ -15,6 +15,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/001/562/gura.pdf",
+      "title": "グラウンド・ゴルフ場、キャンプ場見取り図",
+      "relevant": false,
+      "skip_reason": "本文が題名のみ(場所・日時の記載なし)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/000/795/kinyuurei.pdf",
+      "title": "利用団体登録(変更)申請書 (記入例)",
+      "relevant": false,
+      "skip_reason": "様式の記入例(架空の団体名)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1000797.html",
+      "title": "犬山市野外活動センター利用の手引き",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001560.html",
+      "title": "施設案内 TOYOBOわん丸パーク(木曽川犬山緑地)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,9 +69,36 @@
       "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001562.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "犬山市野外活動センター グラウンド・ゴルフ場",
+      "address": "犬山市大字栗栖字垣ノ内181番地",
+      "phone": "0568-65-2990",
+      "inquiry_dept": "犬山市野外活動センター",
+      "inquiry_phone": "0568-65-2990",
+      "usage_note": "グラウンド・ゴルフ等 午前9時~午後5時。受付は利用日の3か月前の月の初日から当日まで。事務所へ直接申込。年間パスポートあり(発行日から1年間)。休館日12月28日~1月3日",
+      "gg_evidence": "グラウンド・ゴルフ 8ホール×2コース",
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1000797.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "TOYOBOわん丸パーク(木曽川犬山緑地) 野球場・多目的グラウンド",
+      "address": "犬山市大字木津地先",
+      "phone": "0568-61-2668",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "無料。利用時間 9月~4月 午前8時30分~午後5時、5月~8月 午前8時30分~午後7時。多目的グラウンドA面・B面の2面。休館日12月28日~翌年1月3日",
+      "gg_evidence": "多目的グラウンドはソフトボール、グラウンド・ゴルフなど幅広く利用できます",
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001560.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1000797.html",
+      "note": "グラウンド・ゴルフ場空き状況お問い合わせ専用電話は090番号のため、個人の連絡先の可能性があり省略。ページの更新日は令和1年8月24日"
+    }
+  ]
 }

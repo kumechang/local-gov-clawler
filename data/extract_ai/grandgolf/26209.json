@@ -1,0 +1,24 @@
+{
+  "municipality_code": "26209",
+  "municipality_name": "長岡京市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000008760.html",
+      "title": "平成30年度 第3回スポーツ推進審議会会議録",
+      "relevant": false,
+      "skip_reason": "会議録(平成31年)。GGは意見交換での言及のみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000004270.html",
+      "title": "平成26年度 第1回スポーツ推進審議会会議録",
+      "relevant": false,
+      "skip_reason": "会議録(平成26年)。GGは意見交換での言及のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

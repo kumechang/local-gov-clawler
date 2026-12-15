@@ -1,0 +1,24 @@
+{
+  "municipality_code": "26210",
+  "municipality_name": "八幡市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yawata.kyoto.jp/0000000454.html",
+      "title": "グラウンドゴルフ | 八幡市役所",
+      "relevant": false,
+      "skip_reason": "ルール解説と用具貸出・スポーツ推進委員派遣の案内のみ。場所・日時なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.yawata.kyoto.jp/0000000454.html",
+      "title": "グラウンドゴルフ | 八幡市役所",
+      "relevant": false,
+      "skip_reason": "上記と同一ページ(http版)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

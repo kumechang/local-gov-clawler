@@ -1,0 +1,22 @@
+{
+  "municipality_code": "24209",
+  "municipality_name": "尾鷲市",
+  "documents": [
+    {
+      "pdf_url": "https://pref-mie.recsite.jp/miespo/",
+      "title": "みえスポーツフェスティバル - 三重県レクリエーション協会",
+      "relevant": false,
+      "skip_reason": "県全域の複数競技大会の種目一覧にGGが出るだけで、GGの日付・会場が確定できない",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://pref-mie.recsite.jp/miespo/",
+      "note": "みえスポーツフェスティバル2026(2026年10月・11月の土日中心、県内全域)の58種目にグラウンドゴルフあり。GG個別の日付・会場は本文にない。尾鷲市のページではなく三重県レクリエーション協会のページ"
+    }
+  ]
+}

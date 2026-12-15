@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000006623.html",
+      "title": "市民グラウンドゴルフ大会(令和5年11月19日) | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2023年の開催報告(過去資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000006165.html",
+      "title": "市民グラウンドゴルフ大会(令和4年11月20日) | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2022年の開催報告(過去資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000005548.html",
+      "title": "市民グラウンド・ゴルフ大会(令和3年11月21日) | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2021年の開催報告(過去資料)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000003974.html",
+      "title": "市民グラウンドゴルフ大会(令和元年11月17日) | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2019年の開催報告(過去資料)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -35,5 +63,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000006623.html",
+      "note": "市民グラウンドゴルフ大会が毎年11月に石仏スポーツ広場で開催されている(2019〜2023年の報告)。2025年度以降の開催案内は入力に無く、行にしていない"
+    }
+  ]
 }

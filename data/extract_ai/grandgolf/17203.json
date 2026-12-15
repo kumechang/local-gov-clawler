@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/14/h22-sport-prize-winner1.pdf",
+      "title": "平成22年度小松市スポーツ賞",
+      "relevant": false,
+      "skip_reason": "2010年の表彰資料で過去。GG協会は功労賞の経歴に出るのみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

@@ -1,0 +1,41 @@
+{
+  "municipality_code": "25212",
+  "municipality_name": "高島市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/material/files/group/80/sposuikeikakukaiteiban.pdf",
+      "title": "第2期高島市スポーツ推進計画(改訂版)",
+      "relevant": false,
+      "skip_reason": "計画。総合型クラブの活動内容や市民体育大会の種目としてGGに触れるだけで、場所・日時が無い",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://shiga-imazu.com/park/facility/",
+      "title": "施設詳細 | 高島市今津総合運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "高島市今津総合運動公園 グラウンドゴルフ場",
+      "address": "〒520-1655 滋賀県高島市今津町日置前3110",
+      "phone": "0740-22-5555",
+      "inquiry_dept": "高島市今津総合運動公園 管理事務所",
+      "inquiry_phone": "0740-22-5555",
+      "usage_note": "利用時間 9:00~17:00 休園日12月27日~1月4日。1人1回 15歳以上 市内300円・市外450円、上記以外の者(6歳未満除く)市内100円・市外150円。10回券(11回)市内2,500円・市外3,750円、20回券(21回)市内4,000円・市外6,000円。グラウンドゴルフセット(クラブ1本 ボール1個)貸出200円。利用申請書あり",
+      "gg_evidence": "公益社団法人日本グラウンドゴルフ協会認定コース",
+      "pdf_url": "https://shiga-imazu.com/park/facility/",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/material/files/group/80/sposuikeikakukaiteiban.pdf",
+      "note": "総合型クラブ(いまづジョイナスクラブ・Enjoyマキノ)の活動内容にグラウンドゴルフがあるが活動場所・日が書かれていないため団体行にしない"
+    }
+  ]
+}

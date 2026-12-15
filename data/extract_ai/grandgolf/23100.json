@@ -57,9 +57,112 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/489/kouen2.pdf",
+      "title": "まちが元気になる公園の使い方 (PDF 1.1 MB)",
+      "relevant": false,
+      "skip_reason": "公園の使い方の講演録で、公園でグラウンドゴルフをする住民グループの例に触れるだけ(場所・日時・団体名なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/chikusa/kurashi/1036473/1033166.html",
+      "title": "千種区地域ジュニアスポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html",
+      "title": "南区地域ジュニアスポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023900.html",
+      "title": "南区グラウンドゴルフ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/moriyama/kurashi/1032973/1032974.html",
+      "title": "守山区地域ジュニアスポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/1024678/index.html",
+      "title": "グラウンド・ゴルフ大会[緑区]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/tempaku/kurashi/1025688/1025691.html",
+      "title": "天白区地域ジュニアスポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/index.html",
+      "title": "名東区のスポーツ行事の開催結果",
+      "relevant": false,
+      "skip_reason": "行事名の一覧のみ(日付・会場なし)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036870/1036349.html",
+      "title": "第33回学区対抗グラウンド・ゴルフ大会を開催しました!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036871/1025206.html",
+      "title": "第32回学区対抗グラウンド・ゴルフ大会を開催しました!",
+      "relevant": false,
+      "skip_reason": "2024年の開催報告(過去)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036872/1025226.html",
+      "title": "第31回学区対抗グラウンド・ゴルフ大会を開催しました!",
+      "relevant": false,
+      "skip_reason": "2023年の開催報告(過去)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/higashi/kurashi/1019668/1036518/1036521/index.html",
+      "title": "東区学区対抗グラウンド・ゴルフ大会",
+      "relevant": false,
+      "skip_reason": "結果報告へのリンク名のみ(日付・会場なし)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://nagos-sports.city.nagoya.jp/play/recreational-sports/",
+      "title": "レクリエーションスポーツ - 名古屋のスポーツ情報サイト NAGOS",
+      "relevant": false,
+      "skip_reason": "グラウンド・ゴルフの一般的な説明のみ(場所・日時なし)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "東亞合成天白グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "南区役所 区政部 地域力推進課 生涯学習担当",
+      "inquiry_phone": "052-823-9327",
+      "usage_note": "南区学区親善グラウンド・ゴルフ大会の会場(令和5~8年度)。住所は本文になし",
+      "gg_evidence": "南区学区親善グラウンド・ゴルフ大会 開催日 令和8年5月14日(木曜日) 場所 東亞合成天白グランド",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023900.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第12回千種区民グラウンド・ゴルフ大会",
@@ -207,13 +310,255 @@
       "pdf_url": "https://www.city.nagoya.jp/midori/profile/1051388/1051495.html",
       "confidence": "high",
       "note": "開催報告。174名参加。会場は抜粋に無い"
+    },
+    {
+      "event_name": "南区学区親善グラウンド・ゴルフ大会(令和8年度)",
+      "event_kind": "大会",
+      "date_text": "令和8年5月14日(木曜日)",
+      "date_start": "2026-05-14",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "東亞合成天白グランド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "南区役所 区政部 地域力推進課 生涯学習担当",
+      "contact_phone": "052-823-9327",
+      "evidence": "南区学区親善グラウンド・ゴルフ大会 開催日 令和8年5月14日(木曜日) 場所 東亞合成天白グランド",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023900.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "南区学区親善グラウンド・ゴルフ大会(令和7年度)",
+      "event_kind": "大会",
+      "date_text": "令和7年5月15日(木曜日)",
+      "date_start": "2025-05-15",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "東亞合成天白グランド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "南区役所 区政部 地域力推進課 生涯学習担当",
+      "contact_phone": "052-823-9327",
+      "evidence": "南区学区親善グラウンド・ゴルフ大会 開催日 令和7年5月15日(木曜日) 場所 東亞合成天白グランド",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023900.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第67回市民スポーツ祭 グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和7年10月31日(金曜日)",
+      "date_start": "2025-10-31",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "パロマ瑞穂野球場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "南区役所 区政部 地域力推進課 生涯学習担当",
+      "contact_phone": "052-823-9327",
+      "evidence": "第67回市民スポーツ祭 グラウンド・ゴルフ大会 開催日 令和7年10月31日(金曜日) 場所 パロマ瑞穂野球場",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023900.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第33回グラウンド・ゴルフ大会(緑区・令和8年度)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "大会の参加には、事前申し込みが必要です。",
+      "deadline": "",
+      "contact_dept": "緑区役所 区政部 地域力推進課 生涯学習担当",
+      "contact_phone": "052-625-3875",
+      "evidence": "令和8年度 第33回グラウンド・ゴルフ大会参加者募集",
+      "pdf_url": "https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/1024678/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第33回学区対抗グラウンド・ゴルフ大会(名東区)",
+      "event_kind": "大会",
+      "date_text": "令和7年6月8日(日曜日)午前9時から正午",
+      "date_start": "2025-06-08",
+      "date_end": "2025-06-08",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "牧野ケ池緑地 多目的広場",
+      "organizer": "名東区役所、名東区体育協会(主管 名東区グラウンド・ゴルフ協会)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "名東区役所 区政部 地域力推進課 生涯学習担当",
+      "contact_phone": "052-778-3025",
+      "evidence": "第33回学区対抗グラウンド・ゴルフ大会を開催し、熱戦を繰りひろげました。",
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036870/1036349.html",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "大和小グラウンドゴルフ(千種区地域ジュニアスポーツクラブ)",
+      "org_kind": "その他",
+      "activity_place": "みやこ小学校運動場",
+      "activity_schedule": "毎週日曜日 午前7時30分から午前9時30分",
+      "contact_dept": "千種区地域力推進課",
+      "contact_phone": "",
+      "evidence": "大和小グラウンドゴルフ【種目:グラウンドゴルフ】 活動日・時間帯 毎週日曜日 午前7時30分から午前9時30分 活動場所 みやこ小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/chikusa/kurashi/1036473/1033166.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "宮根ジュニアスポーツクラブ(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "宮根小学校運動場",
+      "activity_schedule": "第2日曜日の午前8時30分から午前10時30分",
+      "contact_dept": "千種区地域力推進課",
+      "contact_phone": "",
+      "evidence": "宮根ジュニアスポーツクラブ【種目:グラウンドゴルフ】 活動日・時間帯 第2日曜日の午前8時30分から午前10時30分 活動場所 宮根小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/chikusa/kurashi/1036473/1033166.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "明治学区 地域ジュニアスポーツクラブ(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "明治小学校運動場",
+      "activity_schedule": "第2・4日曜日 午前",
+      "contact_dept": "南区役所 区政部 地域力推進課",
+      "contact_phone": "052-823-9327",
+      "evidence": "明治学区 【種目:グラウンドゴルフ】 活動日・時間帯 第2・4日曜日 午前 活動場所 明治小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "呼続学区 地域ジュニアスポーツクラブ(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "呼続小学校運動場",
+      "activity_schedule": "日曜日 午前9時から午前11時半",
+      "contact_dept": "南区役所 区政部 地域力推進課",
+      "contact_phone": "052-823-9327",
+      "evidence": "呼続学区 【種目:グラウンドゴルフ】 活動日・時間帯 日曜日 午前9時から午前11時半 活動場所 呼続小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "大磯学区 地域ジュニアスポーツクラブ(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "大磯小学校運動場",
+      "activity_schedule": "第3土曜日 午前",
+      "contact_dept": "南区役所 区政部 地域力推進課",
+      "contact_phone": "052-823-9327",
+      "evidence": "大磯学区 【種目:グラウンドゴルフ】 活動日・時間帯 第3土曜日 午前 活動場所 大磯小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "桜グラウンドゴルフクラブ",
+      "org_kind": "その他",
+      "activity_place": "桜小学校運動場",
+      "activity_schedule": "毎週土曜日 午前9時から午前11時",
+      "contact_dept": "南区役所 区政部 地域力推進課",
+      "contact_phone": "052-823-9327",
+      "evidence": "桜グラウンドゴルフクラブ【種目:グラウンドゴルフ】 活動日・時間帯 毎週土曜日 午前9時から午前11時 活動場所 桜小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "菊住グラウンドゴルフサロン",
+      "org_kind": "その他",
+      "activity_place": "菊住小学校運動場",
+      "activity_schedule": "日曜日 午前8時30分から午前11時",
+      "contact_dept": "南区役所 区政部 地域力推進課",
+      "contact_phone": "052-823-9327",
+      "evidence": "菊住グラウンドゴルフサロン【種目:グラウンドゴルフ】 活動日・時間帯 日曜日 午前8時30分から午前11時 活動場所 菊住小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "宝学区 地域ジュニアスポーツクラブ(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "宝小学校運動場",
+      "activity_schedule": "第2土曜日 午前8時30分開始",
+      "contact_dept": "南区役所 区政部 地域力推進課",
+      "contact_phone": "052-823-9327",
+      "evidence": "宝学区 【種目:グラウンドゴルフ】 活動日・時間帯 第2土曜日 午前8時30分開始 活動場所 宝小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023905.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "下志段味ジュニアスポーツクラブ(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "下志段味小学校 運動場",
+      "activity_schedule": "毎月第4土曜日 午前中",
+      "contact_dept": "守山区役所地域力推進課",
+      "contact_phone": "052-796-4527",
+      "evidence": "下志段味ジュニアスポーツクラブ【種目:グラウンドゴルフ】 活動日・時間帯 毎月第4土曜日 午前中 活動場所 下志段味小学校 運動場",
+      "pdf_url": "https://www.city.nagoya.jp/moriyama/kurashi/1032973/1032974.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "山根小学区 Jrスポーツ(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "山根小学校運動場",
+      "activity_schedule": "日曜日(月2回)午前",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "Jrスポーツ【種目:グラウンドゴルフ】 活動日・時間帯 日曜日(月2回)午前 活動場所 山根小学校運動場",
+      "pdf_url": "https://www.city.nagoya.jp/tempaku/kurashi/1025688/1025691.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "名東区グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "名東区役所 区政部 地域力推進課 生涯学習担当",
+      "contact_phone": "052-778-3025",
+      "evidence": "主管 名東区グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036870/1036349.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/034/142/jsc.pdf",
       "note": "種目に『グラウンドゴルフ』があるが、どのクラブか本文だけでは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/1024678/index.html",
+      "note": "緑区の第33回グラウンド・ゴルフ大会は『参加者募集』『結果』のリンク名のみで、開催日・会場が本文にない(リンク先は未取得)"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/minami/kurashi/1023895/1023900.html",
+      "note": "令和5・6年度(2023・2024年)の南区学区親善大会と市民スポーツ祭(第65・66回)は期間外のため行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/index.html",
+      "note": "令和8年度 第34回学区対抗グラウンド・ゴルフ大会の開催結果のリンク名があるが、本文は名称のみで日付・会場がない"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/chikusa/kurashi/1036473/1033166.html",
+      "note": "大和小グラウンドゴルフの活動場所は本文に『みやこ小学校運動場』とあり、大和小の名前と一致しないが、本文のまま記載"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/higashi/kurashi/1019668/1036518/1036521/index.html",
+      "note": "東区学区対抗グラウンド・ゴルフ大会は結果報告のリンク名のみで日付・会場がない"
     }
   ]
 }

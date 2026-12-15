@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/004/106/r8gg_dantai.pdf",
+      "title": "R8グラウンドゴルフ大会結果(団体)",
+      "relevant": false,
+      "skip_reason": "成績表のみ(順位・チーム名・打数)。大会名・日付・会場の記載なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -98,5 +105,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/004/106/r8gg_dantai.pdf",
+      "note": "R8のグラウンドゴルフ大会(団体戦)の成績表。大会の日付・会場が本文に無いため行にしない"
+    }
+  ]
 }

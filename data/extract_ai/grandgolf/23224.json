@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200158/",
+      "title": "屋外スポーツ | 知多市",
+      "relevant": false,
+      "skip_reason": "競技の概要・ルール紹介のみで、場所・日時・団体の記述が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300155/",
+      "title": "学校ナイター施設 | 知多市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +36,39 @@
       "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300575/",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "八幡中学校(学校ナイター施設)",
+      "address": "八幡字左り脇135番地",
+      "phone": "",
+      "inquiry_dept": "健康文化部 生涯学習スポーツ課(メディアス体育館ちた内)",
+      "inquiry_phone": "0562-33-3362",
+      "usage_note": "学校ナイター施設。利用者条件 市内在住または在勤。使用料 2,240円/時間、以後30分増すごとに1,120円。利用時間 午後7時~午後9時。休業日 12月28日~1月4日",
+      "gg_evidence": "利用可能種目 | 軟式野球(1面) ソフトボール(1面) サッカー(試合不可) レク・スポーツ(グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300155/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東部中学校(学校ナイター施設)",
+      "address": "八幡字池下77番地",
+      "phone": "",
+      "inquiry_dept": "健康文化部 生涯学習スポーツ課(メディアス体育館ちた内)",
+      "inquiry_phone": "0562-33-3362",
+      "usage_note": "学校ナイター施設。利用者条件 市内在住または在勤。使用料 2,240円/時間、以後30分増すごとに1,120円。利用時間 午後7時~午後9時。休業日 12月28日~1月4日",
+      "gg_evidence": "利用可能種目 | 軟式野球(1面) ソフトボール(1面) サッカー(大人1面・子どもは練習のみ) レク・スポーツ(グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300155/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "岡田小学校(学校ナイター施設)",
+      "address": "岡田字段戸坊1番地",
+      "phone": "",
+      "inquiry_dept": "健康文化部 生涯学習スポーツ課(メディアス体育館ちた内)",
+      "inquiry_phone": "0562-33-3362",
+      "usage_note": "学校ナイター施設。利用者条件 市内在住または在勤。使用料 2,240円/時間、以後30分増すごとに1,120円。利用時間 午後6時~午後9時。休業日 11月1日~3月31日",
+      "gg_evidence": "利用可能種目 | 軟式野球(子どものみ) ソフトボール(1面) サッカー(子ども1面・大人は練習のみ) レク・スポーツ(グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300155/",
+      "confidence": "high"
     }
   ],
   "events": [],
