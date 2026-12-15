@@ -36,6 +36,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/013/152/R8_toiawase.pdf",
+      "title": "各種目別協会問い合わせ先一覧",
+      "relevant": false,
+      "doc_kind": "名簿",
+      "skip_reason": "協会の連絡先一覧に名前があるのみ(活動場所・日が無い、連絡先は個人)"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/030/189/R4_youkou.pdf",
+      "title": "GG・PT 用品貸出要項",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "用品の貸出要項(施設・大会・団体の情報なし)"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/014/192/R8toiawase.pdf",
+      "title": "令和8年度問い合わせ先(各種目別協会)",
+      "relevant": false,
+      "doc_kind": "名簿",
+      "skip_reason": "協会の連絡先一覧に名前があるのみ(活動場所・日が無い、連絡先は個人)"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/030/189/R7_GG.pdf",
+      "title": "GG・PT 物品借用書",
+      "relevant": false,
+      "doc_kind": "様式",
+      "skip_reason": "借用申請書の様式"
     }
   ],
   "facilities": [

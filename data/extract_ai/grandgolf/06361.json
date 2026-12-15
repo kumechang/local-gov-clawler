@@ -15,10 +15,45 @@
       "relevant": false,
       "skip_reason": "2023年の資料(期間外)。カレンダーの表が崩れ、地区行事(外沢・安沢・宮のGG大会)の日付と会場が確定できない",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kaneyama.yamagata.jp/material/files/group/1/6.pdf",
+      "title": "金山町行事予定カレンダー2024 (PDFファイル: 4.0MB)",
+      "relevant": false,
+      "skip_reason": "2024年の行事カレンダー(過去の資料)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kaneyama.yamagata.jp/material/files/group/1/R7.pdf",
+      "title": "金山町行事予定カレンダー2025 (PDFファイル: 3.9MB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "安沢 地区親善グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "安沢(地区)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "安沢:地区親善グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.kaneyama.yamagata.jp/material/files/group/1/R7.pdf",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
@@ -28,6 +63,10 @@
     {
       "pdf_url": "https://www.town.kaneyama.yamagata.jp/material/files/group/1/gyoujiyotei2023.pdf",
       "note": "2023年カレンダー。外沢(6月)・安沢(9月)・宮(9月)の地区GG大会の記載があるが、日付の対応が崩れており確定できず、2023年で期間外のため行にしない"
+    },
+    {
+      "pdf_url": "https://www.town.kaneyama.yamagata.jp/material/files/group/1/R7.pdf",
+      "note": "カレンダーのOCRが崩れており、安沢の地区親善グラウンドゴルフ大会の月日・会場が確定できない(9月付近の欄にあるように見えるが、日付は特定できない)"
     }
   ]
 }

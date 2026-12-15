@@ -1,0 +1,57 @@
+{
+  "municipality_code": "13120",
+  "municipality_name": "練馬区",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nerima.tokyo.jp/shisetsu/koen/undo/nerima.files/riyouhouhou_kyougijoudanntai.pdf",
+      "title": "陸上競技場の予約方法および利用上の注意(詳細)",
+      "relevant": true,
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.nerima.tokyo.jp/shisetsu/koen/undo/kibougaoka_sisetu.files/kibou_undoujou_riyou.pdf",
+      "title": "大泉学園町希望が丘公園多目的運動場の利用方法",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nerima.tokyo.jp/shisetsu/community/shohi/sunlife.files/riyouguidebook.pdf",
+      "title": "練馬区施設予約システム利用ガイドブック",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "野球場区分の予約ルールの記述で、対象施設名とGGの対応が確定できない"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "練馬総合運動場公園 陸上競技場(人工芝A面・B面)",
+      "address": "",
+      "phone": "03-3994-3086",
+      "inquiry_dept": "練馬区地域文化部スポーツ振興課運営調整係",
+      "inquiry_phone": "03-5984-1660",
+      "usage_note": "利用種目グループ2(グラウンドゴルフ等)は人工芝部分のみ貸切。人工芝A面または B面 3時間枠2,100円・2時間枠1,400円、全面 3時間枠4,200円。団体利用は練馬区公共施設予約システムで団体登録・予約",
+      "gg_evidence": "利用種目グループ2・グラウンドゴルフ・ゲートボール",
+      "pdf_url": "https://www.city.nerima.tokyo.jp/shisetsu/koen/undo/nerima.files/riyouhouhou_kyougijoudanntai.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大泉学園町希望が丘公園 多目的運動場(人工芝グラウンド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用種目グループ2(全面または半面を選択)。団体利用は練馬区公共施設予約システムの利用者登録が必要。利用時間は2時間単位。7日前までに団体予約がない時間帯は一般開放(無料)",
+      "gg_evidence": "利用種目グループ2 ・フットサル ・ゲートボール ・グラウンドゴルフ",
+      "pdf_url": "https://www.city.nerima.tokyo.jp/shisetsu/koen/undo/kibougaoka_sisetu.files/kibou_undoujou_riyou.pdf",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nerima.tokyo.jp/shisetsu/community/shohi/sunlife.files/riyouguidebook.pdf",
+      "note": "野球場の予約で『ゲートボール・グラウンドゴルフ・ターゲットバードゴルフで利用する場合は利用日の30日前から予約可能』とあるが、対象の野球場(北大泉野球場・東台野球場など)の範囲が確定できない"
+    }
+  ]
+}

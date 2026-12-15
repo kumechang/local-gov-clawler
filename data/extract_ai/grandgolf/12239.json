@@ -1,0 +1,17 @@
+{
+  "municipality_code": "12239",
+  "municipality_name": "大網白里市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.oamishirasato.lg.jp/cmsfiles/contents/0000011/11254/KEKKA.pdf",
+      "title": "「白里海岸公園のあり方」パブコメ結果",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "2021年のパブリックコメント結果。公園の利用実績の言及のみで、施設・大会・団体の行にならない(期間外)"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

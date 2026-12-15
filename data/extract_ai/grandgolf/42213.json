@@ -29,6 +29,19 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/kiji0038543/3_8543_23065_up_3mcjor4b.pdf",
+      "title": "小浜ふれあいの村グラウンド(PDF:290.3キロバイト)",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/kiji0035897/3_5897_11493_up_nbj5zl24.pdf",
+      "title": "健康うんぜん21(第3次) (本編)(PDF:3.38メガバイト)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "健康づくり計画。団体の取り組みの一言の言及のみ"
     }
   ],
   "facilities": [
@@ -77,6 +90,17 @@
       "usage_note": "8ホール×1コース。使用料 個人100円/人・団体1,000円/団体(1時間、市外在住者は倍額)。グラウンドゴルフスティック貸出1本100円。開館 午前8時30分から午後10時まで。利用希望日の3ヶ月前の月の1日から電話・申請書・公共施設予約システムで申込",
       "gg_evidence": "グラウンドゴルフ場 8 ホール×1 コース",
       "pdf_url": "https://www.city.unzen.nagasaki.jp/kiji0038543/3_8543_23054_up_caducyhz.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "雲仙市小浜ふれあいの村グラウンド",
+      "address": "長崎県雲仙市小浜町南木指2786番地",
+      "phone": "0957-47-7865",
+      "inquiry_dept": "雲仙市教育委員会 スポーツ振興課",
+      "inquiry_phone": "0957-47-7865",
+      "usage_note": "開館 午前8時30分~午後10時、休館日12月29日~1月3日。使用料(軟式野球・ソフトボール・グラウンドゴルフ)1時間1面300円、照明1時間700円。市外在住者は倍額。申込は公共施設予約システム等",
+      "gg_evidence": "2 面可 :ソフトボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/kiji0038543/3_8543_23065_up_3mcjor4b.pdf",
       "confidence": "high"
     }
   ],

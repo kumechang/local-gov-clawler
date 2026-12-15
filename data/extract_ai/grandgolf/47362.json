@@ -1,0 +1,22 @@
+{
+  "municipality_code": "47362",
+  "municipality_name": "八重瀬町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yaese.lg.jp/docs/2014032200022/file_contents/B2.pdf",
+      "title": "B2 令和8年度 行事予定表[PDF:192KB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.yaese.lg.jp/docs/2014032200022/file_contents/B2.pdf",
+      "note": "令和8年度行事予定表に『町老連グラウンドゴルフ大会』『女性連合会グランドゴルフ大会』の語があるが、抜粋は表が崩れて月日・会場との対応が確定できないため行にしない"
+    }
+  ]
+}

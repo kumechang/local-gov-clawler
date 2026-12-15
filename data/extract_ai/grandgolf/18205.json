@@ -8,6 +8,24 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/shiryou1202310.pdf",
+      "title": "資料1(大会・イベントスケジュール 2023年度)",
+      "relevant": true,
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/shiryou2.pdf",
+      "title": "資料2(大会・イベントスケジュール 年不明)",
+      "relevant": true,
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/0032_20220303.pdf",
+      "title": "資料2(大会・イベントスケジュール 2021年度)",
+      "relevant": true,
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -32,8 +50,81 @@
       "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/0132_20241111.pdf",
       "confidence": "low",
       "note": "年が書かれていない(スポーツ推進審議会の資料で、令和7年度の行事予定とみられるが断定できない)"
+    },
+    {
+      "event_name": "市民グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "9 月 7 日",
+      "date_start": "2023-09-07",
+      "date_end": "2023-09-07",
+      "fiscal_year": "2023",
+      "period": "期間外",
+      "venue": "ふれあい公園芝生広場",
+      "organizer": "市、市スポ協",
+      "target": "市民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "9 月 7 日 市民グラウンド・ゴルフ大会 市、市スポ協 ○",
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/shiryou1202310.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "市民グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "9 月 8 日",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "ふれあい公園芝生広場",
+      "organizer": "市、スポ協",
+      "target": "市民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "9 月 8 日 市民グラウンド・ゴルフ大会 市、スポ協 ○ ふれあい公園芝生広場 市民",
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/shiryou2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "市民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10 月 25 日",
+      "date_start": "2021-10-25",
+      "date_end": "2021-10-25",
+      "fiscal_year": "2021",
+      "period": "期間外",
+      "venue": "真名川憩いの島",
+      "organizer": "市、スポ協",
+      "target": "市民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "25 日 市民グラウンドゴルフ大会 市、スポ協 (未) 真名川憩いの島 市民",
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/0032_20220303.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/shiryou1202310.pdf",
+      "note": "年は同じ表の『日本スポーツマスターズ2023福井大会』等から2023年度と判断(表中に年の明記なし)。実施可否は○"
+    },
+    {
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/shiryou2.pdf",
+      "note": "年が本文(抜粋)から確定できないため日付は空。実施可否は○と記載"
+    },
+    {
+      "pdf_url": "https://www.city.ono.fukui.jp/kenko/sports/sports_shingikai.files/0032_20220303.pdf",
+      "note": "年は同じ表の『東京2020オリンピック聖火リレー 5月31日』『結の故郷健康・食守フェスタ2021』から2021年度と判断。実施可否は(未)(未実施または未確定の意)。マレットゴルフ大会は対象外"
+    }
+  ]
 }

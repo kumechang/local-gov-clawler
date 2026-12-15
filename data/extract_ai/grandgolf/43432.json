@@ -1,0 +1,17 @@
+{
+  "municipality_code": "43432",
+  "municipality_name": "西原村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.nishihara.kumamoto.jp/kiji00356/3_56_1_122826162112.pdf",
+      "title": "規約(PDF:95.7キロバイト)",
+      "relevant": false,
+      "skip_reason": "スポーツ協会の規約。種目名にあるだけ",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

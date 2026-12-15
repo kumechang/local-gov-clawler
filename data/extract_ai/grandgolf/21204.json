@@ -1,0 +1,17 @@
+{
+  "municipality_code": "21204",
+  "municipality_name": "多治見市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tajimi.lg.jp/_res/projects/default_project/_page_/001/006/785/keisports_kasidasiitiran.pdf",
+      "title": "貸出用具一覧(令和7年7月更新)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の一覧に名前が出るだけで場所・日時なし"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/006/601/kasidasi.pdf",
+      "title": "貸出用具一覧",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧で、施設・大会・団体の場所/日時なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

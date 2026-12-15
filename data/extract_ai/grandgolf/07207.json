@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sports_picture.pdf",
+      "title": "第59回須賀川市民スポーツ大会 記録写真(PDFファイル:1.5MB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawasportstaikai_youkou.pdf",
+      "title": "第59回須賀川市民スポーツ大会 開催要項(PDFファイル:76KB)",
+      "relevant": false,
+      "skip_reason": "実施競技の一覧に名前があるのみ。期日・会場の記述なし(日付は記録写真の資料から1行にした)",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -78,6 +92,26 @@
       "evidence": "4、 日 時 令和8年10月16日金 予備日20日(火)",
       "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawa_groundgolf.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第59回須賀川市民スポーツ大会 グラウンドゴルフ競技",
+      "event_kind": "複数競技の大会",
+      "date_text": "2026.10.16",
+      "date_start": "2026-10-16",
+      "date_end": "2026-10-16",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ競技 2026.10.16",
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sports_picture.pdf",
+      "confidence": "high"
     }
   ],
   "organizations": [],

@@ -1,0 +1,22 @@
+{
+  "municipality_code": "11237",
+  "municipality_name": "三郷市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.misato.lg.jp/material/files/group/21/10392942.pdf",
+      "title": "まっぷる三郷(日本語版) (PDFファイル: 6.4MB)",
+      "relevant": false,
+      "skip_reason": "観光マップの公園紹介。『できること』にGGがあるが、どの公園の記述か本文から確定できない(レイアウト崩れ)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.misato.lg.jp/material/files/group/21/10392942.pdf",
+      "note": "『できること ウォーキング、サッカー、グラウンドゴルフ など』という公園の紹介があるが、紙面が崩れて公園名が確定できないため行にしない"
+    }
+  ]
+}

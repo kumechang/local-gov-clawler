@@ -15,6 +15,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.nagaizumi.lg.jp/material/files/group/6/monitaringu_R6taiiku.pdf",
+      "title": "令和6年度指定管理者モニタリング評価調書(体育施設等)",
+      "relevant": false,
+      "skip_reason": "評価調書で町民大会の一つとして種目名に触れるだけ。日付・会場なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagaizumi.lg.jp/material/files/group/6/monitaringu_R5taiiku.pdf",
+      "title": "令和5年度指定管理者モニタリング評価調書(体育施設等)",
+      "relevant": false,
+      "skip_reason": "評価調書で種目名に触れるだけ。過去資料",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagaizumi.lg.jp/material/files/group/6/monitaringu_R04taiikushisetu.pdf",
+      "title": "令和4年度指定管理者モニタリング評価調書(体育施設等)",
+      "relevant": false,
+      "skip_reason": "評価調書で中止大会として触れるだけ。過去資料",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagaizumi.lg.jp/material/files/group/6/monitaringu_R02taiikushisetu.pdf",
+      "title": "令和2年度指定管理者モニタリング評価調書(体育施設等)",
+      "relevant": false,
+      "skip_reason": "評価調書で中止大会として触れるだけ。過去資料",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

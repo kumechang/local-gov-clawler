@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "アンケートの集計",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town-takachiho.jp/material/files/group/8/61334194.pdf",
+      "title": "7.アンケート調査結果報告2 (PDFファイル: 2.1MB)",
+      "relevant": false,
+      "skip_reason": "運動に関するアンケート結果の集計。種目別の愛好者数のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

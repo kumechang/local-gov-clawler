@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/material/files/group/29/T140703173617201510161623572f.pdf",
+      "title": "運動公園使用許可申請書(PDFファイル:87.7KB)",
+      "relevant": false,
+      "skip_reason": "使用許可申請書の様式。選択肢の並びからは施設との対応が確定できない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -54,6 +61,10 @@
     {
       "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html",
       "note": "所在地・電話番号欄は2公園分が1つで、永山運動公園のものとして記載した(河川敷運動公園の住所は空)。施設利用申込先の携帯電話は連絡先のため省略。同内容の3URLを1行にまとめた。"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/material/files/group/29/T140703173617201510161623572f.pdf",
+      "note": "申請書様式に「グラウンドゴルフ場」の選択肢があるが、どの運動公園の項目か確定できない"
     }
   ]
 }

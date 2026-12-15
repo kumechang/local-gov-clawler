@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.nomi.lg.jp/fs/2/6/4/3/3/_/kandayori202612.pdf",
+      "title": "館だより(令和8年12月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -38,5 +45,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nomi.lg.jp/fs/2/6/4/3/3/_/kandayori202612.pdf",
+      "note": "サークル『グラウンドゴルフ 毎週(金) 9:30』は本文が崩れて、どのコミュニティセンター(久常・辰口・宮竹・国造・緑が丘・岩内のいずれか)の活動か確定できないため団体の行にしない"
+    }
+  ]
 }

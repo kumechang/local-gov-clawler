@@ -1,0 +1,33 @@
+{
+  "municipality_code": "07308",
+  "municipality_name": "川俣町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kawamata.lg.jp/uploaded/attachment/13401.pdf",
+      "title": "使用申請書(農村広場)",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "農村広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "川俣町体育館(川俣町教育委員会)",
+      "inquiry_phone": "",
+      "usage_note": "使用料 全面1,160円/時・半面580円/時(町内団体無料)、夜間照明あり、A面・B面",
+      "gg_evidence": "野球・ソフトボール・サッカー・グラウンドゴルフ",
+      "pdf_url": "https://www.town.kawamata.lg.jp/uploaded/attachment/13401.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kawamata.lg.jp/uploaded/attachment/13401.pdf",
+      "note": "申請書様式で住所・所在地の記載がなく、農村広場の所在地は不明。申請書の使用種目欄の記載のため、GG専用かは未確定"
+    }
+  ]
+}

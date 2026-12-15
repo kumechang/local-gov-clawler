@@ -15,10 +15,40 @@
       "relevant": false,
       "skip_reason": "会議録(平成26年)。GGは意見交換での言及のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000000/796/yougurentaru_2021120613091610.pdf",
+      "title": "ニュースポーツレンタルパンフレット",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の紹介で、場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000016/16003/NEWS.pdf",
+      "title": "第1回長岡公園ワークショップNEWS",
+      "relevant": true,
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "長岡公園 グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "長岡京市建設交通部 公園緑地課",
+      "inquiry_phone": "075-955-3146",
+      "usage_note": "",
+      "gg_evidence": "グラウンドは、保育園運動会、グラウンドゴルフ、ペタンクをしている。土がいいよ!",
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000016/16003/NEWS.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000016/16003/NEWS.pdf",
+      "note": "ワークショップの参加者意見による利用実態の記述で、グラウンドの住所・利用ルールは本文になし"
+    }
+  ]
 }

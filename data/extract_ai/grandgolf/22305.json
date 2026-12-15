@@ -1,0 +1,17 @@
+{
+  "municipality_code": "22305",
+  "municipality_name": "松崎町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016020200175/file_contents/challenge-sheet.pdf",
+      "title": "まつざき健康マイレージチャレンジシート[PDF:4MB]",
+      "relevant": false,
+      "skip_reason": "健康づくりチャレンジシートの記入例にグランドゴルフの語があるだけ",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -8,15 +8,44 @@
       "relevant": false,
       "skip_reason": "会議の質疑応答概要。GGは設計上の空間確保や意見の言及のみで、現在のGG施設・大会・団体の案内ではない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/haihusiryou1.pdf",
+      "title": "配布資料1(東公園の再整備について)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "再整備計画の基本コンセプトでの一言の言及(将来の利用想定)"
+    },
+    {
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/haifusiryou1.pdf",
+      "title": "配布資料1(1121)(解体工事・公園利用)",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "東公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "解体工事中は東公園と駐車場の一部を利用制限。グラウンドゴルフは令和8年夏ごろまでプレーできる(予定)",
+      "gg_evidence": "グラウンドゴルフは、R8年夏ごろまでプレーできます。(予定)",
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/haifusiryou1.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/situgioutou0116.pdf",
       "note": "東公園の再整備設計で「緑の広場」に公認コースに準ずる1コース8ホールを確保との市の回答あり(計画段階で未整備)。現在のGG施設としては行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p072243_d/fil/haifusiryou1.pdf",
+      "note": "東公園の再整備に伴う解体工事の説明資料。グラウンドゴルフの文の主語(施設名)は資料の題・前後の文脈から東公園と読み取った。工事後の利用は不明"
     }
   ]
 }

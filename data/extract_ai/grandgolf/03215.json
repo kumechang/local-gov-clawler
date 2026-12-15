@@ -64,6 +64,34 @@
       "relevant": false,
       "skip_reason": "9156.htmlと同内容の用具貸出備品表のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/52706_172616_misc.pdf",
+      "title": "ニュースポーツ等の紹介",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "ニュースポーツのルール解説で場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/tourokushaichirannhyou.pdf",
+      "title": "登録者一覧",
+      "relevant": false,
+      "doc_kind": "名簿",
+      "skip_reason": "指導者バンクの名簿(個人名と指導内容のみ)"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/tourokushashousai.pdf",
+      "title": "登録者詳細情報一覧",
+      "relevant": false,
+      "doc_kind": "名簿",
+      "skip_reason": "指導者バンクの個人プロフィール(個人の連絡先を含む)"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/39519.pdf",
+      "title": "チラシ",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "指導者派遣制度のチラシで指導可能種目の一覧にあるだけ"
     }
   ],
   "facilities": [

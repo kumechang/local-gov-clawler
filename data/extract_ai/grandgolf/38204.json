@@ -1,0 +1,17 @@
+{
+  "municipality_code": "38204",
+  "municipality_name": "八幡浜市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yawatahama.ehime.jp/doc/2026032600054/file_contents/file_20263264183939_1.pdf",
+      "title": "(参考)日本スポーツ協会 加盟団体一覧表[PDF:124KB]",
+      "relevant": false,
+      "skip_reason": "日本スポーツ協会の加盟団体一覧(参考資料)に日本グラウンド・ゴルフ協会の名があるだけ",
+      "doc_kind": "名簿"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

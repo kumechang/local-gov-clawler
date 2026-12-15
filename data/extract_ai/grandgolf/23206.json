@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasugai.lg.jp/_res/projects/default_project/_page_/001/006/040/asamiya_seibikousou.pdf",
+      "title": "朝宮公園整備構想 (PDF 1.4MB)",
+      "relevant": false,
+      "skip_reason": "整備構想の想定規模に、人工芝フィールドでグラウンドゴルフ等に使用可能との将来の想定があるだけ(現状の施設・大会ではない)",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

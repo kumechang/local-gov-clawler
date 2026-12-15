@@ -1,0 +1,22 @@
+{
+  "municipality_code": "20219",
+  "municipality_name": "東御市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tomi.nagano.jp/file/184027.pdf",
+      "title": "第20回子どもフェスティバル会場配置図",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "ブース内容の一言のみで、出展団体・開催日が配置図の崩れから確定できない"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tomi.nagano.jp/file/184027.pdf",
+      "note": "『ストラックアウト、グラウンドゴルフ等』のブースがどの団体(東御市スポーツ少年団のスポーツ体験等)のものか、配置図の崩れで確定できない。開催日も本文にない"
+    }
+  ]
+}

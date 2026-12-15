@@ -8,9 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hachioji.tokyo.jp/shisetsu/004/p012078_d/fil/fujimoririkujyou.pdf",
+      "title": "東京フットボールセンター八王子富士森競技場(富士森公園陸上競技場)の使用料・利用時間等について",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "東京フットボールセンター八王子富士森競技場(富士森公園陸上競技場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "八王子市教育委員会 生涯学習スポーツ部スポーツ振興課(富士森体育館)",
+      "inquiry_phone": "042-622-6720",
+      "usage_note": "団体貸切でGGができるのは、おおむね50人以上の参加者が見込める大会。有料開場時間9:00~21:00(1単位3時間)",
+      "gg_evidence": "4. グラウンドゴルフ・ターゲットバードゴルフ(おおむね 50 人以上の参加者が見込める大会)",
+      "pdf_url": "https://www.city.hachioji.tokyo.jp/shisetsu/004/p012078_d/fil/fujimoririkujyou.pdf",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

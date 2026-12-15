@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "m1と同内容(1行に集約)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/material/files/group/35/newsportsguide_2025.pdf",
+      "title": "ニュースポーツガイド2025年度版 (PDFファイル: 2.4MB)",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具の保管数と遊び方の一覧のみ。グラウンドゴルフの場所・日時なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

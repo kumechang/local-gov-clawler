@@ -15,6 +15,54 @@
       "relevant": false,
       "skip_reason": "ニュースポーツ用具貸出の紹介のみ。場所・日時・団体なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202611.pdf",
+      "title": "令和8年11月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202610.pdf",
+      "title": "令和8年10月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202609.pdf",
+      "title": "令和8年9月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202608.pdf",
+      "title": "令和8年8月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202606.pdf",
+      "title": "令和8年6月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202604.pdf",
+      "title": "令和8年4月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202603.pdf",
+      "title": "令和8年3月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202601.pdf",
+      "title": "令和8年1月(甲子地区公民館だより)",
+      "relevant": true,
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -50,6 +98,186 @@
       "evidence": "11月13日(金)に第13回甲子公民館長杯グラウンドゴルフ大会が釜石市球技場で行われ、",
       "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
       "confidence": "high"
+    },
+    {
+      "event_name": "西地区合同屋外運動教室(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "3月18日(水)9時30分~12時",
+      "date_start": "2026-03-18",
+      "date_end": "2026-03-18",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "釜石球技場サッカーピッチ半面",
+      "organizer": "甲子公民館(中妻・小佐野公民館と連携)",
+      "target": "",
+      "fee": "",
+      "entry": "10名先着。申込者は当日直接球技場へ",
+      "deadline": "",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "23-5524",
+      "evidence": "☆西地区合同屋外運動教室 (グラウンドゴルフ)☆ 日時:3月18日(水)9時30分~12時",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202603.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "西地区合同屋外運動教室(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "4月15日(水)9時30分~12時",
+      "date_start": "2026-04-15",
+      "date_end": "2026-04-15",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石球技場サッカーピッチ",
+      "organizer": "甲子公民館(中妻・小佐野公民館と連携)",
+      "target": "",
+      "fee": "",
+      "entry": "10名先着。申込者は当日直接球技場へ",
+      "deadline": "",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "23-5524",
+      "evidence": "(グラウンドゴルフ) 4月15日(水)9時30分~12時",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202604.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "西地区合同屋外運動教室(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "6月17日(水)9時30分~12時",
+      "date_start": "2026-06-17",
+      "date_end": "2026-06-17",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石球技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "10人先着。当日は直接球技場へ",
+      "deadline": "",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "23-5524",
+      "evidence": "◆西地区合同屋外運動教室(グラウンドゴルフ) 6月17日(水)9時30分~12時",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202606.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "西地区合同屋外運動教室",
+      "event_kind": "教室",
+      "date_text": "8月12日(水)9時30分~12時",
+      "date_start": "2026-08-12",
+      "date_end": "2026-08-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石球技場サッカーピッチ半面",
+      "organizer": "甲子公民館(中妻・小佐野公民館と連携)",
+      "target": "",
+      "fee": "",
+      "entry": "10人先着。申込者は当日直接球技場へ",
+      "deadline": "",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "",
+      "evidence": "※グランドゴルフを主体に、ニュースポーツ体験などの機会も設けていきます。",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202608.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "西地区合同屋外運動教室(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "9月15日(火)9時30分~12時",
+      "date_start": "2026-09-15",
+      "date_end": "2026-09-15",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石球技場サッカーピッチ半面",
+      "organizer": "甲子公民館(中妻・小佐野公民館と連携)",
+      "target": "",
+      "fee": "",
+      "entry": "10名先着。申込者は当日直接球技場へ",
+      "deadline": "",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "",
+      "evidence": "◆西地区合同屋外運動教室(グラウンドゴルフ) 9月15日(火)9時30分~12時",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202609.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第6回 西地区(甲子・小佐野・中妻)合同スポーツ大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月21日(水)〔開会式〕8:30〔競技〕9時~12時",
+      "date_start": "2026-10-21",
+      "date_end": "2026-10-21",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石市球技場(松倉)",
+      "organizer": "",
+      "target": "甲子地区から15名(5人×3チーム)",
+      "fee": "",
+      "entry": "甲子公民館へ申込",
+      "deadline": "10月6日(火)まで",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "0193-52-0074",
+      "evidence": "競技内容:1グラウンドゴルフ 2スカットボール 3ボッチャ (3種目)",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202609.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "公民館長杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月12日(木)9時~12時(9時集合)※雨天時は13日に延期(11月号で11月13日(金)に変更)",
+      "date_start": "2026-11-13",
+      "date_end": "2026-11-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石市球技場",
+      "organizer": "甲子公民館",
+      "target": "1チーム5人・12チーム(60名で締切)",
+      "fee": "",
+      "entry": "甲子公民館",
+      "deadline": "11月4日(水)まで",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "52-0074",
+      "evidence": "公民館長杯グラウンドゴルフ大会参加者募集",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202610.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第7回釜石市公民館対抗ニュースポーツ交流大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "12月6日(土)の8時30分から12時まで",
+      "date_start": "2025-12-06",
+      "date_end": "2025-12-06",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "釜石市民体育館",
+      "organizer": "",
+      "target": "市内8地区の公民館",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "1室内グラウンドゴルフ、2スカットボール、3ボッチャで競技した総合成績は第5位でした",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202601.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "釜石市公民館対抗ニュースポーツ大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "12月5日(土)8:30~12:30",
+      "date_start": "2026-12-05",
+      "date_end": "2026-12-05",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "釜石市民体育館",
+      "organizer": "市スポーツ推進委員協議会(事務局:市文化スポーツ課)",
+      "target": "市内8公民館対抗(室内グラウンドゴルフは5人)",
+      "fee": "",
+      "entry": "甲子公民館へ申込",
+      "deadline": "11月18日(水)まで",
+      "contact_dept": "甲子公民館",
+      "contact_phone": "52-0074",
+      "evidence": "1室内グラウンドゴルフ5人、2ボッチャ6人、3スカットボール5人、お試し:卓球バレー6人 計22人",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202611.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -69,6 +297,22 @@
     {
       "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf",
       "note": "発行年は『令和8年12月発行』から2026年と補い、11月13日(金)の曜日が合うことを確認。甲子グラウンドゴルフクラブの活動場所・日は本文に無い。主催は本文に明記なし(公民館長杯)で空欄。"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202610.pdf",
+      "note": "公民館長杯GG大会は10月号で11月12日(木)・釜石市球技場、11月号で11月13日(金)に変更(会場の変更記載なし)。1行にまとめ、日付は11月号の13日にした"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202609.pdf",
+      "note": "『指導協力:甲子GGクラブ』の名のみで活動場所・日が無いため団体の行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202608.pdf",
+      "note": "8月12日の運動教室は題名に『(グラウンドゴルフ)』が無く『グランドゴルフを主体に』の注記から行にした"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202611.pdf",
+      "note": "令和8年12月5日の大会は、その行の日付と会場が同じ記事内にある。電話52-0074は市外局番なしの原文のまま"
     }
   ]
 }

@@ -8,9 +8,35 @@
       "relevant": false,
       "skip_reason": "用具貸出(団体向け)の案内のみ。GGができる場所・日時は本文になし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kudamatsu.lg.jp/chiiki/documents/koso.pdf",
+      "title": "基本構想(PDF:1,530KB)",
+      "relevant": false,
+      "skip_reason": "基本構想。大規模イベントが想定される種目の列挙にGGが出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.kudamatsu.lg.jp/chiiki/documents/kihonkeikaku.pdf",
+      "title": "基本計画(PDF:5,440KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "下松スポーツ公園総合グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館時間 6時~日没。休館日 12月29日~1月3日。指定管理者 一般社団法人 下松市施設管理公社",
+      "gg_evidence": "主要施設 グラウンド(400m トラック、ソフトボール、グラウンドゴルフ)",
+      "confidence": "high",
+      "pdf_url": "https://www.city.kudamatsu.lg.jp/chiiki/documents/kihonkeikaku.pdf"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

@@ -57,6 +57,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/material/files/group/73/gaiyouban.pdf",
+      "title": "基本構想概要版",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画の基本構想概要。GGの場所名・日時なし(施設区分の見出しのみ)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/material/files/group/73/2-dai1syou.pdf",
+      "title": "2-第1章",
+      "relevant": false,
+      "skip_reason": "計画の章。スポーツの定義の例示にGGが出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/material/files/group/73/5-dai4syou.pdf",
+      "title": "5-第4章",
+      "relevant": false,
+      "skip_reason": "計画の施策。GG施設の新設検討の一般記述",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

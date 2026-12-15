@@ -1,0 +1,33 @@
+{
+  "municipality_code": "25441",
+  "municipality_name": "豊郷町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.toyosato.shiga.jp/cmsfiles/contents/0000002/2280/keikaku.pdf",
+      "title": "第2次豊郷町スポーツ推進計画",
+      "relevant": true,
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "豊郷スポーツ公園",
+      "address": "下枝 147",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設内容に豊郷町民体育館(アリーナ)、多目的運動場、グラウンドゴルフ場、テニスコートなど",
+      "gg_evidence": "グラウンドゴルフ場、テニスコートなど 下枝 147",
+      "pdf_url": "https://www.town.toyosato.shiga.jp/cmsfiles/contents/0000002/2280/keikaku.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.toyosato.shiga.jp/cmsfiles/contents/0000002/2280/keikaku.pdf",
+      "note": "住民アンケートの文中に「グラウンドゴルフ大会」の言及があるが、日付・会場なし"
+    }
+  ]
+}

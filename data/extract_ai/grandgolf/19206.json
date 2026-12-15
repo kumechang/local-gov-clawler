@@ -1,0 +1,42 @@
+{
+  "municipality_code": "19206",
+  "municipality_name": "大月市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.otsuki.yamanashi.jp/health/kenko/files/honbun.pdf",
+      "title": "大月市地域生活資源マップ",
+      "relevant": true,
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "軽スポーツ教室(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "毎週木曜日 18:00 ~22:00",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "大月勤労者体育センター",
+      "organizer": "",
+      "target": "",
+      "fee": "参加費1回100円",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "軽スポーツ教室(グラウンドゴルフ) 毎週木曜日 18:00 ~22:00 大月勤労者体育センター 参加費1回100円",
+      "pdf_url": "https://www.city.otsuki.yamanashi.jp/health/kenko/files/honbun.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.otsuki.yamanashi.jp/health/kenko/files/honbun.pdf",
+      "note": "生活資源マップの『交流したい・趣味を楽しみたい』欄。各教室は見出しの直後に曜日・場所・参加費が続く並びと読み取った(抜粋では表の対応が確定しきれない)。資料の発行年は不明"
+    }
+  ]
+}

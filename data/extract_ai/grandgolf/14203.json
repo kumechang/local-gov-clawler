@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "競技の概要と用具貸出(2セット)のみで、場所・日時・団体の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hiratsuka.kanagawa.jp/common/200180015.pdf",
+      "title": "公園のボール遊びルール",
+      "relevant": false,
+      "skip_reason": "公園の広場ではGGは『できないボール遊び』(禁止の記述)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

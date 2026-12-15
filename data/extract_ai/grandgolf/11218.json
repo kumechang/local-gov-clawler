@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fukaya.saitama.jp/material/files/group/28/3unnei.pdf",
+      "title": "第3回運営委員会資料(PDFファイル:5.3MB)",
+      "relevant": false,
+      "skip_reason": "運営委員会資料の競技別開催市の表に名前が出るだけ(施設・日時・会場なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

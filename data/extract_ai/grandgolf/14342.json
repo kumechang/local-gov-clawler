@@ -1,0 +1,22 @@
+{
+  "municipality_code": "14342",
+  "municipality_name": "二宮町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ninomiya.kanagawa.jp/cmsfiles/contents/0000001/1010/phoukokusyo.pdf",
+      "title": "温水プール跡地利用に関する検討について(報告書)",
+      "relevant": false,
+      "skip_reason": "温水プール跡地利用の検討報告書。近隣市町の施設比較表で、GGができる施設名と利用可能種目の対応が崩れて確定できない",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.ninomiya.kanagawa.jp/cmsfiles/contents/0000001/1010/phoukokusyo.pdf",
+      "note": "近隣市町施設の比較。「多」の凡例にグラウンドゴルフが含まれるが、各施設の行との対応は表からは確定できない。平塚市の利用料金表の「利用可能種目 サッカー、軟式野球、ソフトボール、グラウンドゴルフ」も、どの施設の表か見出し(大神スポーツ広場等)と並びが崩れていて確定できない"
+    }
+  ]
+}

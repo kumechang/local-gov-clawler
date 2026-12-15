@@ -8,6 +8,27 @@
       "relevant": false,
       "skip_reason": "GG会場の案内図の記載のみで、日時・名称が確定できない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2018/03/2018hanafes.pdf",
+      "title": "2018花フェスタチラシ_表-730x1024",
+      "relevant": false,
+      "skip_reason": "2017年・2018年の花フェスタ(過去)のチラシ・地図。2024年以前",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2017/03/20170309151416_178.pdf",
+      "title": "夢追い長島花フェスタ001.pdf",
+      "relevant": false,
+      "skip_reason": "2017年・2018年の花フェスタ(過去)のチラシ・地図。2024年以前",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagashima.lg.jp/wp-content/uploads/2017/03/20170309151433_393.pdf",
+      "title": "夢追い長島花フェスタ002.pdf",
+      "relevant": false,
+      "skip_reason": "2017年・2018年の花フェスタ(過去)のチラシ・地図。2024年以前",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

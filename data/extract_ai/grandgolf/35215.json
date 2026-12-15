@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.shunan.lg.jp/uploaded/attachment/99899.pdf",
+      "title": "スポーツ・レクリエーション用品一覧(徳山) [PDFファイル/189KB]",
+      "relevant": false,
+      "skip_reason": "貸出用品一覧にグラウンドゴルフがあるだけ(貸出用具)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shunan.lg.jp/uploaded/attachment/99900.pdf",
+      "title": "スポーツ・レクリエーション用品一覧(新南陽) [PDFファイル/182KB]",
+      "relevant": false,
+      "skip_reason": "貸出用品一覧にグラウンドゴルフがあるだけ(貸出用具)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shunan.lg.jp/uploaded/attachment/99901.pdf",
+      "title": "スポーツ・レクリエーション用品一覧(熊毛) [PDFファイル/154KB]",
+      "relevant": false,
+      "skip_reason": "貸出用品一覧にグラウンドゴルフがあるだけ(貸出用具)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shunan.lg.jp/uploaded/attachment/99902.pdf",
+      "title": "スポーツ・レクリエーション用品一覧(鹿野) [PDFファイル/208KB]",
+      "relevant": false,
+      "skip_reason": "貸出用品一覧にグラウンドゴルフがあるだけ(貸出用具)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

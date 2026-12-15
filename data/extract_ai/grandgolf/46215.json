@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "同じ樋脇GG場の紹介(u2の施設行に集約)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/material/files/group/29/1011_4.pdf",
+      "title": "スポーツフェスタチラシ2 (PDFファイル: 1.8MB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -126,5 +133,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/material/files/group/29/1011_4.pdf",
+      "note": "第23回スポーツフェスタのチラシに『グラウンドゴルフ 1ホール対決』(対抗戦マッチ、陸上競技場)があるが、実施日・年の記載が抜粋内になく、時刻と種目の対応も表の崩れで確定できないため行にしない"
+    }
+  ]
 }

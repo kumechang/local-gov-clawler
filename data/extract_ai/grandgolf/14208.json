@@ -43,6 +43,27 @@
       "relevant": false,
       "skip_reason": "2015年の過去のイベント(2024年以前)",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/523/1-20171017161442.pdf",
+      "title": "スポーツの祭典2017パンフレット なか面",
+      "relevant": false,
+      "skip_reason": "2017年の行事(期間外)。GG体験の会場表記は第一運動公園だが過去資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/528/1-20141110131130.pdf",
+      "title": "スポーツの祭典チラシ表面",
+      "relevant": false,
+      "skip_reason": "2014年の行事チラシ(期間外)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/_res/projects/default_project/_page_/001/004/592/1-20181121180805.pdf",
+      "title": "ずしスポ推だより第12号 平成28年3月30日発刊",
+      "relevant": false,
+      "skip_reason": "平成28年3月発行の推進委員だより(過去)。縦書きOCR崩れ",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

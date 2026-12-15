@@ -1,0 +1,38 @@
+{
+  "municipality_code": "15202",
+  "municipality_name": "長岡市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/file/tr202605-04.pdf",
+      "title": "tr202605-04.pdf",
+      "relevant": false,
+      "skip_reason": "寺泊海浜公園の申込書様式。備品欄にGGポールポストがあるだけで、GGができる場所・日時は確定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/file/tr-doc01.pdf",
+      "title": "tr-doc01.pdf",
+      "relevant": false,
+      "skip_reason": "同上の申込書様式(同内容)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/kurashi/cate12/sports/file/newtown-240507-05.pdf",
+      "title": "newtown-240507-05.pdf",
+      "relevant": false,
+      "skip_reason": "野球場の要求水準書。未使用時にグランドゴルフ等を行うという一言のみ(計画)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/kurashi/cate12/sports/file/newtown-240220-01a.pdf",
+      "title": "newtown-240220-01a.pdf",
+      "relevant": false,
+      "skip_reason": "野球場の要求水準書(同内容の別版)。計画内の一言のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

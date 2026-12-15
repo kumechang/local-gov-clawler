@@ -1,0 +1,29 @@
+{
+  "municipality_code": "28205",
+  "municipality_name": "洲本市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sumoto.lg.jp/uploaded/attachment/22677.pdf",
+      "title": "申込み状況(12月分)【12月7日更新】",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "予約状況表。施設の正式名が無く、⛳がどの列(研修棟/多目的グラウンド)か確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.sumoto.lg.jp/uploaded/attachment/22678.pdf",
+      "title": "申込み状況(1月分)【12月7日更新】",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "予約状況表。施設の正式名が無く、⛳がどの列か確定できない"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sumoto.lg.jp/uploaded/attachment/22677.pdf",
+      "note": "『※⛳はグラウンドゴルフを表しており、一般のゴルフは禁止です。』とあり、研修棟・多目的グラウンドの予約状況表(令和8年12月、令和9年1月)に⛳が並ぶ。施設名(親施設)と⛳の列が確定できないため行にしない。多目的グラウンドのGG利用の可能性あり"
+    }
+  ]
+}

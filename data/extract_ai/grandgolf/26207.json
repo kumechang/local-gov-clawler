@@ -1,0 +1,17 @@
+{
+  "municipality_code": "26207",
+  "municipality_name": "城陽市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.joyo.kyoto.jp/cmsfiles/contents/0000001/1157/sports.soukangou.pdf",
+      "title": "スポーツ推進委員 創刊号(平成24年10月発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "過去(平成24年)の資料で、GGへの言及は一般的な紹介のみ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

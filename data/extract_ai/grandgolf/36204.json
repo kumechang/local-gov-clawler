@@ -1,0 +1,17 @@
+{
+  "municipality_code": "36204",
+  "municipality_name": "阿南市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.anan.tokushima.jp/docs/2023032900061/file_contents/11.pdf",
+      "title": "阿南市スポーツ振興計画[PDF:3.93MB]",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画。スポーツ協会登録団体一覧にグランドゴルフ協会の名があるだけ(活動場所・日なし)",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -36,6 +36,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/43577.pdf",
+      "title": "令和8年度版スポーツガイドののいち",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/42576.pdf",
+      "title": "令和6年度評価・検証",
+      "relevant": false,
+      "skip_reason": "令和6年度(2024年)のスポーツ推進計画の評価。写真の見出しの一言のみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/11703.pdf",
+      "title": "野々市市体育施設整備基本計画",
+      "relevant": false,
+      "skip_reason": "体育施設整備基本計画。競技場の多機能化の検討という計画内の言及",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/29669.pdf",
+      "title": "野々市市スポーツ推進計画",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画。ニュースポーツの例示のみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/29670.pdf",
+      "title": "野々市市スポーツ推進計画 概要版",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画概要版。ニュースポーツの例示のみ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -148,6 +183,10 @@
     {
       "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf",
       "note": "整備計画の資料。施設説明文にGGの記載がある2施設のみ行にした。末尾の『グラウンドが狭く』の課題は対象施設が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/43577.pdf",
+      "note": "スポーツ協会一覧にグランドゴルフ協会があるが、代表者の個人名・携帯電話のみで活動場所・日が書かれていない(『詳細は代表者に確認』)ため団体の行にしない。個人の連絡先のため省略"
     }
   ]
 }

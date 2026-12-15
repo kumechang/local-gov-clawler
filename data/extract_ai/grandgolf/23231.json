@@ -1,0 +1,17 @@
+{
+  "municipality_code": "23231",
+  "municipality_name": "田原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tahara.aichi.jp/_res/projects/default_project/_page_/001/002/770/r8guinnessresult.pdf",
+      "title": "第22回田原市スポーツギネス大会結果 (PDF 146.5KB)",
+      "relevant": false,
+      "skip_reason": "スポーツギネス大会結果表。GGは雨天中止と書かれているだけ",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

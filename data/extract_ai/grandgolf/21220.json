@@ -8,6 +8,84 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16566.pdf",
+      "title": "小坂ふれあいグラウンドの詳細情報 [PDFファイル/615KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/22956.pdf",
+      "title": "和佐グラウンドの詳細情報 [PDFファイル/754KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/18203.pdf",
+      "title": "湯之島グラウンドの詳細情報 [PDFファイル/629KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/18204.pdf",
+      "title": "上原グラウンドの詳細情報 [PDFファイル/636KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16573.pdf",
+      "title": "金山グラウンドの詳細情報 [PDFファイル/578KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16574.pdf",
+      "title": "下原グラウンドの詳細情報 [PDFファイル/908KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16575.pdf",
+      "title": "東第一グラウンドの詳細情報 [PDFファイル/803KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16576.pdf",
+      "title": "菅田グラウンドの詳細情報 [PDFファイル/769KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16581.pdf",
+      "title": "馬瀬グラウンドの詳細情報 [PDFファイル/794KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/9816.pdf",
+      "title": "湯之島グラウンド [PDFファイル/566KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16564.pdf",
+      "title": "萩原北部憩いの広場の詳細情報 [PDFファイル/683KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16565.pdf",
+      "title": "萩原南部体育広場の詳細情報 [PDFファイル/632KB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16578.pdf",
+      "title": "馬瀬憩いの広場の詳細情報 [PDFファイル/1.45MB]",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +100,146 @@
       "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16567.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "小坂ふれあいグラウンド",
+      "address": "下呂市小坂町長瀬1064番地",
+      "phone": "",
+      "inquiry_dept": "下呂市役所 小坂振興事務所",
+      "inquiry_phone": "0576-62-3111",
+      "usage_note": "照明完備・駐車場60台・休館日12月29日~1月3日",
+      "gg_evidence": "野球場1面、ソフトボール2面 グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16566.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "和佐グラウンド",
+      "address": "下呂市和佐2394番地",
+      "phone": "",
+      "inquiry_dept": "下呂温泉しらさぎスポーツクラブ",
+      "inquiry_phone": "0576-20-4455",
+      "usage_note": "駐車場20台・休館日12月28日~1月3日",
+      "gg_evidence": "野球場1面、ソフトボール2面 グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/22956.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "湯之島グラウンド",
+      "address": "下呂市湯之島97番地1",
+      "phone": "",
+      "inquiry_dept": "下呂温泉しらさぎスポーツクラブ",
+      "inquiry_phone": "0576-20-4455",
+      "usage_note": "照明完備・駐車場10台・休館日12月29日~1月3日",
+      "gg_evidence": "ソフトボール1面グラウンドゴルフ他、様々なスポーツが可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/18203.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上原グラウンド",
+      "address": "下呂市門和佐3943番地1",
+      "phone": "",
+      "inquiry_dept": "下呂温泉しらさぎスポーツクラブ",
+      "inquiry_phone": "0576-20-4455",
+      "usage_note": "照明完備・駐車場20台・休業日12月29日~1月3日",
+      "gg_evidence": "ソフトボール1面、野球場1面、グラウンドゴルフ他、様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/18204.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "金山グラウンド",
+      "address": "下呂市金山町金山2195番地",
+      "phone": "",
+      "inquiry_dept": "金山リバーサイドスポーツセンター",
+      "inquiry_phone": "0576-32-3300",
+      "usage_note": "照明完備・駐車場40台・休館日12月29日~1月3日",
+      "gg_evidence": "野球場1面、ソフトボール1面、サッカー1面 グラウンドゴルフなどが可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16573.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "下原グラウンド",
+      "address": "下呂市金山町下原町113番地",
+      "phone": "",
+      "inquiry_dept": "金山リバーサイドスポーツセンター",
+      "inquiry_phone": "0576-32-3300",
+      "usage_note": "照明完備・駐車場20台・休館日12月29日~1月3日",
+      "gg_evidence": "グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16574.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東第一グラウンド",
+      "address": "下呂市金山町祖師野224番地1",
+      "phone": "",
+      "inquiry_dept": "金山リバーサイドスポーツセンター",
+      "inquiry_phone": "0576-32-3300",
+      "usage_note": "照明完備・駐車場20台・休館日12月29日~1月3日",
+      "gg_evidence": "グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16575.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "菅田グラウンド",
+      "address": "下呂市金山町菅田桐洞117番地",
+      "phone": "",
+      "inquiry_dept": "金山リバーサイドスポーツセンター",
+      "inquiry_phone": "0576-32-3300",
+      "usage_note": "照明完備・駐車場20台・休館日12月29日~1月3日",
+      "gg_evidence": "グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16576.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "馬瀬グラウンド",
+      "address": "下呂市馬瀬中切1852番地",
+      "phone": "",
+      "inquiry_dept": "下呂市役所 馬瀬振興事務所",
+      "inquiry_phone": "0576-47-2111",
+      "usage_note": "照明完備・駐車場20台・休館日12月29日~1月3日",
+      "gg_evidence": "グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16581.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "萩原北部憩いの広場",
+      "address": "下呂市萩原町山之口748番地1",
+      "phone": "",
+      "inquiry_dept": "萩原スポーツクラブ",
+      "inquiry_phone": "0576-52-1514",
+      "usage_note": "照明完備・駐車場10台・休館日12月29日~1月3日",
+      "gg_evidence": "グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16564.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "萩原南部体育広場",
+      "address": "下呂市萩原町西上田152番地",
+      "phone": "",
+      "inquiry_dept": "萩原スポーツクラブ",
+      "inquiry_phone": "0576-52-1514",
+      "usage_note": "照明完備・駐車場5台・休館日12月29日~1月3日",
+      "gg_evidence": "グラウンド・ゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16565.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "馬瀬憩いの広場",
+      "address": "下呂市馬瀬惣島1700番地",
+      "phone": "",
+      "inquiry_dept": "下呂市役所 馬瀬振興事務所",
+      "inquiry_phone": "0576-47-2111",
+      "usage_note": "照明完備・駐車場40台・休館日12月29日~1月3日",
+      "gg_evidence": "グラウンドゴルフなど様々な利用が可能",
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/16578.pdf",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.gero.lg.jp/uploaded/attachment/9816.pdf",
+      "note": "湯之島グラウンドは『詳細情報』版(18203.pdf)と旧版が同内容のため1行にまとめた"
+    }
+  ]
 }

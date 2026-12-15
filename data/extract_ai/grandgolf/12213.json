@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.togane.chiba.jp/cmsfiles/contents/0000000/956/touganeshitoshikouennainokyokatounikakarushinsaoyobitoriatukaikijyun.pdf",
+      "title": "東金市都市公園内の許可等に係る審査及び取扱基準",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "都市公園の許可審査基準の中の催物例示のみ"
     }
   ],
   "facilities": [

@@ -36,10 +36,126 @@
       "relevant": false,
       "skip_reason": "過去(2024年以前)の広報紙で、グラウンド・ゴルフ大会は終了済みの報告",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/067/youguitiran.pdf",
+      "title": "貸出用具一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具・申請書にGGの語があるのみ"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/067/sinsei.pdf",
+      "title": "軽スポーツ用具貸出許可申請書",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具・申請書にGGの語があるのみ"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/023/907/zissiyoukou.pdf",
+      "title": "市民スポーツ大会実施要項",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin25.pdf",
+      "title": "第25号(令和6年9月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "貸出用具一覧にGGの語があるのみ"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin21.pdf",
+      "title": "第21号(令和4年9月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suisin17.pdf",
+      "title": "第17号(令和2年9月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suisin18.pdf",
+      "title": "第18号(令和3年3月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin15.pdf",
+      "title": "第15号(令和元年9月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin16.pdf",
+      "title": "第16号(令和2年3月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin13.pdf",
+      "title": "第13号(平成30年9月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin11.pdf",
+      "title": "第11号(平成29年9月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin12.pdf",
+      "title": "第12号(平成30年3月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin10.pdf",
+      "title": "第10号(平成29年3月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin5-1.pdf",
+      "title": "第5号(平成26年9月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin6.pdf",
+      "title": "第6号(平成27年3月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/005/142/suishin4.pdf",
+      "title": "第4号(平成26年3月1日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2022年以前の広報紙(過去の資料)"
     }
   ],
   "facilities": [],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/023/907/zissiyoukou.pdf",
+      "note": "第64回各務原市民スポーツ大会(令和8年5月24日ほか、会場プリニーの総合体育館ほか)の実施競技にグラウンド・ゴルフがあるが、GGの日程・会場が個別に確定できないため行にしない"
+    }
+  ]
 }

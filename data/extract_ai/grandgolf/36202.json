@@ -8,6 +8,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/news/2026120300033/file_contents/02.pdf",
+      "title": "R8大会要項[PDF:1.03MB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/docs/2025052300058/file_contents/2nd_keikaku1.pdf",
+      "title": "第2期鳴門市スポーツ推進計画[PDF:4.04MB]",
+      "relevant": false,
+      "skip_reason": "計画。スポーツ協会加盟団体一覧に協会名が出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/docs/2025052300058/file_contents/kaigiroku_2.pdf",
+      "title": "会議録[PDF:957KB]",
+      "relevant": false,
+      "skip_reason": "会議録。意見の中の一言の言及",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/docs/2025052300058/file_contents/kaigiroku_3.pdf",
+      "title": "会議録[PDF:375KB]",
+      "relevant": false,
+      "skip_reason": "会議録。高齢者のGG活動への補助の意見(場所・日時なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/docs/2025052300058/file_contents/dai3_soan.pdf",
+      "title": "第2期鳴門市スポーツ推進計画(素案)[PDF:3.98MB]",
+      "relevant": false,
+      "skip_reason": "計画(素案)。加盟団体一覧に出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/docs/2025052300058/file_contents/dai4_an.pdf",
+      "title": "第2期鳴門市スポーツ推進計画(案)[PDF:4.04MB]",
+      "relevant": false,
+      "skip_reason": "計画(案)。加盟団体一覧に出るだけ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [],
@@ -31,8 +73,33 @@
       "evidence": "令和8年度「ライフ親子グラウンド・ゴルフ大会in 鳴門」を下記日程のとおり開催します。",
       "pdf_url": "https://www.city.naruto.lg.jp/news/2026120300033/",
       "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度 ライフ親子グラウンド・ゴルフ大会 in 鳴門",
+      "event_kind": "大会",
+      "date_text": "令和9年3月7日(日)9:00~12:00 ※雨天順延 3月21日(日)",
+      "date_start": "2027-03-07",
+      "date_end": "2027-03-07",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "鳴門ウチノ海総合公園",
+      "organizer": "鳴門市スポーツ推進委員会 /公益財団法人ライフスポーツ財団・鳴門市スポーツ推進課",
+      "target": "子ども(幼稚園児~小学6年生)を1名以上含む家族",
+      "fee": "1人100円 (保険代含む)",
+      "entry": "申し込みフォーム(1チーム2~3名、先着100名程度)",
+      "deadline": "令和9年2月21日(日)まで",
+      "contact_dept": "鳴門市スポーツ推進課",
+      "contact_phone": "088-684-1181",
+      "evidence": "令和8年度 ライフ親子グラウンド・ゴルフ大会 in 鳴門",
+      "confidence": "high",
+      "pdf_url": "https://www.city.naruto.lg.jp/news/2026120300033/file_contents/02.pdf"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/news/2026120300033/file_contents/02.pdf",
+      "note": "当日連絡先は個人の携帯電話のため省略"
+    }
+  ]
 }

@@ -43,6 +43,13 @@
       "relevant": false,
       "skip_reason": "過去(2024年以前)の資料のため",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/20750.pdf",
+      "title": "2020年 [PDFファイル/717KB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -106,6 +113,26 @@
       "evidence": "老人クラブ連合会旭支部グラウンドゴルフ大会 佐々並公民館 所長外 9:15~ 旭山村広場",
       "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf",
       "confidence": "high"
+    },
+    {
+      "event_name": "ふれあいグランドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5/23(土)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "川上中学校",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "川上公民館",
+      "contact_phone": "",
+      "evidence": "□ふれあいグランドゴルフ大会 川上公民館 館長 9:00~ 川上中学校",
+      "confidence": "medium",
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/20750.pdf"
     }
   ],
   "organizations": [],
@@ -113,6 +140,10 @@
     {
       "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf",
       "note": "年は資料名『2025年』と、3/1(土)・3/6(木)・3/7(金)などの曜日が2025年と合うことから2025年3月と判断(本文に年の記載なし)。日付はいずれも2025-04-01より前のため期間外"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/20750.pdf",
+      "note": "週間スケジュール表で、年の記載が本文に無い(題名は「2020年」。5/23が土曜は2020年・2026年のどちらも合う)ため日付は空にした。時間は9:00~(本文)"
     }
   ]
 }

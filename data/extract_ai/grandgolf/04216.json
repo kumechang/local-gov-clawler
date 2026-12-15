@@ -50,6 +50,19 @@
       "relevant": false,
       "skip_reason": "2024年の予定表(期間外)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.11ouunyoteihyou.pdf",
+      "title": "総合運動公園予定表(11月分)",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/b08f8f66c57b44ffa3fa09d9d210b923bc14d0f9.pdf",
+      "title": "総合運動公園予定表(11月分)",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "過去(2023年10月現在の11月分予定表。大会名の日付も表から確定できない)"
     }
   ],
   "facilities": [
@@ -89,12 +102,31 @@
       "evidence": "富谷市グランドゴルフ協会(C)",
       "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "富谷市グランドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "総合運動公園(予定表の(C)の区画)",
+      "activity_schedule": "2026年11月4日(水)・11月5日(木)の使用予定(総合運動公園予定表 R8.11)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "富谷市グランドゴルフ協会(C)",
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.11ouunyoteihyou.pdf",
+      "confidence": "medium"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.6souunyoteihyou.pdf",
       "note": "予定表の表が崩れており、『富谷市グランドゴルフ協会(C)』がグランドのC面か、どの日の枠かは確定できない(予備日の記載から屋外使用と推測されるが本文に明記なし)。大会・教室としての開催案内の記載はない。2025年5月・10月分、2026年5月分にも同じ協会の使用記載あり"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/R8.11ouunyoteihyou.pdf",
+      "note": "予定表の表が崩れており、(C)が総合運動公園のグランドCを指すこと・午前/午後の別は本文から確定できない。団体の使用予定の行として扱った"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/uploads/pdf/b08f8f66c57b44ffa3fa09d9d210b923bc14d0f9.pdf",
+      "note": "『富谷市協会長杯グランドゴルフ大会』『同予備日』が本文にあるが、日付・会場との対応が表の崩れで確定できず、2023年11月分で期間外のため行にしない"
     }
   ]
 }

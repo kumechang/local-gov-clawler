@@ -1,0 +1,17 @@
+{
+  "municipality_code": "47324",
+  "municipality_name": "読谷村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.yomitan.okinawa.jp/material/files/group/67/taiikushisetsu_kobetsuplan.pdf",
+      "title": "読谷村体育施設個別施設計画(令和6年3月)(PDFファイル:6.6MB)",
+      "relevant": false,
+      "skip_reason": "体育施設個別施設計画(令和6年3月)。利用団体一覧に老人連合会のグランドゴルフ大会とあるのみで施設・日時が確定できない",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

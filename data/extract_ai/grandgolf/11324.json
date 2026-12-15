@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/sports/documents/sportsas-kaisoku20260517.pdf",
+      "title": "三芳町スポーツ協会会則(令和8年5月17日改訂) (211KB)",
+      "relevant": false,
+      "skip_reason": "スポーツ協会の会則。加盟団体名(グラウンドゴルフ連盟)が出るだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

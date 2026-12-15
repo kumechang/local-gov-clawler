@@ -78,6 +78,41 @@
       "relevant": false,
       "skip_reason": "令和6年(2024年)の過去の大会で中止",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/site_files/file/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%89%80%E6%9C%89%E5%82%99%E5%93%81%E4%B8%80%E8%A6%A7_R8.8%EF%BD%9E.pdf",
+      "title": "ニュースポーツ用具一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "ニュースポーツ所有備品の一覧(用具のみ。場所・日時なし)"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/site_files/file/syougai/kokuspo/kokuriha_kashimacity_spectator%20guide.pdf",
+      "title": "2023 西日本高校生アーチェリー大会鹿島市観戦ガイド",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "アーチェリー大会の観戦ガイド。グラウンド・ゴルフ場は使用できない旨の記載のみ"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/site_files/file/shougai/kyougihoukokoku.pdf",
+      "title": "pdf_icon",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "令和6年(2024年)の競技結果報告様式(過去・成績表)"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/site_files/file/shougai/gghoukoku.pdf",
+      "title": "pdf_icon",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "令和6年(2024年)の競技の様子の報告様式(過去)"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/site_files/file/syougai/kokuspo/ggnittei.pdf",
+      "title": "pdf_icon",
+      "relevant": false,
+      "doc_kind": "大会要項",
+      "skip_reason": "国スポ公開競技(蟻尾山公園・9月21日・22日)の日程だが、年の記載が無く令和6年(2024年)の過去の大会(隣の様式の令和6年・曜日から)"
     }
   ],
   "facilities": [
@@ -461,6 +496,10 @@
     {
       "pdf_url": "https://www.city.saga-kashima.lg.jp/main/362.html",
       "note": "蟻尾山公園GG場の所在地は本文に明記なし(公園の項に住所なし)のため空"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/site_files/file/syougai/kokuspo/ggnittei.pdf",
+      "note": "蟻尾山公園の9月21日(土)・22日(日)のGG日程。年の記載が無く、曜日と同じ組の資料から2024年(期間外)と読めるため行にしない"
     }
   ]
 }

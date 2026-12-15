@@ -43,6 +43,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00368489/3_68489_495139_up_0ery32wp.pdf",
+      "title": "体育施設使用料金表(PDF:117.1キロバイト)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji003142/5_142_334421_up_R6QKRI1K.pdf",
+      "title": "指導可能種目一覧 (PDF:95キロバイト)",
+      "relevant": false,
+      "skip_reason": "指導可能種目の一覧に種目名があるだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji0037738/3_7738_up_5uhixjmv.pdf",
+      "title": "日本スポーツ協会加盟団体一覧表(PDF:420.7キロバイト)",
+      "relevant": false,
+      "skip_reason": "日本スポーツ協会加盟団体の一覧で、活動場所・日が無い",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_bd6wmxq1.pdf",
+      "title": "中央区(PDF:82.3キロバイト)",
+      "relevant": false,
+      "skip_reason": "総合型地域スポーツクラブの活動種目の一つ。GG専用の行ではなく表が崩れている",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_14qs7h5c.pdf",
+      "title": "西区(PDF:151.3キロバイト)",
+      "relevant": false,
+      "skip_reason": "総合型クラブの活動種目の一つ。表が崩れて対応が確定できない",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_empebd8o.pdf",
+      "title": "南区(PDF:235.4キロバイト)",
+      "relevant": false,
+      "skip_reason": "総合型クラブの活動種目の一つ。表が2列に崩れて対応が確定できない",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -199,6 +241,17 @@
       "gg_evidence": "全面 | 1面 | キッズサッカー、グラウンドゴルフ",
       "pdf_url": "https://www.city.kumamoto.jp/kiji00324574/index.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "富合屋外運動場",
+      "address": "",
+      "phone": "358-8129",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "全面1時間 1,120円(キッズサッカー・グラウンドゴルフ)",
+      "gg_evidence": "キッズサッカー・グラウンドゴルフ 全面 1時間 1,120",
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00368489/3_68489_495139_up_0ery32wp.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -253,6 +306,18 @@
     {
       "pdf_url": "https://www.city.kumamoto.jp/kiji00348308/3_48308_up_b1pxwm10.pdf",
       "note": "大会当日の問い合わせ先の携帯番号は個人用の可能性があるため省略"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_bd6wmxq1.pdf",
+      "note": "帯山地域スポーツクラブ(中央区)は活動種目にグラウンドゴルフがあるが、総合型クラブの一般的な活動種目で、GGの活動場所・日が確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_14qs7h5c.pdf",
+      "note": "西区の総合型クラブの表(2団体並び)で、グラウンドゴルフがどちらのクラブの種目か確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00315359/3_15359_up_empebd8o.pdf",
+      "note": "南区の総合型クラブの表が崩れ、グラウンドゴルフがどのクラブの種目か確定できない"
     }
   ]
 }

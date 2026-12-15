@@ -8,6 +8,24 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/documents/bgyoushiki.pdf",
+      "title": "総合運動公園・B&G海洋センター施設利用申請書",
+      "relevant": true,
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/documents/bgriyoushinnsei.pdf",
+      "title": "申請書ダウンロード",
+      "relevant": true,
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/kankou/kankou_spot/asobu/documents/bgyoushiki.pdf",
+      "title": "申請書ダウンロード",
+      "relevant": true,
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -21,6 +39,17 @@
       "gg_evidence": "国定公園那岐山をバックに、クラブハウスを備えた、起伏に富んだ3コース(24ホール)の専用コースです。",
       "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/sougou_undoukouen.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "グラウンド・ゴルフ場(奈義町総合運動公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "奈義町B&G海洋センター",
+      "inquiry_phone": "",
+      "usage_note": "申請書に使用施設の種別としてグラウンド・ゴルフ場。貸出器具にクラブ・ボール。使用申請は使用日の3ヶ月前から",
+      "gg_evidence": "使 用 施 設 の 種 別 グラウンド・ゴルフ場",
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/documents/bgyoushiki.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -29,6 +58,10 @@
     {
       "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/sougou_undoukouen.html",
       "note": "「グラウンドゴルフ大会」は写真キャプションのみで日付・会場が確定できないためイベント行にしない。グラウンドゴルフ場の所在地は本文に個別記載なし"
+    },
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/koukyou_shisetsu/documents/bgyoushiki.pdf",
+      "note": "使用料金表(150円/200円/300円等)は表が崩れていて、どの区分の料金か確定できないため料金は省略。同内容の申請書が別URL(n2, n3)にもある"
     }
   ]
 }

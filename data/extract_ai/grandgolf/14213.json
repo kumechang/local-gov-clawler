@@ -36,6 +36,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/R080330suposui.pdf",
+      "title": "■第82号 (令和8年3月31日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/suposuidayori80.pdf",
+      "title": "■第80号 (令和7年3月31日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/R5suposuidayori.pdf",
+      "title": "■第77号 (令和5年9月30日)",
+      "relevant": false,
+      "skip_reason": "令和5年(2023年)の活動報告(期間外)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/76suposuidayori.pdf",
+      "title": "■第76号 (令和5年3月31日)",
+      "relevant": false,
+      "skip_reason": "令和5年3月発行。2022年のイベントで過去",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/suposui75.pdf",
+      "title": "■第75号 (令和4年9月30日)",
+      "relevant": false,
+      "skip_reason": "令和4年(2022年)の資料で過去",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/74suposuidayori.pdf",
+      "title": "■第74号 (令和4年3月31日)",
+      "relevant": false,
+      "skip_reason": "令和4年(2022年)の資料で過去",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/000171349.pdf",
+      "title": "■第71/72合併号 (令和3年3月31日)",
+      "relevant": false,
+      "skip_reason": "令和3年(2021年)の資料で過去",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -95,7 +144,48 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "大和・綾瀬スポーツフェスティバル(ニュースポーツ体験コーナー:グラウンドゴルフ)",
+      "event_kind": "体験会",
+      "date_text": "令和8年3月8日(日)",
+      "date_start": "2026-03-08",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "大和ゆとりの森・綾瀬スポーツ公園の中規模多目的スポーツ広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "午前中にニュースポーツ体験を中規模多目的スポーツ広場で担当し、「グラウンドゴルフ」「モルック」「ラダーゲッター」",
+      "confidence": "high",
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/R080330suposui.pdf"
+    },
+    {
+      "event_name": "大和市・綾瀬市 両市連携スポーツイベント(ニュースポーツ体験コーナー:グラウンドゴルフ)",
+      "event_kind": "体験会",
+      "date_text": "令和7年3月2日(日)",
+      "date_start": "2025-03-02",
+      "date_end": "",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "大和ゆとりの森・綾瀬スポーツ公園の中規模多目的スポーツ広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "中規模多目的スポーツ広場で「グラウンドゴルフ」、「モルック」、「ラダーゲッタ",
+      "confidence": "high",
+      "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/suposuidayori80.pdf"
+    }
+  ],
   "organizations": [
     {
       "org_name": "大和市グラウンド・ゴルフ協会",

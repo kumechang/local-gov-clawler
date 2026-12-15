@@ -22,9 +22,56 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.7.pdf",
+      "title": "7月号(No.375)(PDF:801KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.5.pdf",
+      "title": "5月号(No.361)(PDF:920KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.7.pdf",
+      "title": "7月号(No.363)(PDF:814KB)",
+      "relevant": false,
+      "skip_reason": "第29回グラウンド・ゴルフ交歓大会の結果のみ(順位表)で、日付・会場の記載なし。同大会の案内は2025年5月号に1行にした",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2024.05.pdf",
+      "title": "5月号(No.349)(PDF:794KB)",
+      "relevant": false,
+      "skip_reason": "2024年の広報誌(過去の資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2024.07.pdf",
+      "title": "7月号(No.351)(PDF:812KB)",
+      "relevant": false,
+      "skip_reason": "2024年の広報誌(過去の資料)。大会結果のみ",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "かっぱつ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "三川町スポーツ協会会長杯グラウンド・ゴルフ交歓大会の会場(2026年6月6日開催)",
+      "gg_evidence": "6月6日(土)かっぱつ広場を会場に、三川町 第30回記念スポーツ協会会長杯グラウンド・ ゴルフ交歓大会が行われました",
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.7.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "三川町スポーツ協会会長杯 グラウンド・ゴルフ30周年記念大会",
@@ -46,6 +93,46 @@
       "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.5.pdf",
       "confidence": "low",
       "note": "広報の大会結果欄の見出し。開催日・会場は抜粋に無い"
+    },
+    {
+      "event_name": "三川町 第30回記念スポーツ協会会長杯グラウンド・ゴルフ交歓大会",
+      "event_kind": "大会",
+      "date_text": "6月6日(土)",
+      "date_start": "2026-06-06",
+      "date_end": "2026-06-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "かっぱつ広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "6月6日(土)かっぱつ広場を会場に、三川町 第30回記念スポーツ協会会長杯グラウンド・ ゴルフ交歓大会が行われました",
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.7.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "三川町スポーツ協会長杯グラウンド・ゴルフ交歓大会",
+      "event_kind": "大会",
+      "date_text": "6月8日(日) 午前8時30分",
+      "date_start": "2025-06-08",
+      "date_end": "2025-06-08",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "いろり火の里 かっぱつ広場",
+      "organizer": "三川町スポーツ協会",
+      "target": "",
+      "fee": "600円(当日集金)",
+      "entry": "テオトル窓口で申込用紙を受け取り、必要事項を記入のうえ提出",
+      "deadline": "6月1日(日)",
+      "contact_dept": "三川町スポーツ協会事務局(テオトル内)",
+      "contact_phone": "",
+      "evidence": "三川町ス ポ ーツ協会長杯 グラウンド・ゴルフ交歓大会",
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.5.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -77,6 +164,10 @@
     {
       "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.2.pdf",
       "note": "かっぱつ広場・アスレなの花は練習場所として出るのみで、GG専用か利用種目かは不明のため施設の行にしていない。連絡先電話は市外局番なし(64-8310)。会員募集の申込先は担当理事(個人)のため省略"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.5.pdf",
+      "note": "日時・会場・参加料の囲みと大会名の見出しが離れて並ぶ。見出し「三川町スポーツ協会長杯グラウンド・ゴルフ交歓大会」は、6月8日・かっぱつ広場の囲みの直後に置かれていると読んで対応させた(隣のソフトボール大会は6月22日・町民グラウンドで別の囲み)。年は6月8日が日曜であることから2025年とした"
     }
   ]
 }

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/dai1kaisiryou2.pdf",
+      "title": "会議資料2",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画の実績表(H29〜R3年度)に自治会対抗GG大会の参加チーム数があるのみで、会場・開催日の記載なし。過去資料"
     }
   ],
   "facilities": [

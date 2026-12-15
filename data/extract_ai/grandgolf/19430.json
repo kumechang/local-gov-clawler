@@ -1,0 +1,17 @@
+{
+  "municipality_code": "19430",
+  "municipality_name": "富士河口湖町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.fujikawaguchiko.lg.jp/upload/file/kenkou/kaigo/kaigo%20dai8kikeikaku.pdf",
+      "title": "介護保険事業計画(第8期)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画中の老人クラブ事業概要(令和元年度、過去)での言及"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

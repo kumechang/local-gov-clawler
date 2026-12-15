@@ -50,9 +50,57 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00321387/3_21387_136085_up_t212ckry.pdf",
+      "title": "令和8年12月の行事(PDF:223キロバイト)",
+      "relevant": true,
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00321387/3_21387_132971_up_365yo5pb.pdf",
+      "title": "令和8年9月の行事(PDF:304.8キロバイト)",
+      "relevant": true,
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_123503_up_dge86dzw.pdf",
+      "title": "令和7年12月の行事(PDF:351.4キロバイト)",
+      "relevant": true,
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_119623_up_khan44za.pdf",
+      "title": "令和7年8月の行事(PDF:375.4キロバイト)",
+      "relevant": true,
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_118657_up_rz0gjsat.pdf",
+      "title": "令和7年7月の行事(PDF:406.6キロバイト)",
+      "relevant": true,
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_117485_up_ituepbzx.pdf",
+      "title": "令和7年6月の行事(PDF:367.6キロバイト)",
+      "relevant": true,
+      "doc_kind": "年間予定"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "緑地(運動広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進室",
+      "inquiry_phone": "",
+      "usage_note": "大牟田市グラウンドゴルフ協会の月例大会・ペア大会の会場として行事表に載る(令和7年6~8・12月)。専用コースかは不明",
+      "gg_evidence": "グラウンド・ゴルフ協会ペア大会 3 緑地(運動広場) スポーツ推進室 大牟田市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_123503_up_dge86dzw.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "大牟田市グラウンドゴルフ選手権大会",
@@ -219,6 +267,86 @@
       "evidence": "牟田大会 28 緑地(広場) スポーツ推進室 大牟田グラウンドゴルフ協会",
       "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ協会ペア大会",
+      "event_kind": "大会",
+      "date_text": "令和7年12月 3日",
+      "date_start": "2025-12-03",
+      "date_end": "",
+      "fiscal_year": 2025,
+      "period": "期間内",
+      "venue": "緑地(運動広場)",
+      "organizer": "大牟田市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会ペア大会 3 緑地(運動広場) スポーツ推進室 大牟田市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_123503_up_dge86dzw.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ協会月例大会",
+      "event_kind": "大会",
+      "date_text": "令和7年8月 12日",
+      "date_start": "2025-08-12",
+      "date_end": "",
+      "fiscal_year": 2025,
+      "period": "期間内",
+      "venue": "緑地(広場)",
+      "organizer": "大牟田市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会月例大会 12 緑地(広場) スポーツ推進室 大牟田市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_119623_up_khan44za.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ協会月例大会",
+      "event_kind": "大会",
+      "date_text": "令和7年7月 15日",
+      "date_start": "2025-07-15",
+      "date_end": "",
+      "fiscal_year": 2025,
+      "period": "期間内",
+      "venue": "緑地(運動広場)",
+      "organizer": "大牟田市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会月例大会 15 緑地(運動広場) スポーツ推進室 大牟田市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_118657_up_rz0gjsat.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ協会月例大会",
+      "event_kind": "大会",
+      "date_text": "令和7年6月 17日",
+      "date_start": "2025-06-17",
+      "date_end": "",
+      "fiscal_year": 2025,
+      "period": "期間内",
+      "venue": "緑地(運動広場)",
+      "organizer": "大牟田市グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会月例大会 17 緑地(運動広場) スポーツ推進室 大牟田市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_117485_up_ituepbzx.pdf",
+      "confidence": "high"
     }
   ],
   "organizations": [
@@ -232,12 +360,31 @@
       "evidence": "スポーツ推進室 大牟田グラウンドゴルフ協会",
       "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "大牟田市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "緑地(運動広場)",
+      "activity_schedule": "月例大会(令和7年6月17日・7月15日・8月12日)、ペア大会(12月3日)",
+      "contact_dept": "スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会月例大会 17 緑地(運動広場) スポーツ推進室 大牟田市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_117485_up_ituepbzx.pdf",
+      "confidence": "high"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.city.omuta.lg.jp/kiji00320319/3_20319_121558_up_lgh87b2r.pdf",
       "note": "日付は『令和7年10月行事計画表』の日の列(14、28)から読み取り。表が崩れており、行事名が2行に分かれている。曜日は本文になし"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00321387/3_21387_136085_up_t212ckry.pdf",
+      "note": "令和8年12月: 『2 中友公園 スポーツ推進室 大牟田市グラウンドゴルフ協会』の行はあるが、行事名(『グラウンドゴルフ協会月例ペア大会』)は別の列挙にあり、同じ行で対応が確定できない。行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.omuta.lg.jp/kiji00321387/3_21387_132971_up_365yo5pb.pdf",
+      "note": "令和8年9月: 『9 緑地公園(運動広場) スポーツ推進室 大牟田市グラウンドゴルフ協会』の行の行事名が表の崩れで確定できない(『南筑後南部支部グラウンド・ゴルフ交歓大会』と別列挙)。行にしない"
     }
   ]
 }

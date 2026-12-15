@@ -57,6 +57,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/431042603-1.pdf",
+      "title": "第1回策定委員会 資料3-1",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画の策定資料。アンケート選択肢にグラウンド・ゴルフ場があるだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/431042603-2.pdf",
+      "title": "第1回策定委員会 資料3-2",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画の策定資料。アンケート選択肢にグラウンド・ゴルフ場があるだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/501082305.pdf",
+      "title": "第2回策定委員会 資料5",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画の策定資料。体育協会加盟団体の一覧に団体名があるだけ(令和元年度、場所・日なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/501102501.pdf",
+      "title": "第3回策定委員会 資料1",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画の策定資料。体育協会加盟団体の一覧に団体名があるだけ(令和元年度、場所・日なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/502020403.pdf",
+      "title": "第4回策定委員会 資料3",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画の策定資料。体育協会加盟団体の一覧に団体名があるだけ(令和元年度、場所・日なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/siryou3-3_1R6.pdf",
+      "title": "資料3-3",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画の策定資料。アンケートの選択肢・種目一覧にあるだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/siryou3_2R6.pdf",
+      "title": "資料3",
+      "relevant": false,
+      "skip_reason": "スポーツ振興計画の策定資料。スポーツ協会加盟団体の一覧に豊川市グラウンド・ゴルフ協会の名があるだけ(令和6年度、場所・日なし)",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -208,6 +257,10 @@
     {
       "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/360.html",
       "note": "都市公園等ページ(360.html)は16524.htmlと同内容のため、施設の行は16524.htmlに1行ずつまとめた"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/siryou3_2R6.pdf",
+      "note": "豊川市グラウンド・ゴルフ協会が令和6年度の豊川市スポーツ協会加盟団体に含まれるが、活動場所・日の記載が無いため団体の行は出さない"
     }
   ]
 }

@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsukuba.lg.jp/material/files/group/41/ikenkoukanroku4.pdf",
+      "title": "(仮称)つくば市陸上競技場整備基本構想に関する市民説明会意見交換録",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "未整備の陸上競技場の構想に関する意見交換録での一言の言及"
     }
   ],
   "facilities": [

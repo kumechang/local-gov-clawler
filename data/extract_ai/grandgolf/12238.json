@@ -43,6 +43,33 @@
       "relevant": false,
       "skip_reason": "過去(2022年以前)の号。同じ団体は最新の第8号で行にした",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/20250225.pdf",
+      "title": "いすみ市スポーツ協会だより(第7号)",
+      "relevant": true,
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/taikyodayori3.pdf",
+      "title": "いすみ市体育協会だより(第3号)",
+      "relevant": false,
+      "doc_kind": "団体紹介",
+      "skip_reason": "2020年ごろの過去号(コロナ禍の記述)で期間外。現行は第7号で行にした"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/62/567ca7a904e1392117e82012e5c5e6e2_1.pdf",
+      "title": "いすみ市体育協会だより(第2号)",
+      "relevant": false,
+      "doc_kind": "団体紹介",
+      "skip_reason": "過去号(2024年以前)で期間外。現行は第7号で行にした"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/taikyodayori1.pdf",
+      "title": "いすみ市体育協会だより(創刊号)",
+      "relevant": false,
+      "doc_kind": "団体紹介",
+      "skip_reason": "過去号(2024年以前)。GG語は団体名の抜粋のみで場所・日時が確定できない"
     }
   ],
   "facilities": [],
@@ -92,12 +119,27 @@
       "evidence": "56名の会員は、和気藹々いつも笑顔で「グラウンドゴルフ」を楽しんでいます。",
       "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/supo-tukyoukaidayori8.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンドゴルフ協会(いすみ市スポーツ協会加盟)",
+      "org_kind": "協会",
+      "activity_place": "いすみ市岬運動場",
+      "activity_schedule": "練習会 原則毎月第2・第4水曜日 13:00~15:30、親善大会等 8:00~12:00",
+      "contact_dept": "いすみ市スポーツ協会事務局",
+      "contact_phone": "0470-62-2811",
+      "evidence": "「グラウンドゴルフ」を一緒にやりませんか?",
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/20250225.pdf",
+      "confidence": "medium"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/supo-tukyoukaidayori8.pdf",
       "note": "段組みが崩れており、『場所:いすみ市岬運動場/日時:練習会…』は紹介文(グラウンドゴルフ)の直前に並ぶ。会員数・親善大会の記述が一致するため団体の場所・日として採用したが、レイアウト上の対応は推定(medium)。"
+    },
+    {
+      "pdf_url": "https://www.city.isumi.lg.jp/material/files/group/64/20250225.pdf",
+      "note": "段組みが崩れており、場所・日時のブロックと見出し『グラウンドゴルフ協会』の対応は、直前の『63名の会員…「グラウンドゴルフ」を一緒にやりませんか?』の文から読み取った(過去号の記載と一致)。confidence=medium"
     }
   ]
 }

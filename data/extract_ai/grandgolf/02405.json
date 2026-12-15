@@ -1,0 +1,22 @@
+{
+  "municipality_code": "02405",
+  "municipality_name": "六戸町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.rokunohe.aomori.jp/docs/2025061700018/file_contents/kokuspo-kaiki20250604.pdf",
+      "title": "kokuspo-kaiki20250604",
+      "relevant": false,
+      "doc_kind": "年間予定",
+      "skip_reason": "青森県の国スポ競技日程で六戸町の行事ではなく、GGの会場が表の崩れで確定できない"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.rokunohe.aomori.jp/docs/2025061700018/file_contents/kokuspo-kaiki20250604.pdf",
+      "note": "公開競技『グラウンド・ゴルフ 9月26日(土) ~ 9月27日(日)』(青の煌めきあおもり国スポ、2026年)。会場は表が崩れて確定できない(平川市の行が並ぶが対応不明)。平川市(02210)の資料と合わせて見る"
+    }
+  ]
+}

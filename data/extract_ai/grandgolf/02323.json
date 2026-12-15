@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukaura.lg.jp/doc/2020013000017/file_contents/file_2026619593127_1.pdf",
+      "title": "【鰺ヶ沢町】体育施設一覧表",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "鰺ヶ沢町の施設一覧(深浦町の施設ではない)"
     }
   ],
   "facilities": [],
@@ -17,6 +24,10 @@
     {
       "pdf_url": "https://www.town.fukaura.lg.jp/doc/2020013000017/file_contents/file_2026619593052_1.pdf",
       "note": "『芝生広場 グラウンドゴルフ等』の施設名が表の崩れで確定できない"
+    },
+    {
+      "pdf_url": "https://www.town.fukaura.lg.jp/doc/2020013000017/file_contents/file_2026619593127_1.pdf",
+      "note": "鰺ヶ沢町の大高山総合公園【芝生広場】にグラウンドゴルフ等とある(西北五圏域施設一覧)。深浦町の資料ではないので行にしていない。鰺ヶ沢町(02321)側で拾う候補"
     }
   ]
 }

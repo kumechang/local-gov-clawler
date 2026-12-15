@@ -64,6 +64,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/690d3a7abb55c.pdf",
+      "title": "令和7年度さくら市スポーツ功労者",
+      "relevant": false,
+      "skip_reason": "個人の功労紹介で、大会名・日付・会場なし",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/6af2a80e6a864.pdf",
+      "title": "令和8年度さくら市スポーツ優秀選手",
+      "relevant": false,
+      "skip_reason": "個人の出場実績の名簿で、会場なし",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/690d3a900fd7d.pdf",
+      "title": "令和7年度さくら市スポーツ優秀選手",
+      "relevant": false,
+      "skip_reason": "個人の出場実績の名簿で、会場なし",
+      "doc_kind": "名簿"
     }
   ],
   "facilities": [

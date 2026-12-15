@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/002/216/1002216_001.pdf",
+      "title": "西鹿田グリーンパーク 公園づくり通信(第2回) (PDF 2.5MB)",
+      "relevant": false,
+      "skip_reason": "公園づくり通信。ワークショップ意見の中の言及で、施設としてGGができる記述ではない(令和4年)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.midori.gunma.jp/_res/projects/default_project/_page_/001/002/216/1002216_004.pdf",
+      "title": "西鹿田グリーンパーク公園づくりワークショップ(第3回)各班の意見 (PDF 1.8MB)",
+      "relevant": false,
+      "skip_reason": "公園づくりワークショップの意見メモ(要望・想定の言及のみ)。施設・大会の確定情報なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

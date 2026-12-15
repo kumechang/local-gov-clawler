@@ -1,0 +1,24 @@
+{
+  "municipality_code": "11365",
+  "municipality_name": "小鹿野町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2026/06/02-kanniunndoucheckkarenda-2026.pdf",
+      "title": "コチラ(運動チェックカレンダー)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "運動の例としてグランドゴルフの語が出るだけ"
+    },
+    {
+      "pdf_url": "https://www.town.ogano.lg.jp/cms/wp-content/uploads/2026/06/08-ikiikioganokenkoupoint2026.pdf",
+      "title": "コチラ(いきいきおがの健康ポイント2026)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "健康づくりの例としてグランドゴルフの語が出るだけ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

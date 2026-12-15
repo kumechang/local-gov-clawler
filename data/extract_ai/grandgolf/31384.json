@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.hiezu.jp/wp-content/uploads/2026/03/he-chuan-fu-yun-dong-gong-yuan-shi-yong-xu-ke-shen-qing-shu-ji-ru-li.pdf",
+      "title": "河川敷運動公園使用許可申請書・記入例",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "使用許可申請書の記入例(様式)"
     }
   ],
   "facilities": [
@@ -76,5 +83,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.hiezu.jp/wp-content/uploads/2026/03/he-chuan-fu-yun-dong-gong-yuan-shi-yong-xu-ke-shen-qing-shu-ji-ru-li.pdf",
+      "note": "日野川河川敷運動公園の申請書記入例に『サッカー、野球、グラウンドゴルフなどの使用目的を記入』とあるのみ。GG利用可の確定には弱く行にせず"
+    }
+  ]
 }

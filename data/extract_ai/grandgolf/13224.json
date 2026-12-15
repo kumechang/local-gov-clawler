@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/021/575/nennrinn.pdf",
+      "title": "第39回全国健康福祉祭 東京大会 基本構想",
+      "relevant": false,
+      "skip_reason": "GGの会場地は府中市で多摩市の行事ではない(多摩市はスポーツウエルネス吹矢)",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

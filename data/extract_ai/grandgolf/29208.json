@@ -1,0 +1,22 @@
+{
+  "municipality_code": "29208",
+  "municipality_name": "御所市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.gose.nara.jp/cmsfiles/contents/0000003/3746/R8supofesR8.pdf",
+      "title": "スポーツフェスティバルポスター",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "複数競技の体験種目にグラウンド・ゴルフが並ぶのみ。日付・会場がポスターの文字化けで確定できない"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.gose.nara.jp/cmsfiles/contents/0000003/3746/R8supofesR8.pdf",
+      "note": "御所市スポーツフェスティバル(令和8年度ポスター)の予定種目にグラウンド・ゴルフとあるが、日付・会場が文字化けで読めないため行にしない"
+    }
+  ]
+}

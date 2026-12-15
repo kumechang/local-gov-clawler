@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/851/shiyouryoukaiteiichiran081001.pdf",
+      "title": "体育施設使用料改定一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/001/943/puran2-gaiyouban.pdf",
+      "title": "第2次白山市健康プラン 概要版",
+      "relevant": false,
+      "skip_reason": "健康プラン概要版(計画)。公園の充実という方針の一言のみ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -22,6 +36,17 @@
       "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/851/siyouryoutouhyou_guraundo.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "河内トリムパーク",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用箇所グラウンドゴルフ(専用)。照明不使用時 全面1時間1,460円・半面730円、照明使用時 全面1,670円・半面830円(据置)。市外料金(市内料金の2倍)の新設",
+      "gg_evidence": "河内トリムパーク グラウンドゴルフ 専用 照明不使用時 全面 1時間 据置 1,460円 1,460円 0円",
+      "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/851/shiyouryoukaiteiichiran081001.pdf",
+      "confidence": "high"
     }
   ],
   "events": [],

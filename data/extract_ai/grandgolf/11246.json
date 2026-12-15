@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shiraoka.lg.jp/material/files/group/45/sports-shiraoka_44.pdf",
+      "title": "スポーツしらおか(第44号)2026年1月1日発行 (PDFファイル: 4.8MB)",
+      "relevant": false,
+      "skip_reason": "協会報。GG協会・クラブの紹介記事があるが、紙面の文字が逆順に崩れ、活動場所・日時が確定できない(unsureに記載)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -73,6 +80,10 @@
     {
       "pdf_url": "https://www.city.shiraoka.lg.jp/material/files/group/45/2026sportskawaraban.pdf",
       "note": "協会の例会(76回5/7・77回7/2・78回9/3・79回12/3)と『白岡るんるんグラウンド・ゴルフ大会』(37回9/12・38回R9 3/6)は、表が崩れて行と日付の対応が確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.shiraoka.lg.jp/material/files/group/45/sports-shiraoka_44.pdf",
+      "note": "白岡グラウンドゴルフ協会(36名・2グループ)と白岡るんるんクラブ(25名)の紹介記事があるが、本文が縦書きの逆順に崩れており活動場所・日が確定できない。代表者名・電話は個人のため省略"
     }
   ]
 }

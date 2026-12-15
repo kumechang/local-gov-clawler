@@ -8,6 +8,20 @@
       "relevant": false,
       "skip_reason": "令和6年3月発行。GG教室は令和4年12月18日・令和5年5月21日の過去事業(2024年以前)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000002/2055/sportshiroba45.pdf",
+      "title": "日の出町スポーツ推進委員だより第45号",
+      "relevant": false,
+      "skip_reason": "令和4年度(2022年11月)の過去の予定(グラウンドゴルフ教室・町民グランド)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000002/2055/sportshiroba44.pdf",
+      "title": "日の出町スポーツ推進委員だより第44号",
+      "relevant": false,
+      "skip_reason": "令和3年度(2022年2月20日)の過去の予定",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/44/shogai-sp_sports-suishin3_20210614.pdf",
+      "title": "第3章 中津川市の現状と課題",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "スポーツ推進計画・アンケートの選択肢・集計にGGの語があるのみ"
+    },
+    {
+      "pdf_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/44/shogai-sp_sports-suishin-shiryou_20210614.pdf",
+      "title": "資料編",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "スポーツ推進計画・アンケートの選択肢・集計にGGの語があるのみ"
+    },
+    {
+      "pdf_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/44/shogai-sp_sports-suishin_20210614.pdf",
+      "title": "中津川市スポーツ推進計画中間見直し(令和3年3月改定)【本書】",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "スポーツ推進計画・アンケートの選択肢・集計にGGの語があるのみ"
+    },
+    {
+      "pdf_url": "https://www.city.nakatsugawa.lg.jp/material/files/group/44/shogai-sp_00_sports-suisin_honsyo.pdf",
+      "title": "中津川市スポーツ推進計画(平成27年3月策定)【本書】",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "スポーツ推進計画・アンケートの選択肢・集計にGGの語があるのみ"
     }
   ],
   "facilities": [

@@ -22,6 +22,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/kaisaiyoukou.pdf",
+      "title": "開催要項",
+      "relevant": true,
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -66,6 +72,26 @@
       "evidence": "金ケ崎町スポーツ大会グラウンド・ゴルフ交流大会",
       "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/moushikomisho.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "令和8年度金ケ崎町スポーツ大会 グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年 7月 9日(木)",
+      "date_start": "2026-07-09",
+      "date_end": "2026-07-09",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "街地区生涯教育センタ-",
+      "organizer": "金ケ崎町、金ケ崎町教育委員会、金ケ崎町スポーツ協会(主管:金ケ崎町グラウンド・ゴルフ協会)",
+      "target": "金ケ崎町に在住、または在勤・在学の者",
+      "fee": "",
+      "entry": "所定申込書にて申込(申込期限・申込先は各種目の開催要項による)",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ大会 令和8年 7月 9日(木) 街地区生涯教育センタ-",
+      "pdf_url": "https://www.town.kanegasaki.iwate.jp/articles/2026061500035/file_contents/kaisaiyoukou.pdf",
+      "confidence": "high"
     }
   ],
   "organizations": [],

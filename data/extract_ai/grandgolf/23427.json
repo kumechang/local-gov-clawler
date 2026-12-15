@@ -22,6 +22,13 @@
       "relevant": false,
       "skip_reason": "過去(令和元年度=2019-2020年)の総会資料。大会参加実績の一覧のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.tobishima.aichi.jp/_res/projects/default_project/_page_/001/002/740/r6_undo_shinseisho_p.pdf",
+      "title": "使用申請書(登録)・構成員一覧表 (PDF 69.9 KB)",
+      "relevant": false,
+      "skip_reason": "運動広場使用申請書(様式)で、登録種目の選択肢に出るだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

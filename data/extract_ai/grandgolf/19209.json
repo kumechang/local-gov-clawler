@@ -1,0 +1,17 @@
+{
+  "municipality_code": "19209",
+  "municipality_name": "北杜市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hokuto.yamanashi.jp/fs/4/1/2/6/3/1/_/________R5.6.1____13175_marked_-____.pdf",
+      "title": "障害者総合支援センターかざぐるまのチラシ",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "活動内容の例示での一言の言及(場所・日時の確定なし)"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

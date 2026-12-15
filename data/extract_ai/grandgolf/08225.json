@@ -1,0 +1,17 @@
+{
+  "municipality_code": "08225",
+  "municipality_name": "常陸大宮市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hitachiomiya.lg.jp/data/doc/1703054045_doc_107_0.pdf",
+      "title": "第2次常陸大宮市スポーツ推進計画",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画の写真キャプションにグラウンドゴルフ体験会とあるのみで、日時・会場が無い"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

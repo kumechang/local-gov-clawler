@@ -8,6 +8,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24642.pdf",
+      "title": "公共施設使用料一覧表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24619.pdf",
+      "title": "公共施設使用料一覧表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24617.pdf",
+      "title": "公共施設使用料一覧表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24601.pdf",
+      "title": "公共施設使用料一覧表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24592.pdf",
+      "title": "公共施設使用料一覧表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24464.pdf",
+      "title": "公共施設使用料一覧表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24624.pdf",
+      "title": "公共施設使用料一覧表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
     }
   ],
   "facilities": [
@@ -25,5 +74,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24642.pdf",
+      "note": "公共施設使用料一覧表(同一内容の複数URL)に『グラウンドゴルフ場』の項目があるが、表が崩れて施設名・場所との対応が確定できない"
+    }
+  ]
 }

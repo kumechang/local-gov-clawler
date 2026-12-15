@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/000/714/28ketsugou.pdf",
+      "title": "みんなげんき!28号",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "用具貸出の一言のみ。令和2年(過去)の資料"
     }
   ],
   "facilities": [],

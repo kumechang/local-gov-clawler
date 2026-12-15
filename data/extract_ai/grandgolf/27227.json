@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000003/3147/20260225001.pdf",
+      "title": "教室・同好会一覧(8年4月以降)",
+      "relevant": false,
+      "doc_kind": "団体紹介",
+      "skip_reason": "表が崩れて、グランドゴルフ同好会と日程の対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000003/3017/20260304002.pdf",
+      "title": "8年度教室同好会一覧(開講日時・定員等)",
+      "relevant": false,
+      "doc_kind": "団体紹介",
+      "skip_reason": "表が崩れて、グランドゴルフ同好会と日程の対応が確定できない"
     }
   ],
   "facilities": [],
@@ -29,6 +43,14 @@
     {
       "pdf_url": "https://www.city.higashiosaka.lg.jp/0000013360.html",
       "note": "年間行事の文化祭(競技の部にグラウンドゴルフ)は日付・会場が書かれておらず行にしていない。同好会の活動場所は施設ページの記載から荒本老人センターとした(表中に場所の明記はない)"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000003/3147/20260225001.pdf",
+      "note": "八戸の里老人センターのグランドゴルフ同好会。日程・時間の列との対応が確定できず、行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000003/3017/20260304002.pdf",
+      "note": "27227aと同内容。同好会と日程の対応が確定できない"
     }
   ]
 }

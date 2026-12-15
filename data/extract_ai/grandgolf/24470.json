@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000001/1956/r3kaihi.pdf",
+      "title": "会費・受講料一覧",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "スポーツクラブの教室一覧に名称と大会年1回とあるのみで、場所・日時が確定できない"
     }
   ],
   "facilities": [
@@ -46,5 +53,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.watarai.lg.jp/cmsfiles/contents/0000001/1956/r3kaihi.pdf",
+      "note": "度会スポーツクラブの受講料表に「シニアグランドゴルフ」教室(年1回の大会実施予定)があるが、活動場所・日時の記載がなく行にしない"
+    }
+  ]
 }

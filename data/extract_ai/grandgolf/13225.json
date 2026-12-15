@@ -36,9 +36,35 @@
       "relevant": false,
       "skip_reason": "成績表のみ(順位・チーム名・打数)。大会名・日付・会場の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
+      "title": "第58回大会一覧表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58youkou.pdf",
+      "title": "第58回稲城市民スポーツ・レクリエーション大会実施要項",
+      "relevant": false,
+      "skip_reason": "競技種目の列挙のみ(会場・日付は大会一覧表にあり、行は一覧表に集約)",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "稲城長峰ヴェルディフィールド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第58回稲城市民スポーツ・レクリエーション大会のレクリエーション(グラウンドゴルフ)の会場",
+      "gg_evidence": "(グラウンドゴルフ) 稲城長峰ヴェルディフィールド 11/3(月・祝)",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第58回稲城市民スポーツ・レクリエーション大会 グラウンドゴルフ大会",
@@ -102,6 +128,26 @@
       "pdf_url": "https://www.city.inagi.tokyo.jp/event/kourei/1012946.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "第58回稲城市民スポーツ・レクリエーション大会 レクリエーション(グラウンドゴルフ)",
+      "event_kind": "大会",
+      "date_text": "11/3(月・祝)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "稲城長峰ヴェルディフィールド",
+      "organizer": "稲城市・(一財)稲城市スポーツ協会",
+      "target": "市内在住・在勤・在学又は(一財)稲城市スポーツ協会加盟団体登録者",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課",
+      "contact_phone": "378-2111/内線644",
+      "evidence": "(グラウンドゴルフ) 稲城長峰ヴェルディフィールド 11/3(月・祝) スポーツ推進課",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -109,6 +155,10 @@
     {
       "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/004/106/r8gg_dantai.pdf",
       "note": "R8のグラウンドゴルフ大会(団体戦)の成績表。大会の日付・会場が本文に無いため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
+      "note": "GGの『11/3(月・祝)』は、同じ表の他の日付(9/6(日)など)は2026年と曜日が合うが、11/3は2026年は火曜で月曜と合わない(2025年は月曜)ため、年を補わず date_start は空にした"
     }
   ]
 }

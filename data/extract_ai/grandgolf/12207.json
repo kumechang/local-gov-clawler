@@ -50,6 +50,26 @@
       "relevant": false,
       "skip_reason": "総合型クラブの種目の一つとして言及、2020年更新・平成30年時点で、GGの活動場所・日時が確定できない",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/nogikuno.files/riyouru-ru_R8.11.1.pdf",
+      "title": "利用ルール(PDF:226KB)",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/nogikuno.files/shiyoushinsei_ex.pdf",
+      "title": "松戸市スポーツ施設使用許可申請書(記入例)(PDF:227KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "申請書の記入例のみ(団体名・日付は例示)"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/bunkasportshoshin.files/bunkasportssuishinhoshin.pdf",
+      "title": "「文化スポーツ創造のまち・まつど」推進方針(PDF:734KB)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "推進方針の中の一言の言及(スポーツ推進委員の教室)"
     }
   ],
   "facilities": [
@@ -143,6 +163,17 @@
       "gg_evidence": "1 市民交流会館 S56 42 〇 グラウンドゴルフ",
       "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf",
       "confidence": "low"
+    },
+    {
+      "facility_name": "ちば野菊の里スポーツ広場",
+      "address": "松戸市栗山478の1 ちば野菊の里浄水場内",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課 スポーツ施設担当室",
+      "inquiry_phone": "",
+      "usage_note": "使用料無料。毎月1日から7日の午前9時から午後5時まで利用可(1月は5日から11日)。団体登録(9人以上)が必要。グラウンド・ゴルフの道具等、備品は一切ありません",
+      "gg_evidence": "スポーツはグラウンド・ゴルフ、少年サッカー(低学年)、軽スポーツ等に限られます。",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/nogikuno.files/riyouru-ru_R8.11.1.pdf",
+      "confidence": "high"
     }
   ],
   "events": [],

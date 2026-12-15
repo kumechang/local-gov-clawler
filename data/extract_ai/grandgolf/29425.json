@@ -1,0 +1,42 @@
+{
+  "municipality_code": "29425",
+  "municipality_name": "王寺町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.oji.nara.jp/material/files/group/16/supo-tufesutixibarutrasi.pdf",
+      "title": "第3回王寺町スポーツフェスティバルチラシ (PDFファイル: 4.4MB)",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第3回王寺町スポーツフェスティバル(スポーツ体験コーナー)",
+      "event_kind": "体験会",
+      "date_text": "令和8年10月12日(月祝)",
+      "date_start": "2026-10-12",
+      "date_end": "2026-10-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "王寺南義務教育学校 畠田学舎(屋外)",
+      "organizer": "王寺町スポーツ協会・王寺町・王寺町教育委員会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "王寺アリーナ",
+      "contact_phone": "0745-72-1033",
+      "evidence": "昔あそびコーナー、グラウンド・ゴルフ、",
+      "pdf_url": "https://www.town.oji.nara.jp/material/files/group/16/supo-tufesutixibarutrasi.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.oji.nara.jp/material/files/group/16/supo-tufesutixibarutrasi.pdf",
+      "note": "チラシの段組みが崩れており、『屋外 9:00~12:00』の種目欄にGGが含まれると読んだ(場所・時間ラベルの対応は並び順からの推定)"
+    }
+  ]
+}

@@ -15,10 +15,157 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "title": "R8年度スポーツ協会加盟団体と主な年間行事 (PDFファイル: 772.0KB)",
+      "relevant": true,
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第49回GG交歓大会",
+      "event_kind": "大会",
+      "date_text": "令和8年度 4月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "〇第49回GG交歓大会 4月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第50回GG交歓大会",
+      "event_kind": "大会",
+      "date_text": "令和8年度 6月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "〇第50回GG交歓大会 6月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第16回市民GG大会",
+      "event_kind": "大会",
+      "date_text": "令和8年度 9月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "〇第16回市民GG大会 9月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第22回市民GG男女ペア大会",
+      "event_kind": "大会",
+      "date_text": "令和8年度 11月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "日付不明",
+      "venue": "なまずの郷運動公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "なまずの郷運動公園 〇第22回市民GG男女ペア大会 11月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "GG初心者教室",
+      "event_kind": "教室",
+      "date_text": "令和8年度 10月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "〇GG初心者教室 10月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "GG指導者講習会",
+      "event_kind": "その他",
+      "date_text": "令和8年度 11月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "〇GG指導者講習会 11月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第18回市民GG大会",
+      "event_kind": "大会",
+      "date_text": "令和8年度 10月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "福津市スポーツ協会(◎スポーツ協会主催事業の印)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "◎第18回市民GG大会 10月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "low"
+    }
+  ],
   "organizations": [
     {
       "org_name": "東福間グランドゴルフクラブ",
@@ -64,12 +211,31 @@
       "evidence": "久末グラウンドゴルフ",
       "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf",
       "confidence": "low"
+    },
+    {
+      "org_name": "グラウンドゴルフ(福津市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "年間行事は4月・6月・9月・10月・11月(表の月のみ。日は不明)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "〇第49回GG交歓大会 4月",
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "confidence": "low"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8kaijou2.pdf",
       "note": "福津市スポーツ協会加盟団体の練習会場表(令和8年度)。表が崩れ、グラウンドゴルフ欄の会場(あんずの里公園・福間海浜公園・なまずの郷総合グランド等)・時間・クラブ名の対応が確定できないため、活動場所・日時は空にした。同欄に水曜会クラブ、若木台ニコニコクラブ、游友クラブ、福間グリーンクラブも並ぶがGGの団体と確定できず行にしない。問合せ先はスポーツ協会事務局 42-0770"
+    },
+    {
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "note": "表が崩れており、GG協会の『主な活動場所』『参加対象者』の対応が確定できない(なまずの郷運動公園は直前の行事と同じ行にあるペア大会のみ会場に採用)。年間行事は月のみで日が無いため date_start は空"
+    },
+    {
+      "pdf_url": "https://www.city.fukutsu.lg.jp/material/files/group/28/R8supokyou2.pdf",
+      "note": "『第16回市民GG大会 9月(〇)』と『第18回市民GG大会 10月(◎)』が別々に並ぶ。同じ大会の別記載か別大会か確定できない"
     }
   ]
 }

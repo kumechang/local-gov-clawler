@@ -1,0 +1,17 @@
+{
+  "municipality_code": "26202",
+  "municipality_name": "舞鶴市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.maizuru.kyoto.jp/kyouiku/cmsfiles/contents/0000009/9773/1.pdf",
+      "title": "まいづるスポ推だより 第6号",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "委員名簿の競技欄に名前が出るだけで、GGの場所・日時なし"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

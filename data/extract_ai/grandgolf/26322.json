@@ -8,9 +8,27 @@
       "relevant": false,
       "skip_reason": "公園再整備計画。GGの利用実態の言及のみで利用条件・日時なし",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.kumiyama.lg.jp/cmsfiles/contents/0000004/4120/youryou2.pdf",
+      "title": "サウンディング型市場調査 実施要領",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "久御山中央公園 グラウンドゴルフ場",
+      "address": "久御山町田井新荒見 他 地内",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフ場、テニスコート(2面)、児童広場、幼児広場、庭",
+      "pdf_url": "https://www.town.kumiyama.lg.jp/cmsfiles/contents/0000004/4120/youryou2.pdf",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

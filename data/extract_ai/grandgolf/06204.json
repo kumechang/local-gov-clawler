@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakata.lg.jp/bunka/sports/sportskatsudo/sports022020041.files/kaihouNo46.pdf",
+      "title": "会報「みんなでスポーツNo.46」(PDF:1,351KB)",
+      "relevant": false,
+      "skip_reason": "会報。グラウンドゴルフ(年2回)の言及はあるが、本文が縦書きの逆順に崩れており、どこの学区・日時かを確定できない",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -102,6 +109,10 @@
     {
       "pdf_url": "https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html",
       "note": "最上川下流緑地の所在地が、公園ガイドは『落野目地内』、手続きページの表は『堤町地内外』で食い違う"
+    },
+    {
+      "pdf_url": "https://www.city.sakata.lg.jp/bunka/sports/sportskatsudo/sports022020041.files/kaihouNo46.pdf",
+      "note": "「グラウンドゴルフ…2回」の記述はあるが、学区名・日時・会場が本文の並びから確定できない"
     }
   ]
 }

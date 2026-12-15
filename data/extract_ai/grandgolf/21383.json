@@ -1,0 +1,64 @@
+{
+  "municipality_code": "21383",
+  "municipality_name": "安八町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.anpachi.lg.jp/school/cmsfiles/contents/0000000/313/ho.pdf",
+      "title": "安八町スポーツ協会 スポーツ団体紹介",
+      "relevant": true,
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2320/2025.08.24.pdf",
+      "title": "安八スポーツレクリエーションフェスティバルチラシ",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "安八スポーツ・レクリエーションフェスティバル(グラウンドゴルフ体験)",
+      "event_kind": "体験会",
+      "date_text": "令和7年8月24日 17:30~20:00",
+      "date_start": "2025-08-24",
+      "date_end": "2025-08-24",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "安八町総合運動公園 野球場",
+      "organizer": "安八町体育振興会",
+      "target": "",
+      "fee": "参加無料",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "❸グラウンドゴルフ (雨天の場合は、RDチャレンジ)",
+      "pdf_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2320/2025.08.24.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "安八町グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "北部公園 グラウンド(結、中組、北今ヶ渕)/総合運動公園 サッカー場(南今ヶ渕、森部、氷取、城、大野)/牧小 グラウンド(牧)",
+      "activity_schedule": "毎週月~金曜日(牧は毎月第1、3日曜日)",
+      "contact_dept": "安八町体育協会事務局",
+      "contact_phone": "0584-64-5585",
+      "evidence": "団体名 グラウンドゴルフ協会 主な活動及び 練習場所 ・結、中組、北今ヶ渕 毎週月~金曜日 北部公園 グラウンド",
+      "pdf_url": "https://www.town.anpachi.lg.jp/school/cmsfiles/contents/0000000/313/ho.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.anpachi.lg.jp/school/cmsfiles/contents/0000000/313/ho.pdf",
+      "note": "グラウンドゴルフ協会の問い合わせ先は個人名・個人の電話のため省略(体育協会事務局の代表番号を記載)"
+    },
+    {
+      "pdf_url": "https://www.town.anpachi.lg.jp/cmsfiles/contents/0000002/2320/2025.08.24.pdf",
+      "note": "体験エリアの7種目のうちGGの会場が野球場かサッカー場かまでは個別に確定できない(会場は野球場、雨天は総合体育館。日時は令和7年8月24日17:30~20:00)"
+    }
+  ]
+}

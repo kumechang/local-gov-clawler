@@ -113,6 +113,20 @@
       "relevant": false,
       "skip_reason": "過去(2024年以前)の広報誌",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/suo.pdf",
+      "title": "令和5年(2023年)8月発行スポーツ幸手第82号(PDFファイル:7.4MB)",
+      "relevant": false,
+      "skip_reason": "2023年発行の協会報。表彰名簿に団体名が出るだけ(過去・名簿)",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.satte.lg.jp/material/files/group/27/sports_satte_79.pdf",
+      "title": "令和4年(2022年)1月発行No79(PDFファイル:2.1MB)",
+      "relevant": false,
+      "skip_reason": "2022年1月発行の大会結果表。過去の資料",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

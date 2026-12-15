@@ -36,6 +36,55 @@
       "relevant": false,
       "skip_reason": "過去(2024年5月)の施設予定表。GG協会の行は会場列が確定できない",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/2025karennda-.pdf",
+      "title": "2025スポーツカレンダー(発行:新発田市スポーツ協会)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.5.pdf",
+      "title": "令和7年5月 スポーツ大会予定と個人利用可能日",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.9.pdf",
+      "title": "令和7年9月 スポーツ大会予定と個人利用可能日",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/supo-tu.pdf",
+      "title": "2024スポーツカレンダー(発行:新発田市スポーツ協会)",
+      "relevant": false,
+      "skip_reason": "2024年のスポーツカレンダー(過去)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.4.pdf",
+      "title": "令和6年4月 スポーツ大会予定と個人利用可能日",
+      "relevant": false,
+      "skip_reason": "2024年4月の予定(過去)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.9.pdf",
+      "title": "令和6年9月 スポーツ大会予定と個人利用可能日",
+      "relevant": false,
+      "skip_reason": "2024年9月の予定(過去)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.10-2.pdf",
+      "title": "令和6年10月 スポーツ大会予定と個人利用可能日",
+      "relevant": false,
+      "skip_reason": "2024年10月の予定(過去)",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -102,6 +151,46 @@
       "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r8.9.pdf",
       "confidence": "medium",
       "note": "令和8年9月の施設の予定表。会場の施設名は抜粋に無い"
+    },
+    {
+      "event_name": "市民総合スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "09月28日(日)",
+      "date_start": "2025-09-28",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "新発田中央公園人工芝グラウンド",
+      "organizer": "新発田市スポーツ協会",
+      "target": "一般",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "09月28日(日) グラウンド・ゴルフ 新発田中央公園人工芝グラウンド 一般",
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/2025karennda-.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グランドゴルフ協会春の定期大会",
+      "event_kind": "大会",
+      "date_text": "5月21日 (水)",
+      "date_start": "2025-05-21",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "5月21日 (水) グランドゴルフ協会春の定期大会",
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.5.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -122,6 +211,14 @@
     {
       "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.5.pdf",
       "note": "2024年5月20日『グラウンドゴルフ協会春の定期大会』、5月24日・30日『グラウンドゴルフ協会定例会』が中央公園スポーツ施設の予定表にあるが、表が崩れて会場列(アリーナ/柔・剣道場/人工芝グラウンド)が確定できず、期間外(2024年)のため行にしない。"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.5.pdf",
+      "note": "グランドゴルフ協会春の定期大会(2025-05-21)は、施設別の列(アリーナ/柔・剣道場/人工芝グラウンド)のどれか表が崩れていて会場を確定できないため venue は空"
+    },
+    {
+      "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.9.pdf",
+      "note": "9月28日(日)の『市民総体グラウンドゴルフ』は2025年カレンダーの市民総合スポーツ大会(グラウンド・ゴルフ)と同じ行事とみて1行にまとめた。列(会場)は表が崩れて確定できない"
     }
   ]
 }

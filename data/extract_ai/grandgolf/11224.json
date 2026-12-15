@@ -15,6 +15,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "会議資料。団体の要望にグラウンドゴルフ協会の名が出るだけで場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.toda.saitama.jp/uploaded/attachment/70516.pdf",
+      "title": "会議資料 [PDFファイル/4.76MB]",
+      "relevant": false,
+      "skip_reason": "市民意識調査のスポーツ種目の選択肢に出るだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

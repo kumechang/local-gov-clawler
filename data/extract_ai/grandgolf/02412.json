@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.oirase.aomori.jp/uploaded/attachment/27806.pdf",
+      "title": "目安表",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "表彰目安表の生涯スポーツの種目例にあるだけ"
     }
   ],
   "facilities": [],

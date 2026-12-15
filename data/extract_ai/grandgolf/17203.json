@@ -15,6 +15,41 @@
       "relevant": false,
       "skip_reason": "2010年の表彰資料で過去。GG協会は功労賞の経歴に出るのみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/14/haken-newsports-ichiran2.pdf",
+      "title": "スポーツ推進委員派遣ニュースポーツ一覧",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員派遣ニュースポーツ一覧(競技紹介・貸出用具)。場所・日時なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/14/h24-puroguramu.pdf",
+      "title": "平成24年度小松市スポーツ賞",
+      "relevant": false,
+      "skip_reason": "平成24年度スポーツ賞の式次第(過去・受賞者紹介)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/14/h26puroguramu.pdf",
+      "title": "平成26年度小松市スポーツ賞",
+      "relevant": false,
+      "skip_reason": "平成26年度スポーツ賞の式次第(過去・受賞者紹介)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/14/H29program.pdf",
+      "title": "平成29年度小松市スポーツ賞",
+      "relevant": false,
+      "skip_reason": "平成29年度スポーツ賞の式次第(過去・受賞者紹介)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/56/skypark.pdf",
+      "title": "スカイパークこまつ翼施設紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,9 +64,25 @@
       "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/14/chikutaiikukan_siyounotebiki.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "facility_name": "スカイパークこまつ翼",
+      "address": "石川県小松市日末町や1番地1",
+      "phone": "",
+      "inquiry_dept": "小松市観光文化部スポーツ育成課",
+      "inquiry_phone": "0761-24-8189",
+      "usage_note": "利用時間 午前8時30分~午後6時30分。休館日 年末年始(12/29~1/3)。グラウンドゴルフ場(32ホール)は平成24年4月オープン予定と記載(古い資料)",
+      "gg_evidence": "グラウンドゴルフ場(32ホール) 平成24年4月オープン予定",
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/56/skypark.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/56/skypark.pdf",
+      "note": "オープン予定時点(平成23年ごろ)の古い施設紹介。現在の利用状況は資料から確認できない"
+    }
+  ]
 }

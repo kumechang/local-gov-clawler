@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kusatsu.shiga.jp/bunka/sports/shinko/bihinkashidashi.files/kinyuurei.pdf",
+      "title": "申請書記入例",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "備品貸出申請書の記入例(平成22年)"
     }
   ],
   "facilities": [

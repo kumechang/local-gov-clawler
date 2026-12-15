@@ -1,0 +1,24 @@
+{
+  "municipality_code": "10428",
+  "municipality_name": "高山村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.takayama.gunma.jp/08hokenmirai/keikaku/keikaku06-10.pdf",
+      "title": "第2期 高山村地域福祉計画・地域福祉活動計画・自殺対策推進計画・成年後見制度利用促進計画 (令和6年度~令和10年度)",
+      "relevant": false,
+      "skip_reason": "地域福祉計画の施策欄にGG大会開催とあるだけで、日付・会場なし",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://vill.takayama.gunma.jp/08hokenmirai/keikaku/keikaku06-10.pdf",
+      "title": "第2期 高山村地域福祉計画・地域福祉活動計画・自殺対策推進計画・成年後見制度利用促進計画 (令和6年度~令和10年度)",
+      "relevant": false,
+      "skip_reason": "同上(同じ計画のURL違い)",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf",
+      "title": "第59号 (PDF 7.45MB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -105,6 +112,46 @@
       "evidence": "第51回健康づくりGG交歓大会(2026.6.11)",
       "pdf_url": "https://www.m-hsc.com/大会-イベント/大会-イベントの報告/",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第24回宮崎市地区対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3/8(日)",
+      "date_start": "2026-03-08",
+      "date_end": "2026-03-08",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "生目の杜運動公園多目的グラウンドB",
+      "organizer": "宮崎市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第 2 4 回 宮 崎 市 地 区 対 抗 グ ラ ウ ン ド ・ ゴ ル フ 大 会",
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第2回自主研修(グラウンド・ゴルフ)",
+      "event_kind": "その他",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "西地区交流センター",
+      "organizer": "宮崎市スポーツ推進委員協議会",
+      "target": "スポーツ推進委員",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第 2 回 自 主 研 修 ( グ ラ ウ ン ド ・ ゴ ル フ )",
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -120,6 +167,14 @@
     {
       "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/8/0/1/1/4/_/__8________________________.pdf",
       "note": "総合型クラブのパンフレット。東大宮SC・住吉SC・潮見SC・小林・真幸ホットほっと・ひむかYOUゆう等のイベント欄に『グラウンドゴルフ大会』、都農enjoySC・のべおかSCの活動種目にグラウンドゴルフとあるが、段組みが崩れ活動場所・日時との対応が確定できないため行にしていない。"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf",
+      "note": "第24回GG大会の見出し・会場・日付(3/8(日))は並びが一致し、曜日から2026年と判断。ただし下の報告文は駅伝の内容で、レイアウトが崩れている"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf",
+      "note": "第2回自主研修(GG)と第3回自主研修(ピックルボール)の日付は末尾に2/22(日)と9/28(日)だけが並び、どちらの日か確定できない"
     }
   ]
 }

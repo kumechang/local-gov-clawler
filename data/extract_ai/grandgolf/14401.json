@@ -85,6 +85,27 @@
       "relevant": false,
       "skip_reason": "本文は『資料等をそのまま掲載』とPDFリンクのみで、内容なし",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/20260315sportsaikawa49.pdf",
+      "title": "スポーツ協会情報誌「Sports Aikawa ~健康な光~」No.49(最新号)",
+      "relevant": false,
+      "skip_reason": "スポーツ協会加盟種目協会一覧に名称が出るだけ(場所・日なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/20250315sportsaikawa48.pdf",
+      "title": "愛川町スポーツ協会情報誌「Sports Aikawa ~健康な光~」 No.48(2025年3月15日発行)",
+      "relevant": false,
+      "skip_reason": "加盟種目協会一覧に名称が出るだけ(場所・日なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/20261011aikawaspolec003.pdf",
+      "title": "2026あいかわスポーツ・レクリエーション・フェスティバル",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -163,6 +184,10 @@
     {
       "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/20241013spo998.pdf",
       "note": "2024年チラシ(OCR)はGG体験の会場が表の崩れで確定できないため、会場はギャラリーページ記載の『第1号公園野球場』を採用"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/material/files/group/28/20261011aikawaspolec003.pdf",
+      "note": "2026あいかわスポーツ・レクリエーション・フェスティバルに「グラウンド・ゴルフを楽しもう 9:30〜14:00 グゴ協会」とあるが、OCRとタイムテーブルが崩れており、開催日・会場の対応が抜粋内で確定できない(雨天時「中止」の表記もある)"
     }
   ]
 }

@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/003/605/s.shisetu.r8.pdf",
+      "title": "対象スポーツ施設一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "湖南4市のスポーツ施設の予約時期一覧で、野洲市の施設の記載。守山市の施設ではなく表も崩れている"
     }
   ],
   "facilities": [
@@ -94,5 +101,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/003/605/s.shisetu.r8.pdf",
+      "note": "野洲川河川公園(野洲市)に「グランドゴルフ 24ホール」とあるが、守山市の施設ではなく、表が崩れていて運営主体との対応も確定できない"
+    }
+  ]
 }

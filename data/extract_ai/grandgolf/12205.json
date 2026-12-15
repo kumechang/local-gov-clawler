@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/files/300390607.pdf",
+      "title": "300390606(館山市内の運動施設等一覧)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "館山ファミリースポーツクラブ“わかしお”の教室一覧に種目名があるが、表が崩れて曜日・時間・会場との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/files/300391711.pdf",
+      "title": "PDF(公園内行為許可申請に関わる手引き)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "使用料減免の例にグランドゴルフ大会が出るだけ(場所・日時なし)"
     }
   ],
   "facilities": [],
@@ -35,5 +49,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/files/300390607.pdf",
+      "note": "館山ファミリースポーツクラブ“わかしお”の定期スポーツ教室にグラウンドゴルフがあるが、曜日・時間・会場(北条中央公園など)の対応が表の崩れで確定できない"
+    }
+  ]
 }

@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.tawaramoto.nara.jp/material/files/group/44/20260301sougoutaikai-mousikomisho-pdf.pdf",
+      "title": "総合競技大会申込書(PDF形式)(PDFファイル:114.1KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "申込書様式。大会日・会場の記載なし"
     }
   ],
   "facilities": [

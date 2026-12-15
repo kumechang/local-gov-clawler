@@ -8,9 +8,56 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/20250328sportsnetriyouannai.pdf",
+      "title": "公園施設(無料多目的広場)ご利用案内",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/saiseibi/tyuuousaiseibisiminn.files/20240422_saisieibigaiyou.pdf",
+      "title": "西宮中央運動公園 再整備事業概要",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "再整備計画の一言の言及(令和9年以降の新陸上競技場の予定)"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "塩瀬中央公園多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用区分は9時~13時、13時~17時の2区分(4時間制)。予約はスポーツネットにしのみやの予約システム(抽選あり)",
+      "gg_evidence": "ゲートボール\nグラウンド・ゴルフ",
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/20250328sportsnetriyouannai.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "西宮浜総合公園北多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用区分は8時~10時から16時~18時の5区分(2時間制)。予約はスポーツネットにしのみやの予約システム(抽選あり)。A・B・Cの区画あり",
+      "gg_evidence": "ゲートボール\nグラウンド・ゴルフ",
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/20250328sportsnetriyouannai.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "甲子園浜海浜公園多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用区分は8時~10時から16時~18時の5区分(2時間制)。予約はスポーツネットにしのみやの予約システム(抽選あり)。東・西の区画あり",
+      "gg_evidence": "ゲートボール\nグラウンド・ゴルフ",
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/20250328sportsnetriyouannai.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [
     {
@@ -29,6 +76,10 @@
     {
       "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/najio.html",
       "note": "会長の個人名は載せていない"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/20250328sportsnetriyouannai.pdf",
+      "note": "『施設/利用可能種目』の表は3施設と種目一覧がまとめて並ぶ(結合セル)。3施設とも種目にグラウンド・ゴルフを含むと読んだが、施設ごとの対応は表の崩れから確実ではない"
     }
   ]
 }

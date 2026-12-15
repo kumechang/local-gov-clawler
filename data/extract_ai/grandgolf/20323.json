@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.miyota.nagano.jp/file/153301.pdf",
+      "title": "スポーツ用具貸出可能一覧表",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の一覧のみ"
     }
   ],
   "facilities": [

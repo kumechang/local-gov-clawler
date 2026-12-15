@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1783067382959/simple/youkou.pdf",
+      "title": "1-1 指定管理者募集要項(浜田市東公園運動施設等)(PDF/5MB)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "指定管理者募集要項。前指定管理者の講座としてGG大会の言及のみ(日時・会場なし)"
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1666859181491/simple/itirann.pdf",
+      "title": "*レクリエレーシ一機器貸し出し一覧はこちら(PDF/1183KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "レクリエーション機器の貸出一覧"
     }
   ],
   "facilities": [

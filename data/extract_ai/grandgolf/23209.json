@@ -1,0 +1,50 @@
+{
+  "municipality_code": "23209",
+  "municipality_name": "碧南市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hekinan.lg.jp/material/files/group/60/sports_rec2026.pdf",
+      "title": "スポレクリレー要項(PDFファイル:169.4KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hekinan.lg.jp/material/files/group/60/newsports_r8.pdf",
+      "title": "貸出物品一覧(PDFファイル:170.6KB)",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ貸出用具の一覧。グラウンドゴルフ用具の貸出のみ",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "全国一斉「あそびの日」キャンペーン 2026 みんなの元気ッス!スポレクリレー",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和 8 年 11 月 8 日(日)12:30~15:30",
+      "date_start": "2026-11-08",
+      "date_end": "2026-11-08",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "碧南市臨海体育館アリーナ、第 1・2 体育室",
+      "organizer": "碧南市レクリエーション協会",
+      "target": "どなたでも参加できます。",
+      "fee": "1 人 200 円 当日徴収(但し、小学生未満は無料)",
+      "entry": "二次元コードを読み込み申込みフォームに必要事項を入力し送信。",
+      "deadline": "定員になり次第締め切ります。",
+      "contact_dept": "碧南市レクリエーション協会",
+      "contact_phone": "0566-48-5311",
+      "evidence": "碧南市グラウンド・ゴルフ協会、碧南スポーツウエルネス吹矢愛好会、碧南レクポン",
+      "pdf_url": "https://www.city.hekinan.lg.jp/material/files/group/60/sports_rec2026.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hekinan.lg.jp/material/files/group/60/sports_rec2026.pdf",
+      "note": "グラウンドゴルフ協会は出展団体の一つとして名前が出るだけで、グラウンドゴルフ自体の実施内容は記載なし(複数競技のレクリエーション行事)。問合先の個人携帯電話は省略。"
+    }
+  ]
+}

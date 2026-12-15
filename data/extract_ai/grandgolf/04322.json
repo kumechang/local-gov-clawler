@@ -8,6 +8,20 @@
       "relevant": false,
       "skip_reason": "計画(専用グラウンドが無いという現状の記述)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.murata.miyagi.jp/kosodate/sports/sports_shinkokeikaku/file/06.pdf",
+      "title": "アンケート分析結果(一般 P20~P41)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "平成23年のスポーツ振興計画のアンケート結果。種目名の集計・自由記述のみ"
+    },
+    {
+      "pdf_url": "https://www.town.murata.miyagi.jp/kosodate/sports/sports_shinkokeikaku/file/07.pdf",
+      "title": "アンケート分析結果(小・中学生 P42~P55)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "平成23年のスポーツ振興計画のアンケート結果。種目名の集計のみ"
     }
   ],
   "facilities": [],

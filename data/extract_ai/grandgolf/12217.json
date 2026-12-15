@@ -64,6 +64,26 @@
       "relevant": false,
       "skip_reason": "公園は自由利用の一般説明のみで、GGができる特定の公園名が無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/documents/3220/newsports202311.pdf",
+      "title": "ニュースポーツについて(PDF:734KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "種目の一般紹介(貸出用具の説明)で場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/documents/3220/shonansportsganbaruday.pdf",
+      "title": "沼南スポーツがんばるデイ(詳しくはこちらから)(PDF:816KB)",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/documents/3220/shonangannbaruday2.pdf",
+      "title": "沼南スポーツがんばるデイ(年間スケジュール)",
+      "relevant": false,
+      "doc_kind": "年間予定",
+      "skip_reason": "種目一覧にグラウンドゴルフの語はあるが、どの日・会場で行うか確定できない(年なし日付はdoc2で採用)"
     }
   ],
   "facilities": [],
@@ -167,6 +187,26 @@
       "evidence": "また、校庭でもグラウンドゴルフで盛り上がりました。",
       "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "沼南スポーツがんばるデイ(11/7 秋のがんばるデイまつり)",
+      "event_kind": "その他",
+      "date_text": "11/7 土曜日 9時~12時",
+      "date_start": "2026-11-07",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "高柳小学校:体育館・校庭",
+      "organizer": "柏市スポーツ推進委員協議会 沼南支部 / 柏市市民生活部 スポーツ課",
+      "target": "",
+      "fee": "費用:無料",
+      "entry": "事前に各月のQRコードを読み取りフォームから申込み(グラウンドゴルフは当日参加も可能)",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.kashiwa.lg.jp/documents/3220/shonansportsganbaruday.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -267,6 +307,14 @@
     {
       "pdf_url": "https://www.city.kashiwa.lg.jp/sports/about_kashiwa/home_town/sonota/kyogikai/index.html",
       "note": "沼南支部の問い合わせ先はメールアドレス(個人の可能性があるため省略)。"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/documents/3220/shonansportsganbaruday.pdf",
+      "note": "11/7・12/5に年の記載がない。曜日(土)が2026年と合うため2026-11-07としたが、GGが11/7側の種目か・校庭での実施かは並びからの読み取り(12/5は各種バレー・モルックのみでGG無し)。グラウンドゴルフ詳細は沼南支部HP参照とある"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/documents/3220/shonangannbaruday2.pdf",
+      "note": "年間スケジュールは種目列挙にGGを含むが、各日の種目は不明のため行にしない"
     }
   ]
 }

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hirosaki.aomori.jp/fukushi/kenko/r4sapotakatudoujireisyu.pdf",
+      "title": "令和4年度弘前市健康づくりサポーター事例集",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "健康づくり活動の事例に資料配布先として一言あるだけ・2022年度"
     }
   ],
   "facilities": [],

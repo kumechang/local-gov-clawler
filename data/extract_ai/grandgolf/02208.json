@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/r5sportscalendar.pdf",
+      "title": "令和5年度スポーツカレンダー",
+      "relevant": false,
+      "doc_kind": "年間予定",
+      "skip_reason": "令和5年度(2023年度)の過去資料(GG大会2件: 第7回青森県グラウンド・ゴルフ交歓むつ大会=しもきた克雪ドーム、第5回むつ市長杯グラウンド・ゴルフ交歓大会=大畑あさひな丘陸上競技場)"
     }
   ],
   "facilities": [
@@ -382,6 +389,10 @@
     {
       "pdf_url": "http://kyoushin.org/sports/",
       "note": "施設の住所・電話は公園全体のもの。グラウンド・ゴルフ教室は『毎月2回(第…』で本文が切れており開催日の規則は不明"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/event/sportscalender/files/r5sportscalendar.pdf",
+      "note": "2023年度の過去資料のため行にしなかった。GG大会は2件(4月14日ごろ・秋の13日)。後者は月が抜粋から確定できない"
     }
   ]
 }

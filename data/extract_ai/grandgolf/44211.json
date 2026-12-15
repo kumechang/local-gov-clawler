@@ -22,6 +22,20 @@
       "relevant": false,
       "skip_reason": "用具貸出の案内のみ(GGスティック13セット等)。施設・日時なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/material/files/group/66/14998.pdf",
+      "title": "基本方針の検討 [PDFファイル/699KB] (PDFファイル: 698.3KB)",
+      "relevant": false,
+      "skip_reason": "スポーツ施設整備計画の一部。整備方針の中の言及",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/material/files/group/66/15001.pdf",
+      "title": "推進方策の検討 [PDFファイル/219KB] (PDFファイル: 218.3KB)",
+      "relevant": false,
+      "skip_reason": "スポーツ施設整備計画。推進方策の中の言及",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

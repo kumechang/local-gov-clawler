@@ -64,6 +64,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/taikyo/files/01/R6_06.pdf",
+      "title": "6月カレンダー (256KB)",
+      "relevant": false,
+      "skip_reason": "令和6年6月のカレンダー(2024年・過去)。2024年以前の資料のためスキップ",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [

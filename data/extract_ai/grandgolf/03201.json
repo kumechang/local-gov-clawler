@@ -1,0 +1,17 @@
+{
+  "municipality_code": "03201",
+  "municipality_name": "盛岡市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.morioka.iwate.jp/_res/projects/default_project/_page_/001/009/509/shiwajo_riyouannai.pdf",
+      "title": "志波城古代公園ご利用皆様へお願い",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "歴史公園の利用上の注意で、場所を占有する例にグランドゴルフがあるだけ(専用コース・利用種目の記載なし)・2016年版"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

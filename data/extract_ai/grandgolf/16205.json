@@ -1,0 +1,17 @@
+{
+  "municipality_code": "16205",
+  "municipality_name": "氷見市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.himi.toyama.jp/material/files/group/27/honbun.pdf",
+      "title": "第2期氷見市スポーツ推進計画(本文)",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画。体協加盟団体名の列挙のみで活動場所・日なし",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

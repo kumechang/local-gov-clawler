@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports_soft/sportssuishin/index.data/suisinkeikaku2.kaitei.pdf",
+      "title": "第2期安来市スポーツ推進計画(改訂版)(PDF:6.6MB)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "スポーツ推進計画。活動内容の一例の言及のみ"
+    },
+    {
+      "pdf_url": "https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports_soft/sportssuishin/index.data/suisinkeikaku_1.pdf",
+      "title": "安来市スポーツ推進計画(PDF:546KB)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "第1期スポーツ推進計画(平成25年度)。団体名の列挙のみ"
     }
   ],
   "facilities": [

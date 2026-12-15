@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "用具の貸出一覧のみで、GGのプレー場所・日時が確定できない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1622164070248/simple/siryou8-H30jigyou.pdf",
+      "title": "【資料8】平成30年度出雲市スポーツ振興事業実績",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "平成30年度の事業実績。過去資料で施設数の言及のみ"
     }
   ],
   "facilities": [

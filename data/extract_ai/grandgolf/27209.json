@@ -1,0 +1,17 @@
+{
+  "municipality_code": "27209",
+  "municipality_name": "守口市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.moriguchi.osaka.jp/material/files/group/65/20260731kousinn_nyu-supo-tuyougusinnseisyo.pdf",
+      "title": "ニュースポーツ用具使用申請書",
+      "relevant": false,
+      "doc_kind": "様式",
+      "skip_reason": "貸出用具一覧に名前が出るだけの様式"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

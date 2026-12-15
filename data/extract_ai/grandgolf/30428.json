@@ -1,0 +1,28 @@
+{
+  "municipality_code": "30428",
+  "municipality_name": "串本町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kushimoto.wakayama.jp/kosodate/sports/files/youkinR70401.pdf",
+      "title": "PDF (478KB)",
+      "relevant": true,
+      "doc_kind": "料金表"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "串本町総合運動公園 サン・ナンタンランド イベント広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ大会で使用する場合は1人1回220円。練習は無料。令和7年4月1日現在の料金",
+      "gg_evidence": "イベント広場をグラウンドゴルフ大会で使用する",
+      "pdf_url": "https://www.town.kushimoto.wakayama.jp/kosodate/sports/files/youkinR70401.pdf",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

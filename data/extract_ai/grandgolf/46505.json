@@ -8,10 +8,43 @@
       "relevant": false,
       "skip_reason": "成績表で、開催日・会場が無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.yakushima.kagoshima.jp/material/files/group/19/20261011_15syumokubetuseiseki.pdf",
+      "title": "種目別成績(第15回町民体育祭)(PDFファイル:38.8KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第15回町民体育祭 グラウンド・ゴルフホールインワン対決",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月11日 開催",
+      "date_start": "2026-10-11",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "健康の森公園陸上競技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ ホールインワン対決 宮之浦 5個 神山",
+      "pdf_url": "https://www.town.yakushima.kagoshima.jp/material/files/group/19/20261011_15syumokubetuseiseki.pdf",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.yakushima.kagoshima.jp/material/files/group/19/20261011_15syumokubetuseiseki.pdf",
+      "note": "成績表の見出しに(健康の森公園陸上競技場)とあるが、グラウンド・ゴルフ種目の実施場所が同競技場かは表からは断定できない(会場は見出し由来)"
+    }
+  ]
 }

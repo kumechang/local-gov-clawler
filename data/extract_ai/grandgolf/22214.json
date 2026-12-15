@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/114/haichi.pdf",
+      "title": "グラウンド配置図",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -59,6 +66,17 @@
       "gg_evidence": "グラウンドゴルフ場『高麗芝』10,200平方メートル 12ホール3コース合計36ホール",
       "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254326.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "藤枝市大井川河川敷スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "054-643-3111",
+      "usage_note": "配置図に陸上競技場と並んでグラウンドゴルフ場の表示あり。道路からの乗り入れ口は夜間施錠(時間で開閉)。",
+      "gg_evidence": "陸上競技場 線 グラウンドゴルフ場",
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/114/haichi.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -67,6 +85,10 @@
     {
       "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254326.html",
       "note": "施設情報表の電話番号(管理事務所)は携帯番号の形式のため個人の連絡先の可能性があり省略"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/114/haichi.pdf",
+      "note": "配置図の文字が崩れており、問い合わせ先(スポーツ振興課 054-643-3111)が図中のどの位置か厳密には確定できない"
     }
   ]
 }

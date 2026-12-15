@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "県全域の複数競技大会の種目一覧にGGが出るだけで、GGの日付・会場が確定できない",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.owase.lg.jp/cmsfiles/contents/0000024/24570/dai2jikeikaku.pdf",
+      "title": "第2次尾鷲市スポーツ推進計画",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画内の一言の言及(場所・日時なし)"
     }
   ],
   "facilities": [],

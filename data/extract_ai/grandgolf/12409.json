@@ -8,6 +8,25 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6566/hyo.pdf",
+      "title": "実施要項(別表)",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6566/mousikomisyo(kojin).pdf",
+      "title": "申込書(個人)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "申込様式。同じ行事はちらしの行で取り出した"
+    },
+    {
+      "pdf_url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6566/chirasi.pdf",
+      "title": "ちらし&タイムスケジュール",
+      "relevant": true,
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -43,6 +62,26 @@
       "evidence": "11月18日、芝山町スポーツ広場において「グラウンドゴルフ大会」が開催。",
       "pdf_url": "https://www.town.shibayama.lg.jp/0000006678.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第4回芝山スポーツフェスティバル グラウンドゴルフ・ニアピンコンテスト",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月11日(日)",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "芝山町総合運動場(野球場)",
+      "organizer": "",
+      "target": "個人参加種目",
+      "fee": "",
+      "entry": "二次元コードから申込",
+      "deadline": "",
+      "contact_dept": "芝山町スポーツ協会(教育委員会生涯学習課内)",
+      "contact_phone": "0479-77-1861",
+      "evidence": "《個人参加種目》 4 グラウンドゴルフ・ニアピンコンテスト (野球場)",
+      "pdf_url": "https://www.town.shibayama.lg.jp/cmsfiles/contents/0000006/6566/chirasi.pdf",
+      "confidence": "high"
     }
   ],
   "organizations": [],

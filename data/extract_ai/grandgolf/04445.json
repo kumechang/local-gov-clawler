@@ -1,0 +1,38 @@
+{
+  "municipality_code": "04445",
+  "municipality_name": "加美町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kami.miyagi.jp/material/files/group/32/keiakusyo.pdf",
+      "title": "第二次加美町スポーツ推進基本計画 第2期計画 本文(令和7年11月訂正)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画。大会名の一覧(場所・日時なし)"
+    },
+    {
+      "pdf_url": "https://www.town.kami.miyagi.jp/material/files/group/32/daijesuto2.pdf",
+      "title": "第二次加美町スポーツ推進基本計画 ダイジェスト版(令和7年11月訂正)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画。ニュースポーツの例示のみ"
+    },
+    {
+      "pdf_url": "https://www.town.kami.miyagi.jp/material/files/group/32/sportsplan2.pdf",
+      "title": "第二次加美町スポーツ推進基本計画 第2期計画 本文",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画。大会名の一覧(場所・日時なし)"
+    },
+    {
+      "pdf_url": "https://www.town.kami.miyagi.jp/material/files/group/32/sportsplandigest2.pdf",
+      "title": "第二次加美町スポーツ推進基本計画 ダイジェスト版",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画。ニュースポーツの例示のみ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

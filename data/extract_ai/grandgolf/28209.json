@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "ルール解説のみ(場所・日時・団体なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toyooka.lg.jp/_res/projects/default_project/_page_/001/030/636/itiran4.pdf",
+      "title": "ニュースポーツ貸出用具一覧表",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "用具の貸出一覧"
     }
   ],
   "facilities": [],

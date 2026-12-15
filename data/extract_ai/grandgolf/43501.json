@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031061/3_1061_2287_up_vqzjlh4x.pdf",
+      "title": "01_要項等(PDF:318.6キロバイト)",
+      "relevant": false,
+      "skip_reason": "町民体育祭の要項。GGの用具を使うゲームの準備品の記載のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031163/3_1163_up_0vud3wdz.pdf",
+      "title": "令和8年度 年間行事予定表(PDF:227.5キロバイト)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031011/3_1011_up_oonx0zuh.pdf",
+      "title": "令和7年度 年間行事予定表(PDF:112キロバイト)",
+      "relevant": false,
+      "skip_reason": "年間予定表の列が分かれて並び、GG大会の日付が行と確定できない(令和8年度版にある)",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -60,8 +81,41 @@
       "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031241/index.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "第12回分館対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "4 日",
+      "date_start": "2026-10-04",
+      "date_end": "2026-10-04",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "錦町民グラウンド",
+      "organizer": "教育振興課",
+      "target": "分館対抗",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育振興課",
+      "contact_phone": "",
+      "evidence": "第12回分館対抗グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031163/3_1163_up_0vud3wdz.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031163/3_1163_up_0vud3wdz.pdf",
+      "note": "月の表示が行の近くに無く、4日(日)の前後の行の並び(9月25日の次、10月17・18日の前)と曜日(2026-10-04は日曜)から10月4日と推定"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031011/3_1011_up_oonx0zuh.pdf",
+      "note": "令和7年度版は日付・場所の列が分かれて並び、第11回分館対抗GG大会の日付が確定できない"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031061/3_1061_2287_up_vqzjlh4x.pdf",
+      "note": "第62回町民体育祭(令和7年10月5日)にGGスティックを使うゲームがあるが、GG大会ではないため行にしない"
+    }
+  ]
 }

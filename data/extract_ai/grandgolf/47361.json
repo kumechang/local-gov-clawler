@@ -8,6 +8,48 @@
       "relevant": false,
       "skip_reason": "運動会の種目の一文のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.kumejima.okinawa.jp/docs/2022020800031/file_contents/4nennkann.pdf",
+      "title": "令和4年度_年間行事予定表[PDF:942KB]",
+      "relevant": false,
+      "skip_reason": "令和4年度以前(2017〜2022)の年間行事予定表。2024年以前",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kumejima.okinawa.jp/docs/2021071300019/file_contents/2021_0127.pdf",
+      "title": "令和3年度年間行事予定表0127[PDF:632KB]",
+      "relevant": false,
+      "skip_reason": "令和4年度以前(2017〜2022)の年間行事予定表。2024年以前",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kumejima.okinawa.jp/docs/2020yotei/file_contents/2020_0917.pdf",
+      "title": "2020_年間行事予定表0917[PDF:643KB]",
+      "relevant": false,
+      "skip_reason": "令和4年度以前(2017〜2022)の年間行事予定表。2024年以前",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kumejima.okinawa.jp/docs/2019yotei/file_contents/20190919.pdf",
+      "title": "令和元年 久米島町年間行事予定表[PDF:666KB]",
+      "relevant": false,
+      "skip_reason": "令和4年度以前(2017〜2022)の年間行事予定表。2024年以前",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kumejima.okinawa.jp/docs/2018yotei/file_contents/1220.pdf",
+      "title": "平成30年度 年間行事予定表(H30.12.20現在)[PDF:639KB]",
+      "relevant": false,
+      "skip_reason": "令和4年度以前(2017〜2022)の年間行事予定表。2024年以前",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kumejima.okinawa.jp/docs/nenkanyotei/file_contents/2017.pdf",
+      "title": "平成29年度久米島町年間行事予定表[PDF:666KB]",
+      "relevant": false,
+      "skip_reason": "令和4年度以前(2017〜2022)の年間行事予定表。2024年以前",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],

@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "上記と同一ページ(http版)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yawata.kyoto.jp/cmsfiles/contents/0000000/432/bihinyouryou.pdf",
+      "title": "社会教育備品貸出要領",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "貸出備品の別表に名前が出るだけ"
     }
   ],
   "facilities": [],

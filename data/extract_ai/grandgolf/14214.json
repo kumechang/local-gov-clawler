@@ -57,6 +57,48 @@
       "relevant": false,
       "skip_reason": "平成27年発行(過去資料)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/33.pdf",
+      "title": "いせはらスポーツ推進委員だより 第33号[PDF:7.14MB]",
+      "relevant": false,
+      "skip_reason": "2024年の体育祭記事(期間外)。OCR崩れで場所も確定できない",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/32.pdf",
+      "title": "いせはらスポーツ推進委員だより 第32号[PDF:1.18MB]",
+      "relevant": false,
+      "skip_reason": "令和6年3月発行(2023年度の活動、期間外)。県央ブロック研修の体験で場所不明",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/31.pdf",
+      "title": "いせはらスポーツ推進委員だより 第31号[PDF:1.51MB]",
+      "relevant": false,
+      "skip_reason": "令和5年12月発行(2023年、期間外)。GG語は他競技の文脈",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/28.pdf",
+      "title": "いせはらスポーツ推進委員だより 第28号[PDF:3.18MB]",
+      "relevant": false,
+      "skip_reason": "2022年の体育祭記事(期間外)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori17.pdf",
+      "title": "いせはらスポーツ推進委員だより 第17号[PDF:2MB]",
+      "relevant": false,
+      "skip_reason": "2017年(期間外)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/suposui_dayori12.pdf",
+      "title": "いせはらスポーツ推進委員だより 第12号[PDF:7MB]",
+      "relevant": false,
+      "skip_reason": "2015〜2016年(期間外)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

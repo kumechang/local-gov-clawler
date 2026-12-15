@@ -22,6 +22,18 @@
       "relevant": true,
       "skip_reason": "同内容(httpの別URL)",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "http://www.jinsekigun.jp/user/filer_public/be/5f/be5fef6a-e940-47aa-b578-e4c1c5951261/4li-song-gurandogoruhuchang-shen-qing-shu.pdf",
+      "title": "神石高原町立グラウンド利用(変更・取消)許可申請書",
+      "relevant": true,
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.jinsekigun.jp/user/filer_public/13/4c/134cdb28-7dc6-488c-b3c4-4fbd577f8f04/04guraundogoruhuchang-03_sanwazong-he-sentaggli-yong-xu-ke-shen-qing-shu.pdf",
+      "title": "さんわ総合センター利用(変更・取消)許可申請書",
+      "relevant": true,
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -80,6 +92,28 @@
       "gg_evidence": "笹尾ふれあいプラザ グラウンドゴルフ場 /笹尾912番地2",
       "pdf_url": "https://www.jinsekigun.jp/town/gyousei/public/sport/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "豊松山村広場 グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "神石高原町教育委員会",
+      "inquiry_phone": "",
+      "usage_note": "神石高原町立グラウンドとして利用許可申請書で申し込む(照明施設の使用の有無の欄あり)",
+      "gg_evidence": "施設名 豊松山村広場 グラウンドゴルフ場",
+      "pdf_url": "http://www.jinsekigun.jp/user/filer_public/be/5f/be5fef6a-e940-47aa-b578-e4c1c5951261/4li-song-gurandogoruhuchang-shen-qing-shu.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "さんわ総合センター グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "さんわ総合センターの利用場所の選択肢にグラウンドゴルフ場がある",
+      "gg_evidence": "グラウンドゴルフ場 バーベキュー棟",
+      "pdf_url": "http://www.jinsekigun.jp/user/filer_public/13/4c/134cdb28-7dc6-488c-b3c4-4fbd577f8f04/04guraundogoruhuchang-03_sanwazong-he-sentaggli-yong-xu-ke-shen-qing-shu.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],

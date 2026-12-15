@@ -1,0 +1,43 @@
+{
+  "municipality_code": "10523",
+  "municipality_name": "千代田町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.chiyoda.gunma.jp/files/c42f25d5eee5976fe847609fbf541cdd.pdf",
+      "title": "体育祭プログラム(R8.9.12現在)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "千代田町町民体育祭(グラウンドゴルフリレー)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月4日(日)",
+      "date_start": "2026-10-04",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ハートフルふきあげ ベースボールフィールド(東部運動公園 野球場)",
+      "organizer": "千代田町 千代田町教育委員会 千代田町スポーツ協会",
+      "target": "一般男女",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフリレー 一般男女",
+      "pdf_url": "https://www.town.chiyoda.gunma.jp/files/c42f25d5eee5976fe847609fbf541cdd.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.chiyoda.gunma.jp/files/c42f25d5eee5976fe847609fbf541cdd.pdf",
+      "note": "GGは体育祭のプログラムの1種目(リレー)。体育祭全体の日時・場所を見出しから補った"
+    }
+  ]
+}

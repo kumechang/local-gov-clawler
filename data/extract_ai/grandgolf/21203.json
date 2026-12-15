@@ -8,6 +8,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6sangyousyoukoushinkou.pdf",
+      "title": "高山市公共施設カルテ(ひだ朝日村)",
+      "relevant": true,
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -43,6 +49,17 @@
       "gg_evidence": "主な利用形態 野球、ソフトボール、グラウンドゴルフ等",
       "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "水と木の広場(ひだ朝日村)グランドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "商工振興課",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "水と木の広場改修工事 その他 H26.7 16,313 グランドゴルフ場の整備",
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6sangyousyoukoushinkou.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -51,6 +68,10 @@
     {
       "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf",
       "note": "公共施設カルテの抜粋で、カードのページが前後して並ぶ。施設名と所在地・主な利用形態の対応は『施設名 N』と同じページの記述で取ったが、所在地末尾の数字(列番号か番地の枝番か)は一部確定できない。"
+    },
+    {
+      "pdf_url": "https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6sangyousyoukoushinkou.pdf",
+      "note": "施設カルテの改修履歴の行のみで、所在地・利用方法・料金は本文から確定できない(カルテの施設名はひだ朝日村)"
     }
   ]
 }

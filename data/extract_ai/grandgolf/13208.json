@@ -1,0 +1,36 @@
+{
+  "municipality_code": "13208",
+  "municipality_name": "調布市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.chofu.lg.jp/documents/2479/guidebook.pdf",
+      "title": "スポーツ施設ガイドブック",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chofu.lg.jp/documents/2504/guidebook.pdf",
+      "title": "スポーツ施設ガイドブック(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(行はu1に集約)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "市民大町スポーツ施設 大運動場",
+      "address": "菊野台3-27-40",
+      "phone": "042-442-6020",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "アクセス 柴崎駅から徒歩10分。使用料は1単位(2時間)ごとに市内3,000円・市外6,000円。スパイクの使用不可。",
+      "gg_evidence": "用途/ソフトボール ・グラウンドゴルフ ・ゲートボールなど",
+      "pdf_url": "https://www.city.chofu.lg.jp/documents/2479/guidebook.pdf",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -8,6 +8,25 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/documents/55876/newsportsguide.pdf",
+      "title": "ニュースポーツガイド",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "ニュースポーツの一般的な紹介のみで場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/documents/5200/15huzimi.pdf",
+      "title": "清水不二見小 親子ふれあい教室",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/documents/5200/16tuzi.pdf",
+      "title": "清水辻小 第12回辻地区三世代グランドゴルフ大会",
+      "relevant": true,
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -24,7 +43,53 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "親子ふれあい教室(グラウンドでグラウンドゴルフ)",
+      "event_kind": "体験会",
+      "date_text": "2025年度 6月15日(日) 午前9時から12時予定",
+      "date_start": "2025-06-15",
+      "date_end": "2025-06-15",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "不二見小学校(体育館・グラウンド)",
+      "organizer": "不二見地区連合自治会・不二見地区体育会",
+      "target": "幼児・小学生(低〜高学年)の親子",
+      "fee": "",
+      "entry": "町内体育会指導部長へ連絡",
+      "deadline": "2025年5月31日",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド:親子でグラウンドゴルフや",
+      "pdf_url": "https://www.city.shizuoka.lg.jp/documents/5200/15huzimi.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第12回辻地区三世代グランドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年1月18日(日) 競技開始9時00分",
+      "date_start": "2026-01-18",
+      "date_end": "2026-01-18",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "清水辻小学校(雨天延期)",
+      "organizer": "辻体育会",
+      "target": "3人1組(小学生・大人・高齢者)、各自治体5組15名",
+      "fee": "",
+      "entry": "",
+      "deadline": "1月理事会時提出",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "三世代グランドゴルフ大会",
+      "pdf_url": "https://www.city.shizuoka.lg.jp/documents/5200/16tuzi.pdf",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/documents/5200/15huzimi.pdf",
+      "note": "OCR資料。申込先は町内体育会指導部長(個人名の一覧)のため省略"
+    }
+  ]
 }

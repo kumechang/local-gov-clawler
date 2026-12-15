@@ -1,0 +1,22 @@
+{
+  "municipality_code": "06367",
+  "municipality_name": "戸沢村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.tozawa.yamagata.jp/files/libs/4234/202511261834397106.pdf",
+      "title": "pdf-trance",
+      "relevant": false,
+      "skip_reason": "健康マイレージのポイント表。グランドゴルフ大会・愛好会の名前のみで、日時・場所の記述なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.vill.tozawa.yamagata.jp/files/libs/4234/202511261834397106.pdf",
+      "note": "「ぽんぽ館グランドゴルフ愛好会」「グランドゴルフ大会」が出るが、活動場所・日時・開催日がないため行にしない"
+    }
+  ]
+}

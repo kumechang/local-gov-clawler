@@ -50,6 +50,34 @@
       "relevant": true,
       "skip_reason": "T1と同内容(wwwあり)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/seibi/sports01202403281748.files/ZinkoushibaGroundPlan.pdf",
+      "title": "鶴岡市人工芝グラウンド整備基本計画 (PDF:463KB)",
+      "relevant": false,
+      "skip_reason": "人工芝グラウンド整備基本計画。利用ニーズのアンケート項目に出るのみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sports01202202091514.files/Fujishima_shiyouryou20261001.pdf",
+      "title": "【藤島地域】体育施設使用料新旧対照一覧 (PDF:63KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sports01202111151324.files/Rental_Items.pdf",
+      "title": "貸出し物品一覧(JA鶴岡だだちゃアリーナ)(PDF:166KB)",
+      "relevant": false,
+      "skip_reason": "貸出物品一覧。グラウンドゴルフ用備品一式の貸出のみで、GGができる施設とは読めない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/tsuruoka.files/tsuruokashiminkenkou_SC_R8.pdf",
+      "title": "2026年鶴岡市民健康スポーツクラブ会員募集パンフレット (PDF:2,960KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -176,6 +204,17 @@
       "evidence": "けやき元気村(中高年グラウンドゴルフを主に健康クラブ)",
       "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html",
       "confidence": "medium"
+    },
+    {
+      "org_name": "鶴岡市民健康スポーツクラブ グラウンドゴルフコース",
+      "org_kind": "クラブ",
+      "activity_place": "いこいの広場他",
+      "activity_schedule": "火曜日13:30~15:00(無料体験あり)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ 無料体験 いこいの広場他 火曜日13:30~15:00",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/tsuruoka.files/tsuruokashiminkenkou_SC_R8.pdf",
+      "confidence": "medium"
     }
   ],
   "unsure": [
@@ -186,6 +225,14 @@
     {
       "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html",
       "note": "GG大会(春・秋)は日付・会場なし、ページ更新2021年のため行にしない。活動場所は団体全体のもので、けやき元気村の場所は確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sports01202202091514.files/Fujishima_shiyouryou20261001.pdf",
+      "note": "藤島地域の体育施設使用料一覧に「グラウンドゴルフ場」があるが、表が崩れていて施設名(鶴岡市藤島体育館の屋外運動場か、ふれあいと躍動の広場か)との対応を確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/tsuruoka.files/tsuruokashiminkenkou_SC_R8.pdf",
+      "note": "OCRで段組みが崩れており、GGコースの「6」番号・場所(いこいの広場他)・曜日時間は並びから推定。火曜日13:30~15:00は別コース(楽らく健康体操)にも出るため、対応は要確認"
     }
   ]
 }

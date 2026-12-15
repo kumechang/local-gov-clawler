@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/doc/sisei/kakusyukeikaku/publicfacility/chart_r7/12_01.pdf",
+      "title": "実相寺多目的グラウンド(実相寺中央公園管理棟)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/doc/sisei/kakusyukeikaku/publicfacility/chart_r6/12_01.pdf",
+      "title": "実相寺多目的グラウンド(実相寺中央公園管理棟)",
+      "relevant": false,
+      "skip_reason": "同じ施設の過去年度(令和5年度)の調査票。令和6年度版と同内容",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/doc/sisei/kakusyukeikaku/publicfacility/chart_r4/40.pdf",
+      "title": "実相寺多目的グラウンド(実相寺中央公園管理棟)",
+      "relevant": false,
+      "skip_reason": "同じ施設の過去年度(令和3年度)の調査票。令和6年度版と同内容",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +43,17 @@
       "pdf_url": "https://www.city.beppu.oita.jp/doc/sisei/kakusyukeikaku/publicfacility/chart_r5/12_01.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "実相寺多目的グラウンド(実相寺中央公園管理棟)",
+      "address": "大字鶴見3763番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "",
+      "usage_note": "開館 09:00 閉館 19:00。指定管理者運営",
+      "gg_evidence": "ラグビー、サッカー、ゲートボール、グランドゴルフなどのスポーツが",
+      "pdf_url": "https://www.city.beppu.oita.jp/doc/sisei/kakusyukeikaku/publicfacility/chart_r7/12_01.pdf",
+      "confidence": "high"
     }
   ],
   "events": [],

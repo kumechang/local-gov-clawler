@@ -99,6 +99,18 @@
       "relevant": false,
       "skip_reason": "総合型スポーツクラブ(GG専門団体ではない)。掲載の事業計画は2020年度で過去",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/002/585/nishissupopanfu.pdf",
+      "title": "十文字西スポーツセンターパンフレット",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/479/sakura.pdf",
+      "title": "横手市社会体育施設使用許可申請書・許可書(大森体育館他)",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -159,6 +171,28 @@
       "gg_evidence": "赤坂総合公園グラウンド・ゴルフ場使用許可申請書",
       "pdf_url": "https://www.city.yokote.lg.jp/dl-list/1003445.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "十文字西スポーツセンター(屋内運動場)",
+      "address": "秋田県横手市十文字町植田字一ト市127番地",
+      "phone": "",
+      "inquiry_dept": "横手市十文字西地区交流センター",
+      "inquiry_phone": "0182-44-3100",
+      "usage_note": "開館時間 9:00~21:00、休館日 年末年始 12月29日から1月3日まで。人工芝屋内運動場。ゴルフの練習は利用不可",
+      "gg_evidence": "フットサル(サッカー)、テニス、グラウンドゴルフ、ゲートボール、野球などにご利用いただけます。",
+      "pdf_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/002/585/nishissupopanfu.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大森 グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "NPO法人大森スポーツクラブさくら",
+      "inquiry_phone": "",
+      "usage_note": "利用申請書(NPO法人大森スポーツクラブさくら理事長宛)",
+      "gg_evidence": "大 森 体育館・多目的広場・野球場・テニスコート・グラウンドゴルフ場",
+      "pdf_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/479/sakura.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -256,6 +290,10 @@
     {
       "pdf_url": "https://yokote-taikyo.org/clubs/omori-sports-club/",
       "note": "大森スポーツクラブさくらは2020年度計画に『笑顔満開!さくらカップグラウンドゴルフ大会 場所:大森GG場』等が並ぶが、過去の計画でGG団体としての紹介でもないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/479/sakura.pdf",
+      "note": "申請書の様式で、大森の利用施設の選択肢にグラウンドゴルフ場があることのみ。所在地・料金は本文に無い"
     }
   ]
 }

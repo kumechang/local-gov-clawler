@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/003/286/70kinenshi.pdf",
+      "title": "土岐市スポーツ協会 70周年記念誌",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "協会の目次・年表(平成20年グランドゴルフ協会加盟)に名前が出るだけで活動場所・日が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/003/302/q2.pdf",
+      "title": "第15回県民スポーツ大会種目別成績",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "県民スポーツ大会の種目別成績表(開催年・会場なし)"
     }
   ],
   "facilities": [],

@@ -64,6 +64,32 @@
       "relevant": false,
       "skip_reason": "題名と歴代結果リンクのみ(日付・会場なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/106/CDcourse.pdf",
+      "title": "C・Dコース",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/106/kouenmap.pdf",
+      "title": "コース所在地周辺地図",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/25/gijigaiyou160928.pdf",
+      "title": "第7回検討委員会議事概要",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "2016年の会議概要で、エントランス広場での利用希望の意見のみ"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/25/kaigiroku.pdf",
+      "title": "会議録",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "会議録内の交流会の言及のみで日付・会場なし"
     }
   ],
   "facilities": [
@@ -112,6 +138,17 @@
       "gg_evidence": "ピクニックやグラウンドゴルフ、モルックなど幅広くご利用いただけます。",
       "pdf_url": "https://konkipark.org/",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "荒神山公園グラウンド・ゴルフ場",
+      "address": "彦根市 日夏町",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "C・Dコースの見取図あり(コース図面)",
+      "gg_evidence": "荒神山公園グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/106/CDcourse.pdf",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -274,6 +311,10 @@
     {
       "pdf_url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/sports/hikonesposui/event/hureaigroudgolf/index.html",
       "note": "ふれあいグラウンドゴルフ交流会は題名のみで日付・会場が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/25/kaigiroku.pdf",
+      "note": "スポーツ推進委員協議会の「ふれあいグラウンド・ゴルフ交流会」の言及があるが、日付・会場なし"
     }
   ]
 }

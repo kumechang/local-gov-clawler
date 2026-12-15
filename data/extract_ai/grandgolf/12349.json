@@ -8,10 +8,22 @@
       "relevant": false,
       "skip_reason": "2023年のチラシ(過去)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/material/files/group/14/machisuports.pdf",
+      "title": "町スポーツ協会",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "スポーツ施設一覧の表が崩れ、『グランドゴルフ・ゲートボール』の利用可能種目がどの施設のものか確定できない"
     }
   ],
   "facilities": [],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/material/files/group/14/machisuports.pdf",
+      "note": "東庄町スポーツ施設(P6)の『利用可能な競技 ・グランドゴルフ・ゲートボール』のブロックが、スポーツ広場・宮野台運動公園・東城グラウンドなどのどの施設のものか、表が崩れていて確定できない"
+    }
+  ]
 }

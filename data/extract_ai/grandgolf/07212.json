@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamisoma.lg.jp/material/files/group/15/2024032602.pdf",
+      "title": "第4期南相馬市スポーツ推進計画(全体版)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画内のアンケート集計表に種目名として出るだけ"
     }
   ],
   "facilities": [

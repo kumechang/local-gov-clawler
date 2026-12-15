@@ -1,0 +1,17 @@
+{
+  "municipality_code": "19207",
+  "municipality_name": "韮崎市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nirasaki.lg.jp/material/files/group/15/sportssuisinnkeikakuannke-to.pdf",
+      "title": "第3期韮崎市スポーツ推進計画アンケート調査報告書",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "アンケート集計の選択肢のみ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

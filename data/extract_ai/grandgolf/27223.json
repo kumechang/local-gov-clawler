@@ -78,6 +78,27 @@
       "relevant": false,
       "skip_reason": "2023・2024年度のフェスティバル(過去資料)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/material/files/group/50/kekkaichiran.pdf",
+      "title": "大会結果一覧(令和5年度 門真市民総合体育大会)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "種目名として出るだけで、GGの大会名・日付・会場なし"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/material/files/group/50/reiwa6nendosiminsougoutaiikutaikaisyumokubetukekkaitiran.pdf",
+      "title": "令和6年度 市民総合体育大会 種目別結果一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "種目名として出るだけで、GGの日付・会場なし"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/material/files/group/50/20250909siminnsoutaikekka.pdf",
+      "title": "令和7年度 市民総合体育大会 種目別結果一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "種目名として出るだけで、GGの日付・会場なし"
     }
   ],
   "facilities": [],

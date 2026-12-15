@@ -78,6 +78,12 @@
       "relevant": true,
       "skip_reason": "同内容の別URL(施設行は上のURLに集約)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/ryoukin.pdf",
+      "title": "使用料金",
+      "relevant": true,
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -114,6 +120,17 @@
       "usage_note": "4コース32ホール。9時~17時まで(16時最終受付)、休館日は毎週水曜・年末年始(12月29日から1月3日まで)。専用使用(貸切)は事前予約、個人・グループは申込不要。使用料は個人使用で一般700円・中学生等350円(大津市民)",
       "gg_evidence": "大津大石淀グラウンド・ゴルフ場をご案内します。全コース天然芝で整備されたコースとなっています。",
       "pdf_url": "https://www.city.otsu.lg.jp/soshiki/010/2405/g/shisetsu/c/63158.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大津大石淀グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "専用使用 1コースにつき1時間 2,360円。専用使用は2時間2コース以上が最小の使用単位で、1時間1コース単位で追加できる",
+      "gg_evidence": "大津大石淀グラウンド・ゴルフ場 使用料金",
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/ryoukin.pdf",
       "confidence": "high"
     }
   ],

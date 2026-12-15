@@ -15,6 +15,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kure.lg.jp/uploaded/attachment/113341.pdf",
+      "title": "テニスコート・弓道場整備用地(呉昭和高校跡地グラウンド等)に関する取扱要綱",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,6 +35,17 @@
       "pdf_url": "https://www.city.kure.lg.jp/uploaded/attachment/113340.pdf",
       "confidence": "medium",
       "note": "資料の題名にある『呉昭和高校跡地グラウンド等』の『グラウンド』の区分の記述"
+    },
+    {
+      "facility_name": "呉昭和高校跡地グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "整備工事着手までの暫定使用。使用期間 1月4日から12月28日、午前8時30分から午後7時まで。使用許可申請書を市長に提出",
+      "gg_evidence": "グラウンド ソフトボール(ゴム),軟式野球,グランドゴルフ",
+      "pdf_url": "https://www.city.kure.lg.jp/uploaded/attachment/113341.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [

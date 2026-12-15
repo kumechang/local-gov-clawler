@@ -22,6 +22,39 @@
       "relevant": false,
       "skip_reason": "個人名の指導者名簿(GG指導者は個人。施設・日時・団体なし)",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1789525834_doc_174_0.pdf",
+      "title": "同好会・サークル一覧【公民館別表示 一中地区公民館~新治地区公民館】",
+      "relevant": true,
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1792980868_doc_47_0.pdf",
+      "title": "こちら(スポーツ施設料金表 R8.10.1現在)",
+      "relevant": true,
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1792981364_doc_47_0.pdf",
+      "title": "☆料金表(R8.10~)",
+      "relevant": true,
+      "doc_kind": "料金表",
+      "skip_reason": "同内容の料金表(上の資料と重複のため行は1つ)"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1395202797_doc_174_0.pdf",
+      "title": "亀城21号(平成23年10月15日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2011年の広報紙で過去資料"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1395202797_doc_174_2.pdf",
+      "title": "亀城23号(平成24年10月15日)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "2012年の広報紙で過去資料"
     }
   ],
   "facilities": [
@@ -36,9 +69,41 @@
       "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1688350265_doc_47_0.pdf",
       "confidence": "medium",
       "note": "名称の一部は本文のまま(『冷設』は文字の崩れとみられる)"
+    },
+    {
+      "facility_name": "南部田中冷設スポーツフィールド(南部地区運動広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "料金表 R8.10.1現在(料金の対応は表が崩れて確定できないため省略)",
+      "gg_evidence": "◎軟式野球(学童を除く。)、サッカー、グランドゴルフ",
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1792980868_doc_47_0.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "土浦グラウンドゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "三中地区公民館(土浦市中村南4-8-14)",
+      "activity_schedule": "毎週木曜(区分A)",
+      "contact_dept": "三中地区公民館",
+      "contact_phone": "029-843-1233",
+      "evidence": "グラウンドゴルフ 土浦グラウンドゴルフクラブ 毎 木 A",
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1789525834_doc_174_0.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1792980868_doc_47_0.pdf",
+      "note": "料金表の表が崩れており、南部田中冷設スポーツフィールドの料金は確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1789525834_doc_174_0.pdf",
+      "note": "活動日の末尾A/P/Nの凡例は抜粋内に無く、時間帯の意味は不明"
+    }
+  ]
 }

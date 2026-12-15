@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "競技の紹介文で、施設・イベント・団体の記述がない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.echizen.lg.jp/office/010/040/sinkou/newsport_d/fil/YOUGU.pdf",
+      "title": "ニュースポーツ用具一覧(貸出)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の一覧のみ(場所・日時の確定なし)"
     }
   ],
   "facilities": [],

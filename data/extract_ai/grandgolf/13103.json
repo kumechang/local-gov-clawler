@@ -1,0 +1,24 @@
+{
+  "municipality_code": "13103",
+  "municipality_name": "港区",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.minato.tokyo.jp/documents/110205/20260213124737.pdf",
+      "title": "スポーツ推進委員だよりみなすぽ105号(令和8年2月発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "令和3年度の活動一覧に種目名があるだけ(過去・場所日時なし)"
+    },
+    {
+      "pdf_url": "https://www.city.minato.tokyo.jp/documents/110205/minasupo103.pdf",
+      "title": "スポーツ推進委員だよりみなすぽ103号(令和6年2月発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "スポーカル高松の活動紹介の一言(過去の秋のまつり、日付なし)"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}
