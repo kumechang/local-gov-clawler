@@ -8,15 +8,85 @@
       "relevant": false,
       "skip_reason": "グラウンドゴルフの欄は見出し(開催日・大会名・会場)のみで大会の行が無い",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/material/files/group/33/tayori2026.pdf",
+      "title": "R8.4.1発行号(PDFファイル:1.3MB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/material/files/group/33/tayorii2023.pdf",
+      "title": "R6.3.15発行号(PDFファイル:790.9KB)",
+      "relevant": false,
+      "skip_reason": "2023年度の活動実績(2023-09-29)のみで過去資料(2024年以前)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/material/files/group/33/tayori2021.pdf",
+      "title": "R4.3.15発行号(PDFファイル:1.8MB)",
+      "relevant": false,
+      "skip_reason": "2022年度の活動計画・2021年度実績のみで過去資料(2024年以前)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "わくわくチャレンジスポーツ",
+      "event_kind": "複数競技の大会",
+      "date_text": "5月18日(日)",
+      "date_start": "2025-05-18",
+      "date_end": "2025-05-18",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "湖西運動公園 多目的広場",
+      "organizer": "湖西市スポーツ推進委員会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ・生涯学習課",
+      "contact_phone": "053-576-8560",
+      "evidence": "わくわくチャレンジスポーツ モルック・サッカージグザグタイム競争・グラウンドゴルフ 5月18日(日) 湖⻄運動公園 多目的広場",
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/material/files/group/33/tayori2026.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "出前講座(新居高等学校 定時制の課程)グラウンドゴルフ",
+      "event_kind": "教室",
+      "date_text": "10月 3日(金)",
+      "date_start": "2025-10-03",
+      "date_end": "2025-10-03",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "みなと運動公園",
+      "organizer": "湖西市スポーツ推進委員会",
+      "target": "新居高等学校 定時制の課程",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ・生涯学習課",
+      "contact_phone": "053-576-8560",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/material/files/group/33/tayori2026.pdf",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://kosai-taikyo.or.jp/event/general.html",
       "note": "競技別の大会表が見出しだけで中身が保存されていない(表が動的に読み込まれる可能性)"
+    },
+    {
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/material/files/group/33/tayori2026.pdf",
+      "note": "出前講座の表は日付・種目・会場・依頼者が列ごとに別々に並ぶ。11件ずつ同数で順序対応(3番目=10/3金・グラウンドゴルフ・みなと運動公園・新居高等学校定時制)と読んだが、表の行としては確定できない。10/3は2025年で金曜(曜日一致)。"
+    },
+    {
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/material/files/group/33/tayori2026.pdf",
+      "note": "最初の表は2025年度の活動実績(4/27日・5/18日が2025年の曜日と一致、発行は令和8年4月)。2026年度のわくわくチャレンジスポーツ(5/17)の内容にはグラウンドゴルフの記載なし。"
     }
   ]
 }

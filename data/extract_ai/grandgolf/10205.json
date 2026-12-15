@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/32985.pdf",
+      "title": "■報告書2024(PDF版) [PDFファイル/5.95MB]",
+      "relevant": false,
+      "skip_reason": "2024年度の報告書(過去)。スポレク祭・市民体育大会の実績で、令和6年(2024)のためスキップ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

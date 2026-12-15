@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/032/attached/attach_32739_2.pdf",
+      "title": "スポーツ30(55号)",
+      "relevant": false,
+      "skip_reason": "2023年3月5日の交流会の1行の報告のみ(過去・期間外)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -26,5 +33,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/032/attached/attach_32739_2.pdf",
+      "note": "体育協会・スポーツ推進委員協議会交流会(3月5日(日) SUBARU総合スポーツセンター、GGとボッチャ)の報告。令和5年(2023)の過去の行事のため行にしない"
+    }
+  ]
 }

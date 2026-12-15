@@ -8,10 +8,55 @@
       "relevant": false,
       "skip_reason": "備品台帳の中の用具の記載",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/kaisitumonn.pdf",
+      "title": "質問とそれに対する回答",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/kaisuuryouhou.pdf",
+      "title": "質問No.17,20,23,25に対する数量表(訂正分)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/4siyousho.pdf",
+      "title": "(4)管理運営業務仕様書",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/0624suuryou.pdf",
+      "title": "(6)運営業務数量表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "大野極楽寺公園 風のゾーン芝生広場(グラウンドゴルフ公認コース)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "一宮市まちづくり部公園緑地課",
+      "inquiry_phone": "",
+      "usage_note": "公園施設の利用調整として「随時」。芝生広場(西)22,000m2・(東)14,000m2にグラウンドゴルフコースの記載あり。",
+      "gg_evidence": "大野極楽寺公園風のゾーン芝生広場のグラウンドゴルフ公認コース 随時",
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/4siyousho.pdf",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/_res/projects/default_project/_page_/001/035/780/kaisitumonn.pdf",
+      "note": "大野極楽寺公園(風のゾーン)のグラウンドゴルフ場で活動している団体との記載があるが団体名なし。団体の行は出さない。"
+    }
+  ]
 }

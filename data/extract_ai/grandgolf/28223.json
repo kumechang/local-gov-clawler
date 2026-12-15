@@ -1,0 +1,17 @@
+{
+  "municipality_code": "28223",
+  "municipality_name": "丹波市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tamba.lg.jp/material/files/group/16/newsportsbihin01.pdf",
+      "title": "ニュースポーツ貸出備品一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "備品の貸出一覧"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

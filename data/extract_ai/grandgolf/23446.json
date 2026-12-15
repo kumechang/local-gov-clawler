@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/64.pdf",
+      "title": "【令和6年4月から】スポーツ施設利用案内(運動施設) (PDFファイル: 92.4KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -144,6 +151,10 @@
     {
       "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/mihamasuports.pdf",
       "note": "学校開放登録団体の曜日は、表が崩れて団体との対応が確定できないため空欄"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-mihama.lg.jp/material/files/group/34/64.pdf",
+      "note": "『・グラウンドゴルフ等』が南部グランド・布土グランドの周辺に2回出るが、表が崩れてどのグランドの使用できる設備か確定できない。行にしない"
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "municipality_code": "24211",
+  "municipality_name": "鳥羽市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toba.mie.jp/material/files/group/71/reiwa5nendo2.pdf",
+      "title": "令和5年度鳥羽市体育協会スポーツ優秀選手・優秀団体・体育功労表彰者",
+      "relevant": false,
+      "doc_kind": "名簿",
+      "skip_reason": "表彰者名簿に協会名が出るだけで活動場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.toba.mie.jp/material/files/group/71/R6sportsyuushuusha.pdf",
+      "title": "令和6年度鳥羽市スポーツ優秀選手・優秀団体・体育功労表彰者",
+      "relevant": false,
+      "doc_kind": "名簿",
+      "skip_reason": "表彰者名簿に協会名が出るだけで活動場所・日時なし"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

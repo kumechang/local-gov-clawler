@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/053/426/riyouannai.pdf",
+      "title": "茅ヶ崎市浜見平多目的広場 利用案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/007/910/publickekka.pdf",
+      "title": "「(仮称)柳島スポーツ公園整備基本構想(案)」についてのパブリックコメント実施結果",
+      "relevant": false,
+      "skip_reason": "パブリックコメント結果。施設例として将来構想に名が出るだけ(整備前の構想)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/007/910/kihonkousouan.pdf",
+      "title": "(仮称)柳島スポーツ公園整備基本構想(案)",
+      "relevant": false,
+      "skip_reason": "整備基本構想(案)。ゾーンの施設例に名が出るだけ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -36,6 +57,17 @@
       "pdf_url": "https://www.city.chigasaki.kanagawa.jp/sports/1006321/1006471.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "茅ヶ崎市浜見平多目的広場",
+      "address": "茅ヶ崎市浜見平377-10ほか",
+      "phone": "",
+      "inquiry_dept": "茅ヶ崎市 文化スポーツ部スポーツ推進課(登録に関すること)",
+      "inquiry_phone": "81-7149",
+      "usage_note": "開場時間 午前9時~午後5時。使用料 無料。予約使用は事前登録の上、日程調整会議へ出席のうえ予約。一般使用は予約なしで試合形式を避けて使用",
+      "gg_evidence": "ゲートボール、グラウンドゴルフ等の軽易な球技で管理上支障のない",
+      "confidence": "high",
+      "pdf_url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/053/426/riyouannai.pdf"
     }
   ],
   "events": [],

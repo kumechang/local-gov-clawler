@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.tamamura.lg.jp/docs/2024040800022/file_contents/file_2026413132850_1.pdf",
+      "title": "R8事業計画[PDF:43.6KB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -85,8 +92,33 @@
       "pdf_url": "https://www.town.tamamura.lg.jp/docs/2024040800022/",
       "confidence": "high",
       "note": "令和8年度玉村町スポーツ行事一覧"
+    },
+    {
+      "event_name": "第34回町民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "9月19日(10月3日)",
+      "date_start": "2026-09-19",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "総合運動公園",
+      "organizer": "玉村町体育協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "9月19日(10月3日) 第34回町民グラウンドゴルフ大会 総合運動公園",
+      "pdf_url": "https://www.town.tamamura.lg.jp/docs/2024040800022/file_contents/file_2026413132850_1.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.tamamura.lg.jp/docs/2024040800022/file_contents/file_2026413132850_1.pdf",
+      "note": "申込締切・会議の日が表の数字(9 9)だけで対応が確定できないため空にした。(10月3日)は表記上の予備日"
+    }
+  ]
 }

@@ -1,0 +1,17 @@
+{
+  "municipality_code": "07423",
+  "municipality_name": "柳津町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yanaizu.fukushima.jp/docs/2023071100019/file_contents/2HP.pdf",
+      "title": "アンケート集計(HP用・住民)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "アンケート票の選択肢にグランドゴルフがあるだけ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

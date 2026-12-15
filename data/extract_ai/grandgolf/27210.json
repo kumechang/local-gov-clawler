@@ -8,6 +8,20 @@
       "relevant": false,
       "skip_reason": "スポーツ推進委員の活動紹介。GG大会の名前は出るが日付・会場なし。GGは道具貸出・体験コーナーの言及のみ",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000011/11543/251001kasidasibihin.pdf",
+      "title": "サプリ村野スポーツセンター貸出備品一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "備品一覧のGG用ホール数のみで、利用可否や大会の記述なし"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000045/45665/bosyuyoukou.pdf",
+      "title": "枚方市スポーツ推進委員募集要項",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "2024年の募集要項で、GGイベントの日付・会場なし"
     }
   ],
   "facilities": [],
@@ -17,6 +31,14 @@
     {
       "pdf_url": "https://www.city.hirakata.osaka.jp/0000037395.html",
       "note": "「ライフ 親子グラウンド・ゴルフ大会」(年1回、スポーツ推進委員の主催)の記載はあるが、日付・会場が無いため行にしない。ふれあいマラソン内のグラウンドゴルフ体験・ニュースポーツ貸出の言及も日時・場所が確定できない。"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000011/11543/251001kasidasibihin.pdf",
+      "note": "運動広場にGG用ホール8ホールの備品記載あり。GG利用可と読み取れる記述はなく施設行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000045/45665/bosyuyoukou.pdf",
+      "note": "ライフ親子グラウンド・ゴルフ大会の企画運営の記述のみで日付・会場が確定できない"
     }
   ]
 }

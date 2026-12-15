@@ -1,0 +1,22 @@
+{
+  "municipality_code": "27211",
+  "municipality_name": "茨木市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ibaraki.osaka.jp/material/files/group/84/riyousyumoku.pdf",
+      "title": "グラウンド等利用可能種目一覧",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "表が崩れて、GG(コード625)と対応する施設列が確定できない"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ibaraki.osaka.jp/material/files/group/84/riyousyumoku.pdf",
+      "note": "利用種目表。グラウンドゴルフ625の●が15個あるが、どの施設の列か本文から確定できない"
+    }
+  ]
+}

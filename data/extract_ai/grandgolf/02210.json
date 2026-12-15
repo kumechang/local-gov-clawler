@@ -15,6 +15,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf",
+      "title": "競技日程",
+      "relevant": true,
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -60,6 +66,26 @@
       "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/2026-0903-1313-87.html",
       "confidence": "high",
       "note": "国民スポーツ大会の公開競技。都道府県対抗の団体ゲームと個人ゲーム。大会は終了"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ競技(競技日程)",
+      "event_kind": "その他",
+      "date_text": "9月26日(土) 9月27(日)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "平川市陸上競技場・平賀多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "〔5〕グラウンド・ゴルフ競技",
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -67,6 +93,10 @@
     {
       "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf",
       "note": "『〔5〕グラウンド・ゴルフ競技 競技日程』(9月27日(日)12時40分、ひらかわドリームアリーナ)が、どの大会の日程か本文だけでは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf",
+      "note": "年が書かれておらず date_start は空。開始式・表彰式はひらかわドリームアリーナ。競技会場は縦書き『平川市陸上競技場・平賀多目的広場』を採ったが表が崩れており確定は弱い"
     }
   ]
 }

@@ -8,10 +8,42 @@
       "relevant": false,
       "skip_reason": "成績表で、開催日・会場が無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tsushima.nagasaki.jp/material/files/group/70/72kyugibudou.pdf",
+      "title": "第72回対馬島民体育大会球技・武道大会結果表",
+      "relevant": true,
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第72回対馬島民体育大会球技・武道大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年8月23日(日)",
+      "date_start": "2026-08-23",
+      "date_end": "",
+      "fiscal_year": 2026,
+      "period": "期間内",
+      "venue": "対馬市内各会場",
+      "organizer": "",
+      "target": "町別対抗(厳原町・豊玉町・上対馬町・美津島町ほか)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "12グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.tsushima.nagasaki.jp/material/files/group/70/72kyugibudou.pdf",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tsushima.nagasaki.jp/material/files/group/70/72kyugibudou.pdf",
+      "note": "結果表。GGの会場は『対馬市内各会場』としか書かれず、GGの具体的な場所は不明。日時・場所は資料冒頭の記載で、結果表全体のもの"
+    }
+  ]
 }

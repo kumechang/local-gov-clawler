@@ -29,6 +29,12 @@
       "relevant": false,
       "skip_reason": "14800.htmlと同内容の重複(行はそちらに記載)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/8supokyou1.pdf",
+      "title": "熊取町スポーツ協会連盟員募集チラシ(令和8年度)",
+      "relevant": true,
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -120,12 +126,27 @@
       "evidence": "1.主 管 : グラウンドゴルフ連盟",
       "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf",
       "confidence": "high"
+    },
+    {
+      "org_name": "グラウンドゴルフ連盟(熊取町スポーツ協会)",
+      "org_kind": "連盟",
+      "activity_place": "中央公園 多目的広場",
+      "activity_schedule": "月・火・木・金 午前9時~11時(祝祭日は除く、8月は活動していません)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ\n連盟\n【練習日】\n○月 ○火 ○木 ○金 午前9時~11 時",
+      "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/8supokyou1.pdf",
+      "confidence": "medium"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf",
       "note": "年は資料名(R8)から令和8年(2026)とし、9月11日(金)が2026年の曜日と合うため補った。問い合わせ先は連盟会長の個人名・電話のため省略"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/8supokyou1.pdf",
+      "note": "表が崩れており、練習場所「中央公園 多目的広場」と曜日(○印)がグラウンドゴルフ連盟の行のものか順序からの判断。会長の連絡先は個人のため省略"
     }
   ]
 }

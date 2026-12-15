@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town-kawasaki.com/wp-content/uploads/2022/09/川崎町勢要覧2020-1.pdf",
+      "title": "町勢要覧 かわさき 2020",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "2020年の町勢要覧。表が崩れ、『グラウンドゴルフ場』がどの施設の項目か確定できない"
     }
   ],
   "facilities": [
@@ -73,5 +80,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town-kawasaki.com/wp-content/uploads/2022/09/川崎町勢要覧2020-1.pdf",
+      "note": "『町民運動公園・G海洋センター&B』の施設一覧の近くに『、相撲場、陸上競技場、テニス場、野球場 グラウンドゴルフ場』があるが、施設名・住所との対応が確定できない(2020年の資料)"
+    }
+  ]
 }

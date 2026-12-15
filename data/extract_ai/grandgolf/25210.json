@@ -57,6 +57,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/72/R7DAI4KAISHIRYO31.pdf",
+      "title": "令和7年度 第4回会議(資料3ー1)時点修正(案)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画案内の一言の言及"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/72/dai3kaisiryou1.pdf",
+      "title": "令和7年度 第3回会議 (資料1)時点修正案について",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画案内の一言の言及"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/72/dai3kaisiryou2.pdf",
+      "title": "令和7年度 第3回会議 (資料2)パブリックコメントについて",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画案内の一言の言及"
+    },
+    {
+      "pdf_url": "https://www.city.yasu.lg.jp/material/files/group/72/dai2kaisiryou.pdf",
+      "title": "令和7年度 第2回会議 (資料1)時点修正について",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画案内の一言の言及"
     }
   ],
   "facilities": [

@@ -22,6 +22,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/uploaded/life/34964_897539_misc.pdf",
+      "title": "令和7年度第77回県民スポーツ大会 競技種目・日程・会場一覧 [PDFファイル/138KB]",
+      "relevant": true,
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -34,6 +40,17 @@
       "usage_note": "参加費は施設使用料のみ。定休日 月曜日(祝日の場合は翌火曜日)。利用時間 9時から18時(10月)、9時から17時(11月)(令和6年のチャレンジ大会期間中の記載)",
       "gg_evidence": "多久市グリーンパークチャレンジ大会(パークゴルフ、グラウンドゴルフをチャレンジ期間内にプレーし",
       "pdf_url": "https://www.city.taku.lg.jp/soshiki/20/32000.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "大和中央公園自由広場",
+      "address": "佐賀市",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和7年度第77回県民スポーツ大会のグラウンド・ゴルフ競技会場",
+      "gg_evidence": "20 グラウンド・ゴルフ 一般男女混成 〇 大和中央公園自由広場 佐賀市",
+      "pdf_url": "https://www.city.taku.lg.jp/uploaded/life/34964_897539_misc.pdf",
       "confidence": "medium"
     }
   ],
@@ -56,6 +73,26 @@
       "contact_phone": "",
       "evidence": "第78回県民スポーツ大会グラウンド・ゴルフ競技は10月17日(土曜日)唐津市で開催され",
       "pdf_url": "https://www.city.taku.lg.jp/soshiki/12/38064.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "令和7年度第77回県民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "18日(土)・19日(日)の列(どちらに〇かは表の崩れで不明)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": 2025,
+      "period": "日付不明",
+      "venue": "大和中央公園自由広場(佐賀市)",
+      "organizer": "",
+      "target": "一般男女混成",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "20 グラウンド・ゴルフ 一般男女混成 〇 大和中央公園自由広場 佐賀市",
+      "pdf_url": "https://www.city.taku.lg.jp/uploaded/life/34964_897539_misc.pdf",
       "confidence": "medium"
     }
   ],
@@ -80,6 +117,10 @@
     {
       "pdf_url": "https://www.city.taku.lg.jp/soshiki/20/32000.html",
       "note": "グリーンパークのグラウンドゴルフ大会自体は令和6年(2024年)のため期間外で events には出していない"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/uploaded/life/34964_897539_misc.pdf",
+      "note": "18日・19日のどちらの列に〇があるか、月も本文の抜粋に無いため date_start は空(令和7年度の大会)"
     }
   ]
 }

@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1777368023_doc_134_0.pdf",
+      "title": "【愛宕台運動場】施設・備品台帳",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1786672998_doc_134_0.pdf",
+      "title": "【烏山運動公園】施設・備品台帳",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,6 +43,28 @@
       "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1776852068_doc_116_0.pdf",
       "confidence": "medium",
       "note": "施設・備品台帳の記述"
+    },
+    {
+      "facility_name": "愛宕台運動場",
+      "address": "那須烏山市神長15",
+      "phone": "",
+      "inquiry_dept": "生涯学習課施設グループ",
+      "inquiry_phone": "0287-88-6223",
+      "usage_note": "開館時間 8:00~19:00、予約方法 公共施設予約システム、照明なし",
+      "gg_evidence": "少年サッカー\nゲートボール\nグラウンドゴルフ\nサッカー",
+      "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1777368023_doc_134_0.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "烏山運動公園",
+      "address": "那須烏山市南1-497-2",
+      "phone": "",
+      "inquiry_dept": "生涯学習課施設グループ",
+      "inquiry_phone": "0287-88-6223",
+      "usage_note": "開館時間 8:00~21:30、予約方法 公共施設予約システム、多目的競技場に照明あり",
+      "gg_evidence": "少年サッカー\nグラウンドゴルフ\nゲートボール",
+      "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1786672998_doc_134_0.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -37,6 +73,14 @@
     {
       "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1776852257_doc_116_0.pdf",
       "note": "緑地運動公園の台帳に『多目的競技場 グラウンドゴルフ 2面』とあるが、表の崩れで行の対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1777368023_doc_134_0.pdf",
+      "note": "競技の一覧と『1面 2面 2面 2面』の面数の対応が崩れており、GGの面数は確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.nasukarasuyama.lg.jp/data/doc/1786672998_doc_134_0.pdf",
+      "note": "競技の一覧と面数の対応が崩れており、GGができる区画(多目的競技場か)・面数は確定できない"
     }
   ]
 }

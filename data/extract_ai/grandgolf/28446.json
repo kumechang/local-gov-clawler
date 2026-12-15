@@ -15,6 +15,12 @@
       "relevant": false,
       "skip_reason": "クラブごとの活動種目一覧に名前が出るだけで、場所・日時が無い",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000000/647/r8_chirashi.pdf",
+      "title": "神河町スポーツ協会加盟協会一覧",
+      "relevant": true,
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -31,12 +37,27 @@
       "pdf_url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000001/1126/shiyouwarihurihyo.pdf",
       "confidence": "medium",
       "note": "2026年度施設使用割振表"
+    },
+    {
+      "org_name": "グラウンド・ゴルフ(神河町スポーツ協会加盟協会)",
+      "org_kind": "協会",
+      "activity_place": "1 はにおか運動公園グラウンド、2 町民グラウンド",
+      "activity_schedule": "1 毎月第2土曜 13時~15時頃、2 毎月第3金曜 13時~15時頃(2は会員以外も参加可能)",
+      "contact_dept": "神河町教育委員会 教育課内(神河町スポーツ協会事務局)",
+      "contact_phone": "0790-34-0212",
+      "evidence": "皆さん一緒に楽しくグラウンド・ゴルフをしましょう。\n【主な活動】\n1 毎月第 2 土曜 13 時~15 時頃 場所:はにおか運動公園グラウンド",
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000000/647/r8_chirashi.pdf",
+      "confidence": "high"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000000662.html",
       "note": "SC21あわが・おおやま・おちだに・作新・てらまえ・かみおだ・みなみおだの活動種目にグランドゴルフがあるが、活動場所・日は本文に無い(2018年更新)"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/cmsfiles/contents/0000000/647/r8_chirashi.pdf",
+      "note": "協会の会長・事務局の個人名・連絡先は載せていない。段組みのため協会名の見出し(グラウンド・ゴルフ)と本文の対応は、本文中のグラウンド・ゴルフの語から判断"
     }
   ]
 }

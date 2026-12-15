@@ -1,0 +1,22 @@
+{
+  "municipality_code": "36342",
+  "municipality_name": "神山町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kamiyama.lg.jp/docs/2025070800259/file_contents/file_20261272165134_1.pdf",
+      "title": "スポーツ少年団のごあんない",
+      "relevant": false,
+      "skip_reason": "スポーツ少年団の案内。球技大会の種目にペタンク・グラウンドゴルフとあるが日時・会場の記載なし",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kamiyama.lg.jp/docs/2025070800259/file_contents/file_20261272165134_1.pdf",
+      "note": "「球技大会 種目:ペタンク・グラウンドゴルフ」(神山町スポーツ少年団主催)。日時・会場が本文に無いため行にしていない"
+    }
+  ]
+}

@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p050625_d/fil/riyousha_sports.pdf",
+      "title": "様式第1号_利用者登録申請書(スポーツ施設共通)(PDF形式 60キロバイト)",
+      "relevant": false,
+      "skip_reason": "利用者登録申請書の様式で、利用種目の選択肢に出るだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746_d/fil/riyousha_sports.pdf",
+      "title": "様式第1号_利用者登録申請書(スポーツ施設共通)(PDF形式 60キロバイト)",
+      "relevant": false,
+      "skip_reason": "同上(同じ様式のURL違い)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/016/002/p087845_d/fil/seibihousin.pdf",
+      "title": "さいたま市スポーツ施設の整備方針(PDF形式 4,919キロバイト)",
+      "relevant": false,
+      "skip_reason": "整備方針の施設数集計表に「グラウンド・ゴルフ場」の数があるだけで、施設名・場所が無い",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

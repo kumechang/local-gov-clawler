@@ -22,10 +22,45 @@
       "relevant": false,
       "skip_reason": "加盟団体としてGGの紹介文のみ。団体名・活動場所・日がなく、連絡先は個人",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812ground.pdf",
+      "title": "グラウンド利用団体",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/r13supo-tusuisinnsinngikai.pdf",
+      "title": "令和元年度第3回審議会議事録",
+      "relevant": false,
+      "skip_reason": "令和元年度の審議会議事録(過去)",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフフレンド葉山",
+      "event_kind": "その他",
+      "date_text": "令和8年12月分 12月5日(土) 8:00~12:00(予備日 12月12日(土))",
+      "date_start": "2026-12-05",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "葉山小(グラウンド)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "12 日(土) 8:00~12:00 グラウンドゴルフフレンド葉山(予備日)",
+      "confidence": "medium",
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812ground.pdf"
+    }
+  ],
   "organizations": [
     {
       "org_name": "グラウンド・ゴルフフレンド葉山",
@@ -58,6 +93,10 @@
     {
       "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R812hashou.pdf",
       "note": "小学校の施設予約一覧表。GGを名乗る団体が校庭を予約している記録で、施設としてGG利用可かは未確認のため facilities は出していない(団体の行のみ)"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812ground.pdf",
+      "note": "12月5日の行は「グラウンドフレンドゴルフ葉山」と表記が揺れており、12月12日の予備日の行は「グラウンドゴルフフレンド葉山(予備日)」。同一行事と読んだが、日付は表の「葉山小」の行との対応から。団体名か行事名かも本文からは確定できない"
     }
   ]
 }

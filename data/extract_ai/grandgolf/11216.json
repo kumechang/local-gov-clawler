@@ -29,6 +29,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/h30_program.pdf",
+      "title": "[PDF形式]",
+      "relevant": false,
+      "skip_reason": "2018年(平成30年)の市民体育祭プログラム。過去の資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/30kaipurogram.pdf",
+      "title": "[PDF形式]",
+      "relevant": false,
+      "skip_reason": "2016年(第30回)の市民体育祭プログラム。過去の資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/28taikusaikekka.pdf",
+      "title": "[PDF形式]",
+      "relevant": false,
+      "skip_reason": "第30回(2016年)体育祭の記録・得点表(OCR)。過去の資料",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/29puroguramu.pdf",
+      "title": "PDF形式]",
+      "relevant": false,
+      "skip_reason": "2017年(第29回)の市民体育祭プログラム。過去の資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2016100800011/file_contents/2015020700524_www_city_hanyu_lg_jp_kurashi_madoguchi_sports_01_life_11_kyouiku_taiikusai_doc_28youkou.pdf",
+      "title": "PDF形式",
+      "relevant": false,
+      "skip_reason": "2014年(平成26年)の開催要項。過去の資料",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],

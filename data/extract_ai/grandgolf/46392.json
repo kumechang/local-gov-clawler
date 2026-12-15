@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "t3と同内容(1行に集約)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.satsuma-net.jp/material/files/group/25/ko-suannnaizu.pdf",
+      "title": "コース案内図(Wコース)(PDFファイル:21.3KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -111,5 +118,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.satsuma-net.jp/material/files/group/25/ko-suannnaizu.pdf",
+      "note": "第22回さつま町区公民館対抗グラウンド・ゴルフ大会のコース案内図。実施日・年・会場名の記載がなく(総合体育館側・多目的芝生広場側の語のみ)、日付と会場が確定できないため行にしない"
+    }
+  ]
 }

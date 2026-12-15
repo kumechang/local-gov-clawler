@@ -1,0 +1,17 @@
+{
+  "municipality_code": "11362",
+  "municipality_name": "皆野町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.minano.saitama.jp/mt_files/section/hukushi/img/%E5%8C%85%E6%8B%AC%E3%81%A0%E3%82%88%E3%82%8A%EF%BC%91%EF%BC%95%E5%8F%B7%EF%BC%88%E5%B9%B3%E6%88%90%EF%BC%92%EF%BC%95%E5%B9%B4%EF%BC%91%EF%BC%92%E6%9C%88%EF%BC%91%E6%97%A5%E7%99%BA%E8%A1%8C%EF%BC%89.pdf",
+      "title": "包括だより15号(平成25年12月1日発行).pdf",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "平成25年の広報で、会員が日ごろグランドゴルフをしているとの一言のみ(過去資料・場所/日時なし)"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.nichinan.lg.jp/material/files/group/10/r8suporekunittei.pdf",
+      "title": "R8スポレク日程(暫定) (PDFファイル: 134.0KB)",
+      "relevant": false,
+      "doc_kind": "年間予定",
+      "skip_reason": "県民スポレク祭の日程表。表が崩れてGGの会場・日付の対応が確定できない"
     }
   ],
   "facilities": [],
@@ -76,5 +83,10 @@
       "note": "日南町スポーツ協会の部(会則第7条)"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.nichinan.lg.jp/material/files/group/10/r8suporekunittei.pdf",
+      "note": "第27回鳥取県民スポーツ・レクリエーション祭にグラウンド・ゴルフの種目名はあるが、会場・日付と種目の対応が崩れており確定できない"
+    }
+  ]
 }

@@ -15,6 +15,34 @@
       "relevant": false,
       "skip_reason": "2016年の備品贈呈式の報告(過去資料)で、大会・施設の日時場所が無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/gaiyou.pdf",
+      "title": "東郷町スポーツ推進計画概要版 (PDFファイル: 2.5MB)",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画概要版。写真キャプションのみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/5081112_kaigiroku.pdf",
+      "title": "議事録 (PDFファイル: 197.0KB)",
+      "relevant": false,
+      "skip_reason": "議事録。委員の発言の一言",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/07_tyousayoushi.pdf",
+      "title": "アンケート用紙 (PDFファイル: 607.4KB)",
+      "relevant": false,
+      "skip_reason": "アンケート用紙の選択肢",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/08_tyousa_sokuhou.pdf",
+      "title": "アンケート結果(速報値) (PDFファイル: 303.8KB)",
+      "relevant": false,
+      "skip_reason": "アンケート結果の選択肢",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

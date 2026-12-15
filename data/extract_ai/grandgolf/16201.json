@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/018/004/2singikaikaikaigisiryou2.pdf",
+      "title": "令和7年度第2回スポーツ推進審議会 会議資料(2)",
+      "relevant": false,
+      "skip_reason": "審議会資料のスポーツ実施率アンケート集計表。施設・日時なし",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/018/004/kaigisiryou.pdf",
+      "title": "令和7年度第1回スポーツ推進審議会 会議資料",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -35,5 +49,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/018/004/kaigisiryou.pdf",
+      "note": "『グラウンド・ゴルフ 10月 富山南総合公園芝生広場』という種目・期日・会場の表が崩れており、GGの行事名・開催日・会場の対応が確定できない(ビーチボール/フレッシュテニス/パークゴルフと会場が並ぶ)"
+    }
+  ]
 }

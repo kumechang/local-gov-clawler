@@ -8,6 +8,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.daisen.jp/user/filer_public/b6/2d/b62d6114-a63b-4601-b6f6-f32a4fec2a13/ooyamatyou-supootu-suisin-keikaku-20252034.pdf",
+      "title": "スポーツ推進計画(2025~2034) [ pdf : 667.4 KB ]",
+      "relevant": true,
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -21,9 +27,25 @@
       "gg_evidence": "夕陽の丘 神田 山香荘(人工芝・天然芝グラウンド/グラウンド・ゴルフ場)",
       "pdf_url": "https://www.daisen.jp/kurashi/9/2/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "夕陽の丘神田グラウンド・ゴルフ場",
+      "address": "大山町加茂2663番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "〃 グラウンド・ゴルフ場 大山町加茂2663番地",
+      "pdf_url": "https://www.daisen.jp/user/filer_public/b6/2d/b62d6114-a63b-4601-b6f6-f32a4fec2a13/ooyamatyou-supootu-suisin-keikaku-20252034.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.daisen.jp/user/filer_public/b6/2d/b62d6114-a63b-4601-b6f6-f32a4fec2a13/ooyamatyou-supootu-suisin-keikaku-20252034.pdf",
+      "note": "公立の社会体育施設等一覧で『〃』(直前の夕陽の丘神田)を補って施設名とした。計画本体のWMG言及は行にしない"
+    }
+  ]
 }

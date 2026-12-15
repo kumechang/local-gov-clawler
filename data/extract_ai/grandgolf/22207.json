@@ -22,6 +22,12 @@
       "relevant": false,
       "skip_reason": "GG教室ではない(健康体操教室の備考に『グラウンドゴルフを行う際は会場が変更になる場合』とあるのみ)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/8529/tirashi.pdf",
+      "title": "第37回市民レクスポ祭チラシ",
+      "relevant": true,
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -78,6 +84,26 @@
       "evidence": "グラウンド・ゴルフ 団体(区) 11/14(予備11/15) 外神スポーツ広場",
       "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf",
       "confidence": "high"
+    },
+    {
+      "event_name": "第37回市民レクスポ祭(グラウンド・ゴルフ体験コーナー)",
+      "event_kind": "体験会",
+      "date_text": "11/21(土) 9:00~14:00",
+      "date_start": "2026-11-21",
+      "date_end": "2026-11-21",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市民体育館・外神スポーツ広場",
+      "organizer": "富士宮市・富士宮市教育委員会(主管 市民レクスポ祭実行委員会)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "富士宮市教育部 スポーツ振興課",
+      "contact_phone": "0544-22-1190",
+      "evidence": "・グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/8529/tirashi.pdf",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -85,6 +111,10 @@
     {
       "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf",
       "note": "開催予定表は年表記が無い月日だが、令和8年度の要項で同表に『2027/1/17』等の年表記があることから11/14は2026年とした(2026-11-14は土曜日)。『グラウンド・ゴルフ協会』は役員一覧に名前が出るだけで活動場所・日が無いため団体の行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/8529/tirashi.pdf",
+      "note": "年の記載がなく、11/21が土曜になるのは近年では2026年のみのため2026-11-21と補った(要確認)。GG体験コーナーが市民体育館か外神スポーツ広場かは、略図では外神スポーツ広場側に見えるが、本文のコーナー一覧からは確定できない"
     }
   ]
 }

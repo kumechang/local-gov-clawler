@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf",
+      "title": "改定後使用料(野外活動センター、山の田公園) (PDF 47.3KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -91,6 +98,17 @@
       "gg_evidence": "多目的グラウンドはソフトボール、グラウンド・ゴルフなど幅広く利用できます",
       "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001560.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "野外活動センター グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "使用料表に区分「グラウンドゴルフ場 1人」とグラウンドゴルフ用具 1式 200の記載あり。金額の対応は表が崩れて確定できないため省略。",
+      "gg_evidence": "グラウンドゴルフ場 1人",
+      "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf",
+      "confidence": "low"
     }
   ],
   "events": [],
@@ -99,6 +117,10 @@
     {
       "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1000797.html",
       "note": "グラウンド・ゴルフ場空き状況お問い合わせ専用電話は090番号のため、個人の連絡先の可能性があり省略。ページの更新日は令和1年8月24日"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf",
+      "note": "表が崩れており、グラウンドゴルフ場の料金額・単位と野外活動センターの見出しとの対応は確定できない。用具貸出(1式200)は数値の対応から推定のため行にしない。"
     }
   ]
 }

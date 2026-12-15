@@ -8,6 +8,26 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyawaka.lg.jp/kiji003446192/3_446192_2_seian-mousikomisyo(pdf).pdf",
+      "title": "西鞍の丘総合運動公園施設利用申込書",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "様式(利用申込書)。用途欄の選択肢にグラウンドゴルフがあるだけ"
+    },
+    {
+      "pdf_url": "https://www.city.miyawaka.lg.jp/kiji003446192/3_446192_4_seian-mousikomisyo(rei).pdf",
+      "title": "西鞍の丘総合運動公園施設利用申込書(記入例)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "様式(記入例)。用途欄の選択肢にグラウンドゴルフがあるだけ"
+    },
+    {
+      "pdf_url": "https://www.city.miyawaka.lg.jp/kiji003444498/3_444498_2644_up_h2ajn3cp.pdf",
+      "title": "西鞍の丘総合運動公園利用案内(第4版 平成30年4月)",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +42,25 @@
       "pdf_url": "https://www.city.miyawaka.lg.jp/kiji003444498/3_444498_2734_up_ykrixgy8.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "西鞍の丘総合運動公園 芝生フィールド",
+      "address": "宮若市",
+      "phone": "",
+      "inquiry_dept": "若宮分館",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 午前9時から午後7時まで(4月1日~10月31日)、午前9時から午後6時まで(11月1日~3月31日)。休園日は毎週月曜日、12月29日~1月3日。受付は若宮分館、先着順(案内は平成30年4月の第4版)",
+      "gg_evidence": "【芝生フィールド】~サッカー、グラウンドゴルフ、ゲートボール、その他芝",
+      "pdf_url": "https://www.city.miyawaka.lg.jp/kiji003444498/3_444498_2644_up_h2ajn3cp.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.miyawaka.lg.jp/kiji003444498/3_444498_2644_up_h2ajn3cp.pdf",
+      "note": "案内は平成30年(2018年)版。現在の利用可否は最新の案内で要確認。住所は本文の抜粋に無いため空"
+    }
+  ]
 }

@@ -1,0 +1,17 @@
+{
+  "municipality_code": "44462",
+  "municipality_name": "玖珠町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kusu.oita.jp/material/files/group/19/sosikizu.pdf",
+      "title": "組織図 (PDFファイル: 91.4KB)",
+      "relevant": false,
+      "skip_reason": "愛育健康づくり推進協議会の組織図に団体名があるだけで、場所・日が無い",
+      "doc_kind": "名簿"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

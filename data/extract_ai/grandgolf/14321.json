@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/material/files/group/11/dainijikeikaku.pdf",
+      "title": "第2次寒川町スポーツ推進計画",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画。レクリエーション協会の部の会員数表に「グラウンドゴルフの部」とあるのみ(場所・日なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/material/files/group/51/sportskeikakukouki.pdf",
+      "title": "第2次寒川町スポーツ推進計画~後期~",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画(後期)。会員数表のみ(場所・日なし)",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [],

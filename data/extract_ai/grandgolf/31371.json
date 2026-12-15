@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "掲載されている行事表は平成31年度・令和2年度(2024年以前)の過去資料",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kotoura.tottori.jp/docs/2022091300010/file_contents/suijun.pdf",
+      "title": "【別添資料1】特定事業選定前公募に関する業務要求水準書.pdf(338KB)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "PFI要求水準書(2022年)。改修後の想定利用目的の記載のみ"
     }
   ],
   "facilities": [],

@@ -50,6 +50,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hokota.lg.jp/data/doc/1523843659_doc_88_0.pdf",
+      "title": "男子の部",
+      "relevant": false,
+      "skip_reason": "平成30年度(2018年)の成績表で過去資料、会場・日付の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hokota.lg.jp/data/doc/1523843659_doc_88_1.pdf",
+      "title": "女子の部",
+      "relevant": false,
+      "skip_reason": "平成30年度(2018年)の成績表で過去資料、会場・日付の記載なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

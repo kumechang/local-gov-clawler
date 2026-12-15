@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kawai.nara.jp/material/files/group/30/2026kekka.pdf",
+      "title": "第33回遊ゆうスポーツフェスティバル大会結果(PDFファイル:90.9KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "大会結果表。GGの部の開催日・会場が表の崩れで確定できない"
     }
   ],
   "facilities": [],
@@ -35,5 +42,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kawai.nara.jp/material/files/group/30/2026kekka.pdf",
+      "note": "第33回町長杯争奪町民遊ゆうスポーツフェスティバルにGGの部あり(優勝者のみの結果表)。開催日が競技ごとに並ぶが対応が崩れており、GGの日付・会場は確定できない"
+    }
+  ]
 }

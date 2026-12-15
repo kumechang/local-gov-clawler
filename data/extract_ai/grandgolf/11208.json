@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi/kotesashitop.files/R8kouminkan_sa-kuru.pdf",
+      "title": "小手指まちづくりセンター本館のサークル一覧はこちら(PDF:308KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi_bunkan/kotesashibunkan_top.files/sa-kuruannnaiR80717.pdf",
+      "title": "登録団体一覧表(PDF:177KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -41,12 +55,42 @@
       "evidence": "グラウンドゴルフ | 牛沼グラウンドゴルフ同好会 | やすらぎグラウンドゴルフ同好会",
       "pdf_url": "https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227155800789.html",
       "confidence": "medium"
+    },
+    {
+      "org_name": "早稲田グラウンド・ゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "小手指まちづくりセンター本館",
+      "activity_schedule": "火曜・金曜 9:00~13:00",
+      "contact_dept": "小手指まちづくりセンター本館",
+      "contact_phone": "04-2948-1295",
+      "evidence": "その他 会議 早稲田グラウンド・ゴルフクラブ 火曜・金曜 9:00~13:00",
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi/kotesashitop.files/R8kouminkan_sa-kuru.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "所沢市グラウンド・ゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "小手指まちづくりセンター分館",
+      "activity_schedule": "不定期 17:30~19:30(役員会・総会)",
+      "contact_dept": "小手指まちづくりセンター分館",
+      "contact_phone": "04-2948-8780",
+      "evidence": "その他 役員会・総会 所沢市グラウンド・ゴルフ連盟 不定期 17:30~19:30",
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi_bunkan/kotesashibunkan_top.files/sa-kuruannnaiR80717.pdf",
+      "confidence": "medium"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/bunkakyoyo/sports/gakkoukaihoukyuusinoosirase.files/R8gakkoukaihousisetu.syumokuitirann.pdf",
       "note": "校庭の種目に「グランドゴルフ」が複数の開放校で出るが、表が崩れていて学校名・曜日との対応が確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi/kotesashitop.files/R8kouminkan_sa-kuru.pdf",
+      "note": "早稲田グラウンド・ゴルフクラブの活動内容欄は「会議」。センターでの活動は会議で、プレーの場所ではない可能性"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi_bunkan/kotesashibunkan_top.files/sa-kuruannnaiR80717.pdf",
+      "note": "所沢市グラウンド・ゴルフ連盟のセンターでの活動は役員会・総会で、プレーの場所ではない"
     }
   ]
 }

@@ -43,6 +43,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/076/R7hukudayakyuuzyou.pdf",
+      "title": "令和7年度施設利用予約状況【福田運動場(野球場)】 (PDF 35.3 KB)",
+      "relevant": true,
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -112,6 +118,26 @@
       "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/076/R8hukudayakyuuzyou.pdf",
       "confidence": "medium",
       "note": "令和8年度予約状況表(4〜7月)。日付は表の列から6月6日(土)と読み取り(6月1日=月と曜日が一致)"
+    },
+    {
+      "event_name": "福田地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月7日(土) 9-13(予備日 6月14日)",
+      "date_start": "2025-06-07",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "福田運動場(野球場)",
+      "organizer": "福田公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "福田地区グラウンドゴルフ大会(福田",
+      "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/076/R7hukudayakyuuzyou.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -123,6 +149,10 @@
     {
       "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/r7ziyuuoohiroba.shibahuhiroba.kasennzikihiroba.pdf",
       "note": "令和7年度版も同様に表が崩れて日付・会場の対応が確定できない(上の令和8年度版と同種の行事名)。"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/076/R7hukudayakyuuzyou.pdf",
+      "note": "予約状況表のため会場=福田運動場(野球場)としたが、カッコ内の福田公民館は予約団体と読み取れ主催かは確定しない。予備日は6月14日(土)"
     }
   ]
 }

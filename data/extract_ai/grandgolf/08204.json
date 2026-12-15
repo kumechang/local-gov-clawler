@@ -1,7 +1,29 @@
 {
   "municipality_code": "08204",
   "municipality_name": "古河市",
-  "documents": [],
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/material/files/group/66/sakkahiroba.pdf",
+      "title": "サッカー広場(スポーツフェスタ古河2024 体験案内)",
+      "relevant": false,
+      "doc_kind": "大会要項",
+      "skip_reason": "2024年開催の過去資料で、OCRの文字も崩れている"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/material/files/group/66/SFK2026CHIRASi_naka20261103.pdf",
+      "title": "スポーツフェスタ古河2026パンフレット|中面",
+      "relevant": false,
+      "doc_kind": "大会要項",
+      "skip_reason": "グラウンド・ゴルフが体験種目の一覧に名前だけ出ており、会場・日時が同じ箇所で確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/material/files/group/66/kogacity-sports-suishinkeikaku.pdf",
+      "title": "古河市スポーツ推進計画",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画内の施設整備要望アンケートの選択肢のみ"
+    }
+  ],
   "facilities": [],
   "events": [],
   "organizations": [],
@@ -9,6 +31,10 @@
     {
       "pdf_url": "https://www.city.ibaraki-koga.lg.jp/material/files/group/66/SFK2026CHIRASi_naka20261103.pdf",
       "note": "『スポーツフェスタ古河2026』のパンフレットに『グラウンド・ゴルフ』の体験コーナーがあるが、日付・会場が抜粋に無く確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/material/files/group/66/SFK2026CHIRASi_naka20261103.pdf",
+      "note": "スポーツフェスタ古河2026のイベントマップにグラウンド・ゴルフ体験があるが、会場(サッカー広場か)と開催日が抜粋内で確定できない"
     }
   ]
 }

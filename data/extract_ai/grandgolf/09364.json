@@ -1,0 +1,43 @@
+{
+  "municipality_code": "09364",
+  "municipality_name": "野木町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.nogi.lg.jp/data/doc/1796695950_doc_44_0.pdf",
+      "title": "スポレク2026大会結果1",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "のぎスポレクフェスタ2026 グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年10月29日(木)",
+      "date_start": "2026-10-29",
+      "date_end": "2026-10-29",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "町グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年10月29日(木) 町グラウンド・ゴルフ協会 グラウンド・ゴルフ大会 【男性の部】 【女性の部】",
+      "pdf_url": "https://www.town.nogi.lg.jp/data/doc/1796695950_doc_44_0.pdf",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.nogi.lg.jp/data/doc/1796695950_doc_44_0.pdf",
+      "note": "結果表で会場の記載がないため venue は空"
+    }
+  ]
+}

@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www4.city.kanazawa.lg.jp/material/files/group/25/50508837.pdf",
+      "title": "令和5年度事業計画",
+      "relevant": false,
+      "skip_reason": "令和5年度(2023年)の事業計画で過去",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www4.city.kanazawa.lg.jp/material/files/group/25/R6suposui.pdf",
+      "title": "令和6年度事業計画",
+      "relevant": false,
+      "skip_reason": "令和6年度(2024年)の事業計画で過去",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www4.city.kanazawa.lg.jp/material/files/group/25/R7keikaku.pdf",
+      "title": "令和7年度事業計画",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -36,7 +57,28 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第33回公民館対抗市民グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6 15 (日)",
+      "date_start": "2025-06-15",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "大和町広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "6 15 (日) 第33回公民館対抗市民グラウンド・ゴルフ大会 大和町広場",
+      "pdf_url": "https://www4.city.kanazawa.lg.jp/material/files/group/25/R7keikaku.pdf",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

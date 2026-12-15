@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "平成25年の広報紙(過去)。グラウンドゴルフは一言触れるのみ",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.marumori.miyagi.jp/common/img/content/content_20211223_100303.pdf",
+      "title": "丸森町スポーツ推進委員だより第11号(R3.7発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "過去(令和3年)。スカイクロスの説明中の比喩的な言及のみ"
     }
   ],
   "facilities": [],

@@ -1,0 +1,28 @@
+{
+  "municipality_code": "12204",
+  "municipality_name": "船橋市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.funabashi.lg.jp/shisetsu/sportsshisetu/0003/0019/0001/p084404_d/fil/henkoushousai.pdf",
+      "title": "こちら(大神保町まちかどスポーツ広場の予約システム導入のお知らせ)",
+      "relevant": true,
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大神保町まちかどスポーツ広場",
+      "address": "船橋市大神保町1342-1",
+      "phone": "",
+      "inquiry_dept": "船橋市教育委員会 生涯学習部 生涯スポーツ課 庶務施設係",
+      "inquiry_phone": "047-436-2910",
+      "usage_note": "使用時間 午前8時半~午後4時半(4コマ、1コマ2時間)、使用料無料、令和5年4月1日から生涯学習施設予約システムで予約。大人の硬式及び軟式野球はできません",
+      "gg_evidence": "使用可能種目 少年野球、サッカー、グラウンドゴルフ、ゲートボール等",
+      "pdf_url": "https://www.city.funabashi.lg.jp/shisetsu/sportsshisetu/0003/0019/0001/p084404_d/fil/henkoushousai.pdf",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

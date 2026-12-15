@@ -29,6 +29,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1635402020.pdf",
+      "title": "チラシ",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -77,6 +83,17 @@
       "gg_evidence": "平成20年3月に「浜坂多目的公園グラウンドゴルフ場」が完成しました",
       "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=detail&page_id=c47ccc0b17868bad27b1f54c458f4103",
       "confidence": "high"
+    },
+    {
+      "facility_name": "多目的グラウンド(カッフイングラウンドゴルブ)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "新温泉町体育協会",
+      "inquiry_phone": "82-1616",
+      "usage_note": "リニューアルオープン。利用時間9:00~16:00、休所日は毎週月曜日・年末年始、事前予約が必要、貸出用のスティックとボールあり。利用料金は町内個人200円/人(1プレイ16ホール)",
+      "gg_evidence": "★ルールと道具はグラウンドゴルフと同様です。",
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1635402020.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -150,6 +167,10 @@
     {
       "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=2ef4646e2d1aa880e3e55718ed822663",
       "note": "『多目的グラウンド』の所在地が本文に無い(問合せ先の住所は体育協会のもの)。浜坂多目的公園グラウンドゴルフ場と同一かは不明"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1635402020.pdf",
+      "note": "OCR資料。施設の名称(カッフイングラウンドゴルブ)は誤字を含み、住所も本文に無い。施設名は本文の見出し『多目的グラウンド』とOCR表記を併記した"
     }
   ]
 }

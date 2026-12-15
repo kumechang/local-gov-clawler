@@ -1,0 +1,17 @@
+{
+  "municipality_code": "41341",
+  "municipality_name": "基山町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kiyama.lg.jp/kiji0036381/3_6381_32960_up_jha44ea4.pdf",
+      "title": "基山町軽スポーツ普及応援金チラシ.pdf(PDF:246.9キロバイト)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "軽スポーツ普及応援金の案内。対象種目にグラウンドゴルフが並ぶだけ(施設・大会・団体の場所/日時なし)"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

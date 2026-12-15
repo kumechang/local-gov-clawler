@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.files/bessi.pdf",
+      "title": "中野区スポーツ推進委員の活動について",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "活動の一般的な事例紹介(3月の事業例にGGを挙げるのみで日付・会場なし)"
+    },
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.files/riyouannnai.pdf",
+      "title": "利用案内",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "登録時の利用可能種目にGGがあるが、対象施設の名称が抜粋から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/chikisportsclub.files/danntaikaiinn.pdf",
+      "title": "団体会員登録申請書",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "申請様式(利用目的のチェック欄)"
     }
   ],
   "facilities": [
@@ -97,6 +118,10 @@
     {
       "pdf_url": "https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.html",
       "note": "スポコミDAYの実施日(日付)が本文にないため date_start は空。実施内容は予定で変わる旨の注記あり。"
+    },
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.files/riyouannnai.pdf",
+      "note": "多目的運動場の団体登録の『利用可能種目』にグラウンドゴルフがあるが、対象の運動場名(平和の森公園を除く多目的運動場)の一覧が抜粋に無く施設名を確定できない"
     }
   ]
 }

@@ -155,6 +155,41 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "お知らせ一覧に入西地区GG大会の題名があるだけ(日時・会場なし)"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/37362.pdf",
+      "title": "かかし令和8年11月号 [PDFファイル/712KB]",
+      "relevant": false,
+      "skip_reason": "10月のかるかや大学でGGを実施した報告のみ。日付(日)・会場が本文から確定できない(unsureに記載)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35440.pdf",
+      "title": "かかし令和8年5月号 [PDFファイル/378KB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/34315.pdf",
+      "title": "かかし令和8年2月号 [PDFファイル/780KB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/33813.pdf",
+      "title": "かかし令和7年12月号 [PDFファイル/691KB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/32937.pdf",
+      "title": "かかし令和7年9月号 [PDFファイル/496KB]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -212,6 +247,17 @@
       "usage_note": "第45回浅羽野地区グラウンド・ゴルフ大会の会場(2026年3月7日)",
       "gg_evidence": "3月7日(土)、高麗川ふるさと広場で「第45 回浅羽野地区グラウンド・ゴルフ大会」が",
       "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35194.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "高麗川ふるさと広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンド・ゴルフ大会(千年杉大会 2025-10-25、浅羽野地区大会 2026-03-07)の会場",
+      "gg_evidence": "10 月 25 日(土)、高麗川ふるさと広場で「千年杉グラウンド・ゴルフ大会」が開催さ",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/33813.pdf",
       "confidence": "high"
     }
   ],
@@ -562,6 +608,86 @@
       "evidence": "令和7年度北坂戸寿大学 【第5回 スポーツ実技「グラウンド・ゴルフに挑戦!~G.G.栗の木公園杯」】",
       "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月7日(土) 午前 8 時 30 分~開会式",
+      "date_start": "2026-03-07",
+      "date_end": "2026-03-07",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "高麗川ふるさと広場",
+      "organizer": "",
+      "target": "18 歳以上の浅羽野地区お住まいの方",
+      "fee": "無料",
+      "entry": "交流センターへ直接または電話で",
+      "deadline": "2月20日(金)まで",
+      "contact_dept": "浅羽野地域交流センター",
+      "contact_phone": "283-6262",
+      "evidence": "グラウンド・ゴルフ大会の参加者を募集しています。個人でも仲間同士でも参加できます。",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/34315.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第46回浅羽野地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月13日(土)",
+      "date_start": "2027-03-13",
+      "date_end": "2027-03-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "成人",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3月13日(土) 第46 回浅羽野地区グラウンド・ゴルフ大会 成人",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35440.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "千年杉グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10 月 25 日(土)",
+      "date_start": "2025-10-25",
+      "date_end": "2025-10-25",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "高麗川ふるさと広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "10 月 25 日(土)、高麗川ふるさと広場で「千年杉グラウンド・ゴルフ大会」が開催さ",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/33813.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第18回浅羽野・信州中野交流会(グラウンドゴルフ交流)",
+      "event_kind": "交流会",
+      "date_text": "8月2日(土)・3日(日)の2日間",
+      "date_start": "2025-08-02",
+      "date_end": "2025-08-03",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "浅子連",
+      "target": "子供たち",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "翌日は、グラウンドゴルフで更に交流を深め、その後はタイムカプセルの埋設を行う",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/32937.pdf",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -581,6 +707,18 @@
     {
       "pdf_url": "https://www.city.sakado.lg.jp/soshiki/54/498.html",
       "note": "令和8年度の第5回寿大学の会場は『栗の木公園』、令和7年度は『集会室・栗の木公園』。第49回北坂戸地区GG大会の時刻は本文のまま(午前11時33分)"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/37362.pdf",
+      "note": "令和8年10月のかるかや大学でグラウンド・ゴルフを実施(講師は『浅羽野GGI』ほか)。日にち・会場が書かれておらず、GGIがGGの団体かも本文から確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/32937.pdf",
+      "note": "浅羽野・信州中野交流会のGG交流は2日目だが、会場(長野県中野市内の旧豊井小学校等は初日の記述)が確定できないため venue は空"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35440.pdf",
+      "note": "第46回グラウンド・ゴルフ大会(3月13日)の会場は本文に書かれていない。表の見出し(体協浅羽野支部事業)との対応が紙面の崩れで確定できず主催は空"
     }
   ]
 }

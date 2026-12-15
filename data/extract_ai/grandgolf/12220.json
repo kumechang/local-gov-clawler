@@ -1,0 +1,17 @@
+{
+  "municipality_code": "12220",
+  "municipality_name": "流山市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nagareyama.chiba.jp/_res/projects/default_project/_page_/001/030/696/zzzza.pdf",
+      "title": "貸出要綱 (PDF 275.1 KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の別表に「グランドゴルフ類」とあるのみ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

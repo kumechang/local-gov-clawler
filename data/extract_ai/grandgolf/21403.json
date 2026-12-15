@@ -8,6 +8,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town-ono.jp/cmsfiles/contents/0000002/2220/2025.pdf",
+      "title": "カレンダー2025",
+      "relevant": true,
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -227,6 +233,10 @@
     {
       "pdf_url": "https://www.town-ono.jp/cmsfiles/contents/0000000/40/sgh2026.pdf",
       "note": "豊木クロッケーゴルフ同好会・鶯クロッケーゴルフクラブ・クロッケー大会はクロッケーゴルフでありGGではないため除外。クラブの代表者・指導者の個人電話は省略。大野第2GCの所属センターは確定できず場所は空"
+    },
+    {
+      "pdf_url": "https://www.town-ono.jp/cmsfiles/contents/0000002/2220/2025.pdf",
+      "note": "2025年6月のカレンダーの22〜28日の週に『川合: 前期グラウンドゴルフ大会』とあるが、OCRで表が崩れ日付(曜日)・会場が確定できない"
     }
   ]
 }

@@ -1,0 +1,42 @@
+{
+  "municipality_code": "19368",
+  "municipality_name": "富士川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2025121800016/file_contents/R7.pdf",
+      "title": "R7チラシ(町のスポーツ行事)",
+      "relevant": true,
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ 個人戦",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "富士川いきいきスポーツ公園 サッカー場",
+      "organizer": "町教育委員会・町スポーツ協会・町スポーツ推進委員協議会",
+      "target": "小学4年生以上(町内在住または在勤の方)",
+      "fee": "参加無料",
+      "entry": "教育委員会窓口、電話、FAXでお申し込み",
+      "deadline": "2月20日(金)",
+      "contact_dept": "生涯学習課 社会体育担当",
+      "contact_phone": "22-7200",
+      "evidence": "クラブおよびボールは、主催者で用意します。(持込可) 富士川いきいきスポーツ公園 サッカー場",
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2025121800016/file_contents/R7.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2025121800016/file_contents/R7.pdf",
+      "note": "チラシの冒頭(行事名・グラウンドゴルフの開催日)が抜粋に含まれず、日付は確定できない(3月1日(日)はボッチャ・モルックの日で、グラウンドゴルフはその前に並ぶ)。会場は種目の説明の直後の記載と読み取った。年度はR7、申込期限2月20日(金)は2026年と曜日が合う"
+    }
+  ]
+}

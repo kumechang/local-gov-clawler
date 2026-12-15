@@ -8,6 +8,76 @@
       "relevant": false,
       "skip_reason": "フレッシュグラウンド・ゴルフ大会の結果一覧だが、平成27年度〜令和元年度(2019年以前)の過去分のみ。会場記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/suporeku.pdf",
+      "title": "大会結果(PDF:150.4KB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/huressyuguraunndogoruhu.pdf",
+      "title": "大会結果(PDF:320KB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/301008.pdf",
+      "title": "大会結果(PDF:173.8KB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/300512.pdf",
+      "title": "大会結果(PDF:1.9MB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/131124155631201710180843091f.pdf",
+      "title": "大会結果(PDF:210.9KB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/131124155631201705261642254f.pdf",
+      "title": "大会結果(PDF:1.4MB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/131124155631201611081509470f.pdf",
+      "title": "大会結果(PDF:241KB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/131124155631201605250942233f.pdf",
+      "title": "大会結果(PDF:419.2KB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/131124155631201512282246222f.pdf",
+      "title": "大会結果(PDF:240.6KB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/material/files/group/17/131124155631201506260901481f.pdf",
+      "title": "大会結果(PDF:1.3MB)",
+      "relevant": false,
+      "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],

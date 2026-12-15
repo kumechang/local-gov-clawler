@@ -8,10 +8,36 @@
       "relevant": false,
       "skip_reason": "令和4年4月発行。推進委員が出張できる種目の一覧にGGの名が出るだけで、場所・日時なし",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/021/060/44.pdf",
+      "title": "むさしの市スポーツ推進委員だより44号",
+      "relevant": false,
+      "skip_reason": "ニュースポーツの例示の列挙のみで、GGの場所・日時なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/021/060/dayori43.pdf",
+      "title": "むさしの市スポーツ推進委員だより43号",
+      "relevant": false,
+      "skip_reason": "出張指導できる種目の列挙のみ(2023年10月発行)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/021/060/10.pdf",
+      "title": "むさしの市スポーツ推進委員だより42号",
+      "relevant": false,
+      "skip_reason": "おすすめスポーツの例示の列挙のみ(2022年10月発行)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.musashino.lg.jp/_res/projects/default_project/_page_/001/021/060/44.pdf",
+      "note": "ファミリースポーツフェア2025(4/27 武蔵野総合体育館・陸上競技場)の近くにGGの語があるが、フェアの種目としてGGが書かれているか確定できない"
+    }
+  ]
 }

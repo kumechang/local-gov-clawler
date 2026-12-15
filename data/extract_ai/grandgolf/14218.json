@@ -8,10 +8,36 @@
       "relevant": false,
       "skip_reason": "備品台帳(貸出用具の数量一覧のみ。場所・日時なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/material/files/group/26/kyoukaidayorigogou.pdf",
+      "title": "綾瀬市スポーツ協会だより 第5号(令和8年3月発行)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/material/files/group/26/sportstayori3gou.pdf",
+      "title": "綾瀬市スポーツ協会だより 第3号(令和5年12月発行)",
+      "relevant": false,
+      "skip_reason": "令和5年12月発行(期間外)。加盟団体名の一覧のみ",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/material/files/group/26/40693021.pdf",
+      "title": "綾瀬市スポーツ協会だより 第1号(令和3年9月発行)",
+      "relevant": false,
+      "skip_reason": "令和3年9月発行(期間外)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/material/files/group/26/kyoukaidayorigogou.pdf",
+      "note": "綾瀬市スポーツ協会だより第5号(令和8年3月)に「グラウンド・ゴルフ」の項があり「綾瀬市近隣7市4町「533名」参加の交流親睦大会」「研修会」「千葉「ロマンの森」一泊ツアー大会」とあるが、開催日・会場・活動場所・活動日が抜粋内に無く、団体の行にも行事の行にもできない"
+    }
+  ]
 }

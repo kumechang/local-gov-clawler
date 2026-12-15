@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/sports/sportsdantai/taiikusidouiin.files/dayori24.pdf",
+      "title": "スポーツ推進委員協議会「だより」第24号",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "令和6年2月のイベントでのGGブース担当の一言(過去)"
+    },
+    {
+      "pdf_url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/sports/torikumi/map.files/map4.pdf",
+      "title": "大田区スポーツ施設マップ情報面",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "OCRの表が崩れ、GGを活動内容とするクラブと施設の対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/sports/sportsdantai/sougougatatiikisupotukurabu.files/sportsclub260401_1.pdf",
+      "title": "各クラブの活動内容・連絡先",
+      "relevant": false,
+      "doc_kind": "団体紹介",
+      "skip_reason": "総合型クラブのスポーツ教室の種目列挙の一つで、場所・日時が確定できない"
     }
   ],
   "facilities": [
@@ -45,5 +66,14 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/sports/sportsdantai/sougougatatiikisupotukurabu.files/sportsclub260401_1.pdf",
+      "note": "NPO法人大森コラボレーション(ソシオ大森、大森地区)のスポーツ教室にグラウンドゴルフが含まれるが、教室の場所・日時の記載なし"
+    },
+    {
+      "pdf_url": "https://www.city.ota.tokyo.jp/seikatsu/manabu/sports/torikumi/map.files/map4.pdf",
+      "note": "施設マップの総合型クラブ一覧(OCR)に『グラウンドゴルフ』があるが、どのクラブか確定できない"
+    }
+  ]
 }

@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yokkaichi.lg.jp/www/contents/1751268024375/simple/56gura.pdf",
+      "title": "参加申込書(PDF/329KB)",
+      "relevant": false,
+      "skip_reason": "大会参加申込書(様式)。開催日・会場の記載が抜粋内に無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yokkaichi.lg.jp/www/contents/1720053850192/simple/R06GG.pdf",
+      "title": "参加申込書(PDF/131KB)",
+      "relevant": false,
+      "skip_reason": "大会参加申込書(様式)。2024年度(第55回)の過去資料で、日付・会場が無い",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

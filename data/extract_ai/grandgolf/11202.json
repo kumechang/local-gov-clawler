@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/980/260308_toujitusiryou2.pdf",
+      "title": "令和8年3月8日説明会の概要 (PDF 785.3 KB)",
+      "relevant": false,
+      "skip_reason": "公園再整備の説明会概要。住民意見の一言の言及で、施設・大会の情報なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/980/ws3_kiroku.pdf",
+      "title": "【第3回】ワークショップ 記録 (PDF 1.4 MB)",
+      "relevant": false,
+      "skip_reason": "公園再整備ワークショップ記録。意見の一言の言及のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/_res/projects/default_project/_page_/001/004/980/230629_02.pdf",
+      "title": "令和5年6月29日説明会の概要 (PDF 331.5 KB)",
+      "relevant": false,
+      "skip_reason": "公園再整備の説明会概要(令和5年)。住民意見の一言の言及のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "公園利用マナーの一般説明(自由利用の扱い)のみ。特定の公園・施設・日時が確定しない(2021年更新)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shiroi.chiba.jp/material/files/group/46/bihinnkashidashi2020261201.pdf",
+      "title": "スポーツ用具貸出リスト (PDFファイル: 953.2KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出備品の一覧のみ"
     }
   ],
   "facilities": [],

@@ -29,6 +29,26 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/083/anke-to2.pdf",
+      "title": "倉敷市民のスポーツ振興に関する市民アンケート調査 結果",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "アンケートの選択肢の集計のみ"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/083/shiminnannke-to_chousakekka_hpkeisaiyou.pdf",
+      "title": "倉敷市民のスポーツ振興に関する市民アンケート調査 結果",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "アンケート自由回答の種目名のみ"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/084/jisshi8.pdf",
+      "title": "倉敷市スポーツ施設整備計画(実施計画)(令和8年度)",
+      "relevant": true,
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -78,6 +98,17 @@
       "gg_evidence": "お問合せ先 | 倉敷市グラウンド・ゴルフ場管理棟",
       "pdf_url": "http://www.k-sports.or.jp/facilities/28089",
       "confidence": "high"
+    },
+    {
+      "facility_name": "倉敷市グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "",
+      "usage_note": "対象施設の類型と名称の表に「グラウンド・ゴルフ場」の類型として掲載",
+      "gg_evidence": "倉敷市グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/084/jisshi8.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -86,6 +117,10 @@
     {
       "pdf_url": "http://www.k-sports.or.jp/facilities/28089",
       "note": "ページ内のお知らせ(令和6年度パスポート年間利用表彰式、開場時間変更、年末年始)は日付・会場を含む開催案内ではないためイベントにしていない"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/084/jisshi8.pdf",
+      "note": "施設整備計画の一覧に名称があるのみで、所在地・利用条件は本文から確定できない"
     }
   ]
 }

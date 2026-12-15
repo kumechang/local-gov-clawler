@@ -1,0 +1,17 @@
+{
+  "municipality_code": "25211",
+  "municipality_name": "湖南市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shiga-konan.lg.jp/material/files/group/47/sisupo-tuyouguitirannhyou10gatu1nitigennzai.pdf",
+      "title": "市スポーツ用具一覧表10月1日現在",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の一覧で場所・日時なし"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

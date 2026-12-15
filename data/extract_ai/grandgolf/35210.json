@@ -8,6 +8,55 @@
       "relevant": false,
       "skip_reason": "過去(2021年12月発行)の広報。GGは2021年の体験種目の言及のみ",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/115/youyousport107.pdf",
+      "title": "youゆうスポーツ107号を掲載しました。1面~4面 (PDFファイル: 916.0KB)",
+      "relevant": false,
+      "skip_reason": "2024年9月発行。スポレク広場の体験種目・競技スポーツ大会の日程に名前が出るが2024年10月で期間外(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/115/yousupo103.pdf",
+      "title": "youゆうスポーツ103号を掲載しました。1面~4面 (PDFファイル: 3.0MB)",
+      "relevant": false,
+      "skip_reason": "2023年の大会日程(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/115/yousupo99.pdf",
+      "title": "youゆうスポーツ99号を掲載しました。1面~4面 (PDFファイル: 1.7MB)",
+      "relevant": false,
+      "skip_reason": "2022年の大会日程(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/114/youyou89.pdf",
+      "title": "youゆうスポーツ89号を掲載しました。1面~4面 (PDFファイル: 651.0KB)",
+      "relevant": false,
+      "skip_reason": "2024年の市民体育大会日程(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/114/youyou35.pdf",
+      "title": "youゆうスポーツ85号を掲載しました。1面~4面 (PDFファイル: 836.4KB)",
+      "relevant": false,
+      "skip_reason": "2018年。パター・de・ビンゴの紹介のみ(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/114/youyou34.pdf",
+      "title": "youゆうスポーツ84号を掲載しました。1 面~4面 (PDFファイル: 1.3MB)",
+      "relevant": false,
+      "skip_reason": "2018年。パター・de・ビンゴ研修の言及のみ(過去資料)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/material/files/group/114/you81.pdf",
+      "title": "youゆうスポーツ81号を掲載しました。1面~4面 (PDFファイル: 437.0KB)",
+      "relevant": false,
+      "skip_reason": "2023年の市民体育大会日程(過去資料)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

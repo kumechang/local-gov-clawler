@@ -22,6 +22,18 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.hachinohe.aomori.jp/material/files/group/9/20190925-142012.pdf",
+      "title": "多目的広場利用案内",
+      "relevant": true,
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hachinohe.aomori.jp/material/files/group/9/20190925-142012_47733893.pdf",
+      "title": "多目的広場利用案内(同内容の別URL)",
+      "relevant": true,
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -60,9 +72,25 @@
       "pdf_url": "https://www.city.hachinohe.aomori.jp/material/files/group/9/202504nango_ryokin04dome.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "南部山公園多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "南部山健康運動センター事務室",
+      "inquiry_phone": "0178-20-5403",
+      "usage_note": "南部山健康運動公園内。利用期間5月1日から10月31日まで、午前9時から日没まで、休場日なし(令和元年10月1日現在の利用料金表)",
+      "gg_evidence": "サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.hachinohe.aomori.jp/material/files/group/9/20190925-142012.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hachinohe.aomori.jp/material/files/group/9/20190925-142012.pdf",
+      "note": "令和元年10月現在の料金表で古い。別URL(_47733893.pdf)は同内容なので1行にまとめた"
+    }
+  ]
 }

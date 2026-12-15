@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "ルール解説のみ(場所・日時なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.wakkanai.hokkaido.jp/files/00002900/00002968/00contents.pdf",
+      "title": "ニュースポーツ紹介冊子 目次",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "ニュースポーツ目次に名称が出るだけで場所・日時なし"
     }
   ],
   "facilities": [],

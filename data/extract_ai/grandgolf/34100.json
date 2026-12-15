@@ -1,0 +1,53 @@
+{
+  "municipality_code": "34100",
+  "municipality_name": "広島市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/607/080513-4.pdf",
+      "title": "第90号(令和8年3月31日発行)",
+      "relevant": true,
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/607/070901.pdf",
+      "title": "第89号(令和7年9月1日発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "区民スポーツ大会の結果表で、グラウンド・ゴルフは競技名として並ぶのみ(会場の対応が確定できない)"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第31回広島市スポーツ・レクリエーションフェスティバル スポーツ交歓競技大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和 7 年10月12日(日)",
+      "date_start": "2025-10-12",
+      "date_end": "2025-10-12",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "佐伯運動公園",
+      "organizer": "",
+      "target": "区対抗種目(8区)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ 佐伯運動公園",
+      "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/607/080513-4.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/607/080513-4.pdf",
+      "note": "種目と会場が並ぶ箇所は表が崩れており、グラウンド・ゴルフ=佐伯運動公園は直後の並びからの対応(競技ごとに会場が順に並ぶ)。要確認"
+    },
+    {
+      "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/607/070901.pdf",
+      "note": "令和7年5月18日~6月1日に各区で区民スポーツ大会(グラウンド・ゴルフを含む)。区ごとの会場・日付は確定できず行にしない"
+    }
+  ]
+}

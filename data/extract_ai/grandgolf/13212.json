@@ -50,6 +50,69 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "title": "日野市スポーツハンドブック(第14版)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/003/186/a.pdf",
+      "title": "平山台文化スポーツクラブパンフレット",
+      "relevant": false,
+      "skip_reason": "総合スポーツクラブのプログラム名の列挙のみ(GGの曜日・時間・場所が確定できない。OCR)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/003/186/2023.02.pdf",
+      "title": "平山台文化スポーツクラブプログラム一覧表",
+      "relevant": false,
+      "skip_reason": "2023年2月版。表が崩れGGの曜日・時間が確定できない",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/031/323/20260327kihonkousou.pdf",
+      "title": "第39回全国健康福祉祭 東京大会 基本構想",
+      "relevant": false,
+      "skip_reason": "GGの会場地は府中市で日野市の行事ではない(日野市は空手)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinospo3gou.pdf",
+      "title": "ひのスポ第3号",
+      "relevant": false,
+      "skip_reason": "平成30年(2018)の過去の行事(室内GG)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo5.pdf",
+      "title": "ひのスポ第5号",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の活動紹介の中の協会名の言及のみ(2019年)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo10.pdf",
+      "title": "ひのスポ第10号",
+      "relevant": false,
+      "skip_reason": "令和2年度の過去の活動の言及のみ(2021年)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo11.pdf",
+      "title": "ひのスポ第11号",
+      "relevant": false,
+      "skip_reason": "令和3年度の過去の言及のみ(2022年)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo14.pdf",
+      "title": "ひのスポ第14号",
+      "relevant": false,
+      "skip_reason": "令和5年度(2023)の予定表。GG体験会は2024-01-28で過去",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -107,6 +170,72 @@
       "gg_evidence": "利用可能種目 グラウンドゴルフ、ゲートボール",
       "pdf_url": "https://hino-playground.com/facility/ballfield",
       "confidence": "high"
+    },
+    {
+      "facility_name": "浅川スポーツ公園 G",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "競技種目別使用可能施設一覧の表記は『G』",
+      "gg_evidence": "グラウンド・ゴルフ 浅川スポーツ公園 G、多摩川 G、多摩平 G、旭が丘 G、東光寺 G、万願寺中央公園 G",
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "多摩川 G",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "競技種目別使用可能施設一覧の表記は『G』",
+      "gg_evidence": "グラウンド・ゴルフ 浅川スポーツ公園 G、多摩川 G、多摩平 G、旭が丘 G、東光寺 G、万願寺中央公園 G",
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "多摩平 G",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "競技種目別使用可能施設一覧の表記は『G』",
+      "gg_evidence": "グラウンド・ゴルフ 浅川スポーツ公園 G、多摩川 G、多摩平 G、旭が丘 G、東光寺 G、万願寺中央公園 G",
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "旭が丘 G",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "競技種目別使用可能施設一覧の表記は『G』",
+      "gg_evidence": "グラウンド・ゴルフ 浅川スポーツ公園 G、多摩川 G、多摩平 G、旭が丘 G、東光寺 G、万願寺中央公園 G",
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "東光寺 G",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "競技種目別使用可能施設一覧の表記は『G』",
+      "gg_evidence": "グラウンド・ゴルフ 浅川スポーツ公園 G、多摩川 G、多摩平 G、旭が丘 G、東光寺 G、万願寺中央公園 G",
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "万願寺中央公園 G",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "競技種目別使用可能施設一覧の表記は『G』",
+      "gg_evidence": "グラウンド・ゴルフ 浅川スポーツ公園 G、多摩川 G、多摩平 G、旭が丘 G、東光寺 G、万願寺中央公園 G",
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -144,6 +273,18 @@
     {
       "pdf_url": "https://hino-playground.com/facility/ballfield",
       "note": "同じ施設一覧の多摩川グラウンドの利用可能種目にグラウンドゴルフは無く行にしない。北川原公園グラウンドは貸切が少年サッカー団体のみで、利用可能種目にGGと書かれているが、実際の利用形態は施設へ要確認"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/009/627/20240401.pdf",
+      "note": "各グラウンドの紹介ページは表が崩れ、『可能競技:ソフトボール、ゲートボール、グラウンド・ゴルフ…』の軟式野球場1面がどの施設か確定できないため、住所・利用条件は書かない"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/003/186/2023.02.pdf",
+      "note": "平山台文化スポーツクラブのグラウンドゴルフ(グラウンド、参加費100円とみられる)は、曜日・時間との対応が表の崩れで確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo14.pdf",
+      "note": "令和6年1月28日(日)日野市立第三小学校グラウンドでGG(スポーツ体験会)は2024年で期間外のため行にしない"
     }
   ]
 }

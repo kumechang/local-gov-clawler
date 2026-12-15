@@ -1,0 +1,17 @@
+{
+  "municipality_code": "11235",
+  "municipality_name": "富士見市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/03sports/sports/2010-0519-1024-141.files/dantai_toroku_shinseisho.pdf",
+      "title": "有料公園施設(運動公園等)団体登録申請書(PDF)(PDF:103KB)",
+      "relevant": false,
+      "skip_reason": "団体登録申請書の様式(利用種目の選択肢のみ)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,38 @@
+{
+  "municipality_code": "08341",
+  "municipality_name": "東海村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.tokai.ibaraki.jp/material/files/group/24/syakyou.pdf",
+      "title": "【社会福祉協議会】ニュースポーツ用具",
+      "relevant": false,
+      "skip_reason": "貸出用具の紹介のみ(施設・大会・団体なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.tokai.ibaraki.jp/material/files/group/24/honnpennkannsei.pdf",
+      "title": "第2期東海村スポーツ推進計画(本編)",
+      "relevant": false,
+      "skip_reason": "計画のアンケート結果中の言及のみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.vill.tokai.ibaraki.jp/material/files/group/24/annke-togaiyoubann.pdf",
+      "title": "運動・スポーツに関するアンケート調査結果報告書(概要版)",
+      "relevant": false,
+      "skip_reason": "アンケートの種目別集計のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.tokai.ibaraki.jp/material/files/group/24/pabukomehonnpenn.pdf",
+      "title": "第2期東海村スポーツ推進計画(案)本編",
+      "relevant": false,
+      "skip_reason": "計画案のアンケート結果中の言及のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

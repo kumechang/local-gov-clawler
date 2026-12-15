@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/s005/010/010/020/050/010/20137_48083_misc-2.pdf",
+      "title": "糸島市運動公園等整備構想(資料編)(PDF:1.9MB)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "運動公園整備構想の資料編。要望機能・アンケート結果の一言の言及のみ"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/s032/010/010/070/nyusupo-tuyougu.pdf",
+      "title": "スポーツ用具貸出一覧",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "ニュースポーツ貸出用具の一覧(用具名のみ。施設・日時なし)"
     }
   ],
   "facilities": [

@@ -1,0 +1,31 @@
+{
+  "municipality_code": "06202",
+  "municipality_name": "米沢市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yonezawa.yamagata.jp/material/files/group/36/1603_4.pdf",
+      "title": "情報掲載申請書 (PDFファイル: 299.7KB)",
+      "relevant": false,
+      "skip_reason": "イベント掲載申請書の様式。スポーツ種別の選択肢にあるのみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yonezawa.yamagata.jp/material/files/group/36/1603_5.pdf",
+      "title": "申請書記入例 (PDFファイル: 371.2KB)",
+      "relevant": false,
+      "skip_reason": "申請書の記入例(ウォーキング)。選択肢にあるのみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yonezawa.yamagata.jp/material/files/group/36/62467797.pdf",
+      "title": "第2期米沢市スポーツ推進計画(案)本冊 (PDFファイル: 7.4MB)",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画(案)。アンケート結果の種目名のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

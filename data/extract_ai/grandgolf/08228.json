@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.bando.lg.jp/data/doc/1315898878_doc_52_0.pdf",
+      "title": "坂東市と生涯スポーツ",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "2011年頃の資料で過去。生涯スポーツ講座の例示として名前が出るだけ"
     }
   ],
   "facilities": [

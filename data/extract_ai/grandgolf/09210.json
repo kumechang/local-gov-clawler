@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_2026529517260_1.pdf",
+      "title": "令和8年度公民館だより1号",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20261271141834_1.pdf",
+      "title": "令和8年度公民館だより2号",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -101,6 +115,46 @@
       "evidence": "15日(木) 高齢者学級女性セミナー合同グラウンド・ゴルフ大会",
       "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "公民館対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6 月20日(土)",
+      "date_start": "2026-06-20",
+      "date_end": "2026-06-20",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "旧佐良土小校庭",
+      "organizer": "湯津上地区自治公民館連絡協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "1 公民館対抗グラウンド・ゴルフ大会 6 月20日(土) 旧佐良土小校庭",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_2026529517260_1.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "自治公民館対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "9 月 26 日(土)",
+      "date_start": "2026-09-26",
+      "date_end": "2026-09-26",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "グリーンパーク",
+      "organizer": "大田原市自治公民館連絡協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "1 自治公民館対抗グラウンド・ゴルフ大会 9 月 26 日(土) グリーンパーク",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_2026529517260_1.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -112,6 +166,14 @@
     {
       "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
       "note": "10月15日の合同GG大会は『今後の行事(予定)』の月日のみ。年は号外の発行日(令和8年9月1日)から補った。会場の記載なし。"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20261271141834_1.pdf",
+      "note": "2号は市公連GG大会を『10 月 3 日開催、24チーム・120名参加』と記載(1号の事業予定は9月26日)。実施日が予定と異なる可能性があり、開催日は要確認。2号には会場の記載なし"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20261271141834_1.pdf",
+      "note": "湯津上地区文化祭&福祉まつり(令8.11.14~15)の写真説明に『合同(グラウンド・ゴルフ大会)』とあるが、日時・会場との対応が確定できない"
     }
   ]
 }

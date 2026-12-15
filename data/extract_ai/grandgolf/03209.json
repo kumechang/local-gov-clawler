@@ -29,6 +29,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.ichinoseki.iwate.jp/uploads/public/archive_0000003369_00/【様式】令和８年１２月（東山・室根・川崎・藤沢）.pdf",
+      "title": "令和8年12月分スポーツカレンダー(東山・室根・川崎・藤沢地域)",
+      "relevant": true,
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -200,8 +206,33 @@
       "pdf_url": "https://www.city.ichinoseki.iwate.jp/archive/p20260917135853",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "月例大会(グラウンドゴルフ)",
+      "event_kind": "大会",
+      "date_text": "令和8年12月 18 金",
+      "date_start": "2026-12-18",
+      "date_end": "2026-12-18",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "室根テニスコート",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "月例大会(グラウンドゴルフ) 室根テニスコート",
+      "pdf_url": "https://www.city.ichinoseki.iwate.jp/uploads/public/archive_0000003369_00/【様式】令和８年１２月（東山・室根・川崎・藤沢）.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ichinoseki.iwate.jp/uploads/public/archive_0000003369_00/【様式】令和８年１２月（東山・室根・川崎・藤沢）.pdf",
+      "note": "表は地域別の列。月例大会(グラウンドゴルフ)は同じ行の最初の事業名で、会場『室根テニスコート』が隣に付く(室根地域の列と読んだ)"
+    }
+  ]
 }

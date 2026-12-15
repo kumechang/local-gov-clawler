@@ -8,9 +8,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.nikaho.akita.jp/material/files/group/12/R3tamokutekigaibuhyouka.pdf",
+      "title": "R3多目的屋内運動場外部評価(PDFファイル:685.3KB)",
+      "relevant": false,
+      "skip_reason": "外部評価委員の所属団体名に「にかほ市グラウンドゴルフ協会」が出るのみ。活動場所・日の記述なし",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nikaho.akita.jp/material/files/group/12/R3tamokutekiriyoujoukyou.pdf",
+      "title": "令和3年度 にかほ市多目的屋内運動場利用状況(PDFファイル:852KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "にかほ市多目的屋内運動場(メインアリーナ)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和3年度の利用状況。メインアリーナの利用種目にグラウンドゴルフがある",
+      "gg_evidence": "インターバル速歩、グラウンドゴルフ、ゲートボール、ボッチャ等のスポーツの利用",
+      "pdf_url": "https://www.city.nikaho.akita.jp/material/files/group/12/R3tamokutekiriyoujoukyou.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [
     {
@@ -50,5 +76,10 @@
       "note": "活動場所・日時は掲載無し"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nikaho.akita.jp/material/files/group/12/R3tamokutekiriyoujoukyou.pdf",
+      "note": "メインアリーナのイベントに「グラウンドゴルフ大会」(令和3年度)とあるが、日付・開催日が書かれておらず、過去の資料のため行にしない。所在地も本文にない"
+    }
+  ]
 }

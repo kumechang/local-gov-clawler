@@ -15,6 +15,26 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yoshika.lg.jp/about/zaiseijohou/shisetsumanejimento.data/201703shisetsukanri_zentai.pdf",
+      "title": "吉賀町公共施設等総合管理計画",
+      "relevant": true,
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.yoshika.lg.jp/about/zaiseijohou/shisetsumanejimento.data/20260401.pdf",
+      "title": "吉賀町個別施設計画",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "施設名の記載のみ(同じ蔵木グラウンドゴルフ場は総合管理計画の行で採用)"
+    },
+    {
+      "pdf_url": "https://www.town.yoshika.lg.jp/about/zaiseijohou/shisetsumanejimento.data/202102kobetsushisetsu_zentai.pdf",
+      "title": "吉賀町個別施設計画",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "施設名の記載のみ(同じ蔵木グラウンドゴルフ場は総合管理計画の行で採用)"
     }
   ],
   "facilities": [
@@ -63,6 +83,17 @@
       "gg_evidence": "・大野原グラウンドゴルフ場吉賀町大野原969",
       "pdf_url": "https://www.town.yoshika.lg.jp/kurashi/kyouiku/supotsushisetsu/supotsu.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "蔵木グラウンドゴルフ場",
+      "address": "蔵木(地区)",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ・レクリエーション系施設(スポーツ施設)として掲載。竣工 平成27年",
+      "gg_evidence": "蔵木グラウンドゴルフ場 蔵木 170 平成27年",
+      "pdf_url": "https://www.town.yoshika.lg.jp/about/zaiseijohou/shisetsumanejimento.data/201703shisetsukanri_zentai.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],

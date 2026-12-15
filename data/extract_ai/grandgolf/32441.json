@@ -1,0 +1,17 @@
+{
+  "municipality_code": "32441",
+  "municipality_name": "川本町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shimane-kawamoto.lg.jp/files/original/2026040208243621699d21cdf.pdf",
+      "title": "「",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具一覧にグラウンドゴルフの種目名があるだけで、場所・日時なし"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -50,6 +50,19 @@
       "relevant": false,
       "skip_reason": "県内の総合型クラブ一覧で、グラウンドゴルフの団体・場所が確定できない(表が崩れている)",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/453/ryokin.pdf",
+      "title": "秋田市スポーツ施設使用料",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "料金表の表が崩れ、『グラウンドゴルフ場 個人使用1人1日』がどの施設の行か確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/202/kawabe.pdf",
+      "title": "河辺ブロック(ウオーキングマップ)",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -97,6 +110,17 @@
       "gg_evidence": "会場 秋田太平山公園グラウンド・ゴルフ場グリーンパル",
       "pdf_url": "https://www.city.akita.lg.jp/kurashi/sports/1032222/1002403.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "スポパークかわべ",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "スポパークかわべ グラウンドゴルフを 楽しむことができます。",
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/202/kawabe.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -105,6 +129,14 @@
     {
       "pdf_url": "https://www.city.akita.lg.jp/kurashi/sports/1032222/1002403.html",
       "note": "チャリティーグラウンド・ゴルフ大会は平成29年7月5日(2017年、期間外)のため行にしていない。施設はグラウンド・ゴルフ場の名前がついているため施設行のみ残した"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/453/ryokin.pdf",
+      "note": "使用料表に『個人使用 グラウンドゴルフ場 一般 1人1日につき 390円』があるが、表が崩れて施設名との対応が確定できない(スポパークかわべ使用料の見出しが近くにある)。料金は載せていない"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/202/kawabe.pdf",
+      "note": "河辺ブロックのウオーキングマップは平成24年3月発行。スポパークかわべの説明文は同じ地図の注記として並ぶ"
     }
   ]
 }

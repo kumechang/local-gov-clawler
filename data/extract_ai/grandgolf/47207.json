@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "計画。アンケート結果・団体の加盟名簿での言及のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.ishigaki.okinawa.jp/material/files/group/12/sports-tyuui.pdf",
+      "title": "各スポーツの注意事項 (PDFファイル: 442.8KB)",
+      "relevant": false,
+      "skip_reason": "各スポーツの感染症注意事項の表に種目名が出るだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

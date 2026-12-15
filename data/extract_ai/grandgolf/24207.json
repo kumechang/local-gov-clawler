@@ -8,10 +8,29 @@
       "relevant": false,
       "skip_reason": "貸出用具の案内のみ(施設名・場所・日時なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/009/830/suposui42.pdf",
+      "title": "スポーツ推進すずか 第42号 (PDF 446.1KB)",
+      "relevant": false,
+      "skip_reason": "2023年9月発行の過去の資料(一ノ宮地区GG大会の記事あり)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/003/321/syakuyousyo261202.pdf",
+      "title": "スポーツ用具借用許可願 (PDF 184.3KB)",
+      "relevant": false,
+      "skip_reason": "スポーツ用具の借用許可願(貸出用具の一覧)",
+      "doc_kind": "様式"
     }
   ],
   "facilities": [],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/009/830/suposui42.pdf",
+      "note": "一ノ宮地区グラウンドゴルフ大会(一ノ宮小グラウンド、5月27日、55名参加)の記事は2023年9月発行の過去資料のため行にしない"
+    }
+  ]
 }

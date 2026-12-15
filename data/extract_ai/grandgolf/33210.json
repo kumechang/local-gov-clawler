@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.niimi.okayama.jp/media_images_01/files/rekukashidashiR8.3.pdf",
+      "title": "◆レクリエーション物品貸出一覧R8",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具(室内グラウンド・ゴルフセット)のみで場所・日時なし"
     }
   ],
   "facilities": [

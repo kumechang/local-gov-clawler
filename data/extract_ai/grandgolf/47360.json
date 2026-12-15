@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "住民の意見の中の一言で、施設・イベント・団体の記述ではない",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://vill.izena.okinawa.jp/userfiles/files/houkatu/houkatu20.pdf",
+      "title": "地域包括支援センターだより No.20",
+      "relevant": false,
+      "skip_reason": "地域包括支援センターだより(令和3年1月)。住民の意見に一言触れているだけ・過去",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

@@ -22,6 +22,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1493/miyuki_pamphlet_201211_b.pdf",
+      "title": "パンフレット(裏面) みゆき公園",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -58,6 +64,17 @@
       "gg_evidence": "テニス ・ゲートボール ・グラウンドゴルフなど",
       "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1492/miyuki_pamphlet_201211_a.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "みゆきグラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "OCR本文。インコース(240m)・アウトコース(240m)の2コース、天然芝、県内で2番目の認定コース、平成15年10月オープン",
+      "gg_evidence": "備えた、グラウンド・ゴルフ専用として平成15年10月にオープンしました。",
+      "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1493/miyuki_pamphlet_201211_b.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -70,6 +87,10 @@
     {
       "pdf_url": "https://www.city.ureshino.lg.jp/shisetsu/miyuki.html",
       "note": "屋内広場(朝日I&Rドーム)のHTML説明にはグラウンドゴルフの記載がなく、GGができるとの根拠はOCRのパンフレットの使用競技のみ。使用競技の並びが文字化けしているため確度は中"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1493/miyuki_pamphlet_201211_b.pdf",
+      "note": "OCRで行の順が崩れており、コース説明の行が『みゆきグラウンド・ゴルフ場』の項目のものか語順から判断した(面積などの数値はOCR誤りで採用しない)。住所・料金は抜粋に無い"
     }
   ]
 }

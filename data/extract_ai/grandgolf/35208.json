@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.iwakuni.lg.jp/uploaded/attachment/30504.pdf",
+      "title": "「Let 's スポーツ」第1号(2019年1月発行) (PDFファイル)(1005KB)",
+      "relevant": false,
+      "skip_reason": "2019年1月発行の広報。パター・de・ビンゴ(GGクラブ使用のニュースポーツ)の紹介のみで過去・GGそのものの大会ではない",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

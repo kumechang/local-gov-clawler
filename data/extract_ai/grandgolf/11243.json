@@ -22,9 +22,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261117-165930.pdf",
+      "title": "2026年11月イベントカレンダー.pdf [ 3954 KB pdfファイル]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "吉川運動公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "048-982-6800",
+      "usage_note": "2026年11月22日にグラウンドゴルフ大会の会場(イベントカレンダー)",
+      "gg_evidence": "11月22日 日 午前9時30分~正午 吉川運動公園 グラウンドゴルフ大会 - スポーツ推進課 048-982-6800",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261117-165930.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンドゴルフ大会",
@@ -67,6 +86,46 @@
       "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,107298,143,771,html",
       "confidence": "high",
       "note": "個人戦、2コース16ホール"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月22日 日 午前9時30分~正午",
+      "date_start": "2026-11-22",
+      "date_end": "2026-11-22",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "吉川運動公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課",
+      "contact_phone": "048-982-6800",
+      "evidence": "11月22日 日 午前9時30分~正午 吉川運動公園 グラウンドゴルフ大会 - スポーツ推進課 048-982-6800",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261117-165930.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会(シルバー人材センター)",
+      "event_kind": "大会",
+      "date_text": "11月26日 木 午前9時集合 9時30分開始",
+      "date_start": "2026-11-26",
+      "date_end": "2026-11-26",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "シルバー人材センター",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "~11月18日",
+      "contact_dept": "シルバー人材センター",
+      "contact_phone": "048-982-7720",
+      "evidence": "シルバー人材センター グラウンドゴルフ大会 ~11月18日 シルバー人材センター 048-982-7720",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261117-165930.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],

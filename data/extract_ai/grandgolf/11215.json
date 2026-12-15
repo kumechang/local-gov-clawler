@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "2014〜2019年度の過去の公民館だより目次(2024年以前)。GG大会・実習会の記載はあるが過去",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sayama.saitama.jp/shisei/shisetsu/sports/taiikukan/irumagawasyo_kaihou.files/katudouko-do.pdf",
+      "title": "活動コード表(PDF・200KB)",
+      "relevant": false,
+      "skip_reason": "活動コード表にGGのコード番号があるだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

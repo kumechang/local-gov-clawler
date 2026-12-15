@@ -36,6 +36,97 @@
       "relevant": false,
       "doc_kind": "広報誌",
       "skip_reason": "過去(2016年度)の資料"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/sports_suisindayori_48.pdf",
+      "title": "第48号(令和7年9月発行) (PDFファイル: 948.4KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/suposuidayori47.pdf",
+      "title": "第47号(令和7年3月発行) (PDFファイル: 935.7KB)",
+      "relevant": false,
+      "skip_reason": "2024年9月のレクリエーション大会(室内GG)の結果報告。過去(2024年)の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/46gou.pdf",
+      "title": "第46号(令和6年9月発行) (PDFファイル: 894.8KB)",
+      "relevant": false,
+      "skip_reason": "2024年5-6月のニュースポーツ教室。過去(2024年)の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/suposio44.pdf",
+      "title": "第44号(令和5年9月発行) (PDFファイル: 881.3KB)",
+      "relevant": false,
+      "skip_reason": "2023年のニュースポーツ教室。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/suposui42.pdf",
+      "title": "第42号(令和4年3月発行) (PDFファイル: 810.0KB)",
+      "relevant": false,
+      "skip_reason": "2021年のニュースポーツ教室。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/kouhou_40.pdf",
+      "title": "第40号(令和2年3月発行) (PDFファイル: 899.9KB)",
+      "relevant": false,
+      "skip_reason": "2019年のシルバーレクリエーション大会。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/kouhou39.pdf",
+      "title": "第39号(令和元年9月発行) (PDFファイル: 1.1MB)",
+      "relevant": false,
+      "skip_reason": "2019年のニュースポーツ教室等。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/dai38.pdf",
+      "title": "第38号(平成31年3月発行) (PDFファイル: 1.1MB)",
+      "relevant": false,
+      "skip_reason": "2018年のシルバーレクリエーション大会。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/dai37.pdf",
+      "title": "第37号(平成30年9月発行) (PDFファイル: 991.2KB)",
+      "relevant": false,
+      "skip_reason": "2018年のニュースポーツ教室等。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/dai36.pdf",
+      "title": "第36号(平成30年3月発行) (PDFファイル: 1.1MB)",
+      "relevant": false,
+      "skip_reason": "2018年の大会結果。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/dai35.pdf",
+      "title": "第35号(平成29年9月発行) (PDFファイル: 987.5KB)",
+      "relevant": false,
+      "skip_reason": "2017年の広報誌。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/dai33.pdf",
+      "title": "第33号(平成28年9月発行) (PDFファイル: 779.9KB)",
+      "relevant": false,
+      "skip_reason": "2016年の広報誌。過去の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/40/dai31.pdf",
+      "title": "第31号(平成27年9月発行) (PDFファイル: 688.8KB)",
+      "relevant": false,
+      "skip_reason": "2015年の広報誌。過去の資料",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -94,6 +185,26 @@
       "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/R8_3.pdf",
       "confidence": "medium",
       "note": "広報誌(第49号・令和8年3月発行)の報告。室内グラウンド・ゴルフ、マットス、ラダーゲッターの3種目に16名参加。年は発行から2025年"
+    },
+    {
+      "event_name": "シルバーニュースポーツ教室",
+      "event_kind": "教室",
+      "date_text": "5月13日~6月10日まで、毎週火曜日の午後1時30分~",
+      "date_start": "2025-05-13",
+      "date_end": "2025-06-10",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "桶川サン・アリーナ",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ディスゲッター、クロリティ、グラウンド・ゴルフ、8種目を体験してもらいました。",
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/sports_suisindayori_48.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -110,5 +221,10 @@
       "note": "平成12年3月発足。3クラブが所属"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/sports_suisindayori_48.pdf",
+      "note": "ニュースポーツ8種目の1つとしてGGを体験する教室。教室名の見出しは本文の後ろに離れて置かれているが、段落の内容から対応と判断"
+    }
+  ]
 }

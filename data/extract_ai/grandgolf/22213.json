@@ -8,6 +8,90 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/8/5/1/0/9/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表(令和元年10月1日改定)",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/8/3/9/0/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表(令和元年10月1日改正)",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/6/9/8/9/6/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表(令和元年10月1日改定)",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/4/9/2/9/5/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表 令和元年10月1日改定",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/4/9/3/0/0/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表 令和元年10月1日改定",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/9/4/2/6/3/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表 令和元年10月1日改定",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/4/9/5/0/5/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表 令和元年10月1日改定",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/5/4/3/4/6/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/8/5/1/0/5/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表(令和元年10月から)",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/5/9/3/0/5/3/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表 令和元年10月1日改定",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/4/9/4/4/2/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表 令和元年10月1日改定",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/3/8/2/7/5/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "title": "掛川市スポーツ施設使用料金表(令和元年10月1日改定)",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
     }
   ],
   "facilities": [
@@ -29,6 +113,10 @@
     {
       "pdf_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/9384.html",
       "note": "料金は別PDF(スポーツ施設使用料金表)で本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/fs/8/5/1/0/9/_/kakegawashisportsshisetsushiyouryokinhyoR1.pdf",
+      "note": "休館日の注記『グラウンドゴルフ場は上記以外に水・木曜日』がどの施設の行か、表が崩れて確定できない(同一内容の12URL)"
     }
   ]
 }

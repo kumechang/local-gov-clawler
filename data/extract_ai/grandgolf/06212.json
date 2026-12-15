@@ -8,6 +8,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/files/original/2024012915000632047815557.pdf",
+      "title": "「第48回全国花笠マラソン大会要項(表)」をダウンロードする(PDF:2.6MB)",
+      "relevant": false,
+      "skip_reason": "花笠マラソン大会要項(2024年)。グラウンドゴルフ場は会場の目印・スタート地点の語としてのみ出る。過去の資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/files/original/202401291500359093eab8351.pdf",
+      "title": "「第48回全国花笠マラソン大会要項(裏)」をダウンロードする(PDF:1.9MB)",
+      "relevant": false,
+      "skip_reason": "花笠マラソン大会要項(2024年)。グラウンドゴルフ場前はスタート地点の語のみ。過去の資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/files/original/202301190915217913fb2032c.pdf",
+      "title": "「大会要項(表面)」をダウンロードする(PDF:257kB)",
+      "relevant": false,
+      "skip_reason": "花笠マラソン大会要項(2023年)。地図上の語のみ。過去の資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/files/original/20230119091606413e932823a.pdf",
+      "title": "「大会要項(裏面)」をダウンロードする(PDF:185kB)",
+      "relevant": false,
+      "skip_reason": "花笠マラソン大会要項(2023年)。スタート地点の語のみ。過去の資料",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/files/original/20250116091227032a977ff92.pdf",
+      "title": "「チラシ」をダウンロードする(PDF:2.2MB)",
+      "relevant": false,
+      "skip_reason": "第49回花笠マラソン(2025年5月3日)のチラシ。グラウンドゴルフ場は徳良湖畔の地図上の施設名・スタート地点の語のみで、GGの行事・利用の記述ではない",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -26,5 +61,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/files/original/20250116091227032a977ff92.pdf",
+      "note": "徳良湖畔に「グラウンドゴルフ場」(施設名未記載)が地図にあるが、名称・住所・利用の記述が本文にないため施設行にしない"
+    }
+  ]
 }

@@ -22,9 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/32/59370025.pdf",
+      "title": "インフィールド基準",
+      "relevant": true,
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "太子町総合公園陸上競技場インフィールド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "使用競技種目はサッカー・ラグビー・陸上競技・その他。要項等がある大会のみ占用使用可。11月から3月は芝生養生期間(大会での使用は可能)。ライン引きは実費負担(1回一律9,000円)",
+      "gg_evidence": "サッカー競技、ラグビー競技、陸上競技、その他(グラウンドゴルフ等)",
+      "pdf_url": "https://www.town.hyogo-taishi.lg.jp/material/files/group/32/59370025.pdf",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第53回グラウンドゴルフ大会",

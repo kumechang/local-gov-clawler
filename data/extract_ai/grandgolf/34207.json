@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/304586.pdf",
+      "title": "福山市自然研修センター使用許可申請書",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "附属設備の貸出品(グラウンドゴルフセット)に名前があるだけ"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/uploaded/attachment/304589.pdf",
+      "title": "福山市自然研修センター使用許可申請書記入例",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "附属設備の貸出品(グラウンドゴルフセット)に名前があるだけ"
     }
   ],
   "facilities": [

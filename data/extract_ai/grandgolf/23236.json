@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/33/2shingikaikaigikekka.pdf",
+      "title": "会議結果(PDFファイル:364.8KB)",
+      "relevant": false,
+      "skip_reason": "会議録。指定管理の審議で広場の利用に触れるが、どの施設の説明か確定できない",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/33/R7-11.pdf",
+      "title": "第1回 会議資料1 (PDFファイル: 487.7KB)",
+      "relevant": false,
+      "skip_reason": "計画の取組状況表。クラブ名が出るだけで活動場所・日が無い",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [],
@@ -38,5 +52,14 @@
       "note": "代表者名が載っているが、個人名のため省略"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/33/2shingikaikaigikekka.pdf",
+      "note": "明知下ふるさとふれあい広場について『主な利用がグラウンドゴルフ』『年1回のグラウンドゴルフ大会』とあるが、審議中の施設の説明か実績の説明か確定できず、会議録のため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.aichi-miyoshi.lg.jp/material/files/group/33/R7-11.pdf",
+      "note": "三好ともいきスポーツクラブのグラウンドゴルフ俱楽部の名前のみで、活動場所・日が無い"
+    }
+  ]
 }

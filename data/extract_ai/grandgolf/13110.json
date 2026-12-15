@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.meguro.tokyo.jp/documents/6945/rule01.pdf",
+      "title": "庭園・広場の利用ルール",
+      "relevant": false,
+      "doc_kind": "施設案内",
+      "skip_reason": "『ゲートボール、グランドゴルフなど』は穏やかなボール遊びの例示で、表が崩れ施設との対応が確定できない"
     }
   ],
   "facilities": [],
@@ -35,5 +42,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.meguro.tokyo.jp/documents/6945/rule01.pdf",
+      "note": "目黒天空庭園・オーパス夢ひろばの団体利用表に『比較的穏やかなボール遊び等とする(ゲートボール、グランドゴルフなど)』とあるが、どの区分の注記か表が崩れて確定できない"
+    }
+  ]
 }

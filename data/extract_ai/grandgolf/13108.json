@@ -1,0 +1,22 @@
+{
+  "municipality_code": "13108",
+  "municipality_name": "江東区",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.koto.lg.jp/104010/bunkasports/sports/torikumi/documents/sportsdayori_no67.pdf",
+      "title": "第67号(令和7年7月31日発行)",
+      "relevant": false,
+      "doc_kind": "広報誌",
+      "skip_reason": "令和6年の区民まつりでのGG体験ブースの活動報告。日付・会場が本文から確定できない(過去)"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.koto.lg.jp/104010/bunkasports/sports/torikumi/documents/sportsdayori_no67.pdf",
+      "note": "江東区民まつり中央まつりでスポーツ推進委員によるグラウンド・ゴルフ体験ブース(開催日・会場の記載なし。令和6年度の活動報告)"
+    }
+  ]
+}

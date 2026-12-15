@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/3787ddfc8b9316185f9c7b606152b4fe.pdf",
+      "title": "日南市の主なスポーツ施設 (PDFファイル: 5.8MB)",
+      "relevant": false,
+      "skip_reason": "施設一覧のパンフレット。GGの語はあるが、表が崩れてどの施設の項目か確定できない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/94/48478295.pdf",
+      "title": "高齢福祉(PDFファイル:924.5KB)",
+      "relevant": false,
+      "skip_reason": "高齢福祉施設の計画・現状の記述の中の言及",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -69,6 +83,10 @@
     {
       "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/35631703.pdf",
       "note": "パンフレットの料金表で『グラウンドゴルフ』は野球・フットサルと並ぶ種目欄にあり、おびすぎドームの利用料表に属すると読んだが、表が崩れており金額の対応は転記していない。芝生広場(◦ゲートボール ◦グラウンドゴルフ)も段組みで見出しとの対応が確かでないため、計画資料の記述を根拠にした。パンフ末尾の加盟団体一覧に『日南市グラウンド・ゴルフ協会』があるが名称のみで活動場所なし。"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/3787ddfc8b9316185f9c7b606152b4fe.pdf",
+      "note": "日南総合運動公園の項に「ゲートボール ・グラウンドゴルフ」があるが、表が崩れてどの施設(おびすぎドーム・多目的広場等)の項目か確定できない"
     }
   ]
 }

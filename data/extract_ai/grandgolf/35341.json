@@ -1,0 +1,17 @@
+{
+  "municipality_code": "35341",
+  "municipality_name": "上関町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kaminoseki.lg.jp/wp-content/uploads/2020/02/bc6c1481cc961c390dc16a281e2f9459.pdf",
+      "title": "上関町スポーツ推進計画(PDF/2.66MB)",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画のアンケート結果の種目名のみ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

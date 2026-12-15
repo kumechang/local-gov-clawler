@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/supolkuraannnai.pdf",
+      "title": "入会案内パンフレット",
+      "relevant": false,
+      "skip_reason": "総合型スポーツクラブの種目一覧にGGが並ぶだけで、GGの活動場所・日時が確定できない",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -165,6 +172,10 @@
     {
       "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/kaihou202612.pdf",
       "note": "スポーツレクリエーション祭2026のGG体験教室は、期間(10月3日~18日、11月号)は分かるがGG教室の日付・会場は本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/_res/projects/default_project/_page_/001/004/426/supolkuraannnai.pdf",
+      "note": "かみすスポーツクラブの種目にグラウンド・ゴルフ、イベントに『グラウンド・ゴルフ遠征大会』とあるが、日時・会場の記載がなく、場所は全種目共通の列記のためGGの場所が確定できない"
     }
   ]
 }

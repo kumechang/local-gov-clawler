@@ -50,6 +50,62 @@
       "relevant": false,
       "skip_reason": "平成11年(1999年)発行の過去資料(2024年以前)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/R8rekudantai.pdf",
+      "title": "令和8年度本庄市レクリエーション協会加盟団体一覧 (PDFファイル: 85.2KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec14.pdf",
+      "title": "レクリエーション本庄第14号(令和5年3月15日発行) (PDFファイル: 888.9KB)",
+      "relevant": false,
+      "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/31/rec12.pdf",
+      "title": "レクリエーション本庄第12号(平成31年3月15日発行)(PDFファイル:647KB)",
+      "relevant": false,
+      "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec11.pdf",
+      "title": "レクリエーション本庄第11号(平成29年3月15日発行)(PDFファイル:679.2KB)",
+      "relevant": false,
+      "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec9.pdf",
+      "title": "レクリエーション本庄第9号(平成25年3月15日発行)(PDFファイル:766.6KB)",
+      "relevant": false,
+      "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec5.pdf",
+      "title": "レクリエーション本庄第5号(平成18年3月15日発行)(PDFファイル:757KB)",
+      "relevant": false,
+      "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec4.pdf",
+      "title": "レクリエーション本庄第4号(平成16年2月15日発行)(PDFファイル:1018.8KB)",
+      "relevant": false,
+      "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec1.pdf",
+      "title": "レクリエーション本庄創刊号(平成9年10月15日発行)(PDFファイル:373.3KB)",
+      "relevant": false,
+      "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -66,7 +122,23 @@
       "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/R8dantai.pdf",
       "confidence": "high",
       "note": "連絡先は個人名・個人の電話番号のため省略"
+    },
+    {
+      "org_name": "本庄市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "若泉運動公園第2グラウンド",
+      "activity_schedule": "毎週月(平日)、火、木曜日 他グラウンドが空いている日 午前8時半~10時半",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "本庄市グラウンドゴルフ協会 活動場所:若泉運動公園第2グラウンド",
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/R8rekudantai.pdf",
+      "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/R8rekudantai.pdf",
+      "note": "連絡先は個人の携帯電話・個人名のため省略"
+    }
+  ]
 }

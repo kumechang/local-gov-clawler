@@ -1,0 +1,36 @@
+{
+  "municipality_code": "34208",
+  "municipality_name": "府中市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fuchu.hiroshima.jp/material/files/group/36/sports230430_poolteian.pdf",
+      "title": "施設の設計原案(事業者からの提案)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "新市民プール敷地の設計提案で、広場でグラウンドゴルフができるスペースの構想のみ"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.hiroshima.jp/material/files/group/23/shuyougyoujiitiran.pdf",
+      "title": "府中市生涯学習センター主要行事一覧【下半期】",
+      "relevant": false,
+      "doc_kind": "年間予定",
+      "skip_reason": "OCRが崩れ、グランドゴルフ協会のスポーツ教室の年・時間・場所が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.hiroshima.jp/material/files/group/25/pool-14_sounding_result202201.pdf",
+      "title": "マーケットサウンディング実施結果",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "民間事業者の意見概要の一言の言及のみ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fuchu.hiroshima.jp/material/files/group/23/shuyougyoujiitiran.pdf",
+      "note": "2月19日付近に「府中市グランドゴルフ協会」「スポーツ教室」の語があるが、OCRが崩れて年・時間・会場との対応が確定できない"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "municipality_code": "22306",
+  "municipality_name": "西伊豆町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.nishiizu.shizuoka.jp/pdf/kenkou/kenkou/kenkouzousinkeikaku4.pdf",
+      "title": "第4次西伊豆町健康増進計画(R4~R8)",
+      "relevant": false,
+      "skip_reason": "計画内のアンケート結果の選択肢にグラウンドゴルフ・ゲートボールがあるだけ",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

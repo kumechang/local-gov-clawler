@@ -15,6 +15,27 @@
       "relevant": false,
       "skip_reason": "住民アンケートの種目別割合表のみ(施設・日時・団体なし)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.arakawa.tokyo.jp/documents/1299/00_planall.pdf",
+      "title": "荒川区スポーツ推進プラン(全文)",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画。屋外スポーツ施設でのGG利用増加の一般的記述"
+    },
+    {
+      "pdf_url": "https://www.city.arakawa.tokyo.jp/documents/1299/03_dai2syo.pdf",
+      "title": "第2章 荒川区のスポーツ活動の現状と課題",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画(同上)。施設名が特定できない"
+    },
+    {
+      "pdf_url": "https://www.city.arakawa.tokyo.jp/documents/1299/05_dai4syo.pdf",
+      "title": "第4章 基本目標ごとの取組",
+      "relevant": false,
+      "doc_kind": "計画",
+      "skip_reason": "計画。高年者クラブのGG活動支援の一言"
     }
   ],
   "facilities": [

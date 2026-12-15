@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/_res/projects/default_project/_page_/001/001/082/r8showasaakuru.pdf",
+      "title": "昭和公民館サークル協議会加盟サークル一覧表(令和8年8月1日現在)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -149,11 +156,27 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "昭和グラウンドゴルフ愛好会",
+      "org_kind": "同好会",
+      "activity_place": "",
+      "activity_schedule": "毎週 火・金 8:30~11:00",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "27 昭和グラウンドゴルフ愛好会 グラウンドゴルフ 毎週 火・金 8:30~11:00 〇",
+      "pdf_url": "https://www.city.kiryu.lg.jp/_res/projects/default_project/_page_/001/001/082/r8showasaakuru.pdf",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/index.html",
       "note": "さくら遊園(多目的広場AB)と、用具貸出ページのさくら遊園グラウンドゴルフ場が同じ場所かは本文から確定できないため別行にした"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/_res/projects/default_project/_page_/001/001/082/r8showasaakuru.pdf",
+      "note": "昭和公民館加盟サークルだが、活動場所(会場)の記載は一覧になく空にした"
     }
   ]
 }

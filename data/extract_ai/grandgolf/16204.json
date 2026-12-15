@@ -15,10 +15,34 @@
       "relevant": false,
       "skip_reason": "用具貸出の紹介のみ(場所・日時なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.uozu.toyama.jp/attach/EDIT/076/076707.pdf",
+      "title": "魚津市スポーツ施設紹介パンフレット",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "広場面積20,000m2。サッカー、ラグビー1面。全面芝張り、照明設備なし、観客席なし",
+      "gg_evidence": "ソフトボール、グラウンドゴルフ等でもご利用できます。",
+      "pdf_url": "https://www.city.uozu.toyama.jp/attach/EDIT/076/076707.pdf",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.uozu.toyama.jp/attach/EDIT/076/076707.pdf",
+      "note": "OCR資料で、運動広場の所在地(スポーツ施設全体のパンフレット内の位置)は抜粋から確定できないため address は空"
+    }
+  ]
 }

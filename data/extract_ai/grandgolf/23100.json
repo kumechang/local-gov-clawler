@@ -148,6 +148,27 @@
       "relevant": false,
       "skip_reason": "グラウンド・ゴルフの一般的な説明のみ(場所・日時なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/474/tayori45.pdf",
+      "title": "スポーツ推進委員たより45号(令和8年2月発行)",
+      "relevant": false,
+      "skip_reason": "中区がグラウンドゴルフ講習会を支援開催との一言のみ。日付・会場なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/017/474/tayori36.pdf",
+      "title": "スポーツ推進委員たより36号(令和3年8月発行)",
+      "relevant": false,
+      "skip_reason": "過去資料(2021年)で、行事の例示にグラウンドゴルフ大会があるだけ",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/_res/projects/default_project/_page_/001/048/877/chirashi.pdf",
+      "title": "募集要項",
+      "relevant": false,
+      "skip_reason": "スポーツ推進企業認定の募集要項。主な事業の例にグラウンドゴルフ大会とあるだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

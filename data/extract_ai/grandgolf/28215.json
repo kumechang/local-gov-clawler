@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "計画(平成20年度実績を含む古い資料)。施設・行事の記述は一言のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.miki.lg.jp/uploaded/attachment/51191.pdf",
+      "title": "70周年記念誌",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "スポーツ協会の沿革・加盟団体名の列挙のみ(活動場所・日なし)"
     }
   ],
   "facilities": [],

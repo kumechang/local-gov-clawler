@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.nayoro.lg.jp/section/sports/vdh2d10000005yfu-att/prkeql000004fhzl.pdf",
+      "title": "アリーナ",
+      "relevant": false,
+      "doc_kind": "料金表",
+      "skip_reason": "貸出用具の一覧にグラウンド・ゴルフがあるだけ(アリーナのコース・大会ではない)"
     }
   ],
   "facilities": [],

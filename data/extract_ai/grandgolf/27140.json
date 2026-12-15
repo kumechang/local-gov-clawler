@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/08suporeku.files/dai51kaisuporekumosikomi.pdf",
+      "title": "大会案内・申込書(第51回スポレク)",
+      "relevant": false,
+      "doc_kind": "大会要項",
+      "skip_reason": "GGは種目説明のみで、抜粋内に日付・会場なし"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/07suporeku.files/dai50kaisuporekumosikomi.pdf",
+      "title": "大会案内・申込書(第50回スポレク)",
+      "relevant": false,
+      "doc_kind": "大会要項",
+      "skip_reason": "GGは種目説明のみで、抜粋内に日付・会場なし"
     }
   ],
   "facilities": [],
@@ -69,6 +83,14 @@
     {
       "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/sports_shisetsu/seibi/baraike.html",
       "note": "「堺市グラウンドゴルフ協会の会員数は、平成25年度で1,556人」の記述があるが2015年の資料のため団体行にしていない(協会の活動場所・連絡先の記載なし)。"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/08suporeku.files/dai51kaisuporekumosikomi.pdf",
+      "note": "第51回スポレクの案内。GGは種目の一つだが、開催日・会場が抜粋内で確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/07suporeku.files/dai50kaisuporekumosikomi.pdf",
+      "note": "第50回スポレクの案内。GGは種目の一つだが、開催日・会場が抜粋内で確定できない"
     }
   ]
 }

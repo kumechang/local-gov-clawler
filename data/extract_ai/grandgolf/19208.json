@@ -1,0 +1,17 @@
+{
+  "municipality_code": "19208",
+  "municipality_name": "南アルプス市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.minami-alps.yamanashi.jp/fs/1/4/1/7/9/6/_/__________.pdf",
+      "title": "軽スポーツ物品リスト",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の保管場所一覧のみ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

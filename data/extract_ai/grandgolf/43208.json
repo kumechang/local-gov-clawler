@@ -15,6 +15,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji003143/3_143_6426_up_uyeahbyi.pdf",
+      "title": "社会体育施設一覧(PDF文書)(PDF:122.8キロバイト)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032618/3_2618_up_w1qi4z1w.pdf",
+      "title": "楢の迫公園(PDF:609.3キロバイト)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_9632_up_ohggtteb.pdf",
+      "title": "三岳ウォーキング大会、令和6年度の報告(PDF:516.7キロバイト)",
+      "relevant": false,
+      "skip_reason": "活動計画の表が1字ずつ縦に崩れ、GG大会の会場・日付が確定できない。ウォーキング大会の報告が主",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji003686/3_686_5_kadai.pdf",
+      "title": "資料2 現状及び課題報告(PDF文書)(PDF:834.8キロバイト)",
+      "relevant": false,
+      "skip_reason": "現状課題報告。施設一覧・会員数表の一部で、同内容は社会体育施設一覧にある",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_10893_up_3ry15kij.pdf",
+      "title": "米田地区活動報告(PDF:1.18メガバイト)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji003770/3_770_1_keikaku.pdf",
+      "title": "山鹿市スポーツ推進計画(PDF文書)(PDF:4.84メガバイト)",
+      "relevant": false,
+      "skip_reason": "スポーツ推進計画。競技別会員数の表のみ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -29,6 +71,28 @@
       "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji003959/3_959_4_yunosegawahaiti.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "facility_name": "山鹿市城北運動場",
+      "address": "山鹿市菊鹿町松尾57番地",
+      "phone": "",
+      "inquiry_dept": "菊鹿市民センター",
+      "inquiry_phone": "TEL48-3111",
+      "usage_note": "",
+      "gg_evidence": "TEL48-3111 グラウンドゴルフ",
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji003143/3_143_6426_up_uyeahbyi.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "楢の迫公園",
+      "address": "山鹿市中860-1 外",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "街区公園。トイレ・ベンチあり",
+      "gg_evidence": "朝は、地元のグラウンドゴルフも盛んに行われています。",
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032618/3_2618_up_w1qi4z1w.pdf",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -51,6 +115,26 @@
       "evidence": "11月16日、旧三岳小学校グラウンドで三岳体育協会主催のグラウンドゴルフ大会を開催しました。",
       "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_11534_up_onqcijbb.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "米田グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月25日(土)",
+      "date_start": "2025-10-25",
+      "date_end": "2025-10-25",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "米田地区スポーツ推進(米田公民館と共催)",
+      "target": "小学生から大人まで",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "共催で『米田グラウンドゴルフ大会』",
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_10893_up_3ry15kij.pdf",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -58,6 +142,14 @@
     {
       "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_11534_up_onqcijbb.pdf",
       "note": "年は記載なし。2026年2月発刊の広報のため11月16日を2025年と判断(confidence=medium)。開催後の報告記事"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_9632_up_ohggtteb.pdf",
+      "note": "令和7年度山鹿支部活動計画のGG大会(川辺・平小城・山鹿・三岳・三玉・米田)は文字が1字ずつ縦に崩れ、会場・日が確定できない。八幡地区軽スポーツ大会の記述も会場・日不明"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_10893_up_3ry15kij.pdf",
+      "note": "米田グラウンドゴルフ大会の会場は本文に書かれていない(米田公民館と共催とのみ)"
     }
   ]
 }

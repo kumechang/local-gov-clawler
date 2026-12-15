@@ -29,6 +29,12 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0403gohonmatugaiyou.pdf",
+      "title": "五本松運動広場整備基本計画(概要版)(PDF:482KB)",
+      "relevant": true,
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -64,6 +70,17 @@
       "usage_note": "あびこ根戸エンジョイクラブが毎週火曜日 9時15分から11時30分にグラウンドゴルフを実施(クラブ活動)。",
       "gg_evidence": "毎週火曜日 9時15分から11時30分 | つくし野多目的運動広場 | グラウンドゴルフ | 飲み物、タオル",
       "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/org/sougougata.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "五本松運動広場",
+      "address": "我孫子市岡発戸 1433−2",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "運営形態 我孫子市直営、整備年 2001年。スポーツ広場(クレイ13,200m2)、みどりの広場(天然芝8,800m2)",
+      "gg_evidence": "主な利用種目 サッカー、野球、陸上、グラウンドゴルフ 等",
+      "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0403gohonmatugaiyou.pdf",
       "confidence": "medium"
     }
   ],
@@ -170,6 +187,10 @@
     {
       "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0402gohonmatukeikakuzentai.pdf",
       "note": "五本松運動広場の整備計画で、整備後もGGは実施できるようにする方針。計画書のため行事・予約情報は無い。"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0403gohonmatugaiyou.pdf",
+      "note": "整備基本計画の概要版だが、現況欄に主な利用種目としてグラウンドゴルフがあるため施設行にした。整備後の利用種目は不明"
     }
   ]
 }

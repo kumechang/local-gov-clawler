@@ -1,0 +1,24 @@
+{
+  "municipality_code": "12206",
+  "municipality_name": "木更津市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kisarazu.lg.jp/material/files/group/28/betuhyou.pdf",
+      "title": "貸出用具一覧 (PDFファイル: 72.3KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "貸出用具の一覧のみ(施設・大会・団体の記述なし)"
+    },
+    {
+      "pdf_url": "https://www.city.kisarazu.lg.jp/material/files/group/28/yousiki1-2.pdf",
+      "title": "様式第1号(借用申請書) 記入例 (PDFファイル: 81.3KB)",
+      "relevant": false,
+      "doc_kind": "その他",
+      "skip_reason": "様式の記入例のみ"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}
