@@ -1,0 +1,17 @@
+{
+  "municipality_code": "38386",
+  "municipality_name": "久万高原町",
+  "documents": [
+    {
+      "pdf_url": "https://www.kumakogen.jp/uploaded/attachment/5995.pdf",
+      "title": "久万高原町スポーツ推進計画",
+      "relevant": false,
+      "skip_reason": "計画。アンケート選択肢と、えひめ国体(2017年)公開競技の一言のみで過去・場所日付なし",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "28201",
+  "municipality_name": "姫路市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.himeji.lg.jp/kanko/0000003733.html",
+      "title": "スポーツ用具の貸し出し | 姫路市",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内(受け渡し場所は総合スポーツ会館だがGGができる施設とは書かれていない)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.himeji.lg.jp/kanko/0000003809.html",
+      "title": "スポーツクラブ21の紹介 | 姫路市",
+      "relevant": false,
+      "skip_reason": "制度紹介。全市交流大会にGGを含むが日付・会場の記載なし",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.himeji.lg.jp/kanko/0000003809.html",
+      "note": "令和7年度の全市交流大会(年5回、バドミントン・グラウンドゴルフ・ペタンク・モルック)は日付・会場がなく行にしていない。クラブごとの活動種目は別PDFの一覧にあるため本文に無い"
+    }
+  ]
+}

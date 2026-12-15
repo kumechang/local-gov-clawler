@@ -1,0 +1,34 @@
+{
+  "municipality_code": "28204",
+  "municipality_name": "西宮市",
+  "documents": [
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/najio.html",
+      "title": "スポーツクラブ21なじお|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "スポーツクラブ21なじお",
+      "org_kind": "クラブ",
+      "activity_place": "名塩小グラウンド",
+      "activity_schedule": "日曜 9時00分~11時00分(中学生以上)。活動を行わない日 7月19日~8月30日、12月7日~1月31日",
+      "contact_dept": "スポーツクラブ21なじお",
+      "contact_phone": "0797-61-0690",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 日曜 | 9時00分~11時00分 | 名塩小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/najio.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/najio.html",
+      "note": "会長の個人名は載せていない"
+    }
+  ]
+}

@@ -15,9 +15,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/020/034/suposui1.pdf",
+      "title": "尼崎市スポーツ推進委員について",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の制度説明(場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/1014192/index.html",
+      "title": "市民スポーツ大会|尼崎市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "種目一覧にGGが出るだけ。日程は別PDFで本文に無い",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
+      "title": "さわやか地域スポーツ活動|尼崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "浜田公園(大庄)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局 社会教育部 スポーツ推進課",
+      "inquiry_phone": "06-4950-0406",
+      "usage_note": "さわやか地域スポーツ活動のグラウンド・ゴルフ会場(金曜 午前10時から正午、参加無料)",
+      "gg_evidence": "金曜日 | 浜田公園(大庄) | ー",
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第76回尼崎市民スポーツ祭 グラウンド・ゴルフ",
@@ -81,8 +114,77 @@
       "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/107ivento/1036582.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "さわやか地域スポーツ活動(グラウンド・ゴルフ・第1期)",
+      "event_kind": "教室",
+      "date_text": "令和8年5月8日(金曜日)から令和8年7月3日(金曜日)まで 午前10時から正午(金曜 浜田公園)",
+      "date_start": "2026-05-08",
+      "date_end": "2026-07-03",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "浜田公園(大庄)",
+      "organizer": "尼崎市スポーツ推進委員",
+      "target": "",
+      "fee": "無料",
+      "entry": "申込不要(直接公園へ)",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局 社会教育部 スポーツ推進課",
+      "contact_phone": "06-4950-0406",
+      "evidence": "1.第1期",
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "さわやか地域スポーツ活動(グラウンド・ゴルフ・第2期)",
+      "event_kind": "教室",
+      "date_text": "令和8年9月7日(月曜日)から令和8年12月4日(金曜日)まで 午前10時から正午(金曜 浜田公園)",
+      "date_start": "2026-09-07",
+      "date_end": "2026-12-04",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "浜田公園(大庄)",
+      "organizer": "尼崎市スポーツ推進委員",
+      "target": "",
+      "fee": "無料",
+      "entry": "申込不要(直接公園へ)",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局 社会教育部 スポーツ推進課",
+      "contact_phone": "06-4950-0406",
+      "evidence": "2.第2期",
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "さわやか地域スポーツ活動(グラウンド・ゴルフ・第3期)",
+      "event_kind": "教室",
+      "date_text": "令和9年1月8日(金曜日)から令和9年3月5日(金曜日)まで 午前10時から正午(金曜 浜田公園)",
+      "date_start": "2027-01-08",
+      "date_end": "2027-03-05",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "浜田公園(大庄)",
+      "organizer": "尼崎市スポーツ推進委員",
+      "target": "",
+      "fee": "無料",
+      "entry": "申込不要(直接公園へ)",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局 社会教育部 スポーツ推進課",
+      "contact_phone": "06-4950-0406",
+      "evidence": "3.第3期",
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
+      "note": "開催曜日・場所の表が崩れている。金曜日の行でグラウンド・ゴルフの列にあたる浜田公園(大庄)だけ採用。田能西公園(園田)はどの種目の列か確定できないため行にしていない。水曜の稲川公園(小田)も同様"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/1014192/index.html",
+      "note": "市民スポーツ祭・体協会長杯・マスターズのグラウンド・ゴルフは種目名のみで日付・会場が本文にない(大会予定表は別PDF)"
+    }
+  ]
 }

@@ -8,9 +8,64 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf",
+      "title": "各競技別注意事項等",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/sports_shisetsu/14800.html",
+      "title": "グラウンド(町民グラウンド)(中央公園多目的広場)(八幡池青少年広場)/熊取町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/bunka_sports/sports/14801.html",
+      "title": "グラウンド(町民グラウンド)(中央公園多目的広場)(八幡池青少年広場)/熊取町",
+      "relevant": false,
+      "skip_reason": "14800.htmlと同内容の重複(行はそちらに記載)",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "熊取町立町民グラウンド",
+      "address": "熊取町久保5丁目3080番地",
+      "phone": "",
+      "inquiry_dept": "生涯学習推進課(スポーツ振興グループ)",
+      "inquiry_phone": "072-453-0391",
+      "usage_note": "開場時間 午前8時から午後5時まで/利用料金 無料/使用には事前の団体登録が必要(夜間照明なし)",
+      "gg_evidence": "利用可能な競技 | 陸上、軟式野球、ソフトボール、サッカー、ペタンク、グラウンドゴルフなど",
+      "pdf_url": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/sports_shisetsu/14800.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中央公園多目的広場",
+      "address": "熊取町野田4丁目257-151",
+      "phone": "",
+      "inquiry_dept": "生涯学習推進課(スポーツ振興グループ)",
+      "inquiry_phone": "072-453-0391",
+      "usage_note": "開場時間 午前8時から午後5時まで/利用料金 無料/使用には事前の団体登録が必要(夜間照明なし)",
+      "gg_evidence": "利用可能な競技 | 野球(少年)、ソフトボール(少年・女性)、ペタンク、グラウンドゴルフなど",
+      "pdf_url": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/sports_shisetsu/14800.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "熊取町立八幡池青少年広場",
+      "address": "熊取町大宮2丁目484番地の1",
+      "phone": "",
+      "inquiry_dept": "生涯学習推進課(スポーツ振興グループ)",
+      "inquiry_phone": "072-453-0391",
+      "usage_note": "開場時間 午前8時から午後5時まで/利用料金 無料/使用には事前の団体登録が必要(夜間照明なし)",
+      "gg_evidence": "利用可能な競技 | 野球(少年)、ソフトボール(少年・女性)、ペタンク、グラウンドゴルフなど",
+      "pdf_url": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/sports_shisetsu/14800.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "熊取町町民スポーツ大会 グランドゴルフ",
@@ -32,8 +87,45 @@
       "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8sourtstaikaiyoukou.pdf",
       "confidence": "high",
       "note": "令和8年度町民スポーツ大会開催要項。連盟会長の氏名・電話番号は個人の連絡先のため省略"
+    },
+    {
+      "event_name": "グラウンドゴルフ競技の部(熊取町の競技別大会)",
+      "event_kind": "大会",
+      "date_text": "9月11日(金) 午前9時45分から12時終了予定【雨天の場合は、9月18日(金)】",
+      "date_start": "2026-09-11",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "町民グラウンド",
+      "organizer": "グラウンドゴルフ連盟",
+      "target": "個人の部(一般男子・一般女子)",
+      "fee": "",
+      "entry": "エントリー用紙(フリガナ記入)",
+      "deadline": "8月15日(土)午後1時まで",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ競技の部",
+      "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "1.主 管 : グラウンドゴルフ連盟",
+      "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf",
+      "note": "年は資料名(R8)から令和8年(2026)とし、9月11日(金)が2026年の曜日と合うため補った。問い合わせ先は連盟会長の個人名・電話のため省略"
+    }
+  ]
 }

@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "title": "岩国市の主なスポーツ施設 - 岩国市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.mizuno.jp/facility/yamaguchi/kuga-sogo.aspx",
+      "title": "玖珂総合公園|彩りと安らぎのスポーツガーデン",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://kuga-taiku.com/park/",
+      "title": "玖珂総合公園|彩りと安らぎのスポーツガーデン",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://kuga-taiku.com/park/guide",
+      "title": "施設紹介・料金 | 玖珂総合公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -22,6 +50,61 @@
       "pdf_url": "https://www.city.iwakuni.lg.jp/map/7537.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "錦見河川敷運動広場",
+      "address": "錦見7丁目地内",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "0827-32-7411",
+      "usage_note": "利用時間 9時~日没、休館日 12月29日~1月3日",
+      "gg_evidence": "錦見河川敷運動広場 | 錦見7丁目地内 | 少年軟式野球 2 ソフトボール 4 グラウンドゴルフ 他",
+      "pdf_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "横山河川敷運動広場",
+      "address": "横山3丁目地内",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "0827-32-7411",
+      "usage_note": "利用時間 9時~日没、休館日 12月29日~1月3日",
+      "gg_evidence": "横山河川敷運動広場 | 横山3丁目地内 | 少年軟式野球 2 ソフトボール 4 サッカー 2 グラウンドゴルフ 他",
+      "pdf_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "新港運動公園運動広場",
+      "address": "新港町3丁目地内",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "0827-32-7411",
+      "usage_note": "利用時間 9時~21時、休館日 12月29日~1月3日、夜間照明設備あり 21時まで",
+      "gg_evidence": "新港運動公園運動広場 | 新港町3丁目地内 | ソフトボール 1 サッカー 1 グラウンドゴルフ 1",
+      "pdf_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "本郷グラウンド",
+      "address": "本郷町本郷2105",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "0827-75-2056",
+      "usage_note": "利用時間 9時~22時、休館日なし、夜間照明設備あり 22時まで、平日のみ受付",
+      "gg_evidence": "本郷グラウンド | 本郷町本郷2105 | ソフトボール 1 グラウンドゴルフ 1",
+      "pdf_url": "https://www.city.iwakuni.lg.jp/soshiki/19/2729.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "玖珂総合公園 グラウンドゴルフ場",
+      "address": "玖珂町3800-1",
+      "phone": "0827-81-0350",
+      "inquiry_dept": "",
+      "inquiry_phone": "0827-81-0350",
+      "usage_note": "利用時間 9時~17時、5月~9月は7時~17時、休館日 12月29日~1月3日。料金 大人(高校生以上)7時~9時104円・9時~13時/13時~17時209円、小人(小・中学生)51円/104円、占有(1コース)2,618円/5,237円。クラブ・ボール貸出104円(1回/日)",
+      "gg_evidence": "◇敷地面積/14,000m2 ◇コース/4コース、32ホール(日本グラウンド・ゴルフ協会認定 認定番号159号)",
+      "pdf_url": "https://kuga-taiku.com/park/guide",
+      "confidence": "high"
     }
   ],
   "events": [],

@@ -1,0 +1,22 @@
+{
+  "municipality_code": "38205",
+  "municipality_name": "新居浜市",
+  "documents": [
+    {
+      "pdf_url": "https://www.ehime-np.co.jp/special/egao_sports/enjoy/facility/",
+      "title": "愛媛県内のスポーツ施設一覧|スポーツ|愛媛新聞ONLINE",
+      "relevant": false,
+      "skip_reason": "新居浜市の施設にGG記載なし(GG語は他市町の施設名のみ)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.ehime-np.co.jp/special/egao_sports/enjoy/facility/",
+      "note": "愛媛県内の施設一覧。GG場の名称は伊予市(しおさい公園 グラウンドゴルフ場)・砥部町・鬼北町の項にあるが、新居浜市の項にはGG関連の施設名がないため行にしない"
+    }
+  ]
+}

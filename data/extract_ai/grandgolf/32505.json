@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yoshika.lg.jp/kurashi/kyouiku/supotsushisetsu/supotsu.html",
+      "title": "水とすむまち 吉賀町:スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,9 +41,36 @@
       "pdf_url": "https://www.town.yoshika.lg.jp/about/zaiseijohou/shisetsumanejimento.data/202203shisetsukanri_zentai.pdf",
       "confidence": "medium",
       "note": "公共施設等総合管理計画の施設一覧(蔵木地区)"
+    },
+    {
+      "facility_name": "蔵木グラウンドゴルフ場",
+      "address": "吉賀町蔵木60-2",
+      "phone": "0856-77-0633",
+      "inquiry_dept": "",
+      "inquiry_phone": "0856-77-0633",
+      "usage_note": "コース:8ホール×2コース 定休日:火曜日",
+      "gg_evidence": "・蔵木グラウンドゴルフ場吉賀町蔵木60-2",
+      "pdf_url": "https://www.town.yoshika.lg.jp/kurashi/kyouiku/supotsushisetsu/supotsu.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大野原グラウンドゴルフ場",
+      "address": "吉賀町大野原969",
+      "phone": "0856-79-2330",
+      "inquiry_dept": "",
+      "inquiry_phone": "0856-79-2330",
+      "usage_note": "コース:8ホール×2コース 定休日:月曜日",
+      "gg_evidence": "・大野原グラウンドゴルフ場吉賀町大野原969",
+      "pdf_url": "https://www.town.yoshika.lg.jp/kurashi/kyouiku/supotsushisetsu/supotsu.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.yoshika.lg.jp/kurashi/kyouiku/supotsushisetsu/supotsu.html",
+      "note": "大野原運動交流広場はゴルフ練習場であり、グラウンドゴルフの記載ではないため行にしていない"
+    }
+  ]
 }

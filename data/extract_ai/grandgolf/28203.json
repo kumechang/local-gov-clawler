@@ -1,0 +1,17 @@
+{
+  "municipality_code": "28203",
+  "municipality_name": "明石市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q2.html",
+      "title": "公園内でゲートボール、グラウンドゴルフをしていいですか/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "公園利用のQ&A(場所・日時なし、特定の公園・専用コースの記載なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

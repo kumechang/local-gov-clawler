@@ -1,0 +1,43 @@
+{
+  "municipality_code": "43212",
+  "municipality_name": "上天草市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/342/13301.html",
+      "title": "上天草市松島総合運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/99/13301.html",
+      "title": "上天草市松島総合運動公園",
+      "relevant": true,
+      "skip_reason": "同一ページの別URL(行は342に代表)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/18/13301.html",
+      "title": "上天草市松島総合運動公園",
+      "relevant": true,
+      "skip_reason": "同一ページの別URL(行は342に代表)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "松島総合運動公園 グラウンドゴルフ場",
+      "address": "上天草市松島町合津4276番地44",
+      "phone": "",
+      "inquiry_dept": "上天草市教育委員会事務局 教育部 社会教育課 スポーツ推進係",
+      "inquiry_phone": "0969-28-3380",
+      "usage_note": "グラウンドゴルフ場の面積6,400平方メートル。公園の利用時間 午前9時から午後10時まで",
+      "gg_evidence": "5. グラウンドゴルフ場:グラウンドゴルフ",
+      "pdf_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/342/13301.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

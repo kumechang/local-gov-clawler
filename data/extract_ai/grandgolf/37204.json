@@ -1,0 +1,17 @@
+{
+  "municipality_code": "37204",
+  "municipality_name": "善通寺市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.zentsuji.kagawa.jp/site/sports-zentsuji/r6groundgolf.html",
+      "title": "グラウンド・ゴルフ大会が開催されました - 善通寺市",
+      "relevant": false,
+      "skip_reason": "過去(2024年5月)の開催報告",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

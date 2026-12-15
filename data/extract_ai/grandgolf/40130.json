@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "title": "【身近な地域の運動・遊び場一覧】 (220kbyte)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/hisayamaguraundogoruhuzyou.html",
+      "title": "福岡市 久山グラウンドゴルフ場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +36,165 @@
       "pdf_url": "https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/documents/R7.9hisayamaGG.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "久山グラウンドゴルフ場",
+      "address": "福岡県糟屋郡久山町大字山田1431番の1",
+      "phone": "092-976-3135",
+      "inquiry_dept": "久山グラウンドゴルフ場管理事務所",
+      "inquiry_phone": "092-976-3135",
+      "usage_note": "Aコース・Bコース各8ホール。無料(福岡市民、久山町民以外は利用不可)。4〜9月9:00-18:00、10〜3月9:00-17:00。休場日:毎週月曜日(祝日の場合は次の平日)・年末年始。6名以下は予約不要、7名以上は申込",
+      "gg_evidence": "グラウンドゴルフ場(Aコース、Bコース 各8ホール)",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/hisayamaguraundogoruhuzyou.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西戸崎近隣公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "テニスコート、グラウンドゴルフ場、子ども相撲土俵などがある。遊歩道が",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "冷泉公園",
+      "address": "冷泉町7丁目",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンド部分は、地域のグラウンドゴルフや運動会等に活用されてい",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "みどりが丘公園",
+      "address": "みどりが丘3丁目",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "球技はもちろん、平日には近隣住民がグラウンドゴルフやウォーキングを",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "女牛池公園",
+      "address": "新和町",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフやソフトボール、サッカーなど幅広く利用出来る。",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "鹿助公園",
+      "address": "西長住2丁目",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "しめる。ソフトボールやグラウンドゴルフなどが行われるグラウンドもある。",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "長丘中公園",
+      "address": "長丘3丁目",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "平日はグラウンドゴルフや小さな子どもが砂場や遊具で遊んでいる。ネッ",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "八良ヶ浦池、ふれあい広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ウンドゴルフやサッカーなどが出来る。",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "高木東公園",
+      "address": "高木3丁目",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "老人クラブのグラウンドゴルフが行われており、週末はたくさんの子ども",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "内野中央公園",
+      "address": "内野3丁目",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドではソフトボールの練習やグラウンドゴルフなどが頻繁に行わ",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "豊浜団地の中にある中央公園",
+      "address": "豊浜1・2丁目",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフやちょっとした球技が出",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "城原南公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフやサッカーなどができる、小さい子から高齢者まで楽し",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "山ノ鼻古墳公園",
+      "address": "徳永北",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ラウンドゴルフやサッカーなどが楽しめる。散歩をするのに最適な古墳が",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "confidence": "low"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "note": "URLに201207とあり発行年が本文にない。区ごとの表が崩れており、公園がどの区か確定できないため、住所は本文の町名(丁目)のみを書いた。公園での『行われている』という利用の紹介で、GG専用施設は西戸崎近隣公園のみ"
+    },
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
+      "note": "八良ヶ浦池、ふれあい広場と山ノ鼻古墳公園は『グラウンドゴルフ』が行をまたいで切れているため、引用は切れた後半部分"
+    },
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/hisayamaguraundogoruhuzyou.html",
+      "note": "久山グラウンドゴルフ場は福岡市が設置した久山町(糟屋郡)にある施設。ページ更新日2024年9月2日"
+    }
+  ]
 }

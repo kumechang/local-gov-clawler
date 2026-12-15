@@ -1,0 +1,46 @@
+{
+  "municipality_code": "43211",
+  "municipality_name": "宇土市",
+  "documents": [
+    {
+      "pdf_url": "https://uto-sc.jp/school.php",
+      "title": "開催教室|うとスポーツクラブ|宇土市 総合型地域スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "運動公園グラウンド(宇土市)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "うとスポーツクラブのグラウンドゴルフサークルの会場。毎週金曜9:00(4月~11月) 13:30(12月~3月)",
+      "gg_evidence": "会場 | 運動公園グラウンド 種目費 | 1,000円/年 グラウンドゴルフで元気に!",
+      "pdf_url": "https://uto-sc.jp/school.php",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "うとスポーツクラブ グラウンドゴルフ(サークル)",
+      "org_kind": "その他",
+      "activity_place": "運動公園グラウンド",
+      "activity_schedule": "毎週金曜9:00(4月~11月) 13:30(12月~3月)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ 般 対象 | 一般(60歳~) 開催時間 | 毎週金曜9:00(4月~11月) 13:30(12月~3月)",
+      "pdf_url": "https://uto-sc.jp/school.php",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://uto-sc.jp/school.php",
+      "note": "総合型地域スポーツクラブ内のサークル(対象は一般60歳~、種目費1,000円/年)。org_kind は該当が無くその他とした。"
+    }
+  ]
+}

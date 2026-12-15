@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takasago.lg.jp/material/files/group/20/sc21.pdf",
+      "title": "「スポーツクラブ21ひょうご」高砂市各地区会員募集",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -26,5 +33,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.takasago.lg.jp/material/files/group/20/sc21.pdf",
+      "note": "地区別の種目表だが、表が崩れて地区名と種目の対応が確定できない。連絡先は個人(会長)の電話のため記載しない。行にしていない(GGを種目に持つ地区が複数ある)"
+    }
+  ]
 }

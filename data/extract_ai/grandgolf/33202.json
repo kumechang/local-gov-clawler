@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/084/shisetuseibikeikaku_ver2.pdf",
+      "title": "倉敷市スポーツ施設整備計画(個別施設計画)(令和5年度から令和14年度)",
+      "relevant": false,
+      "skip_reason": "施設整備計画。施設一覧・劣化度・整備費の表にグラウンド・ゴルフ場の名が出るだけ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "http://www.k-sports.or.jp/facilities/28089",
+      "title": "倉敷市グラウンド・ゴルフ場 | 倉敷市スポーツ情報サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -53,9 +67,25 @@
       "pdf_url": "https://www.city.kurashiki.okayama.jp/culture/sports/1005100/1005102.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "倉敷市グラウンド・ゴルフ場",
+      "address": "岡山県倉敷市有城570番地3",
+      "phone": "086-428-5625",
+      "inquiry_dept": "倉敷市グラウンド・ゴルフ場管理棟",
+      "inquiry_phone": "086-428-5625",
+      "usage_note": "天然芝4コース(1コースにつき8ホール)。受付時間 4月~9月 7:00~17:00、10月~3月 8:30~17:00。個人使用 一般・大学生 市内300円/市外500円(1人1日)、年間パスポート 市内8,000円/市外15,000円。専用使用 1コース1日 市内12,500円/市外25,000円。クラブ・ボール貸出は無料",
+      "gg_evidence": "お問合せ先 | 倉敷市グラウンド・ゴルフ場管理棟",
+      "pdf_url": "http://www.k-sports.or.jp/facilities/28089",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "http://www.k-sports.or.jp/facilities/28089",
+      "note": "ページ内のお知らせ(令和6年度パスポート年間利用表彰式、開場時間変更、年末年始)は日付・会場を含む開催案内ではないためイベントにしていない"
+    }
+  ]
 }

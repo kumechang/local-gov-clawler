@@ -1,0 +1,188 @@
+{
+  "municipality_code": "28214",
+  "municipality_name": "宝塚市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "title": "あなたの街のスポーツクラブ21|宝塚市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "スポーツクラブ21西谷",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "登山、健康体操、ゲートボール、バレーボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21宝塚",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "卓球、グラウンドゴルフ、新体操、空手道",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21美座",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "野球、バレーボール、グラウンドゴルフ、サッカー、卓球",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21仁川",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "サッカー、バスケットボール、グラウンドゴルフ、少年野球",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21長尾南",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "健康体操、グラウンドゴルフ、バドミントン、キンボール",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21すみれガ丘",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "グラウンドゴルフ、卓球、バドミントン、硬式テニス、ハイキング",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21ゆずり葉",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "バレーボール、グラウンドゴルフ、空手道、ハイキング、卓球",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21売布",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "少年野球、卓球、グラウンドゴルフ、バドミントン",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21高小",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "ボッチャ、5×5ビンゴ、空手道、カローリング、フライングディスク、ふうせんバレー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21丸橋",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "グラウンドゴルフ、太極柔力球、バドミントン、スローイングビンゴ",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21長尾",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "バドミントン、キャッチボール、グラウンドゴルフ、スローイングビンゴ",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21すえなり",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "グラウンドゴルフ、カローリング、室内ペタンク、卓球、バドミントン",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21良元",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "卓球、健康体操、ディスコン、グラウンドゴルフ、ハイキング",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21西山",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "コーラス、グラウンドゴルフ、スナッグゴルフ",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21光明",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0797-77-9117",
+      "evidence": "卓球、グラウンドゴルフ、バドミントン",
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html",
+      "note": "地区スポーツクラブ21の「主な活動内容」にグラウンドゴルフがある15クラブを団体として記載。活動場所・日時は本文になく空。各クラブの連絡先は「スポーツ振興課にお問い合わせください」とあり、課の電話を記載"
+    }
+  ]
+}

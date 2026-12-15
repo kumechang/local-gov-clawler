@@ -1,0 +1,43 @@
+{
+  "municipality_code": "28100",
+  "municipality_name": "神戸市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf",
+      "title": "2026年度 第97回 神戸市生涯体育大学募集要項",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "神戸市生涯体育大学(グラウンドゴルフ講座)",
+      "event_kind": "教室",
+      "date_text": "※1)9月18日(金)が天候不良等で中止の場合には、予備日は10月9日(金)です。",
+      "date_start": "2026-09-18",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "神戸市",
+      "target": "60歳以上で受講可能な神戸市民(2026年9月8日時点)",
+      "fee": "5,000円(全講座分 開閉講式も含む)",
+      "entry": "Web申込(QRコード)またはハガキ",
+      "deadline": "2026年7月24日(金)21:00まで(ハガキは消印有効)",
+      "contact_dept": "神戸市生涯学習支援センター(コミスタこうべ)",
+      "contact_phone": "078-251-4731",
+      "evidence": "グラウンドゴルフ※1",
+      "pdf_url": "https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf",
+      "confidence": "low"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf",
+      "note": "全11講座の1科目(9種目の入門体験)。表が崩れており、グラウンドゴルフの会場(三菱重工和田グラウンド/中央体育館のどちらか)と、講座番号・月日の対応は確定できないため venue は空。9月18日は※1(グラウンドゴルフ※1)の予備日注記から読み取った。同窓会のグラウンドゴルフ部は活動場所・日の記載がなく団体の行にしていない"
+    }
+  ]
+}

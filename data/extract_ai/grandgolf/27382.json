@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf",
+      "title": "第50回河南町総合スポーツ大会実施要項",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -36,7 +43,45 @@
       "note": ""
     }
   ],
-  "events": [],
-  "organizations": [],
-  "unsure": []
+  "events": [
+    {
+      "event_name": "第50回河南町総合スポーツ大会 グラウンド・ゴルフの部",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年9月10日(木)午前9時00分 開始 9月17日(木)予備日",
+      "date_start": "2026-09-10",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "河南町立総合運動場 野球場",
+      "organizer": "河南町・河南町教育委員会(主管 河南町グラウンド・ゴルフ連盟)",
+      "target": "河南町在住・在勤者、河南町グラウンド・ゴルフ連盟登録者",
+      "fee": "1人300円(当日徴収)",
+      "entry": "グラウンド・ゴルフ連盟またはぷくぷくドームへ申し込み",
+      "deadline": "8月20日(木)まで(令和8年)",
+      "contact_dept": "ぷくぷくドーム",
+      "contact_phone": "93-8866",
+      "evidence": "グ ラ ウ ン ド ・ ゴ ル フ の 部",
+      "pdf_url": "https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "河南町グラウンド・ゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3.主 管 河南町グラウンド・ゴルフ連盟",
+      "pdf_url": "https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf",
+      "note": "グラウンド・ゴルフの部は連盟の担当者名・電話が個人の連絡先のため省略。ぷくぷくドームの電話は市外局番が本文にない"
+    }
+  ]
 }

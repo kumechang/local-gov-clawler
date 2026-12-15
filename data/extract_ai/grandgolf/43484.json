@@ -1,0 +1,43 @@
+{
+  "municipality_code": "43484",
+  "municipality_name": "津奈木町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.tsunagi.lg.jp/page3737.html",
+      "title": "南興 K.K 杯グランドゴルフ大会 / 津奈木町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "南興K.K.杯グランドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月5日(日曜日)",
+      "date_start": "2023-03-05",
+      "date_end": "",
+      "fiscal_year": "2022",
+      "period": "期間外",
+      "venue": "平国総合グラウンド",
+      "organizer": "たっしゃか塾の協力",
+      "target": "平国グランドゴルフ同好会の会員など34人が参加",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3月5日(日曜日)、平国総合グラウンドで南興 K.K. 杯グランドゴルフ大会が開かれました。",
+      "pdf_url": "https://www.town.tsunagi.lg.jp/page3737.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.tsunagi.lg.jp/page3737.html",
+      "note": "年は最終更新日2023年3月7日と3月5日が日曜で一致することから2023年。平国グランドゴルフ同好会は参加者として出るのみで活動場所・日が不明のため団体行にしない。主催者は本文に明記が無い(たっしゃか塾は協力)。"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "municipality_code": "27227",
+  "municipality_name": "東大阪市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000013360.html",
+      "title": "荒本老人センター | 東大阪市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "荒本老人センター グラウンドゴルフ同好会",
+      "org_kind": "同好会",
+      "activity_place": "東大阪市立荒本老人センター",
+      "activity_schedule": "月曜日(午前) 水曜日(午前) 金曜日(午前)",
+      "contact_dept": "東大阪市福祉部 荒本老人センター",
+      "contact_phone": "06(6788)2214",
+      "evidence": "グラウンドゴルフ | 月曜日(午前) 水曜日(午前) 金曜日(午前)",
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000013360.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000013360.html",
+      "note": "年間行事の文化祭(競技の部にグラウンドゴルフ)は日付・会場が書かれておらず行にしていない。同好会の活動場所は施設ページの記載から荒本老人センターとした(表中に場所の明記はない)"
+    }
+  ]
+}

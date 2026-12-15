@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000000662.html",
+      "title": "スポーツクラブ21神河 | 兵庫県神河町",
+      "relevant": false,
+      "skip_reason": "クラブごとの活動種目一覧に名前が出るだけで、場所・日時が無い",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -26,5 +33,10 @@
       "note": "2026年度施設使用割振表"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000000662.html",
+      "note": "SC21あわが・おおやま・おちだに・作新・てらまえ・かみおだ・みなみおだの活動種目にグランドゴルフがあるが、活動場所・日は本文に無い(2018年更新)"
+    }
+  ]
 }

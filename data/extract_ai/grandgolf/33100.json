@@ -15,6 +15,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-8-0-0-0-0-0-0.html",
+      "title": "グラウンドゴルフ場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041460.html",
+      "title": "建部町総合スポーツセンター | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "title": "その他(フットサル、パークゴルフ場など) | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-0-0-0-0-0-0-0.html",
+      "title": "施設種別から選ぶ | 岡山市",
+      "relevant": false,
+      "skip_reason": "施設種別のカテゴリ一覧のみで、場所・施設の個別情報なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -77,9 +105,102 @@
       "pdf_url": "https://www.city.okayama.jp/life/0000041450.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "健康みつ21公園 多目的広場",
+      "address": "岡山市北区御津伊田地内",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "多目的広場(硬式・軟式野球場/ソフトボール/サッカー/グラウンドゴルフ)",
+      "gg_evidence": "硬式・軟式野球場/ソフトボール/サッカー/グラウンドゴルフ",
+      "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-8-0-0-0-0-0-0.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "建部町総合スポーツセンター",
+      "address": "岡山市北区建部町川口11番地先",
+      "phone": "086-722-1661",
+      "inquiry_dept": "建部町B&G海洋センター管理事務所",
+      "inquiry_phone": "086-722-1661",
+      "usage_note": "グラウンドゴルフ場 8コース(芝生・起伏あり)。開館時間 午前9時から午後7時。休館日 毎週月曜日(月曜が祝日の場合は開場し翌日休館)、祝日の翌日、年末年始(12月29日から1月3日)",
+      "gg_evidence": "ソフトボール(2面)、グラウンドゴルフ",
+      "pdf_url": "https://www.city.okayama.jp/life/0000041460.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "承芳ふれあい広場グラウンドゴルフ場",
+      "address": "北区御津紙工2222-1",
+      "phone": "086-726-0010",
+      "inquiry_dept": "承芳交流館",
+      "inquiry_phone": "086-726-0010",
+      "usage_note": "",
+      "gg_evidence": "承芳ふれあい広場グラウンドゴルフ場(グラウンドゴルフ) | 北区御津紙工2222-1 | 承芳交流館 | 086-726-0010",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "津島スポーツ広場",
+      "address": "北区津島本町1883-1",
+      "phone": "086-803-1656",
+      "inquiry_dept": "北区役所総務・地域振興課(平日のみ)",
+      "inquiry_phone": "086-803-1656",
+      "usage_note": "",
+      "gg_evidence": "津島スポーツ広場(グラウンドゴルフ、ゲートボール) | 北区津島本町1883-1 | 北区役所総務・地域振興課(平日のみ) | 086-803-1656",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "吉備の中山スポーツ広場",
+      "address": "北区西花尻1325-13",
+      "phone": "086-803-1656",
+      "inquiry_dept": "北区役所総務・地域振興課(平日のみ)",
+      "inquiry_phone": "086-803-1656",
+      "usage_note": "",
+      "gg_evidence": "吉備の中山スポーツ広場(グラウンドゴルフ、ゲートボール) | 北区西花尻1325-13 | 北区役所総務・地域振興課(平日のみ) | 086-803-1656",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "福谷スポーツ広場",
+      "address": "北区東山内1295",
+      "phone": "086-295-1111",
+      "inquiry_dept": "足守地域センター(平日のみ)",
+      "inquiry_phone": "086-295-1111",
+      "usage_note": "",
+      "gg_evidence": "福谷スポーツ広場(グラウンドゴルフ) | 北区東山内1295 | 足守地域センター(平日のみ) | 086-295-1111",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "御津グラウンドゴルフ場",
+      "address": "北区御津宇垣1227-2",
+      "phone": "086-724-1111",
+      "inquiry_dept": "御津グラウンドゴルフ場クラブハウス",
+      "inquiry_phone": "086-724-1111",
+      "usage_note": "",
+      "gg_evidence": "御津グラウンドゴルフ場(グラウンドゴルフ) | 北区御津宇垣1227-2 | 御津グラウンドゴルフ場クラブハウス | 086-724-1111",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "百間川緑地グラウンドゴルフ場",
+      "address": "中区米田",
+      "phone": "086-273-2453",
+      "inquiry_dept": "百間川緑地管理事務所 (操山公園里山センター内)",
+      "inquiry_phone": "086-273-2453",
+      "usage_note": "",
+      "gg_evidence": "百間川緑地グラウンドゴルフ場(グラウンドゴルフ) | 中区米田 | 百間川緑地管理事務所 (操山公園里山センター内) | 086-273-2453",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-8-0-0-0-0-0-0.html",
+      "note": "一覧ページでは施設名・住所・種別が別行に並ぶため、健康みつ21公園のGG利用は『多目的広場』の項目として読み取り medium。承芳ふれあい広場・御津グラウンドゴルフ場の『専用グランドゴルフコース』は表の行(その他の施設ページ)を根拠にした"
+    }
+  ]
 }

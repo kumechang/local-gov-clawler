@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
+      "title": "使用料と施設概要について (PDF形式、593.91KB)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000000053.html",
+      "title": "稲美中央公園 | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,9 +48,69 @@
       "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000000406.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "中央公園多目的グラウンド",
+      "address": "稲美町国安1287-3",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ2面。施設内容欄の記載。表の段組みが崩れているため施設との対応は要確認",
+      "gg_evidence": "グラウンドゴルフ2面",
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "大沢池スポーツ公園グラウンド",
+      "address": "稲美町中一色280",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ1面。施設内容欄の記載。表の段組みが崩れているため施設との対応は要確認",
+      "gg_evidence": "グラウンドゴルフ1面",
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "鳴ヶ岡グラウンド",
+      "address": "稲美町加古8407",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ1面。施設内容欄の記載。表の段組みが崩れているため施設との対応は要確認",
+      "gg_evidence": "グラウンドゴルフ1面",
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "サン・スポーツランドいなみ",
+      "address": "稲美町岡1840-2",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ2面。施設内容欄の記載。表の段組みが崩れているため施設との対応は要確認",
+      "gg_evidence": "グラウンドゴルフ2面",
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "万葉森林浴グラウンドゴルフ場",
+      "address": "稲美中央公園内(兵庫県加古郡稲美町国安1287番地の3)",
+      "phone": "",
+      "inquiry_dept": "稲美町公園管理事務所",
+      "inquiry_phone": "079-492-9006",
+      "usage_note": "指定管理者 公益社団法人加古郡広域シルバー人材センター。グラウンドゴルフの予約に関する案内あり",
+      "gg_evidence": "公園内に万葉森林浴グラウンドゴルフ場があります。",
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000000053.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
+      "note": "OCRで施設ごとの段組みが崩れており、グラウンドゴルフの面数と施設の対応は推定(配置順から)。料金も施設との対応が確定できないため空"
+    }
+  ]
 }

@@ -1,0 +1,24 @@
+{
+  "municipality_code": "43404",
+  "municipality_name": "菊陽町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kikuyo.lg.jp/kiji0034625/3_4625_18867_up_3vte44p0.pdf",
+      "title": "貸出スポーツ用具一覧",
+      "relevant": false,
+      "skip_reason": "貸出用具の備品一覧(施設・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.kikuyo.lg.jp/kiji0034750/3_4750_17832_up_vcp6u8d7.pdf",
+      "title": "スポーツにおける暴力・ハラスメント等相談窓口一覧",
+      "relevant": false,
+      "skip_reason": "競技団体の相談窓口一覧(全国組織の連絡先のみ)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

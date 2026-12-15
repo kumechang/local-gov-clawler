@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2683.html",
+      "title": "清音ふるさとふれあい広場_利用案内 - 総社市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,6 +41,17 @@
       "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2686.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "清音ふるさとふれあい広場 グラウンドゴルフ場",
+      "address": "清音三因1017-4",
+      "phone": "0866-94-3030",
+      "inquiry_dept": "総社市 スポーツ振興課",
+      "inquiry_phone": "0866-92-8367",
+      "usage_note": "8ホール(グラウンドゴルフ場)。利用時間 午前9時から午後7時まで。申込は総社市施設予約システム",
+      "gg_evidence": "グラウンドゴルフ場、ミニゴルフ場、ペタンク広場、野外炊事場 | 午前9時から午後7時まで",
+      "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2683.html",
+      "confidence": "high"
     }
   ],
   "events": [],

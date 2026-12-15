@@ -1,0 +1,92 @@
+{
+  "municipality_code": "28207",
+  "municipality_name": "伊丹市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
+      "title": "令和8年度学校施設開放一覧(令和8年11月更新)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/bunka_sports/1/39600.html",
+      "title": "ニュースポーツ用具の貸出について/伊丹市",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内(GGは用具名のみ。場所・日時なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sonotakoumoku/newsports/1386813001178.html",
+      "title": "ニュースポーツ用具の貸出について/伊丹市",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内(同内容の別URL。GGは用具名のみ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386751702714.html",
+      "title": "伊丹市スポーツクラブ21活動状況",
+      "relevant": false,
+      "skip_reason": "更新日2021年(過去の資料)",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフクラブ",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "土9~11",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3 グラウンドゴルフクラブ ○ グラウンドゴルフ 土9~11",
+      "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンドゴルフ同好会",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "月・木16~17:30",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3 グラウンドゴルフ同好会 〇 グラウンドゴルフ 月・木16~17:30",
+      "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンドゴルフ",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "第2・4土午前中",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "11 グラウンドゴルフ ○ グラウンドゴルフ 第2・4土午前中",
+      "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "SC21グランドゴルフ",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "第1・3土9~12",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "9 SC21グランドゴルフ 〇 グラウンドゴルフ 第1・3土9~12",
+      "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
+      "note": "学校施設開放の登録団体一覧。学校名が縦書きで別に並び、各団体がどの小・中学校の開放かが本文から確定できないため、団体の活動場所は空にした(GG団体4件:土9~11、月・木16~17:30、第2・4土午前中、第1・3土9~12)"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
+      "note": "「ニュースポーツ(スポンジボールテニス・グラウンドゴルフ) 土9:30~11:30」は複数種目の団体のため行にしなかった。末尾の「2 つくし会 〇 / 1グラウンドゴルフ」は表が崩れて対応が確定できない"
+    }
+  ]
+}

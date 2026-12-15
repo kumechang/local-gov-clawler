@@ -1,0 +1,17 @@
+{
+  "municipality_code": "44207",
+  "municipality_name": "津久見市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/7/12562.html",
+      "title": "子どもたちのために グラウンド・ゴルフ協会から贈呈 - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2019年のマット贈呈の記事で、場所・日時の案内なし(過去)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

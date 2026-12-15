@@ -1,0 +1,36 @@
+{
+  "municipality_code": "35211",
+  "municipality_name": "長門市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nagato.yamaguchi.jp/soshiki/73/17920.html",
+      "title": "ながとスポーツ公園 - 長門市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagato.yamaguchi.jp/soshiki/42/1388.html",
+      "title": "令和3年度三隅スポーツ振興会事業|三隅公民館",
+      "relevant": false,
+      "skip_reason": "過去(2022年)の大会延期のお知らせ",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "ながとスポーツ公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "ながとスポーツ公園管理棟・長門市スポーツ協会",
+      "inquiry_phone": "0837-22-1807 / 0837-22-3540",
+      "usage_note": "8ホール×2コース。使用料 1人1回200円、回数券11枚綴り2,000円、占用使用1回4,000円(20人以上の団体)、1回は4時間が上限",
+      "gg_evidence": "園内にはサッカー等ができる多目的広場、ジョギングコース、グラウンドゴルフコースを整備しています。",
+      "pdf_url": "https://www.city.nagato.yamaguchi.jp/soshiki/73/17920.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

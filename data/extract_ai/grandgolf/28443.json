@@ -1,0 +1,22 @@
+{
+  "municipality_code": "28443",
+  "municipality_name": "福崎町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000002954.html",
+      "title": "スポーツクラブ | 福崎町",
+      "relevant": false,
+      "skip_reason": "小学校区スポーツクラブの種目一覧に名前が出るだけで、場所・日時が無い",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000002954.html",
+      "note": "スポーツネットワークUS(福崎小学校校区)・田原スポーツクラブ・八千種スポーツクラブの活動種目にグラウンドゴルフがあるが、活動場所・日は活動予定表(Word)にあり本文に無い"
+    }
+  ]
+}
