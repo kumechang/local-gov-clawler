@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       prefecture:
-        description: 対象の都道府県名(例 東京都)。空なら全国(パイロットが済むまで空にしない)
+        description: 対象の都道府県名(例 東京都)。全国は「全国」と書く(空にすると既定の東京都になる)
         default: 東京都
       keywords:
         description: ワードの設定名(config/keywords/<名前>.json)。空白区切りで複数
@@ -77,7 +77,7 @@ jobs:
           kws=()
           for k in $KEYWORDS; do kws+=("config/keywords/$k.json"); done
           args=(facility-survey --keywords "${kws[@]}" --route "$ROUTE" --shard "$SHARD/$TOTAL" --out out/facility_sites --classes $CLASSES)
-          if [ -n "$PREFECTURE" ]; then args+=(--prefecture "$PREFECTURE"); fi
+          if [ -n "$PREFECTURE" ] && [ "$PREFECTURE" != "全国" ]; then args+=(--prefecture "$PREFECTURE"); fi
           localgov-crawler "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
