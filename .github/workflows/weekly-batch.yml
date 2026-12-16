@@ -34,6 +34,11 @@ jobs:
       count: ${{ steps.p.outputs.count }}
       week: ${{ steps.p.outputs.week }}
       matrix: ${{ steps.p.outputs.matrix }}
+      fs_enabled: ${{ steps.p.outputs.fs_enabled }}
+      fs_route: ${{ steps.p.outputs.fs_route }}
+      fs_keywords: ${{ steps.p.outputs.fs_keywords }}
+      fs_classes: ${{ steps.p.outputs.fs_classes }}
+      fs_shards: ${{ steps.p.outputs.fs_shards }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -67,6 +72,23 @@ jobs:
       event_max_pages: ${{ matrix.event_max_pages }}
       extras: ${{ matrix.extras }}
       has_extras: ${{ matrix.has_extras }}
+    permissions:
+      contents: write
+
+  # 体育施設の公式サイト(D-186〜)。県ごとの調査・詳細の取り出しがすべて終わったあと(外部リンクの記録が出そろってから)に、台帳を作り直して全国を巡回する。
+  # 役所サイトの巡回とは別の段(同じホストを同時に取らない。1ホスト=1シャード)。config/weekly_batch.json の facility_sites.enabled が true のときだけ動く
+  facility_sites:
+    needs: [plan, prefecture]
+    if: ${{ !cancelled() && needs.plan.outputs.count != '0' && needs.plan.outputs.fs_enabled != '' && inputs.details_only == '' }}
+    uses: ./.github/workflows/facility-sites.yml
+    with:
+      prefecture: 全国
+      keywords: ${{ needs.plan.outputs.fs_keywords }}
+      route: ${{ needs.plan.outputs.fs_route }}
+      shards: ${{ needs.plan.outputs.fs_shards }}
+      classes: ${{ needs.plan.outputs.fs_classes }}
+      rebuild_registry: "1"
+      commit_results: true
     permissions:
       contents: write
 

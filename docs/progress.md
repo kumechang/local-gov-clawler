@@ -315,3 +315,13 @@
 - [x] 体育施設サイトの台帳とホスト単位の巡回を実装(D-187): 外部リンクの記録・全国組織ホストの除外・`facility-registry`/`facility-survey`/`-merge`/`-compliance`/`-export`・workflow `facility-sites.yml`。テスト223件通過
 - [ ] ユーザー作業: PRのマージ後、Actions『facility-sites』を手動実行(prefecture=東京都、route=pilot_tokyo、commit_results=on)。結果は基準 P-1〜P-8(`docs/reports/facility-sites-plan.md`)で判定して報告する
 - [ ] 12/18の週次バッチで `external_links` が入るか確認し、台帳を作り直す(`facility-registry`)。全国へ広げるかはパイロットの結果を見てユーザーが判断
+- [x] 体育施設サイトの東京都パイロットを実行・判定(D-191、`docs/reports/facility-sites-pilot-tokyo-result.md`): 取得ルールの基準は達成。ワードのあったページ21・新しいページ12・新しいホスト5。自治体の発見は増えず
+- [ ] ユーザー判断待ち: 全国へ広げるか(12/18後の台帳作り直し→全国を手動で1回、など)
+- [ ] ユーザー確認待ち: `data/facility_sites/pilot_tokyo/sites.csv`(体育施設サイトか)と、ワードがあったページ10件(P-3・P-4b)
+- [x] ユーザー判断: 12/18後に台帳を直して全国を1回試す(D-192)。直し3点(403で停止・robots_error・workflowの rebuild_registry/classes)を実装、テスト244件通過
+- [ ] 12/18(金)20:37 JSTの週次バッチが終わったら、facility-sites を全国・rebuild_registry つきで1回実行し、P-1〜P-7で判定して報告(土曜午後以降に確認)
+- [x] 体育施設サイトの全国の試し1回目(D-194、`docs/reports/facility-sites-national-trial-result.md`): 649ホスト・ワードがあったページ392・新しいページ234。取得ルールの基準は達成
+- [ ] ユーザー判断待ち: 週次バッチへの組み込み、協会の追加、12/18後の台帳の作り直し
+- [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
+- [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
+- [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)

@@ -1,12 +1,43 @@
 name: facility-sites
-# 体育施設の公式サイト(指定管理者のサイトを含む)の巡回(D-186)。手動実行(workflow_dispatch)だけ。パイロットは東京都。
+# 体育施設の公式サイト(指定管理者のサイトを含む)の巡回(D-186)。手動実行(workflow_dispatch)と、週次バッチからの呼び出し(workflow_call)。
+# 週次バッチ(weekly-batch.yml)からも workflow_call で呼ばれる(config/weekly_batch.json の facility_sites.enabled)。
 # 台帳(data/facility_sites/registry.json)の施設・運営者のサイトを、ホスト単位で巡回する。1ホストは1つのジョブだけが取る(シャードはホスト名のハッシュ)。
 # 取得ルールは役所サイトの調査と同じ(ロボットファイルのDisallowは取得しない・1ホスト1リクエスト/秒以下・予約/ログインには入らない・HTML原本は保存しない)。
 on:
+  workflow_call:
+    inputs:
+      prefecture:
+        description: 対象の都道府県名(例 東京都)。全国は「全国」と書く(空にすると既定の東京都になる)
+        type: string
+        default: 東京都
+      keywords:
+        description: ワードの設定名(config/keywords/<名前>.json)。空白区切りで複数
+        type: string
+        default: grandgolf
+      route:
+        description: この実行のラベル。結果の保存先(data/facility_sites/<route>/)になる
+        type: string
+        default: pilot_tokyo
+      shards:
+        description: シャード数(ホスト名のハッシュで分ける)
+        type: string
+        default: "1"
+      classes:
+        description: 巡回する台帳のクラス(空白区切り。facility operator association)
+        type: string
+        default: "facility operator"
+      rebuild_registry:
+        description: 空でなければ、巡回の前に台帳を保存済みの調査から作り直す(ネットワークは使わない)。結果のコミットに台帳も入れる
+        type: string
+        default: ""
+      commit_results:
+        description: 結果をこのブランチへコミットする
+        type: boolean
+        default: false
   workflow_dispatch:
     inputs:
       prefecture:
-        description: 対象の都道府県名(例 東京都)。空なら全国(パイロットが済むまで空にしない)
+        description: 対象の都道府県名(例 東京都)。全国は「全国」と書く(空にすると既定の東京都になる)
         default: 東京都
       keywords:
         description: ワードの設定名(config/keywords/<名前>.json)。空白区切りで複数
@@ -17,6 +48,12 @@ on:
       shards:
         description: シャード数(ホスト名のハッシュで分ける)
         default: "1"
+      classes:
+        description: 巡回する台帳のクラス(空白区切り。facility operator association)
+        default: "facility operator"
+      rebuild_registry:
+        description: 空でなければ、巡回の前に台帳を保存済みの調査から作り直す(ネットワークは使わない)。結果のコミットに台帳も入れる
+        default: ""
       commit_results:
         description: 結果をこのブランチへコミットする
         type: boolean
@@ -52,22 +89,28 @@ jobs:
         shard: ${{ fromJSON(needs.plan.outputs.shards) }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # 週次の中では、県ごとの調査がコミットした最新の結果を使う
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -e .
+      - name: rebuild registry
+        if: ${{ inputs.rebuild_registry != '' }}
+        run: localgov-crawler facility-registry --keyword grandgolf --routes-file config/survey_sets/weekly_facility.json
       - name: facility-survey
         env:
           PREFECTURE: ${{ inputs.prefecture }}
           KEYWORDS: ${{ inputs.keywords }}
+          CLASSES: ${{ inputs.classes }}
           ROUTE: ${{ inputs.route }}
           TOTAL: ${{ inputs.shards }}
           SHARD: ${{ matrix.shard }}
         run: |
           kws=()
           for k in $KEYWORDS; do kws+=("config/keywords/$k.json"); done
-          args=(facility-survey --keywords "${kws[@]}" --route "$ROUTE" --shard "$SHARD/$TOTAL" --out out/facility_sites)
-          if [ -n "$PREFECTURE" ]; then args+=(--prefecture "$PREFECTURE"); fi
+          args=(facility-survey --keywords "${kws[@]}" --route "$ROUTE" --shard "$SHARD/$TOTAL" --out out/facility_sites --classes $CLASSES)
+          if [ -n "$PREFECTURE" ] && [ "$PREFECTURE" != "全国" ]; then args+=(--prefecture "$PREFECTURE"); fi
           localgov-crawler "${args[@]}"
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
@@ -84,6 +127,8 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # 週次の中では、県ごとの調査がコミットした最新の結果を使う
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -93,6 +138,9 @@ jobs:
           pattern: facility-sites-${{ inputs.route }}-*
           path: collected
           merge-multiple: true
+      - name: rebuild registry
+        if: ${{ inputs.rebuild_registry != '' }}
+        run: localgov-crawler facility-registry --keyword grandgolf --routes-file config/survey_sets/weekly_facility.json
       - name: merge and summarize
         env:
           ROUTE: ${{ inputs.route }}
