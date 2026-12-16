@@ -638,7 +638,7 @@ def test_save_text_is_wired_to_weekly_surveys():
     survey = (root / ".github/workflows/survey.yml").read_text(encoding="utf-8")
     assert "--save-text" in survey and "SAVE_TEXT" in survey
     batch = (root / ".github/workflows/weekly-batch.yml").read_text(encoding="utf-8")
-    assert batch.count("page-index --keyword grandgolf") == 2  # 主のワードは調査・イベント探索の2回。追加のワード(D-188)は別の段階で、keyword を変数で渡す
+    assert batch.count("page-index --keyword grandgolf") == 2  # 主のワードは調査・イベント探索の2回。追加のワード(D-189)は別の段階で、keyword を変数で渡す
     assert batch.count('page-index --keyword "$kw"') == 1
 
 
@@ -769,7 +769,7 @@ def test_robots_error_is_recorded_when_unreachable():
     assert out["failure_class"] == "robots_unreachable" and out["robots_error"]
 
 
-# --- アルティメット(config/keywords/ultimate.json、D-187・D-188) ---
+# --- アルティメット(config/keywords/ultimate.json、D-188・D-189) ---
 
 ULT = Path(__file__).parent.parent / "config/keywords/ultimate.json"
 

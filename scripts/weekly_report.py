@@ -2,7 +2,7 @@
 
   python3 scripts/weekly_report.py --week 2026-11-07 --out data/summary/weekly/latest.md
   python3 scripts/weekly_report.py --list detail     # 施設・イベントの詳細のroute名を空白区切りで出す
-  python3 scripts/weekly_report.py --list extra-keywords                  # 追加のワード(D-188)の名前を空白区切りで出す
+  python3 scripts/weekly_report.py --list extra-keywords                  # 追加のワード(D-189)の名前を空白区切りで出す
   python3 scripts/weekly_report.py --list extra-routes --keyword ultimate # その追加のワードの調査のroute名
 """
 import argparse
@@ -22,7 +22,7 @@ def routes(cfg: dict, kind: str) -> list[str]:
 
 
 def extra_keywords(cfg: dict) -> list[dict]:
-    """動かす追加のワード(D-188)。計画(plan_weekly_batch)と同じ条件で選ぶ。"""
+    """動かす追加のワード(D-189)。計画(plan_weekly_batch)と同じ条件で選ぶ。"""
     from plan_weekly_batch import active_extras
     return active_extras(cfg)[0]
 
@@ -102,7 +102,7 @@ def compliance_section(c: dict, days: str = "") -> list[str]:
 
 
 def extra_section(cfg: dict, ex: dict, items: list, root: Path) -> list[str]:
-    """追加のワード(D-188)のレポート。調査だけ(施設・イベントの詳細は出さない)。対象の自治体数は、そのワードを回す県のぶんだけ。"""
+    """追加のワード(D-189)のレポート。調査だけ(施設・イベントの詳細は出さない)。対象の自治体数は、そのワードを回す県のぶんだけ。"""
     from localgov_crawler import survey as sv
     kw = ex["keyword"]
     slugs = extra_slugs_of(cfg, ex)
