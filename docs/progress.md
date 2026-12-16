@@ -305,3 +305,8 @@
 - [ ] 12/18の実行で確認: 週の増加(目標20MB以下、見込み約12MB)、chromiumの失敗の有無、`robots_error` の内訳、起動と終了の時刻(前倒しの効果)
 - [ ] 自治体マスターの `official_url` の見直し(dnsで届かない熊野町・喬木村。ネットワークに出られる環境で確認)
 
+- [x] 体育施設の公式サイトを巡回対象にする設計と数の見積もり(D-186、`docs/reports/facility-sites-plan.md`)。保存データでは体育施設らしい外部ホスト469・385自治体。例の2つ(小金井・上井草)は到達済み
+- [x] ユーザー判断: 台帳+東京都パイロットまで(目的=キーワードの情報を増やす、民間の指定管理者も含める)
+- [x] 体育施設サイトの台帳とホスト単位の巡回を実装(D-187): 外部リンクの記録・全国組織ホストの除外・`facility-registry`/`facility-survey`/`-merge`/`-compliance`/`-export`・workflow `facility-sites.yml`。テスト223件通過
+- [ ] ユーザー作業: PRのマージ後、Actions『facility-sites』を手動実行(prefecture=東京都、route=pilot_tokyo、commit_results=on)。結果は基準 P-1〜P-8(`docs/reports/facility-sites-plan.md`)で判定して報告する
+- [ ] 12/18の週次バッチで `external_links` が入るか確認し、台帳を作り直す(`facility-registry`)。全国へ広げるかはパイロットの結果を見てユーザーが判断

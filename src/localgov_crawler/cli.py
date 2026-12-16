@@ -286,6 +286,104 @@ def _routes_of(args) -> list[str]:
     return args.routes
 
 
+
+def _prefecture_code(master: str, arg: str | None) -> str:
+    """都道府県名または2桁コードから2桁コードを返す。空なら全国(空文字)。"""
+    if not arg:
+        return ""
+    if arg.isdigit():
+        return arg.zfill(2)
+    for m in mun.load(master):
+        if m.prefecture_name == arg:
+            return m.prefecture_code
+    raise SystemExit(f"都道府県が見つかりません: {arg}")
+
+
+def cmd_facility_registry(args) -> int:
+    """保存済みの調査から、体育施設サイトの台帳を作る(D-186)。ネットワークには接続しない。"""
+    from . import facility_sites as fs
+    from . import survey as sv
+    chosen: dict[str, dict] = {}
+    for route in _routes_of(args):
+        for s in sv.load_surveys(Path(args.surveys), args.keyword, route):
+            chosen.setdefault(s["municipality"]["code"], s)
+    reg = fs.build_registry(chosen[c] for c in sorted(chosen))
+    fs.write_registry(Path(args.out), reg)
+    crawl = [x for x in reg["sites"] if x["crawl"]]
+    print(f"台帳 {args.out}: 自治体{len(chosen)}の調査から、ホスト{len(reg['sites'])}(巡回する施設・運営者 {len(crawl)}、除外した全国組織など {reg['denied_hosts']})。内訳 {reg['by_class']}")
+    return 0
+
+
+def cmd_facility_survey(args) -> int:
+    """台帳の体育施設サイトを、ホスト単位で巡回する(D-186)。1ホストは1つの処理が順に取る(シャードはホスト名のハッシュ)ので、1ホスト1リクエスト/秒以下が全体で守れる。"""
+    from . import facility_sites as fs
+    from . import facility_survey as fv
+    from . import survey as sv
+    specs = [sv.KeywordSpec.load(k) for k in args.keywords]
+    reg = fs.load_registry(Path(args.registry))
+    pref = _prefecture_code(args.master, args.prefecture)
+    sites = fs.select_sites(reg, pref, _shard(args.shard) or (0, 1))
+    cfg = fv.SiteConfig(route=args.route, max_entries=args.max_entries, max_pages_per_entry=args.max_pages_per_entry, max_pages_per_host=args.max_pages_per_host, depth=args.depth)
+    proxy = os.environ.get("CRAWL_PROXY_URL") if args.use_proxy else None
+    contact = os.environ.get("CRAWLER_CONTACT", DEFAULT_CONTACT)
+    fetcher = Fetcher(user_agent=build_user_agent(contact), proxy=proxy, min_interval=args.interval)  # 全ホストで1つ。ホストごとの間隔を管理する
+    lock = threading.Lock()
+    counter = [0]
+
+    def work(site):
+        res = fv.survey_site(site, fetcher, specs, cfg)
+        fv.write_site(Path(args.out), res)
+        with lock:
+            counter[0] += 1
+            print(f"[{counter[0]}/{len(sites)}] {site['host']}: {res['outcome']} pages={len([p for p in res['pages'] if p.get('fetched')])} hit={res['hit_keywords']} {res['failure_class']}".strip(), flush=True)
+
+    try:
+        with ThreadPoolExecutor(max_workers=args.workers) as ex:  # ホストごとに1つのタスク(同じホストを同時に取らない)
+            for fut in as_completed([ex.submit(work, s) for s in sites]):
+                fut.result()
+    finally:
+        fetcher.close()
+    return 0
+
+
+def cmd_facility_merge(args) -> int:
+    from . import facility_survey as fv
+    n = fv.merge_tree(Path(args.src), Path(args.dst))
+    print(f"重ねた: 新規 {n['new']}、更新 {n['copied']}、変わらず(上書きしない) {n['unchanged']}、リクエスト記録(入れない) {n['skipped_requests']}")
+    return 0
+
+
+def cmd_facility_compliance(args) -> int:
+    """リクエストの記録(collected)から、ホスト単位で取得ルールの遵守を集計する(D-186。P-1・P-2)。"""
+    from . import facility_survey as fv
+    c = fv.compliance(Path(args.collected), args.route)
+    if not c["hosts"]:
+        print(f"compliance {args.route}: リクエストの記録が無いので集計しない")
+        return 0
+    c["surveyed_on"] = datetime.date.today().isoformat()
+    out = Path(args.out) / args.route
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "compliance.json").write_text(json.dumps(c, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"compliance {args.route}: ホスト{c['hosts']}、リクエスト{c['requests']}、間隔違反 {c['interval_violations']}/{c['timed_pairs']}、予約・ログインらしいURL {c['reservation_fetched']}")
+    return 0
+
+
+def cmd_facility_export(args) -> int:
+    """巡回した施設サイトの、ページの一覧(pages.csv)とホストの一覧(sites.csv。人が体育施設サイトかを確かめる欄つき)を書く。"""
+    from . import facility_survey as fv
+    sites = fv.load_sites(Path(args.sites), args.route)
+    out = Path(args.sites) / args.route
+    for name, rows in (("pages.csv", fv.page_rows(sites)), ("sites.csv", fv.site_rows(sites))):
+        if rows:
+            with open(out / name, "w", encoding="utf-8-sig", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+                w.writeheader()
+                w.writerows(rows)
+    found = [s for s in sites if s.get("found")]
+    print(f"施設サイト{len(sites)}、うちキーワードがあったサイト {len(found)}。ページ {len(fv.page_rows(sites))}行")
+    return 0
+
+
 def cmd_survey_export(args) -> int:
     """ワード調査の結果を、場所(施設)・イベント・その他のCSVに分けて書き出す。ワードのあったページ1件が1行。"""
     from . import survey as sv
@@ -630,6 +728,35 @@ def main(argv: list[str] | None = None) -> int:
     sp.add_argument("--event-focus", action="store_true", help="イベント専用の探索(D-141): イベント・お知らせ・カレンダーを入口にし、イベントのページを優先する")
     sp.add_argument("--late-retry-wait", type=float, default=180.0, help="実行の最後に、robots.txt に届かなかった自治体だけをもう一度試すまでの待ち(秒。D-177)。負の値でやり直さない")
     sp.set_defaults(fn=cmd_survey)
+
+    sp = sub.add_parser("facility-registry")
+    sp.add_argument("--surveys", default="data/survey"); sp.add_argument("--keyword", required=True)
+    sp.add_argument("--routes", nargs="+"); sp.add_argument("--routes-file")
+    sp.add_argument("--out", default="data/facility_sites/registry.json")
+    sp.set_defaults(fn=cmd_facility_registry)
+
+    sp = sub.add_parser("facility-survey")
+    sp.add_argument("--master", default=str(mun.DEFAULT_MASTER)); sp.add_argument("--prefecture", help="都道府県名または2桁コード。空なら全国")
+    sp.add_argument("--shard", help="i/n 形式。ホスト名のハッシュで分ける")
+    sp.add_argument("--registry", default="data/facility_sites/registry.json")
+    sp.add_argument("--keywords", nargs="+", required=True, help="ワードの設定ファイル(config/keywords/*.json)。複数指定可")
+    sp.add_argument("--route", default="local"); sp.add_argument("--out", default="data/facility_sites")
+    sp.add_argument("--workers", type=int, default=8); sp.add_argument("--interval", type=float, default=1.0)
+    sp.add_argument("--max-entries", type=int, default=10); sp.add_argument("--max-pages-per-entry", type=int, default=25); sp.add_argument("--max-pages-per-host", type=int, default=100)
+    sp.add_argument("--depth", type=int, default=2); sp.add_argument("--use-proxy", action="store_true")
+    sp.set_defaults(fn=cmd_facility_survey)
+
+    sp = sub.add_parser("facility-merge")
+    sp.add_argument("--src", default="collected"); sp.add_argument("--dst", default="data/facility_sites")
+    sp.set_defaults(fn=cmd_facility_merge)
+
+    sp = sub.add_parser("facility-compliance")
+    sp.add_argument("--collected", default="collected"); sp.add_argument("--route", required=True); sp.add_argument("--out", default="data/facility_sites")
+    sp.set_defaults(fn=cmd_facility_compliance)
+
+    sp = sub.add_parser("facility-export")
+    sp.add_argument("--sites", default="data/facility_sites"); sp.add_argument("--route", required=True)
+    sp.set_defaults(fn=cmd_facility_export)
 
     sp = sub.add_parser("survey-merge")
     sp.add_argument("--src", default="collected"); sp.add_argument("--dst", default="data/survey")
