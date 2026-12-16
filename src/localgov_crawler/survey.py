@@ -73,26 +73,37 @@ class KeywordSpec:
     patterns: list[re.Pattern]
     ocr_patterns: list[re.Pattern] = field(default_factory=list)  # OCRの文字の崩れ(1字の誤り)を許す、ゆるいパターン(D-149)
     external_deny_hosts: list[str] = field(default_factory=list)  # 外部サイトをたどるとき、除くホスト(全国組織のサイトなど。D-161)
+    exclude_patterns: list[re.Pattern] = field(default_factory=list)  # 別の意味で使われる語を除く(D-187)。一致の前後 exclude_window 文字の範囲で、この正規表現が一致と重なったら、その一致は捨てる
+    exclude_window: int = 12
 
     @classmethod
     def load(cls, path: str | Path) -> "KeywordSpec":
         d = json.loads(Path(path).read_text(encoding="utf-8"))
-        return cls(d["name"], d.get("label", d["name"]), [re.compile(p) for p in d["patterns"]], [re.compile(p) for p in d.get("ocr_patterns", [])], list(d.get("external_deny_hosts", [])))
+        return cls(d["name"], d.get("label", d["name"]), [re.compile(p) for p in d["patterns"]], [re.compile(p) for p in d.get("ocr_patterns", [])], list(d.get("external_deny_hosts", [])),
+                   [re.compile(p) for p in d.get("exclude_patterns", [])], int(d.get("exclude_window", 12)))
+
+    def _excluded(self, t: str, m: re.Match) -> bool:
+        """一致の前後(exclude_window文字)の範囲で除外の正規表現を探し、**一致と重なる**ものがあれば捨てる。
+        除外側は一致の文字を含めて書く(『アルティメット(?:ファイト)』『UFC・アルティメット』)。近くに別の語があるだけでは捨てない(競技の一覧を守るため)。"""
+        if not self.exclude_patterns:
+            return False
+        lo = max(0, m.start() - self.exclude_window)
+        ctx = t[lo: m.end() + self.exclude_window]
+        a, b = m.start() - lo, m.end() - lo
+        return any(em.start() < b and em.end() > a for x in self.exclude_patterns for em in x.finditer(ctx))
+
+    def _finditer(self, patterns: list[re.Pattern], t: str) -> list[re.Match]:
+        return [m for p in patterns for m in p.finditer(t) if not self._excluded(t, m)]
 
     def find_ocr(self, text: str) -> list[re.Match]:
         """OCRの文字に当てる。通常のパターンに加えて、ゆるいパターン(ocr_patterns)でも探す。"""
         t = norm_text(text)
-        out = self.find(t)
-        for p in self.ocr_patterns:
-            out += list(p.finditer(t))
+        out = self.find(t) + self._finditer(self.ocr_patterns, t)
         return sorted(out, key=lambda m: m.start())
 
     def find(self, text: str) -> list[re.Match]:
         t = norm_text(text)
-        out: list[re.Match] = []
-        for p in self.patterns:
-            out += list(p.finditer(t))
-        return sorted(out, key=lambda m: m.start())
+        return sorted(self._finditer(self.patterns, t), key=lambda m: m.start())
 
     def in_text(self, text: str) -> bool:
         return bool(self.find(text))

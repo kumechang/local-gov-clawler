@@ -217,3 +217,186 @@ def test_chromium_install_retries_and_skips_microsoft_repo():
     for name in ("survey", "extract", "events"):
         wf = (ROOT / ".github/workflows" / f"{name}.yml").read_text(encoding="utf-8")
         assert "for i in 1 2 3" in wf and "playwright install --with-deps chromium && exit 0" in wf and "microsoft" in wf
+
+
+# --- 追加のワード(アルティメット。D-186〜D-188) ---
+
+EX = CFG["extra_keywords"][0]
+
+
+def _matrix_entry(slug, cfg_path="config/weekly_batch.json"):
+    return next(x for x in plan_mod.plan(cfg_path)[0] if x["slug"] == slug)
+
+
+def _with_extra(tmp_path, **over):
+    p = tmp_path / "w.json"
+    p.write_text(json.dumps({**CFG, "extra_keywords": [{**EX, **over}]}, ensure_ascii=False), encoding="utf-8")
+    return str(p)
+
+
+def test_extra_keyword_is_configured_as_pilot_and_does_not_replace_grandgolf():
+    """アルティメットはパイロット3県から(CLAUDE.md『全国分をいきなり回さない』)。主のワード(グラウンドゴルフ)の設定は変えない。"""
+    assert CFG["keyword"] == "grandgolf" and EX["keyword"] == "ultimate" and EX["stages"] == ["survey"]
+    assert EX["prefectures"] == ["fukui", "aichi", "tokyo"] and {p["slug"] for p in CFG["prefectures"]} >= set(EX["prefectures"])
+    assert (ROOT / f"config/keywords/{EX['keyword']}.json").exists()
+    # 週の時間とリポジトリの増加を悪化させない初期設定: OCRなし・外部サイトなし・上限は施設側(200)と同じ以下
+    assert EX["ocr_pdf"] is False and EX["follow_external"] is False and EX["max_pages"] <= CFG["facility_max_pages"] and EX["max_pdfs"] <= CFG["facility_max_pdfs"]
+
+
+def test_plan_gives_extras_only_to_pilot_prefectures_and_keeps_grandgolf_fields(tmp_path):
+    targets, notes = plan_mod.plan("config/weekly_batch.json")
+    assert notes == [] and len(targets) == 47
+    with_extras = {t["slug"] for t in targets if t["has_extras"]}
+    assert with_extras == {"fukui", "aichi", "tokyo"}
+    for t in targets:
+        inc = json.loads(t["extras"])["include"]
+        assert len(inc) == 1  # matrix は空にできない: 無い県は中身のない1件
+        if t["has_extras"]:
+            assert inc == [{"keyword": "ultimate", "route": f"weekly_ult_{t['slug']}", "max_pages": "200", "read_pdf": "1", "ocr_pdf": "", "follow_external": "", "save_text": "1", "max_pdfs": "40"}]
+        else:
+            assert inc[0]["keyword"] == "none" and t["has_extras"] == ""
+    # 主のワードの項目は、追加のワードの有無と無関係に今までと同じ
+    f = next(t for t in targets if t["slug"] == "fukui")
+    assert (f["keyword"], f["facility_route"], f["event_route"], f["detail_route"], f["facility_max_pdfs"], f["follow_external"]) == ("grandgolf", "weekly_pdf_fukui", "weekly_ev_fukui", "weekly_fukui", "60", "1")
+    # 追加のワードを外せば、主のワードの項目は同じまま extras だけ消える
+    off = {**CFG}
+    off.pop("extra_keywords")
+    base = [{k: v for k, v in t.items() if k not in ("extras", "has_extras")} for t in targets]
+    path = tmp_path / "off.json"
+    path.write_text(json.dumps(off, ensure_ascii=False), encoding="utf-8")
+    t2, _ = plan_mod.plan(str(path))
+    assert [{k: v for k, v in t.items() if k not in ("extras", "has_extras")} for t in t2] == base and not any(t["has_extras"] for t in t2)
+
+
+def test_extra_prefectures_all_expands_to_every_prefecture(tmp_path):
+    t, _ = plan_mod.plan(_with_extra(tmp_path, prefectures="all"))
+    assert len(t) == 47 and all(x["has_extras"] == "1" for x in t)
+    assert len({json.loads(x["extras"])["include"][0]["route"] for x in t}) == 47
+
+
+def test_extra_is_skipped_with_a_reason_when_disabled_missing_or_same_as_main(tmp_path):
+    for over, word in (({"enabled": False}, "enabled が false"), ({"keyword": "nokeyword"}, "nokeyword.json が無い"), ({"keyword": "grandgolf"}, "主のワードと同じ")):
+        t, notes = plan_mod.plan(_with_extra(tmp_path, **over))
+        assert len(t) == 47 and not any(x["has_extras"] for x in t) and any(word in n for n in notes), (over, notes)
+
+
+def test_extra_filter_by_prefecture_still_applies():
+    t, _ = plan_mod.plan("config/weekly_batch.json", "福井県")
+    assert [x["slug"] for x in t] == ["fukui"] and t[0]["has_extras"] == "1"
+    t, _ = plan_mod.plan("config/weekly_batch.json", "沖縄県")
+    assert t[0]["has_extras"] == ""
+
+
+def test_extra_routes_do_not_collide_with_main_routes_or_artifacts():
+    """保存先は data/survey/<keyword>/<route>/、artifact名は survey-<keyword>-<route>-<shard>。ワードが違えば、route名が同じでも衝突しない。ここでは route名自体も重ならないことを確認する。"""
+    main = set(report_mod.routes(CFG, "facility") + report_mod.routes(CFG, "event") + report_mod.routes(CFG, "detail"))
+    ex = report_mod.extra_routes(CFG, EX)
+    assert len(ex) == len(set(ex)) == 3 and not (set(ex) & main) and all(r.startswith("weekly_ult_") for r in ex)
+    # 週次の取り出し(施設・イベント)の入力は、追加のワードの route を含まない(取り出しは主のワードだけ)
+    fac = json.loads((ROOT / "config/survey_sets/weekly_facility.json").read_text(encoding="utf-8"))["routes"]
+    assert not (set(ex) & set(fac))
+
+
+def test_report_cli_lists_extra_keywords_and_routes(capsys):
+    assert report_mod.main.__name__ == "main"
+    import sys
+    argv = sys.argv
+    try:
+        sys.argv = ["weekly_report.py", "--list", "extra-keywords"]
+        assert report_mod.main() == 0
+        sys.argv = ["weekly_report.py", "--list", "extra-routes", "--keyword", "ultimate"]
+        assert report_mod.main() == 0
+        sys.argv = ["weekly_report.py", "--list", "extra-routes", "--keyword", "grandgolf"]
+        assert report_mod.main() == 1
+    finally:
+        sys.argv = argv
+    out = capsys.readouterr().out.split("\n")
+    assert out[0] == "ultimate" and set(out[1].split()) == {"weekly_ult_fukui", "weekly_ult_aichi", "weekly_ult_tokyo"}
+
+
+def test_workflows_run_extra_survey_after_main_stages_one_at_a_time():
+    """追加のワードは、主のワードの4段階が終わってから、同じ県の中で1本ずつ(同じサイトに同時にアクセスしない。D-159)。主の4段階の配線は変えない。"""
+    wf = yaml.safe_load((ROOT / ".github/workflows/weekly-prefecture.yml").read_text(encoding="utf-8"))
+    jobs, inputs = wf["jobs"], (wf.get("on") or wf.get(True))["workflow_call"]["inputs"]
+    assert set(inputs) >= {"extras", "has_extras"} and inputs["has_extras"]["default"] == ""
+    assert json.loads(inputs["extras"]["default"])["include"][0]["keyword"] == "none"
+    j = jobs["survey_extra"]
+    assert set(j["needs"]) == {"survey_facility", "survey_event", "extract", "events"}
+    assert j["strategy"]["max-parallel"] == 1 and j["strategy"]["fail-fast"] is False and j["strategy"]["matrix"] == "${{ fromJSON(inputs.extras) }}"
+    assert "details_only" in j["if"] and "has_extras" in j["if"] and "!cancelled()" in j["if"]
+    assert j["uses"] == "./.github/workflows/survey.yml" and j["permissions"]["contents"] == "write" and j["with"]["commit_results"] is True
+    w = j["with"]
+    for k in ("keyword", "route", "max_pages", "read_pdf", "ocr_pdf", "follow_external", "save_text", "max_pdfs"):
+        assert w[k] == "${{ matrix." + k + " }}", k
+    assert w["prefecture"] == "${{ inputs.prefecture }}" and w["from_route"] == "${{ inputs.from_route }}" and w["shards"] == "${{ inputs.shards }}"
+    # 主のワードの4段階は、追加のワードを待たない・入力も変わらない
+    assert all("survey_extra" not in (jobs[n].get("needs") or []) for n in ("survey_facility", "survey_event", "extract", "events"))
+    assert jobs["survey_facility"]["with"]["keyword"] == "${{ inputs.keyword }}" and jobs["events"]["with"]["keyword"] == "${{ inputs.keyword }}"
+    # survey.yml が受ける入力で、追加のワードに渡すものはすべて定義されている
+    sv_on = yaml.safe_load((ROOT / ".github/workflows/survey.yml").read_text(encoding="utf-8"))
+    sv_inputs = (sv_on.get("on") or sv_on.get(True))["workflow_call"]["inputs"]
+    assert set(w) - {"commit_results"} <= set(sv_inputs)
+    batch = yaml.safe_load((ROOT / ".github/workflows/weekly-batch.yml").read_text(encoding="utf-8"))["jobs"]["prefecture"]["with"]
+    assert batch["extras"] == "${{ matrix.extras }}" and batch["has_extras"] == "${{ matrix.has_extras }}"
+
+
+def test_weekly_batch_report_exports_extras_in_a_separate_non_blocking_step():
+    wf = yaml.safe_load((ROOT / ".github/workflows/weekly-batch.yml").read_text(encoding="utf-8"))
+    steps = wf["jobs"]["report"]["steps"]
+    names = [s.get("name", "") for s in steps]
+    i = next(k for k, n in enumerate(names) if "追加のワード" in n)
+    assert steps[i]["continue-on-error"] is True and names.index("commit") > i > names.index("全国のCSVとレポートを作る")
+    text = (ROOT / ".github/workflows/weekly-batch.yml").read_text(encoding="utf-8")
+    run = steps[i]["run"]
+    assert "--list extra-keywords" in run and "--list extra-routes" in run and "weekly_diff.py --keyword" in run and 'data/export/weekly/$kw' in run
+    # 前週のCSVの退避は、書き出し(survey-export)より前
+    assert text.index('mkdir -p "prev/$kw"') < text.index("localgov-crawler survey-export")
+    # 主のワードのCSVの出力先(data/export/weekly/直下)・コミットの対象は変わらない
+    assert "git add data/export/weekly data/summary/weekly" in text and "--out data/export/weekly\n" in text
+
+
+def test_report_has_extra_section_from_stored_surveys(tmp_path):
+    src = ROOT / "data/survey/grandgolf/pdf4_fukui"
+    if not src.exists():
+        return
+    shutil.copytree(src, tmp_path / "data/survey/grandgolf/weekly_pdf_fukui")
+    shutil.copytree(src, tmp_path / "data/survey/ultimate/weekly_ult_fukui")
+    text = report_mod.build(CFG, "2026-12-18", tmp_path)
+    assert "## 追加のワード: アルティメット(フライングディスク) (keyword: ultimate)" in text
+    assert "対象の県: 3県(愛知県、東京都、福井県)。対象の自治体 133" in text and "結果がある自治体: 17 / 対象 133" in text
+    assert "ワード調査だけ(PDFを読む=あり、OCR=なし、外部サイト=なし)" in text
+    assert text.index("## 追加のワード") < text.index("## 施設の詳細") or text.index("## 施設の詳細") < text.index("## 追加のワード")
+    # 主のワードのレポートの項目は残っている
+    assert "結果がある自治体: 17 / 対象 1747" in text and "## イベントの詳細" in text
+    # 追加のワードの結果が1件も無くても、レポートは作れる
+    text0 = report_mod.build(CFG, "2026-12-18", tmp_path / "none")
+    assert "結果がある自治体: 0 / 対象 133" in text0
+
+
+def test_report_survives_a_failing_extra_section(tmp_path, monkeypatch):
+    """追加のワードの集計が落ちても、主のワードのレポートは出る(失敗は報告に書く)。"""
+    monkeypatch.setattr(report_mod, "extra_section", lambda *a, **k: (_ for _ in ()).throw(ValueError("boom")))
+    text = report_mod.build(CFG, "2026-12-18", tmp_path)
+    assert "集計に失敗した: ValueError: boom" in text and "## 施設の詳細" in text
+
+
+def test_weekly_diff_for_extra_keyword(tmp_path):
+    diff_mod = load("weekly_diff")
+    prev, new = tmp_path / "prev", tmp_path / "new"
+    prev.mkdir(), new.mkdir()
+
+    def w(d, name, rows):
+        import csv
+        with open(d / name, "w", encoding="utf-8-sig", newline="") as f:
+            cw = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+            cw.writeheader()
+            cw.writerows(rows)
+
+    r = lambda code, url, name: {"prefecture": "東京都", "municipality_code": code, "municipality_name": name, "page_url": url}
+    w(prev, "ultimate_places.csv", [r("13201", "u1", "A市")])
+    w(new, "ultimate_places.csv", [r("13201", "u1", "A市"), r("13202", "u2", "B市")])
+    text = diff_mod.build(prev, new, tmp_path / "out", "ultimate")
+    assert "前週との差分(ultimate)" in text and "新しく 1、無くなった 0" in text and "東京都B市" in text
+    assert (tmp_path / "out/ultimate_diff_all.csv").exists() and (tmp_path / "out/ultimate_diff_municipalities.csv").exists()
+    assert not (tmp_path / "out/grandgolf_diff_all.csv").exists()
+    assert "前週のCSVが無い" in diff_mod.build(tmp_path / "none", new, tmp_path / "o2", "ultimate")

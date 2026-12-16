@@ -2,6 +2,8 @@
 
   python3 scripts/weekly_report.py --week 2026-11-07 --out data/summary/weekly/latest.md
   python3 scripts/weekly_report.py --list detail     # 施設・イベントの詳細のroute名を空白区切りで出す
+  python3 scripts/weekly_report.py --list extra-keywords                  # 追加のワード(D-187)の名前を空白区切りで出す
+  python3 scripts/weekly_report.py --list extra-routes --keyword ultimate # その追加のワードの調査のroute名
 """
 import argparse
 import json
@@ -11,11 +13,23 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
 sys.path.insert(0, str(ROOT / "src"))
+sys.path.insert(0, str(ROOT / "scripts"))
 
 
 def routes(cfg: dict, kind: str) -> list[str]:
     prefix = {"facility": cfg["facility_route_prefix"], "event": cfg["event_route_prefix"], "detail": cfg["detail_route_prefix"]}[kind]
     return [prefix + p["slug"] for p in cfg["prefectures"]]
+
+
+def extra_keywords(cfg: dict) -> list[dict]:
+    """動かす追加のワード(D-187)。計画(plan_weekly_batch)と同じ条件で選ぶ。"""
+    from plan_weekly_batch import active_extras
+    return active_extras(cfg)[0]
+
+
+def extra_routes(cfg: dict, ex: dict) -> list[str]:
+    from plan_weekly_batch import extra_slugs
+    return [ex["route_prefix"] + slug for slug in extra_slugs(cfg, ex)]
 
 
 def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int) -> list[str]:
@@ -87,6 +101,34 @@ def compliance_section(c: dict, days: str = "") -> list[str]:
     return lines + [""]
 
 
+def extra_section(cfg: dict, ex: dict, items: list, root: Path) -> list[str]:
+    """追加のワード(D-187)のレポート。調査だけ(施設・イベントの詳細は出さない)。対象の自治体数は、そのワードを回す県のぶんだけ。"""
+    from localgov_crawler import survey as sv
+    kw = ex["keyword"]
+    slugs = extra_slugs_of(cfg, ex)
+    names = {p["name"] for p in cfg["prefectures"] if p["slug"] in slugs}
+    n_target = sum(1 for m in items if m.prefecture_name in names)
+    rts = extra_routes(cfg, ex)
+    surveys = [s for r in rts for s in sv.load_surveys(root / "data/survey", kw, r)]
+    label = ex.get("label") or kw
+    lines = [f"## 追加のワード: {label} (keyword: {kw})", "", f"- 対象の県: {len(slugs)}県({'、'.join(sorted(names))})。対象の自治体 {n_target}", f"- 調査の内容: ワード調査だけ(PDFを読む={'あり' if ex.get('read_pdf') else 'なし'}、OCR={'あり' if ex.get('ocr_pdf') else 'なし'}、外部サイト={'あり' if ex.get('follow_external') else 'なし'})", ""]
+    lines += survey_section("ワード調査", surveys, kw, n_target)
+    rows = sv.survey_rows(surveys)
+    by_pref = Counter(r["prefecture"] for r in rows if r["found"])
+    keys = Counter(k for s_ in surveys for p in s_["pages"] if p.get("hit") for k in (p.get("keys") or []))
+    lines += [f"- ワードがあった自治体の県別: " + ("、".join(f"{k} {v}" for k, v in sorted(by_pref.items())) if by_pref else "なし")]
+    if keys:
+        lines.append("- 一致した語(上位): " + "、".join(f"{k} {v}" for k, v in keys.most_common(10)))
+    lines.append("")
+    lines += compliance_section(*load_compliance(root, kw, rts, surveys))
+    return lines
+
+
+def extra_slugs_of(cfg: dict, ex: dict) -> list[str]:
+    from plan_weekly_batch import extra_slugs
+    return extra_slugs(cfg, ex)
+
+
 def build(cfg: dict, week: str, root: Path = ROOT) -> str:
     from localgov_crawler import events as evm
     from localgov_crawler import extract as ex
@@ -106,11 +148,17 @@ def build(cfg: dict, week: str, root: Path = ROOT) -> str:
     non_pdf = {s_["municipality"]["code"] for s_ in fac + evs if s_.get("nav_hits") or any(p.get("hit") and p.get("role") != "pdf" for p in s_["pages"])}
     lines += [f"- どちらかでワードがあった自治体(重複なし): {len(both)}", f"- 外部サイトだけで見つかった自治体(上の数に含まない): {len(ext_only)}", f"- PDFだけで見つかった自治体(上の数に含む): {len(pdf_hit - non_pdf)}", ""]
     lines += compliance_section(*load_compliance(root, keyword, routes(cfg, "facility") + routes(cfg, "event"), fac + evs))
+    extra_lines = []
+    for xk in extra_keywords(cfg):
+        try:
+            extra_lines += extra_section(cfg, xk, items, root)
+        except Exception as e:  # 追加のワードの集計の失敗で、主のワードのレポートを止めない
+            extra_lines += [f"## 追加のワード: {xk['keyword']}", "", f"- 集計に失敗した: {type(e).__name__}: {e}", ""]
     drows = [row for r in routes(cfg, "detail") for rec in ex.load_extracts(root / "data/extract", keyword, r) for row in ex.detail_rows(rec)]
     erows = [row for r in routes(cfg, "detail") for rec in evm.load_events(root / "data/events", keyword, r) for row in evm.event_rows(rec)]
     lines += ["## 施設の詳細", "", f"- 行数: {len(drows)}({len({r['municipality_code'] for r in drows})}自治体)", f"- 住所あり: {sum(1 for r in drows if r['address'])}、電話あり: {sum(1 for r in drows if r['phone'])}", "",
               "## イベントの詳細", "", f"- 行数: {len(erows)}({len({r['municipality_code'] for r in erows})}自治体)", f"- 開催日あり: {sum(1 for r in erows if r['date_start'])}、会場あり: {sum(1 for r in erows if r['venue'])}、期間内(令和7年度〜): {sum(1 for r in erows if r['period'] == '期間内')}", ""]
-    return "\n".join(lines)
+    return "\n".join(lines + extra_lines)
 
 
 def main() -> int:
@@ -118,9 +166,20 @@ def main() -> int:
     ap.add_argument("--config", default=str(ROOT / "config/weekly_batch.json"))
     ap.add_argument("--week", default="")
     ap.add_argument("--out", default="")
-    ap.add_argument("--list", choices=["facility", "event", "detail"])
+    ap.add_argument("--list", choices=["facility", "event", "detail", "extra-keywords", "extra-routes"])
+    ap.add_argument("--keyword", default="", help="--list extra-routes のとき、追加のワードの名前")
     args = ap.parse_args()
     cfg = json.loads(Path(args.config).read_text(encoding="utf-8"))
+    if args.list == "extra-keywords":
+        print(" ".join(ex["keyword"] for ex in extra_keywords(cfg)))
+        return 0
+    if args.list == "extra-routes":
+        ex = next((e for e in extra_keywords(cfg) if e["keyword"] == args.keyword), None)
+        if ex is None:
+            print(f"追加のワード {args.keyword!r} は動かさない設定", file=sys.stderr)
+            return 1
+        print(" ".join(extra_routes(cfg, ex)))
+        return 0
     if args.list:
         print(" ".join(routes(cfg, args.list)))
         return 0

@@ -117,7 +117,12 @@ GitHub Actions: `crawl` ワークフローを手動実行(`.github/workflows/cra
 - 出力: `data/survey/<keyword>/weekly_*`、`data/extract/<keyword>/weekly_*`、`data/events/<keyword>/weekly_*`、全国のCSV `data/export/weekly/`、レポート `data/summary/weekly/latest.md`。
 - 設定: `config/weekly_batch.json`(県・シャード・上限ページ・止めるスイッチ)、入力の一覧 `config/survey_sets/weekly_facility.json`・`weekly_events.json`。
 - 施設・イベントの取り出しは、PDF由来の行(`found_via` が `pdf`/`pdf_link`)を対象にしない(PDFの中のイベント・施設の取り出しは未対応)。
-- 別のワードで回すときは `config/weekly_batch.json` の `keyword` を変える(ワード設定 `config/keywords/<名前>.json` が必要。route名は同じなので、前のワードの結果は `data/*/<旧keyword>/` に残る)。
+- **複数のワード(D-187)**: 主のワード(`keyword`=grandgolf)は上の4段階。`config/weekly_batch.json` の `extra_keywords` に書いたワードは、主の4段階のあとに、同じ県の中で1本ずつ『ワード調査だけ』を足す(`weekly-prefecture.yml` の `survey_extra`。同じサイトに同時にアクセスしない)。ワード設定 `config/keywords/<名前>.json` が必要。
+  - 項目: `keyword`・`label`・`enabled`・`stages`(今は `survey` だけ)・`route_prefix`(例 `weekly_ult_`。保存先は `data/survey/<keyword>/<route_prefix><県>/`)・`prefectures`(slugの一覧、または `"all"`)・`max_pages`・`read_pdf`・`ocr_pdf`・`follow_external`・`save_text`・`max_pdfs`。
+  - 出力: CSV `data/export/weekly/<keyword>/<keyword>_{places,events,others,pages,pdfs}.csv`、差分 `data/summary/weekly/diff_<keyword>.md`、レポート `latest.md` の『追加のワード』の節。
+  - 追加のワードの失敗は、主のワードの結果・コミットを止めない。止めるには `enabled` を false にする。現在の追加のワード: `ultimate`(アルティメット。パイロット福井・愛知・東京から。D-188)。
+- ワード設定の `exclude_patterns`・`exclude_window`(D-187): 別の意味で使われる語を捨てる正規表現。**一致と重なるときだけ**捨てる(近くに別の語があるだけでは捨てない)。省略すると何も捨てない(grandgolf.json)。
+- 主のワードを別のワードに置き換えるときは `keyword` を変える(route名は同じなので、前のワードの結果は `data/*/<旧keyword>/` に残る)。
 
 ### PDFの本文の保存と取り出し(D-156)
 
