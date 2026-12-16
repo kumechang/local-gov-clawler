@@ -426,3 +426,11 @@ def test_plan_outputs_facility_sites_flags(tmp_path, monkeypatch):
     assert p == {"fs_enabled": "1", "fs_route": "weekly_facility_sites", "fs_keywords": "grandgolf", "fs_classes": "facility operator", "fs_shards": "12"}
     assert plan_mod.facility_sites_plan({**on, "enabled": False})["fs_enabled"] == ""  # 週次全体が止まっていれば動かさない
     assert plan_mod.facility_sites_plan({**on, "facility_sites": {**on["facility_sites"], "keywords": ["none_such"]}})["fs_enabled"] == ""
+
+
+def test_survey_manual_dispatch_has_the_same_options_as_the_weekly_call():
+    """手動実行(workflow_dispatch)でも、週次(workflow_call)と同じ設定(外部サイト・本文の保存・PDFの数)で回せる(D-196)。"""
+    wf = yaml.safe_load((ROOT / ".github/workflows/survey.yml").read_text(encoding="utf-8"))
+    on = wf.get("on") or wf.get(True)
+    assert set(on["workflow_call"]["inputs"]) == set(on["workflow_dispatch"]["inputs"])
+    assert on["workflow_dispatch"]["inputs"]["max_pdfs"]["default"] == "20"

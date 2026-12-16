@@ -325,3 +325,5 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
+- [x] アルティメットの週次への組み込み(PR #58、D-188〜D-190)をマージ
+- [ ] アルティメットの手動の全国1回(D-196): `survey.yml` の手動実行(route `manual_ult_nat1`)。事前基準は `docs/reports/weekly-batch-plan.md`。結果は作業用ブランチへ。終わったら判定して報告 → 15行の確認 → 週次を全国へ広げるか判断
