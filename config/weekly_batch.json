@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "note": "毎週土曜の朝(日本時間6時)に、全国の自治体のワード調査(PDF+OCR・イベント探索)→施設の詳細→イベントの詳細を自動で回す(D-154)。毎週同じroute名で上書きする(履歴はgitに残る)。止めるには enabled を false にする。県を外すときは prefectures から消す。shards は自治体数÷50(切り上げ)。",
+  "note": "毎週土曜の朝(日本時間6時)に、全国の自治体のワード調査(PDF+OCR・イベント探索)→施設の詳細→イベントの詳細を自動で回す(D-154)。毎週同じroute名で上書きする(履歴はgitに残る)。止めるには enabled を false にする。県を外すときは prefectures から消す。shards は自治体数÷50(切り上げ)。 追加のワード(extra_keywords)は、グラウンドゴルフの流れの『あと』に、同じ県の中で順番に、ワード調査だけを1本足す(D-188・D-189)。",
   "keyword": "grandgolf",
   "from_route": "redecide_v12_1",
   "facility_route_prefix": "weekly_pdf_",
@@ -246,5 +246,28 @@
     }
   ],
   "facility_max_pdfs": 60,
-  "follow_external": true
+  "follow_external": true,
+  "extra_keywords": [
+    {
+      "keyword": "ultimate",
+      "label": "アルティメット(フライングディスク)",
+      "enabled": true,
+      "note": "アルティメット(フライングディスク)。最初はパイロット3県だけ(CLAUDE.md『全国分をいきなり回さない』)。結果を報告して判断をもらってから、prefectures を \"all\" にして全国へ広げる(D-190)。stages は調査だけ(施設・イベントの詳細の取り出しは、パイロットの結果を見てから)。",
+      "stages": [
+        "survey"
+      ],
+      "route_prefix": "weekly_ult_",
+      "prefectures": [
+        "fukui",
+        "aichi",
+        "tokyo"
+      ],
+      "max_pages": 200,
+      "read_pdf": true,
+      "ocr_pdf": false,
+      "follow_external": false,
+      "save_text": true,
+      "max_pdfs": 40
+    }
+  ]
 }

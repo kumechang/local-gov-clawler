@@ -1,6 +1,7 @@
 """毎週の自動実行の、前週との差分(D-158)。前週のCSVと今週のCSVを比べて、新しく見つかったもの・無くなったものを出す。
 
   python3 scripts/weekly_diff.py --prev prev --new data/export/weekly --out data/export/weekly/diff --md data/summary/weekly/diff.md
+  python3 scripts/weekly_diff.py --keyword ultimate --prev prev/ultimate --new data/export/weekly/ultimate --out data/export/weekly/ultimate/diff --md data/summary/weekly/diff_ultimate.md   # 追加のワード(D-189)
 """
 import argparse
 import csv
@@ -21,6 +22,16 @@ TARGETS = [
     ("grandgolf_events_detail.csv", "イベントの詳細", ("municipality_code", "event_name", "date_start")),
     ("grandgolf_pdfs.csv", "ワードのあったPDF", ("municipality_code", "pdf_url")),
 ]
+
+
+def survey_targets(keyword: str) -> list[tuple[str, str, tuple[str, ...]]]:
+    """追加のワード(D-189)の比べる対象。ワード調査だけのワードは、詳細(施設・イベント)のCSVが無い。"""
+    return [
+        (f"{keyword}_places.csv", "ワードのあったページ(場所)", ("municipality_code", "page_url")),
+        (f"{keyword}_events.csv", "ワードのあったページ(イベント)", ("municipality_code", "page_url")),
+        (f"{keyword}_others.csv", "ワードのあったページ(団体・その他)", ("municipality_code", "page_url")),
+        (f"{keyword}_pdfs.csv", "ワードのあったPDF", ("municipality_code", "pdf_url")),
+    ]
 
 
 # ページの年度の目安(D-180)。題名・URL・抜粋・開催日から読み取る。終わった年度のページが下げられて『無くなった』のか、今年度のページが消えたのかを区別するため
@@ -96,7 +107,7 @@ URL_KEYS = ("page_url", "pdf_url")
 NOTE_KEYS = ("matched_text", "date_text", "address", "evidence")
 
 
-def consolidate(rows_by_target: list[tuple[str, str, list[dict], list[dict]]], out_dir: Path) -> int:
+def consolidate(rows_by_target: list[tuple[str, str, list[dict], list[dict]]], out_dir: Path, keyword: str = "grandgolf") -> int:
     """前週との差分(新しい・無くなった)を、全部まとめた1枚のCSVにする。"""
     rows = []
     for _, label, added, removed in rows_by_target:
@@ -106,22 +117,23 @@ def consolidate(rows_by_target: list[tuple[str, str, list[dict], list[dict]]], o
                 rows.append({"区分": kind, "項目": label, "都道府県": r.get("prefecture", ""), "自治体コード": r.get("municipality_code", ""), "自治体名": r.get("municipality_name", ""),
                              "名称": first(NAME_KEYS), "URL": first(URL_KEYS), "日付・住所": r.get("date_start", "") or r.get("address", ""), "根拠・抜粋": first(NOTE_KEYS)[:150], "年度の目安": year_hint(r) or ""})
     out_dir.mkdir(parents=True, exist_ok=True)
-    with open(out_dir / "grandgolf_diff_all.csv", "w", encoding="utf-8-sig", newline="") as f:
+    with open(out_dir / f"{keyword}_diff_all.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["区分", "項目", "都道府県", "自治体コード", "自治体名", "名称", "URL", "日付・住所", "根拠・抜粋", "年度の目安"])
         w.writeheader()
         w.writerows(rows)
     return len(rows)
 
 
-def build(prev_dir: Path, new_dir: Path, out_dir: Path) -> str:
-    lines = ["## 前週との差分", ""]
+def build(prev_dir: Path, new_dir: Path, out_dir: Path, keyword: str = "grandgolf") -> str:
+    targets = TARGETS if keyword == "grandgolf" else survey_targets(keyword)
+    lines = ["## 前週との差分" + ("" if keyword == "grandgolf" else f"({keyword})"), ""]
     if not prev_dir.exists() or not any(prev_dir.glob("*.csv")):
         return "\n".join(lines + ["- 前週のCSVが無いため、差分なし(今週が最初)", ""])
     lines += ["| 項目 | 前週 | 今週 | 新しい | 無くなった |", "|---|---|---|---|---|"]
     towns_prev: set[str] = set()
     towns_new: set[str] = set()
     collected = []
-    for fname, label, key in TARGETS:
+    for fname, label, key in targets:
         prev, new = read(prev_dir / fname), read(new_dir / fname)
         added, removed = diff(prev, new, key)
         stem = fname.removesuffix(".csv").replace("/", "_")
@@ -133,10 +145,10 @@ def build(prev_dir: Path, new_dir: Path, out_dir: Path) -> str:
             towns_prev |= {r["municipality_code"] for r in prev}
             towns_new |= {r["municipality_code"] for r in new}
     gained, lost = sorted(towns_new - towns_prev), sorted(towns_prev - towns_new)
-    names = {r["municipality_code"]: f"{r['prefecture']}{r['municipality_name']}" for fname, _, _ in TARGETS[:6] for r in read(new_dir / fname) + read(prev_dir / fname)}
-    n_all = consolidate(collected, out_dir)
+    names = {r["municipality_code"]: f"{r['prefecture']}{r['municipality_name']}" for fname, _, _ in targets if "_detail" not in fname and "pdfs" not in fname for r in read(new_dir / fname) + read(prev_dir / fname)}
+    n_all = consolidate(collected, out_dir, keyword)
     names2 = dict(names)
-    with open(out_dir / "grandgolf_diff_municipalities.csv", "w", encoding="utf-8-sig", newline="") as f:
+    with open(out_dir / f"{keyword}_diff_municipalities.csv", "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(f, fieldnames=["区分", "自治体コード", "自治体名"])
         w.writeheader()
         w.writerows([{"区分": "新しく見つかった", "自治体コード": c, "自治体名": names2.get(c, "")} for c in gained] + [{"区分": "無くなった", "自治体コード": c, "自治体名": names2.get(c, "")} for c in lost])
@@ -162,8 +174,9 @@ def main() -> int:
     ap.add_argument("--new", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--md", default="")
+    ap.add_argument("--keyword", default="grandgolf", help="grandgolf 以外は、ワード調査だけの追加のワード(D-189)")
     a = ap.parse_args()
-    text = build(Path(a.prev), Path(a.new), Path(a.out))
+    text = build(Path(a.prev), Path(a.new), Path(a.out), a.keyword)
     if a.md:
         Path(a.md).parent.mkdir(parents=True, exist_ok=True)
         Path(a.md).write_text(text, encoding="utf-8")

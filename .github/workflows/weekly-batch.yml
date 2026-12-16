@@ -4,7 +4,8 @@ name: weekly-batch
 #    起動は数時間〜十数時間遅れることがある(4.5→5.2→6.4→6.1→14.2時間)。土曜5:23 JST に置いていたときは、最後の週は土曜19:37 JST に起動して日曜1:00 JST に終わった。
 #    前倒しして、遅れても土曜のうちに終わるようにした(D-183)。毎時0分は混み合うので、ずらした時刻にしている(D-155)
 #  - 県ごとに weekly-prefecture.yml を呼ぶ。同時に動かす県は12まで(runnerの同時実行上限と、結果のコミットの衝突を抑える)
-#  - 県の中は順番に動かす(調査→イベント探索→施設の詳細→イベントの詳細)。同じサイトに同時にアクセスしないため(D-159)
+#  - 県の中は順番に動かす(調査→イベント探索→施設の詳細→イベントの詳細→追加のワードの調査)。同じサイトに同時にアクセスしないため(D-159)
+#  - 追加のワード(config/weekly_batch.json の extra_keywords。アルティメットなど)は、主のワード(グラウンドゴルフ)の4段階が終わってから、同じ県の中で調査だけ足す(D-189)
 #  - 毎週同じ route 名(weekly_*)で上書きする。履歴は git に残る
 #  - 止めるには config/weekly_batch.json の enabled を false にする
 on:
@@ -64,6 +65,8 @@ jobs:
       follow_external: ${{ matrix.follow_external }}
       facility_max_pages: ${{ matrix.facility_max_pages }}
       event_max_pages: ${{ matrix.event_max_pages }}
+      extras: ${{ matrix.extras }}
+      has_extras: ${{ matrix.has_extras }}
     permissions:
       contents: write
 
@@ -91,6 +94,8 @@ jobs:
           mkdir -p data/export/weekly data/summary/weekly prev
           cp data/export/weekly/*.csv prev/ 2>/dev/null || true   # 前週のCSV(差分用)
           mkdir -p prev/event_focus; cp data/export/weekly/event_focus/*.csv prev/event_focus/ 2>/dev/null || true
+          # 追加のワード(D-189)の前週のCSV。出力先は data/export/weekly/<keyword>/
+          for kw in $(python3 scripts/weekly_report.py --list extra-keywords); do mkdir -p "prev/$kw"; cp "data/export/weekly/$kw/"*.csv "prev/$kw/" 2>/dev/null || true; done
           python3 scripts/weekly_report.py --week "$WEEK" --out data/summary/weekly/latest.md | tee -a "$GITHUB_STEP_SUMMARY"
           det=$(python3 scripts/weekly_report.py --list detail)
           localgov-crawler survey-export --keyword grandgolf --routes-file config/survey_sets/weekly_facility.json --out data/export/weekly
@@ -101,6 +106,19 @@ jobs:
           localgov-crawler extract-export --keyword grandgolf --extract-routes $det --out data/export/weekly
           localgov-crawler events-export --keyword grandgolf --events-routes $det --out data/export/weekly
           python3 scripts/weekly_diff.py --prev prev --new data/export/weekly --out data/export/weekly/diff --md data/summary/weekly/diff.md | tee -a "$GITHUB_STEP_SUMMARY"
+      # 追加のワード(D-189)のCSVと差分。主のワードのレポートより後に別の段階にして、ここが失敗しても主のワードの結果のコミットは止めない
+      - name: 追加のワードのCSVと差分を作る
+        continue-on-error: true
+        run: |
+          set -o pipefail
+          for kw in $(python3 scripts/weekly_report.py --list extra-keywords); do
+            routes=$(python3 scripts/weekly_report.py --list extra-routes --keyword "$kw")
+            out="data/export/weekly/$kw"
+            localgov-crawler survey-export --keyword "$kw" --routes $routes --out "$out"
+            localgov-crawler page-index --keyword "$kw" --routes $routes --out "$out"
+            localgov-crawler pdf-index --keyword "$kw" --routes $routes --out "$out"
+            python3 scripts/weekly_diff.py --keyword "$kw" --prev "prev/$kw" --new "$out" --out "$out/diff" --md "data/summary/weekly/diff_$kw.md" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
       - name: commit
         env:
           BRANCH: ${{ github.ref_name }}
