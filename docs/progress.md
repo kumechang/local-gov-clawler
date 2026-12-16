@@ -320,3 +320,6 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/pilot_tokyo/sites.csv`(体育施設サイトか)と、ワードがあったページ10件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して全国を1回試す(D-192)。直し3点(403で停止・robots_error・workflowの rebuild_registry/classes)を実装、テスト244件通過
 - [ ] 12/18(金)20:37 JSTの週次バッチが終わったら、facility-sites を全国・rebuild_registry つきで1回実行し、P-1〜P-7で判定して報告(土曜午後以降に確認)
+- [x] 体育施設サイトの全国の試し1回目(D-194、`docs/reports/facility-sites-national-trial-result.md`): 649ホスト・ワードがあったページ392・新しいページ234。取得ルールの基準は達成
+- [ ] ユーザー判断待ち: 週次バッチへの組み込み、協会の追加、12/18後の台帳の作り直し
+- [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
