@@ -1,0 +1,56 @@
+{
+ "municipality_code": "21217",
+ "municipality_name": "飛騨市",
+ "documents": [
+  {
+   "pdf_url": "https://hida-sunsportsland.jp/facility/category/ground-golf/",
+   "title": "グラウンドゴルフ場 | 飛驒市サン・スポーツランドふるかわ及び飛驒市古川町森林公園",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://hida-sunsportsland.jp/facility/category/",
+   "title": "施設種別から探す | 飛驒市サン・スポーツランドふるかわ及び飛驒市古川町森林公園 施設案内",
+   "relevant": false,
+   "skip_reason": "施設種別の一覧(カテゴリ名のみ。k=17で行にした)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://hida-sunsportsland.jp/facility/use/",
+   "title": "利用目的から探す | 飛驒市サン・スポーツランドふるかわ及び飛驒市古川町森林公園 施設案内",
+   "relevant": false,
+   "skip_reason": "利用目的の一覧(種目名のみ)",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "飛驒市サン・スポーツランドふるかわ グラウンドゴルフ場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "指定管理者:三幸株式会社",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "サン・スポーツランドふるかわ グラウンドゴルフ場",
+   "confidence": "high",
+   "note": "施設案内の「グラウンドゴルフ場」カテゴリに掲載",
+   "pdf_url": "https://hida-sunsportsland.jp/facility/category/ground-golf/"
+  },
+  {
+   "facility_name": "飛驒市古川町森林公園 陸上競技場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "指定管理者:三幸株式会社",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "森林公園陸上競技場",
+   "confidence": "medium",
+   "note": "「グラウンドゴルフ場」カテゴリに載っているが、住所・利用内容は本文に無い",
+   "pdf_url": "https://hida-sunsportsland.jp/facility/category/ground-golf/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

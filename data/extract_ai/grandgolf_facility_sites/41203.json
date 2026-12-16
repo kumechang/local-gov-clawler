@@ -1,0 +1,108 @@
+{
+ "municipality_code": "41203",
+ "municipality_name": "鳥栖市",
+ "documents": [
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000070.php",
+   "title": "「第60回鳥栖市グラウンド・ゴルフ大会」のお知らせ|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000061.php",
+   "title": "「第59回鳥栖市 グラウンド・ゴルフ大会」のお知らせ|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000046.php",
+   "title": "「第55回鳥栖市グラウンド・ゴルフ大会」のお知らせ|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "ベストアメニティスタジアム",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "佐賀県グラウンド・ゴルフ協会",
+   "inquiry_phone": "",
+   "usage_note": "鳥栖市グラウンド・ゴルフ大会(2016・2017・2018年)の会場",
+   "gg_evidence": "平成29年11月19日(日)に「第59回鳥栖市 グラウンド・ゴルフ大会」が開催されます。",
+   "confidence": "medium",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。大会会場としての記載のみ(2016〜2018年の記事)",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000061.php"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "第60回鳥栖市グラウンド・ゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "平成30年11月18日(日)",
+   "date_start": "2018-11-18",
+   "date_end": "",
+   "venue": "ベストアメニティスタジアム",
+   "organizer": "佐賀県グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "平成30年11月18日(日)に「第60回鳥栖市グラウンド・ゴルフ大会」が開催されます。",
+   "confidence": "high",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。雨天予備日は11月20日(火)。期間外",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000070.php",
+   "period": "期間外",
+   "fiscal_year": 2018
+  },
+  {
+   "event_name": "第59回鳥栖市グラウンド・ゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "平成29年11月19日(日)",
+   "date_start": "2017-11-19",
+   "date_end": "",
+   "venue": "ベストアメニティスタジアム",
+   "organizer": "佐賀県グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "平成29年11月19日(日)に「第59回鳥栖市 グラウンド・ゴルフ大会」が開催されます。",
+   "confidence": "high",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。雨天予備日は11月21日(火)。期間外",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000061.php",
+   "period": "期間外",
+   "fiscal_year": 2017
+  },
+  {
+   "event_name": "第55回鳥栖市グラウンド・ゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "平成28年4月29日(金・祝)",
+   "date_start": "2016-04-29",
+   "date_end": "",
+   "venue": "ベストアメニティスタジアム",
+   "organizer": "佐賀県グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "平成28年4月29日(金・祝)に「第55回鳥栖市グラウンド・ゴルフ大会」が開催されます。",
+   "confidence": "high",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。期間外",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000046.php",
+   "period": "期間外",
+   "fiscal_year": 2016
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

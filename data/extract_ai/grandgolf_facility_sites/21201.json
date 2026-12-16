@@ -1,0 +1,66 @@
+{
+ "municipality_code": "21201",
+ "municipality_name": "岐阜市",
+ "documents": [
+  {
+   "pdf_url": "https://gikyobun.or.jp/gifugym/event/",
+   "title": "イベント情報 | 岐阜市体育館(長良川以南)",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://gikyobun.or.jp/gifugym/event/event/",
+   "title": "カテゴリ - イベント情報 | 岐阜市体育館(長良川以南)",
+   "relevant": false,
+   "skip_reason": "k=14と同じ体育館デーの表(年が不明の表を含む)。k=14で行にした",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://gikyobun.or.jp/gifugym/guide/gym_list/",
+   "title": "施設案内(体育館一覧) | 岐阜市体育館(長良川以南)",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "岐阜市南部スポーツセンター グラウンドゴルフ場",
+   "address": "岐阜市南鶉5丁目86番地",
+   "phone": "058-274-4949",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "施設: 競技場、柔道場、剣道場、トレーニング室、会議室、和室、グラウンドゴルフ場",
+   "gg_evidence": "施設 | 競技場、柔道場、剣道場 トレーニング室、会議室、和室、グラウンドゴルフ場",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://gikyobun.or.jp/gifugym/guide/gym_list/"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "令和6年度「体育館デー」(南部スポーツセンター: グラウンドゴルフ場の無料開放)",
+   "event_kind": "その他",
+   "date_text": "令和7年2月16日(日)",
+   "date_start": "2025-02-16",
+   "date_end": "",
+   "venue": "南部スポーツセンター",
+   "organizer": "岐阜市体育館・岐阜市民プール(長良川以南地域)指定管理者 (公財)岐阜市教育文化振興事業団",
+   "target": "",
+   "fee": "無料",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "南部スポーツセンター",
+   "contact_phone": "058-274-4949",
+   "evidence": "南部スポーツセンター (南鶉5丁目86) ☎ 274-4949 | ●体験会 軽スポーツ、ふらば~るバレーボール ●交流会 ソフティバレーボール ソフトバレーボール ●無料開放 トレーニングルーム グラウンドゴルフ場 | 南部スポーツセンター チラシ(PDF)",
+   "confidence": "high",
+   "note": "長良川以南地域の各体育館で同日開催。南部スポーツセンターではグラウンドゴルフ場の無料開放を実施。期間外(2025年4月より前)",
+   "pdf_url": "https://gikyobun.or.jp/gifugym/event/",
+   "period": "期間外",
+   "fiscal_year": 2024
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

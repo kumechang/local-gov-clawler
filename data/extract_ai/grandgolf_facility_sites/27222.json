@@ -1,0 +1,149 @@
+{
+ "municipality_code": "27222",
+ "municipality_name": "羽曳野市",
+ "documents": [
+  {
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/info/",
+   "title": "お知らせ - 羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/price/",
+   "title": "ご利用料金 - 羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/post-2452/",
+   "title": "年末年始休業のお知らせ - 羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場",
+   "relevant": false,
+   "skip_reason": "年末年始休業のお知らせ(本文にGGの語なし。タイトルのみの一致)",
+   "doc_kind": ""
+  },
+  {
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/category/01/",
+   "title": "お知らせ アーカイブ - 羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場",
+   "relevant": false,
+   "skip_reason": "お知らせ一覧(k=8と同じ見出し)。k=8で行にした",
+   "doc_kind": ""
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "3コース24ホール(7月中旬〜8月下旬は北コースをキッズパークにして2コース16ホール)。料金は大人400円・小人250円(1回)。クラブ・ボール貸出あり。毎月第4金曜は月例大会のため13時頃まで利用不可。令和9年4月1日から利用料金改定",
+   "gg_evidence": "グラウンド・ゴルフ場 | 小人(小学生以下) | 1人1回(24ホール) | 250円",
+   "confidence": "high",
+   "note": "専用のグラウンド・ゴルフ場(サイト名がグラウンド・ゴルフ場)",
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/price/"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "月例大会(グラウンド・ゴルフ)",
+   "event_kind": "月例大会",
+   "date_text": "毎月第4金曜日(12月については第3金曜日)",
+   "date_start": "",
+   "date_end": "",
+   "venue": "羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場",
+   "organizer": "",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "※毎月第4金曜日(12月については第3金曜日)は、月例大会のため、13時頃までご利用できません。",
+   "confidence": "high",
+   "note": "毎月の定例。具体的な日付ではなく規則のため date_start は空",
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/price/",
+   "period": "日付不明",
+   "fiscal_year": ""
+  },
+  {
+   "event_name": "羽曳野市グラウンド・ゴルフ協会 レディース研修大会",
+   "event_kind": "大会",
+   "date_text": "",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "羽曳野市グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "羽曳野市グラウンド・ゴルフ協会 レディース研修大会",
+   "confidence": "medium",
+   "note": "お知らせ一覧の見出しのみ。開催日は本文に無い(2026年11月29日の営業案内より新しい投稿)",
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/info/",
+   "period": "日付不明",
+   "fiscal_year": ""
+  },
+  {
+   "event_name": "関西デフP&Gゴルフクラブ大会",
+   "event_kind": "大会",
+   "date_text": "",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "関西デフP&Gゴルフクラブ大会開催",
+   "confidence": "medium",
+   "note": "お知らせ一覧の見出しのみ。開催日・会場は本文に無い。2026年11月29日の営業案内より新しい投稿",
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/info/",
+   "period": "日付不明",
+   "fiscal_year": ""
+  },
+  {
+   "event_name": "駒ヶ谷小学校教職員 グラウンド・ゴルフ研修会",
+   "event_kind": "教室",
+   "date_text": "",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "駒ヶ谷小学校教職員 グラウンド・ゴルフ研修会",
+   "confidence": "medium",
+   "note": "お知らせ一覧の見出しのみ。開催日は本文に無い",
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/info/",
+   "period": "日付不明",
+   "fiscal_year": ""
+  }
+ ],
+ "organizations": [
+  {
+   "org_name": "羽曳野市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場(研修大会の告知を同場のサイトに掲載)",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "羽曳野市グラウンド・ゴルフ協会 レディース研修大会",
+   "confidence": "medium",
+   "note": "見出しのみ。活動場所は同場のサイトに告知があることからの推定",
+   "pdf_url": "https://cleankobo-groundgolfhabikino.com/info/"
+  }
+ ],
+ "unsure": []
+}

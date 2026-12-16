@@ -1,0 +1,44 @@
+{
+ "municipality_code": "13209",
+ "municipality_name": "町田市",
+ "documents": [
+  {
+   "pdf_url": "https://www.machida-taikyo.com/pages/26/",
+   "title": "加盟団体紹介|一般財団法人町田市スポーツ協会(公式ホームページ)",
+   "relevant": false,
+   "skip_reason": "k=161と同じ町田市スポーツ協会の加盟団体紹介(名称の並びのみ)",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.machida-taikyo.com/pages/101/",
+   "title": "大会・イベント予定(グラウンド・ゴルフ)|一般財団法人町田市スポーツ協会(公式ホームページ)",
+   "relevant": false,
+   "skip_reason": "大会・イベント予定の見出しページ(開催要項は本文に無い)",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.machida-taikyo.com/pages/100/",
+   "title": "グラウンド・ゴルフ協会|一般財団法人町田市スポーツ協会(公式ホームページ)",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "町田市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "大会と初心者を対象にした体験会、上部大会参加へ向けた講習会",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "町田市グラウンド・ゴルフ協会の紹介",
+   "confidence": "high",
+   "note": "町田市スポーツ協会のページ。創立2013年(平成25年)・加盟2015年・会員330人(32チーム)。会長の氏名は省略",
+   "pdf_url": "https://www.machida-taikyo.com/pages/100/"
+  }
+ ],
+ "unsure": []
+}

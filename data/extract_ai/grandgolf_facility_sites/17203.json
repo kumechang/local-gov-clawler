@@ -1,0 +1,78 @@
+{
+ "municipality_code": "17203",
+ "municipality_name": "小松市",
+ "documents": [
+  {
+   "pdf_url": "https://komatsu-ccf.com/purpose/",
+   "title": "目的別施設一覧|小松市まちづくり市民財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://komatsu-ccf.com/circle/index.php",
+   "title": "サークル・クラブ検索|小松市まちづくり市民財団 サークル・クラブ検索【全て】",
+   "relevant": false,
+   "skip_reason": "サークル・クラブ検索の種目一覧(種目名のみ)",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://komatsu-ccf.com/class/detail.php?d=S0ksSczLtzUyAAA-",
+   "title": "スポーツ・文化教室|小松市まちづくり市民財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "鶴ヶ島グラウンドゴルフ場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "小松市まちづくり市民財団",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "鶴ヶ島グラウンドゴルフ場",
+   "confidence": "high",
+   "note": "目的別施設一覧の「公園」に掲載。住所・利用内容は本文に無い",
+   "pdf_url": "https://komatsu-ccf.com/purpose/"
+  },
+  {
+   "facility_name": "小松市民センター 多目的広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "小松市まちづくり市民財団",
+   "inquiry_phone": "",
+   "usage_note": "5月〜7月の間、グラウンド・ゴルフの練習場として開放(参加費100円/1名)",
+   "gg_evidence": "小松市民センターでは5月~7月の間、多目的広場をグラウンド・ゴルフの練習場として開放しております。練習場所を探している方や定期的に練習をしたい方、大会前に少しだけ練習をしたいなという方など、市内外問わずご参加をお待ちしております",
+   "confidence": "medium",
+   "note": "専用のGG場ではなく、期間限定の開放",
+   "pdf_url": "https://komatsu-ccf.com/class/detail.php?d=S0ksSczLtzUyAAA-"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "グラウンド・ゴルフ練習場の開放(小松市民センター)",
+   "event_kind": "開放日",
+   "date_text": "5月~7月",
+   "date_start": "",
+   "date_end": "",
+   "venue": "小松市民センター 多目的広場",
+   "organizer": "小松市まちづくり市民財団",
+   "target": "",
+   "fee": "参加費100円/1名",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "小松市民センターでは5月~7月の間、多目的広場をグラウンド・ゴルフの練習場として開放しております。練習場所を探している方や定期的に練習をしたい方、大会前に少しだけ練習をしたいなという方など、市内外問わずご参加をお待ちしております",
+   "confidence": "medium",
+   "note": "年は本文に無い。毎年5〜7月の開放とも読める。60歳以上ははつらつセンターも利用可",
+   "pdf_url": "https://komatsu-ccf.com/class/detail.php?d=S0ksSczLtzUyAAA-",
+   "period": "日付不明",
+   "fiscal_year": ""
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

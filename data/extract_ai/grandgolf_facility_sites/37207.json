@@ -1,0 +1,30 @@
+{
+ "municipality_code": "37207",
+ "municipality_name": "東かがわ市",
+ "documents": [
+  {
+   "pdf_url": "https://hksz.or.jp/pages/93/",
+   "title": "一般財団法人 東かがわ市スポーツ財団 一般財団法人東かがわ市スポーツ財団|香川県東かがわ市 │ 一般財団法人 東かがわ市",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "その他"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "白鳥スポーツセンター 多目的広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "一般財団法人 東かがわ市スポーツ財団",
+   "inquiry_phone": "",
+   "usage_note": "軟式野球やグランドゴルフなどができる多目的広場(白鳥中央公園体育館・テニスコート・炊飯棟・展望場もあり)",
+   "gg_evidence": "白鳥スポーツセンターには、白鳥中央公園体育館、オムニコート4面を擁する「テニスコート」、軟式野球やグランドゴルフなどが出来る「多目的広場」、バーベキューなどが楽しめる「炊飯棟」、無料の望遠鏡が設置され瀬戸内海が一望出来る「展望場」などがあり、年間を通じて自然に囲まれ恵まれた環境の中でスポーツやレクリエーションを楽しめます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://hksz.or.jp/pages/93/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

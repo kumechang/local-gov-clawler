@@ -1,0 +1,30 @@
+{
+ "municipality_code": "14212",
+ "municipality_name": "厚木市",
+ "documents": [
+  {
+   "pdf_url": "https://www.atsugi-sports.com/kameidantai/top.htm",
+   "title": "公益財団法人厚木市スポーツ協会 加盟団体",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "厚木市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "厚木市グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "厚木市スポーツ協会の加盟団体一覧(H25.4加盟)。会長名は省略",
+   "pdf_url": "https://www.atsugi-sports.com/kameidantai/top.htm"
+  }
+ ],
+ "unsure": []
+}

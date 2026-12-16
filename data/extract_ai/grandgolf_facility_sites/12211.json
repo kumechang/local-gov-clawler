@@ -1,0 +1,52 @@
+{
+ "municipality_code": "12211",
+ "municipality_name": "成田市",
+ "documents": [
+  {
+   "pdf_url": "https://www.park-narita.jp/taikai/nakadai/202111-3/%e9%87%8d%e5%85%b5%e8%a1%9b%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89%e4%b8%ad%e5%8f%b0%e3%80%80%e9%99%b8%e4%b8%8a%e7%ab%b6%e6%8a%80%e5%a0%b4%ef%bc%882027-3/",
+   "title": "重兵衛スポーツフィールド中台 陸上競技場(2027年3月の大会予定) | 大会予定 | 成田市スポーツ・みどり振興財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "重兵衛スポーツフィールド中台 陸上競技場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "成田市スポーツ・みどり振興財団",
+   "inquiry_phone": "",
+   "usage_note": "2027年3月3日にチャンピオン大会(グランドゴルフ)の会場として予定",
+   "gg_evidence": "3 | 水 | チャンピオン大会 グランドゴルフ | 9:00-14:00",
+   "confidence": "medium",
+   "note": "大会予定表から。専用のGG場ではなく陸上競技場の利用",
+   "pdf_url": "https://www.park-narita.jp/taikai/nakadai/202111-3/%e9%87%8d%e5%85%b5%e8%a1%9b%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89%e4%b8%ad%e5%8f%b0%e3%80%80%e9%99%b8%e4%b8%8a%e7%ab%b6%e6%8a%80%e5%a0%b4%ef%bc%882027-3/"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "チャンピオン大会 グランドゴルフ",
+   "event_kind": "大会",
+   "date_text": "3月3日(水)(予備日 3月4日(木))",
+   "date_start": "2027-03-03",
+   "date_end": "",
+   "venue": "重兵衛スポーツフィールド中台 陸上競技場",
+   "organizer": "成田市スポーツ・みどり振興財団",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "3 | 水 | チャンピオン大会 グランドゴルフ | 9:00-14:00",
+   "confidence": "high",
+   "note": "2027年3月の大会予定(2026/12/7更新)。9:00〜14:00。予備日は翌4日(木)",
+   "pdf_url": "https://www.park-narita.jp/taikai/nakadai/202111-3/%e9%87%8d%e5%85%b5%e8%a1%9b%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89%e4%b8%ad%e5%8f%b0%e3%80%80%e9%99%b8%e4%b8%8a%e7%ab%b6%e6%8a%80%e5%a0%b4%ef%bc%882027-3/",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

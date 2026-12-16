@@ -1,0 +1,17 @@
+{
+ "municipality_code": "24201",
+ "municipality_name": "津市",
+ "documents": [
+  {
+   "pdf_url": "https://www.tsushiundoshisetsu.jp/facility/use/",
+   "title": "利用目的から探す | 津市運動施設(津地域) 施設案内",
+   "relevant": false,
+   "skip_reason": "利用目的の一覧(種目名のみ)",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

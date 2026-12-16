@@ -1,0 +1,108 @@
+{
+ "municipality_code": "41207",
+ "municipality_name": "鹿島市",
+ "documents": [
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/membership.html",
+   "title": "入会のご案内|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会の公式サイトです",
+   "relevant": false,
+   "skip_reason": "入会案内(協会の事務局が鳥栖市教育委員会内にある旨。会員・会費の案内)",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/index.php",
+   "title": "お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会の公式サイトです",
+   "relevant": false,
+   "skip_reason": "k=184と同じお知らせ一覧(見出しのみ。日付が分かる個別の記事は行にした)",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/",
+   "title": "お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会の公式サイトです",
+   "relevant": false,
+   "skip_reason": "お知らせ一覧(見出しのみ。個別の記事は行にした)",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000119.php",
+   "title": "さわやかグラウンド・ゴルフ|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会の公式サイトです",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000114.php",
+   "title": "「第33回佐賀県グラウンド・ゴルフ交歓大会」のお知らせ|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000107.php",
+   "title": "グラウンド・ゴルフペア大会|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会の公式サイトです",
+   "relevant": false,
+   "skip_reason": "ペア大会の中止の連絡(2021年8月25日、中止)",
+   "doc_kind": "イベント"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "蟻尾山公園(陸上競技場・野球場・認定コース・子ども広場)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "第33回佐賀県GG交歓大会(2023年10月29日)の会場。園内に「認定コース」がある",
+   "gg_evidence": "鹿島市 蟻尾山公園内 陸上競技場・野球場・認定コース・子ども広場",
+   "confidence": "medium",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。認定コースはGGの認定コースとみられるが、本文に「認定」の主体は無い",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000114.php"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "さわやかグラウンド・ゴルフ大会(雨天中止)",
+   "event_kind": "大会",
+   "date_text": "5月12日(日)",
+   "date_start": "2024-05-12",
+   "date_end": "",
+   "venue": "",
+   "organizer": "佐賀県グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "5月12日(日)に鹿島市で開催予定のさわやかグラウンド・ゴルフ大会は、雨天中止になりました。順延はありません。",
+   "confidence": "high",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。雨天中止(順延なし)。会場は鹿島市とのみ。期間外",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000119.php",
+   "period": "期間外",
+   "fiscal_year": 2024
+  },
+  {
+   "event_name": "第33回佐賀県グラウンド・ゴルフ交歓大会",
+   "event_kind": "大会",
+   "date_text": "令和5年10月29日(日)",
+   "date_start": "2023-10-29",
+   "date_end": "",
+   "venue": "鹿島市 蟻尾山公園内 陸上競技場・野球場・認定コース・子ども広場",
+   "organizer": "佐賀県グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "令和5年10月29日(日)に「第33回佐賀県グラウンド・ゴルフ交歓大会」が開催されます。",
+   "confidence": "high",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。期間外",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000114.php",
+   "period": "期間外",
+   "fiscal_year": 2023
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

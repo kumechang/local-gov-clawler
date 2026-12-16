@@ -1,0 +1,90 @@
+{
+ "municipality_code": "44208",
+ "municipality_name": "竹田市",
+ "documents": [
+  {
+   "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg",
+   "title": "スポーツ施設一覧|竹田でとことん、スポーツ合宿 TAKETA SPORTS Training Camp",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "竹田市総合運動公園 竹田丸福陸上競技場",
+   "address": "竹田市大字竹田1320番地",
+   "phone": "0974-63-4980",
+   "inquiry_dept": "竹田市総合運動公園",
+   "inquiry_phone": "0974-63-4980",
+   "usage_note": "営業時間 8:30〜22:00。「グランドゴルフ・ゲートボールが対応可能な施設一覧」に掲載(スポーツ合宿向けの施設一覧)",
+   "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+   "confidence": "high",
+   "note": "種目別一覧(グランドゴルフ・ゲートボール)に掲載。個別の利用条件は本文に無い",
+   "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg"
+  },
+  {
+   "facility_name": "竹田市総合運動公園 竹田丸福多目的広場",
+   "address": "竹田市大字竹田1320番地",
+   "phone": "0974-63-4980",
+   "inquiry_dept": "竹田市総合運動公園",
+   "inquiry_phone": "0974-63-4980",
+   "usage_note": "営業時間 8:30〜22:00。「グランドゴルフ・ゲートボールが対応可能な施設一覧」に掲載(スポーツ合宿向けの施設一覧)",
+   "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+   "confidence": "high",
+   "note": "種目別一覧(グランドゴルフ・ゲートボール)に掲載。個別の利用条件は本文に無い",
+   "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg"
+  },
+  {
+   "facility_name": "竹田市飛田川野球場",
+   "address": "竹田市大字飛田川2239番地2",
+   "phone": "0974-63-4980",
+   "inquiry_dept": "竹田市総合運動公園",
+   "inquiry_phone": "0974-63-4980",
+   "usage_note": "営業時間 8:30〜22:00。「グランドゴルフ・ゲートボールが対応可能な施設一覧」に掲載(スポーツ合宿向けの施設一覧)",
+   "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+   "confidence": "medium",
+   "note": "種目別一覧(グランドゴルフ・ゲートボール)に掲載。個別の利用条件は本文に無い",
+   "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg"
+  },
+  {
+   "facility_name": "竹田市久住総合運動公園 陸上競技場",
+   "address": "竹田市久住町大字久住2704番地2",
+   "phone": "0974-76-0717",
+   "inquiry_dept": "竹田市久住公民館",
+   "inquiry_phone": "0974-76-0717",
+   "usage_note": "営業時間 8:30〜22:00。「グランドゴルフ・ゲートボールが対応可能な施設一覧」に掲載(スポーツ合宿向けの施設一覧)",
+   "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+   "confidence": "high",
+   "note": "種目別一覧(グランドゴルフ・ゲートボール)に掲載。個別の利用条件は本文に無い",
+   "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg"
+  },
+  {
+   "facility_name": "竹田市久住総合運動公園 屋内ゲートボール場",
+   "address": "竹田市久住町大字久住2704番地2",
+   "phone": "0974-76-0717",
+   "inquiry_dept": "竹田市久住公民館",
+   "inquiry_phone": "0974-76-0717",
+   "usage_note": "営業時間 8:30〜22:00。「グランドゴルフ・ゲートボールが対応可能な施設一覧」に掲載(スポーツ合宿向けの施設一覧)",
+   "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+   "confidence": "medium",
+   "note": "種目別一覧(グランドゴルフ・ゲートボール)に掲載。個別の利用条件は本文に無い",
+   "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg"
+  },
+  {
+   "facility_name": "竹田市直入総合運動公園 多目的広場",
+   "address": "竹田市直入町大字長湯8208番地10",
+   "phone": "0974-75-2240",
+   "inquiry_dept": "直入公民館",
+   "inquiry_phone": "0974-75-2240",
+   "usage_note": "営業時間 8:30〜22:00。「グランドゴルフ・ゲートボールが対応可能な施設一覧」に掲載(スポーツ合宿向けの施設一覧)",
+   "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+   "confidence": "high",
+   "note": "種目別一覧(グランドゴルフ・ゲートボール)に掲載。個別の利用条件は本文に無い",
+   "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

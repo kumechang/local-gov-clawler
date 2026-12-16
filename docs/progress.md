@@ -325,3 +325,5 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
+- [x] 全国の体育施設サイトの試しで新しく見つかったページ(234)を読んでCSV化(D-196): 施設79・イベント109・団体28・要確認6。`data/export/ai_facility_sites/`と共有フォルダ`grandgolf_csv/facility_sites/`
+- [ ] ユーザー確認待ち: facility_sites の CSV のうち【人の確認待ち】の行(施設25・イベント52・団体6・要確認6)。『未発見の8自治体』のうち甲州市・狛江市・和光市は台帳の紐づけ違い(山梨市・調布市・姶良市の行として記録)。12/18後の台帳の作り直しで直るか確認する

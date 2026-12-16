@@ -1,0 +1,30 @@
+{
+ "municipality_code": "28204",
+ "municipality_name": "西宮市",
+ "documents": [
+  {
+   "pdf_url": "https://oku-nishinomiya.jp/publics/%e5%a4%9a%e7%9b%ae%e7%9a%84%e5%ba%83%e5%a0%b4",
+   "title": "浜甲子園多目的グラウンド | 西宮市立屋内・屋外体育施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "浜甲子園多目的グラウンド",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "サッカー・軟式野球・グラウンドゴルフなど。グラウンドA・Bの2面",
+   "gg_evidence": "サッカー・軟式野球・グラウンドゴルフなど幅広くご利用いただけます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://oku-nishinomiya.jp/publics/%e5%a4%9a%e7%9b%ae%e7%9a%84%e5%ba%83%e5%a0%b4"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

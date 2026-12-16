@@ -1,0 +1,87 @@
+{
+ "municipality_code": "11216",
+ "municipality_name": "羽生市",
+ "documents": [
+  {
+   "pdf_url": "https://www.hanyu-gym.com/スポーツ団体紹介/レクリエーション協会/グラウンドゴルフ協会/",
+   "title": "グラウンドゴルフ協会 - 羽生市体育館",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.hanyu-gym.com/スポーツ団体紹介/レクリエーション協会/",
+   "title": "レクリエーション協会 - 羽生市体育館",
+   "relevant": false,
+   "skip_reason": "羽生市のスポーツ団体紹介ナビ(団体名の並びのみ)",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.hanyu-gym.com/",
+   "title": "ホーム - 羽生市体育館 What's New",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "グランドゴルフ交歓GG大会(12月16日)",
+   "event_kind": "大会",
+   "date_text": "12月16日",
+   "date_start": "2026-12-16",
+   "date_end": "",
+   "venue": "羽生市体育館(月間予定表に掲載)",
+   "organizer": "",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "16日 グランドゴルフ交歓GG大会",
+   "confidence": "medium",
+   "note": "羽生市体育館の12月の予定表(休館日・行事)。年は表の前後の日付(1月の予定など)から2026年12月と判断。会場はこの予定表の施設名だが、屋外GGの会場かは本文から不明",
+   "pdf_url": "https://www.hanyu-gym.com/",
+   "period": "期間内",
+   "fiscal_year": 2026
+  },
+  {
+   "event_name": "グランドゴルフ交歓GG大会(12月17日)",
+   "event_kind": "大会",
+   "date_text": "12月17日",
+   "date_start": "2026-12-17",
+   "date_end": "",
+   "venue": "羽生市体育館(月間予定表に掲載)",
+   "organizer": "",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "17日 グランドゴルフ交歓GG大会",
+   "confidence": "medium",
+   "note": "同上(2日間の大会の2日目と思われる)",
+   "pdf_url": "https://www.hanyu-gym.com/",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [
+  {
+   "org_name": "羽生市グラウンドゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "羽生市杯(年1回・約400人規模)、羽生市大会 年5回、埼玉県大会 年1回、女性限定のレディース大会",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "年に一回約400人規模で行う羽生市杯を開催しています。",
+   "confidence": "high",
+   "note": "羽生市体育館サイトのスポーツ団体紹介(レクリエーション協会の下)。代表者名・連絡先は省略",
+   "pdf_url": "https://www.hanyu-gym.com/スポーツ団体紹介/レクリエーション協会/グラウンドゴルフ協会/"
+  }
+ ],
+ "unsure": []
+}

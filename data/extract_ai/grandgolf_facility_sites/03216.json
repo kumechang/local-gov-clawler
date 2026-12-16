@@ -1,0 +1,67 @@
+{
+ "municipality_code": "03216",
+ "municipality_name": "滝沢市",
+ "documents": [
+  {
+   "pdf_url": "https://www.taikyou.or.jp/topics/spofess2026",
+   "title": "たきざわスポーツフェスティバル2026 | 公益財団法人 滝沢市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.taikyou.or.jp/topics/%e7%ac%ac39%e5%9b%9e%e6%bb%9d%e6%b2%a2%e5%b8%82%e6%b0%91%e4%bd%93%e8%82%b2%e7%a5%ad%e5%89%8d%e6%9c%9f%e7%a8%ae%e7%9b%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%84%e3%81%a4%e3%81%84%e3%81%a6",
+   "title": "第39回滝沢市民体育祭前期種目の結果について | 公益財団法人 滝沢市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "たきざわスポーツフェスティバル2026 グラウンド・ゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "(日付は本文に無い。実施要項・申込書はPDF)",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "公益財団法人 滝沢市スポーツ協会",
+   "target": "定員150名(先着)",
+   "fee": "",
+   "entry": "滝沢総合公園体育館・東部体育館・篠木多目的研修センター・勤労者体育センターのいずれかで申込。9月1日(火)9:00から受付",
+   "deadline": "",
+   "contact_dept": "公益財団法人 滝沢市スポーツ協会",
+   "contact_phone": "019-687-3637",
+   "evidence": "グラウンド・ゴルフ大会について",
+   "confidence": "medium",
+   "note": "掲載日2026年9月27日の案内。日付・会場は実施要項(PDF)にあり、本文に無い",
+   "pdf_url": "https://www.taikyou.or.jp/topics/spofess2026",
+   "period": "日付不明",
+   "fiscal_year": ""
+  },
+  {
+   "event_name": "第39回滝沢市民体育祭 前期種目(グラウンド・ゴルフ)",
+   "event_kind": "大会",
+   "date_text": "6月7日",
+   "date_start": "2026-06-07",
+   "date_end": "",
+   "venue": "",
+   "organizer": "公益財団法人 滝沢市スポーツ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "第39回滝沢市民体育祭の前期種目は6月7日に開催され結果は以下の通りとなりました。",
+   "confidence": "high",
+   "note": "前期種目はファミリーバレーボールとグラウンド・ゴルフ。会場は本文に無い。結果の掲載は2026年5月25日付",
+   "pdf_url": "https://www.taikyou.or.jp/topics/%e7%ac%ac39%e5%9b%9e%e6%bb%9d%e6%b2%a2%e5%b8%82%e6%b0%91%e4%bd%93%e8%82%b2%e7%a5%ad%e5%89%8d%e6%9c%9f%e7%a8%ae%e7%9b%ae%e3%81%ae%e9%96%8b%e5%82%ac%e3%81%ab%e3%81%84%e3%81%a4%e3%81%84%e3%81%a6",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

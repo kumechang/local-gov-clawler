@@ -1,0 +1,30 @@
+{
+ "municipality_code": "03203",
+ "municipality_name": "大船渡市",
+ "documents": [
+  {
+   "pdf_url": "https://ofutaikyou.com/about-us/members/",
+   "title": "加盟団体一覧 | 協会について | 【公式】一般財団法人大船渡市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "大船渡市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "大船渡市グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "大船渡市スポーツ協会の加盟団体一覧。会長等の氏名は省略。大船渡市は今の週次で見つかっていなかった自治体",
+   "pdf_url": "https://ofutaikyou.com/about-us/members/"
+  }
+ ],
+ "unsure": []
+}

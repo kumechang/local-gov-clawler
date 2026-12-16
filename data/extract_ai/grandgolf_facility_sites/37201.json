@@ -1,0 +1,30 @@
+{
+ "municipality_code": "37201",
+ "municipality_name": "高松市",
+ "documents": [
+  {
+   "pdf_url": "http://aspp.takaspo.org/groups.html",
+   "title": "加盟団体 競技スポーツ専門部 スポーツを普及奨励し、スポーツ精神を養うとともに、市民が生涯を通じてスポーツに親しめるよう",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "高松市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "高松市グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "高松市スポーツ協会(aspp.takaspo.org)の加盟団体(競技スポーツ専門部)の一覧に掲載。会長名は個人名のため省略",
+   "pdf_url": "http://aspp.takaspo.org/groups.html"
+  }
+ ],
+ "unsure": []
+}
