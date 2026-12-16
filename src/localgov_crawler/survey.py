@@ -16,6 +16,7 @@ from urllib.parse import urlsplit
 from bs4 import BeautifulSoup
 
 from . import __version__, hub
+from .facility_sites import NATIONAL_HOST
 from .fetcher import Fetcher
 from .html import decode_bytes, parse_html
 from .municipalities import Municipality
@@ -614,9 +615,24 @@ def external_ok(url: str, text: str, spec: KeywordSpec) -> bool:
     t = norm_text(text)
     if parts.scheme not in ("http", "https") or not host or EXTERNAL_DENY.search(host) or RESERVATION_URL.search(url) or RESERVATION_TEXT.search(t):
         return False
-    if any(d and (host == d or host.endswith("." + d)) for d in spec.external_deny_hosts):
-        return False
+    if NATIONAL_HOST.search(host) or any(d and (host == d or host.endswith("." + d)) for d in spec.external_deny_hosts):
+        return False  # 全国組織・保険・電子申請などは、自治体や体育施設の情報ではないので、枠を使わない(D-186)
     return spec.in_text(t) or bool(EXTERNAL_ORG_TEXT.search(t))
+
+
+EXTERNAL_LINKS_MAX = 80  # 1自治体で記録する外部リンクの数(追加のアクセスは無い)
+
+
+def record_external_link(out: dict, link, parent: str, role: str, spec: KeywordSpec) -> None:
+    """スポーツ関連のページにある外部サイトへのリンクを、取りに行かずに記録する(体育施設サイトの台帳の材料。D-186)。
+    たどる条件(external_ok)に当たらないものも残す(取り逃がしの大きさを測るため)。SNS・官公庁・全国組織・予約システムは記録しない。"""
+    links = out.setdefault("external_links", [])
+    host = (urlsplit(link.url).hostname or "").lower()
+    if len(links) >= EXTERNAL_LINKS_MAX or not host or urlsplit(link.url).scheme not in ("http", "https"):
+        return
+    if EXTERNAL_DENY.search(host) or NATIONAL_HOST.search(host) or RESERVATION_URL.search(link.url) or any(x["url"] == link.url for x in links):
+        return
+    links.append({"url": link.url, "text": norm_text(link.text)[:60], "parent": parent, "role": role, "followed": external_ok(link.url, link.text, spec)})
 
 
 def _survey_external(ext_queue: dict, ctx: _Ctx, spec: KeywordSpec, cfg: SurveyConfig, out: dict) -> None:
@@ -797,6 +813,8 @@ def _survey(m: Municipality, result: dict | None, ctx: _Ctx, spec: KeywordSpec, 
             for l in links:
                 if l.is_pdf and spec.in_text(l.text) and len(out["pdf_link_hits"]) < 20:
                     out["pdf_link_hits"].append({"text": l.text[:80], "url": l.url, "page": url})
+                if cfg.follow_external and not l.same_site and not l.is_pdf and role in PDF_SPORTS_ROLES and l.region not in ("nav", "header", "footer"):
+                    record_external_link(out, l, url, role, spec)
                 if cfg.follow_external and not l.same_site and not l.is_pdf and role in PDF_SPORTS_ROLES and l.region not in ("nav", "header", "footer") and l.url not in ext_queue and external_ok(l.url, l.text, spec):
                     ext_queue[l.url] = (0 if spec.in_text(l.text) else 1, len(ext_queue), norm_text(l.text)[:60], url)
                 if cfg.read_pdf and l.is_pdf and l.same_site and role in PDF_SPORTS_ROLES and l.region not in ("nav", "header", "footer") and l.url not in pdf_queue and not RESERVATION_URL.search(l.url):
