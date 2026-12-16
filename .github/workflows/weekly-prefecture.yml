@@ -1,7 +1,7 @@
 name: weekly-prefecture
 # 毎週の自動実行(weekly-batch.yml)の、1県ぶんの流れ(D-154)。
 # 同じ自治体のサイトへ同時に2本のアクセスをしない(1ホスト1リクエスト/秒以下を守るため)ので、1県の中は順番に動かす(D-159):
-#   ワード調査(PDF+OCR) → ワード調査(イベント探索) → 施設の詳細 → イベントの詳細 → 追加のワードの調査(あれば。D-187)
+#   ワード調査(PDF+OCR) → ワード調査(イベント探索) → 施設の詳細 → イベントの詳細 → 追加のワードの調査(あれば。D-188)
 # どの段階も、結果は呼び出し元のブランチ(定期実行ならmain)へコミットする。
 on:
   workflow_call:
@@ -42,7 +42,7 @@ on:
       event_max_pages:
         type: string
         default: "300"
-      # 追加のワード(config/weekly_batch.json の extra_keywords。D-187)。{"include":[{keyword, route, max_pages, read_pdf, ocr_pdf, follow_external, save_text, max_pdfs}, ...]} のJSON。
+      # 追加のワード(config/weekly_batch.json の extra_keywords。D-188)。{"include":[{keyword, route, max_pages, read_pdf, ocr_pdf, follow_external, save_text, max_pdfs}, ...]} のJSON。
       # 追加のワードが無い県は has_extras が空(extras は中身のない1件。matrix は空にできないため)
       extras:
         type: string
@@ -120,7 +120,7 @@ jobs:
     permissions:
       contents: write
 
-  # 追加のワードの調査(D-187)。主のワードの4段階がすべて終わってから、同じ県の中で1本ずつ順番に(max-parallel: 1)動かす。
+  # 追加のワードの調査(D-188)。主のワードの4段階がすべて終わってから、同じ県の中で1本ずつ順番に(max-parallel: 1)動かす。
   # 同じサイトに同時にアクセスしない(1ホスト1リクエスト/秒以下。D-159)ため。主のワードの段階が落ちていても動かす(!cancelled())。
   # 追加のワードの失敗は、主のワードの結果に影響しない(これが最後の段階で、ほかの段階は待たない)
   survey_extra:

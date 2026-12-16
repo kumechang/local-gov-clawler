@@ -73,7 +73,7 @@ class KeywordSpec:
     patterns: list[re.Pattern]
     ocr_patterns: list[re.Pattern] = field(default_factory=list)  # OCRの文字の崩れ(1字の誤り)を許す、ゆるいパターン(D-149)
     external_deny_hosts: list[str] = field(default_factory=list)  # 外部サイトをたどるとき、除くホスト(全国組織のサイトなど。D-161)
-    exclude_patterns: list[re.Pattern] = field(default_factory=list)  # 別の意味で使われる語を除く(D-187)。一致の前後 exclude_window 文字の範囲で、この正規表現が一致と重なったら、その一致は捨てる
+    exclude_patterns: list[re.Pattern] = field(default_factory=list)  # 別の意味で使われる語を除く(D-188)。一致の前後 exclude_window 文字の範囲で、この正規表現が一致と重なったら、その一致は捨てる
     exclude_window: int = 12
 
     @classmethod

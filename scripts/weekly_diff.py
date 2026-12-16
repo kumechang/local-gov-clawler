@@ -1,7 +1,7 @@
 """毎週の自動実行の、前週との差分(D-158)。前週のCSVと今週のCSVを比べて、新しく見つかったもの・無くなったものを出す。
 
   python3 scripts/weekly_diff.py --prev prev --new data/export/weekly --out data/export/weekly/diff --md data/summary/weekly/diff.md
-  python3 scripts/weekly_diff.py --keyword ultimate --prev prev/ultimate --new data/export/weekly/ultimate --out data/export/weekly/ultimate/diff --md data/summary/weekly/diff_ultimate.md   # 追加のワード(D-187)
+  python3 scripts/weekly_diff.py --keyword ultimate --prev prev/ultimate --new data/export/weekly/ultimate --out data/export/weekly/ultimate/diff --md data/summary/weekly/diff_ultimate.md   # 追加のワード(D-188)
 """
 import argparse
 import csv
@@ -25,7 +25,7 @@ TARGETS = [
 
 
 def survey_targets(keyword: str) -> list[tuple[str, str, tuple[str, ...]]]:
-    """追加のワード(D-187)の比べる対象。ワード調査だけのワードは、詳細(施設・イベント)のCSVが無い。"""
+    """追加のワード(D-188)の比べる対象。ワード調査だけのワードは、詳細(施設・イベント)のCSVが無い。"""
     return [
         (f"{keyword}_places.csv", "ワードのあったページ(場所)", ("municipality_code", "page_url")),
         (f"{keyword}_events.csv", "ワードのあったページ(イベント)", ("municipality_code", "page_url")),
@@ -174,7 +174,7 @@ def main() -> int:
     ap.add_argument("--new", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--md", default="")
-    ap.add_argument("--keyword", default="grandgolf", help="grandgolf 以外は、ワード調査だけの追加のワード(D-187)")
+    ap.add_argument("--keyword", default="grandgolf", help="grandgolf 以外は、ワード調査だけの追加のワード(D-188)")
     a = ap.parse_args()
     text = build(Path(a.prev), Path(a.new), Path(a.out), a.keyword)
     if a.md:

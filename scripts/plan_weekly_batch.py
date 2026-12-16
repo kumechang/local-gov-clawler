@@ -13,7 +13,7 @@ DUMMY_EXTRA = {"keyword": "none", "route": "none", "max_pages": "1", "read_pdf":
 
 
 def extra_slugs(cfg: dict, ex: dict) -> list[str]:
-    """追加のワードを回す県のslug。\"all\" なら config の全県(D-188)。configに無い県のslugは含めない。"""
+    """追加のワードを回す県のslug。\"all\" なら config の全県(D-189)。configに無い県のslugは含めない。"""
     all_slugs = [p["slug"] for p in cfg["prefectures"]]
     want = ex.get("prefectures", "all")
     return all_slugs if want == "all" else [s for s in all_slugs if s in want]

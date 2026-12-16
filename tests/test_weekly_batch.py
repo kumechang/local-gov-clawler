@@ -219,7 +219,7 @@ def test_chromium_install_retries_and_skips_microsoft_repo():
         assert "for i in 1 2 3" in wf and "playwright install --with-deps chromium && exit 0" in wf and "microsoft" in wf
 
 
-# --- 追加のワード(アルティメット。D-186〜D-188) ---
+# --- 追加のワード(アルティメット。D-187〜D-189) ---
 
 EX = CFG["extra_keywords"][0]
 
