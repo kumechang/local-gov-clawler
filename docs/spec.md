@@ -130,3 +130,13 @@ GitHub Actions: `crawl` ワークフローを手動実行(`.github/workflows/cra
 - 保存: ワードがあったHTMLページ(外部サイトのページを含む)の本文を `data/survey/<keyword>/<route>/_pagetext/<県コード>/<自治体コード>.json` に保存(原本のHTMLは保存しない)。表は1行(セルを ' | ' でつなぐ)。1ページ3万文字まで。
 - 取り出し: `localgov-crawler page-text --keyword K --routes-file config/survey_sets/weekly_facility.json [--code C] [--url U] [--max-chars N]`
 - 一覧: `localgov-crawler page-index --keyword K --routes-file ... --out DIR` → `K_pages.csv`(本文なし。`text_file` で本文のファイルを指す)。
+
+## 体育施設の公式サイトの台帳と巡回(D-186・D-187)
+
+目的: 体育施設(指定管理者の民間サイトを含む)の公式サイトの中にある、**キーワード(グラウンド・ゴルフなど)の情報を増やす**。施設サイトの一覧づくり自体は目的ではない。
+
+- **外部リンクの記録**(`survey --follow-external` のとき): スポーツ関連のページ(入口・一覧・施設・イベント。ナビ・ヘッダー・フッターを除く)にある外部サイトへのリンクを、取りに行かずに調査のJSONの `external_links`(URL・リンク文言・リンク元・たどる条件に当たったか=`followed`。1自治体80件まで)に記録する。SNS・官公庁・全国組織(`facility_sites.NATIONAL_HOST`)・予約システムは記録せず、外部サイトの枠も使わない。
+- **台帳**: `localgov-crawler facility-registry --keyword K --routes-file config/survey_sets/weekly_facility.json` → `data/facility_sites/registry.json`(1ホスト1件。クラス=facility/operator/association/other。`crawl`=facility・operator)。保存済みの調査だけを読む(ネットワークに接続しない)。時刻は入れず、同じ材料なら同じ内容(変わらないファイルを書き換えない)。
+- **巡回**: `localgov-crawler facility-survey --prefecture 東京都 --keywords config/keywords/K.json [...] --route R --shard i/n`。**1ホスト=1つの処理**(シャードはホスト名のハッシュ。同じホストを複数のジョブが取らない)。入口は台帳のエントリ(役所のページがリンクしていたURL)で、同じホストの施設・教室・イベント・お知らせ・料金・利用案内などのリンクを深さ2まで(1入口25ページ・1ホスト100ページ・入口10件まで)。ワードがあったページの本文は `data/facility_sites/<route>/_pagetext/<ホスト>.json`、ページの一覧は `sites/<ホスト>.json`、`facility-export` が `pages.csv`・`sites.csv`(人が確かめる欄つき)を出す。PDFは読まない(リンク文言にワードがあるものだけ `pdf_link_hits` に記録)。
+- **取得ルール**は役所サイトの調査と同じ(ロボットファイル・1ホスト1リクエスト/秒以下・予約/ログインに入らない・原本を保存しない)。遵守の計測は**ホスト単位**(`facility-compliance`、`data/facility_sites/<route>/compliance.json`)。
+- 実行: `.github/workflows/facility-sites.yml`(手動だけ。パイロットは東京都、route=`pilot_tokyo`)。事前基準は `docs/reports/facility-sites-plan.md`。
