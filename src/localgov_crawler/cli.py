@@ -322,7 +322,7 @@ def cmd_facility_survey(args) -> int:
     specs = [sv.KeywordSpec.load(k) for k in args.keywords]
     reg = fs.load_registry(Path(args.registry))
     pref = _prefecture_code(args.master, args.prefecture)
-    sites = fs.select_sites(reg, pref, _shard(args.shard) or (0, 1))
+    sites = fs.select_sites(reg, pref, _shard(args.shard) or (0, 1), tuple(args.classes))
     cfg = fv.SiteConfig(route=args.route, max_entries=args.max_entries, max_pages_per_entry=args.max_pages_per_entry, max_pages_per_host=args.max_pages_per_host, depth=args.depth)
     proxy = os.environ.get("CRAWL_PROXY_URL") if args.use_proxy else None
     contact = os.environ.get("CRAWLER_CONTACT", DEFAULT_CONTACT)
@@ -744,6 +744,7 @@ def main(argv: list[str] | None = None) -> int:
     sp.add_argument("--workers", type=int, default=8); sp.add_argument("--interval", type=float, default=1.0)
     sp.add_argument("--max-entries", type=int, default=10); sp.add_argument("--max-pages-per-entry", type=int, default=25); sp.add_argument("--max-pages-per-host", type=int, default=100)
     sp.add_argument("--depth", type=int, default=2); sp.add_argument("--use-proxy", action="store_true")
+    sp.add_argument("--classes", nargs="+", default=["facility", "operator"], choices=["facility", "operator", "association", "other"], help="巡回する台帳のクラス(既定は施設と運営者。協会を足すときは association)")
     sp.set_defaults(fn=cmd_facility_survey)
 
     sp = sub.add_parser("facility-merge")

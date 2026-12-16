@@ -125,14 +125,17 @@ def load_registry(path: Path) -> dict:
     return json.loads(Path(path).read_text(encoding="utf-8"))
 
 
-def select_sites(registry: dict, prefecture_code: str = "", shard: tuple[int, int] = (0, 1), only_crawl: bool = True) -> list[dict]:
+CRAWL_CLASSES = ("facility", "operator")
+
+
+def select_sites(registry: dict, prefecture_code: str = "", shard: tuple[int, int] = (0, 1), classes: tuple[str, ...] = CRAWL_CLASSES) -> list[dict]:
     """巡回する施設サイト。県コード(2桁)を指定すると、その県の自治体がリンクしているエントリだけを入口にする(他県の自治体の入口は外す)。
     シャードは**ホスト名のハッシュ**で分ける(同じホストが複数のシャードに入らない = 1ホスト1リクエスト/秒を全体で守れる)。"""
     import hashlib
     idx, total = shard
     out = []
     for site in registry["sites"]:
-        if only_crawl and not site.get("crawl"):
+        if site["class"] not in classes:  # 既定は施設と運営者。協会(association)は --classes で足す
             continue
         entries = [e for e in site["entries"] if not prefecture_code or e["municipality_code"][:2] == prefecture_code]
         if not entries:

@@ -17,6 +17,12 @@ on:
       shards:
         description: シャード数(ホスト名のハッシュで分ける)
         default: "1"
+      classes:
+        description: 巡回する台帳のクラス(空白区切り。facility operator association)
+        default: "facility operator"
+      rebuild_registry:
+        description: 空でなければ、巡回の前に台帳を保存済みの調査から作り直す(ネットワークは使わない)。結果のコミットに台帳も入れる
+        default: ""
       commit_results:
         description: 結果をこのブランチへコミットする
         type: boolean
@@ -56,17 +62,21 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -e .
+      - name: rebuild registry
+        if: ${{ inputs.rebuild_registry != '' }}
+        run: localgov-crawler facility-registry --keyword grandgolf --routes-file config/survey_sets/weekly_facility.json
       - name: facility-survey
         env:
           PREFECTURE: ${{ inputs.prefecture }}
           KEYWORDS: ${{ inputs.keywords }}
+          CLASSES: ${{ inputs.classes }}
           ROUTE: ${{ inputs.route }}
           TOTAL: ${{ inputs.shards }}
           SHARD: ${{ matrix.shard }}
         run: |
           kws=()
           for k in $KEYWORDS; do kws+=("config/keywords/$k.json"); done
-          args=(facility-survey --keywords "${kws[@]}" --route "$ROUTE" --shard "$SHARD/$TOTAL" --out out/facility_sites)
+          args=(facility-survey --keywords "${kws[@]}" --route "$ROUTE" --shard "$SHARD/$TOTAL" --out out/facility_sites --classes $CLASSES)
           if [ -n "$PREFECTURE" ]; then args+=(--prefecture "$PREFECTURE"); fi
           localgov-crawler "${args[@]}"
       - uses: actions/upload-artifact@v4
@@ -93,6 +103,9 @@ jobs:
           pattern: facility-sites-${{ inputs.route }}-*
           path: collected
           merge-multiple: true
+      - name: rebuild registry
+        if: ${{ inputs.rebuild_registry != '' }}
+        run: localgov-crawler facility-registry --keyword grandgolf --routes-file config/survey_sets/weekly_facility.json
       - name: merge and summarize
         env:
           ROUTE: ${{ inputs.route }}

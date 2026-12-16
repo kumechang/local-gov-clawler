@@ -318,3 +318,5 @@
 - [x] 体育施設サイトの東京都パイロットを実行・判定(D-191、`docs/reports/facility-sites-pilot-tokyo-result.md`): 取得ルールの基準は達成。ワードのあったページ21・新しいページ12・新しいホスト5。自治体の発見は増えず
 - [ ] ユーザー判断待ち: 全国へ広げるか(12/18後の台帳作り直し→全国を手動で1回、など)
 - [ ] ユーザー確認待ち: `data/facility_sites/pilot_tokyo/sites.csv`(体育施設サイトか)と、ワードがあったページ10件(P-3・P-4b)
+- [x] ユーザー判断: 12/18後に台帳を直して全国を1回試す(D-192)。直し3点(403で停止・robots_error・workflowの rebuild_registry/classes)を実装、テスト244件通過
+- [ ] 12/18(金)20:37 JSTの週次バッチが終わったら、facility-sites を全国・rebuild_registry つきで1回実行し、P-1〜P-7で判定して報告(土曜午後以降に確認)

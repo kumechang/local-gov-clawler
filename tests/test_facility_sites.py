@@ -144,3 +144,22 @@ def test_facility_sites_workflow_is_wired_to_the_cli():
     assert 'facility-survey --keywords "${kws[@]}"' in text and '--shard "$SHARD/$TOTAL"' in text  # ホスト名のハッシュのシャード
     assert "name: facility-sites-${{ inputs.route }}-${{ matrix.shard }}" in text and "pattern: facility-sites-${{ inputs.route }}-*" in text
     assert "facility-compliance --collected collected" in text
+    assert "rebuild_registry" in text and "--classes $CLASSES" in text
+
+
+def test_survey_site_stops_on_repeated_403_and_records_robots_error():
+    routes = {"/robots.txt": (404, "text/plain", ""), **{f"/e{i}": (403, HTML, "forbidden") for i in range(6)}}
+    site = _site()
+    site["entries"] = [{"url": f"https://gym.example.jp/e{i}", "link_text": "体育館", "municipality_code": "13210"} for i in range(6)]
+    out = fv.survey_site(site, make_fetcher(routes), [SPEC], fv.SiteConfig(route="t", retry_wait=0))
+    assert out["outcome"] == "blocked" and out["failure_class"] == "http_403" and out["stopped"] == "blocked"
+    assert len([q for q in out["requests"] if not q["url"].endswith("/robots.txt")]) == fv.BLOCKED_LIMIT  # 突破せず、3回で止める
+    bad = fv.survey_site(_site(), make_fetcher({"/robots.txt": (503, "text/plain", "")}), [SPEC], fv.SiteConfig(route="t", retry_wait=0))
+    assert bad["robots_error"] == "http_503" or bad["robots_error"].startswith(("http_", "5"))
+
+
+def test_select_sites_classes_option_adds_associations():
+    reg = {"sites": [{"host": "a.example.jp", "class": "facility", "municipalities": [], "entries": [{"url": "https://a.example.jp/", "municipality_code": "13210"}]},
+                     {"host": "b.example.jp", "class": "association", "municipalities": [], "entries": [{"url": "https://b.example.jp/", "municipality_code": "13210"}]}]}
+    assert [s["host"] for s in fs.select_sites(reg, "13")] == ["a.example.jp"]
+    assert [s["host"] for s in fs.select_sites(reg, "13", classes=("facility", "association"))] == ["a.example.jp", "b.example.jp"]

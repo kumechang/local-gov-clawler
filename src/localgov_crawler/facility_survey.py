@@ -25,6 +25,7 @@ FOLLOW_FACILITY = re.compile(
     r"施設|案内|教室|スクール|講座|イベント|大会|行事|催し|お知らせ|ニュース|新着|トピックス|料金|利用|団体|サークル|体育館|アリーナ|プール|トレーニング|グラウンド|グランド|コート|競技場|運動場|武道|スポーツ|ご利用|開放|個人利用|種目|スケジュール|カレンダー|年間"
 )
 NEWS_LISTING = re.compile(r"お知らせ|ニュース|新着|トピックス|情報一覧")
+BLOCKED_LIMIT = 3  # 続けて403・429が返ったら、そのホストは止める
 SITE_DIR = "sites"
 TEXT_DIR = "_pagetext"
 REQUESTS_DIR = "_requests"
@@ -90,6 +91,10 @@ def survey_site(site: dict, fetcher: Fetcher, specs: list[sv.KeywordSpec], cfg: 
     return out
 
 
+def _robots_error(ctx: _Ctx) -> str:
+    return next((q.get("error_class") or f"http_{q.get('status')}" for q in reversed(ctx.log) if q.get("url", "").endswith("/robots.txt")), "")
+
+
 def _survey_site(site: dict, ctx: _Ctx, specs: list[sv.KeywordSpec], cfg: SiteConfig, scfg: sv.SurveyConfig, out: dict, per_spec: dict) -> None:
     entries = site["entries"][: cfg.max_entries]
     if not entries:
@@ -99,8 +104,10 @@ def _survey_site(site: dict, ctx: _Ctx, specs: list[sv.KeywordSpec], cfg: SiteCo
     info = ctx.load_robots(entries[0]["url"])
     if info.unreachable:
         out["outcome"], out["failure_class"] = "fetch_failed", "robots_unreachable"
+        out["robots_error"] = _robots_error(ctx)  # 届かなかった原因(tls・dns・timeout・http_5xxなど。D-183と同じ)
         return
     seen: set[str] = set()
+    blocked = 0  # 続けて403・429が返った回数。WAF・遮断は突破しないので、続くホストはそこで止める(D-192)
     for entry in entries:
         out["entries"].append({"url": entry["url"], "link_text": entry.get("link_text", ""), "municipality_code": entry.get("municipality_code", "")})
         if len([p for p in out["pages"] if p.get("fetched")]) >= cfg.max_pages_per_host:
@@ -124,6 +131,11 @@ def _survey_site(site: dict, ctx: _Ctx, specs: list[sv.KeywordSpec], cfg: SiteCo
                 out["stopped"] = "max_requests"
                 return
             page = {"url": url, "depth": depth, "link_text": link_text[:60], "status": res.status, "error_class": res.error_class, "fetched": False}
+            blocked = blocked + 1 if res.status in (403, 429) else 0
+            if blocked >= BLOCKED_LIMIT:
+                out["pages"].append(page)
+                out["stopped"], out["outcome"], out["failure_class"] = "blocked", "blocked", f"http_{res.status}"
+                return
             if not res.ok or (res.content_type and "html" not in res.content_type.lower()) or not is_same_site(res.final_url, site_host):
                 out["pages"].append(page)
                 continue
