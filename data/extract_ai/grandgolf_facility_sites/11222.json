@@ -1,0 +1,49 @@
+{
+ "municipality_code": "11222",
+ "municipality_name": "越谷市",
+ "documents": [
+  {
+   "pdf_url": "https://kouen-kyougijyou.kosi-kanri.com/facility01",
+   "title": "陸上競技場 | しらこばと運動公園 陸上競技場 しらこばと運動公園",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://kouen-kyougijyou.kosi-kanri.com/facility02",
+   "title": "第2競技場 | しらこばと運動公園 第2競技場 しらこばと運動公園",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "しらこばと運動公園 陸上競技場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "使用種目: 陸上競技大会・練習、サッカー・グラウンド・ゴルフなど(公式試合に限る)。フィールド(芝生)を使うGG等は事前協議が必要",
+   "gg_evidence": "サッカー、グラウンド・ゴルフなど公式試合に限る",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://kouen-kyougijyou.kosi-kanri.com/facility01"
+  },
+  {
+   "facility_name": "しらこばと運動公園 第2競技場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "全天候型人工芝グラウンド(一般用105m×68m 1面/少年用2面)。使用種目: サッカー、グラウンド・ゴルフなど。夜間LED照明あり",
+   "gg_evidence": "サッカー、グラウンド・ゴルフなど",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://kouen-kyougijyou.kosi-kanri.com/facility02"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

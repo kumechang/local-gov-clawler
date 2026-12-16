@@ -1,0 +1,30 @@
+{
+ "municipality_code": "16205",
+ "municipality_name": "氷見市",
+ "documents": [
+  {
+   "pdf_url": "https://sports-himi.jp/?tid=100011",
+   "title": "加盟団体 | 氷見市スポーツポータルサイト 氷見市内のスポーツ施設情報を配信するポータルサイト",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "氷見市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "氷見市スポーツポータルサイトの加盟団体の一覧(名称は「グラウンド・ゴルフ協会」のみ)",
+   "pdf_url": "https://sports-himi.jp/?tid=100011"
+  }
+ ],
+ "unsure": []
+}

@@ -1,0 +1,30 @@
+{
+ "municipality_code": "09213",
+ "municipality_name": "那須塩原市",
+ "documents": [
+  {
+   "pdf_url": "https://nh-sportsnomori.jp/shiobara-bg//facilities/",
+   "title": "施設予約 - 塩原B&G海洋センター",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "MIYAZAWA関谷南パーク げんき広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "塩原B&G海洋センター(指定管理)",
+   "inquiry_phone": "",
+   "usage_note": "ゲートボール、グラウンドゴルフなどのスポーツやイベントに使用可能",
+   "gg_evidence": "げんき広場はゲートボール、グラウンドゴルフなどのスポーツやイベントでの使用が可能。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://nh-sportsnomori.jp/shiobara-bg//facilities/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

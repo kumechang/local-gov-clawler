@@ -1,0 +1,37 @@
+{
+ "municipality_code": "24205",
+ "municipality_name": "桑名市",
+ "documents": [
+  {
+   "pdf_url": "https://www.kuwanashisportshisetsu.jp/facility/use/",
+   "title": "利用目的から探す | 桑名・長島スポーツ施設 施設案内",
+   "relevant": false,
+   "skip_reason": "利用目的から探す(種目名のみ)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://www.kuwanashisportshisetsu.jp/facility/1560/",
+   "title": "グラウンドゴルフ場 | 桑名・長島スポーツ施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "桑名市 グラウンドゴルフ場(桑名・長島スポーツ施設)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "桑名・長島スポーツ施設",
+   "inquiry_phone": "",
+   "usage_note": "常設9コース",
+   "gg_evidence": "常設9コースがございます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.kuwanashisportshisetsu.jp/facility/1560/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

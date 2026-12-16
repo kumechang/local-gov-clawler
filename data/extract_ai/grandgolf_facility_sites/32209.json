@@ -1,0 +1,37 @@
+{
+ "municipality_code": "32209",
+ "municipality_name": "雲南市",
+ "documents": [
+  {
+   "pdf_url": "https://www.bg-unnan.com/use/price",
+   "title": "利用料金 | 加茂B&G海洋センター",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://www.uspal-unnan.com/use/charge",
+   "title": "利用料金(令和7年4月1日より) | 三刀屋文化体育館 アスパル",
+   "relevant": false,
+   "skip_reason": "貸出用具の料金表(GG用具のレンタル。施設の行にならない)",
+   "doc_kind": "貸出用具"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "ふれあいの丘 多目的広場 A区画(常設グラウンドゴルフ場)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "加茂B&G海洋センター",
+   "inquiry_phone": "",
+   "usage_note": "多目的広場(ふれあいの丘)A区画は常設グラウンドゴルフ場・ディスクゴルフ場。利用料 高校生以上100円、小・中学生以下無料。B〜D区画は貸切(1時間230円)",
+   "gg_evidence": "多目的広場(ふれあいの丘) | A 区画 常設グラウンドゴルフ場 ディスクゴルフ場 | 幼児・小学生・中学生 | 無料",
+   "confidence": "high",
+   "note": "雲南市は今の週次で見つかっていなかった自治体",
+   "pdf_url": "https://www.bg-unnan.com/use/price"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

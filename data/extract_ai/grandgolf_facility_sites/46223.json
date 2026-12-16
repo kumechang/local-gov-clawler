@@ -1,0 +1,36 @@
+{
+ "municipality_code": "46223",
+ "municipality_name": "南九州市",
+ "documents": [
+  {
+   "pdf_url": "https://www.kagoshima-sports.jp/dantai",
+   "title": "鹿児島県内各種競技団体リンク | 鹿児島県スポーツ協会 鹿児島県内各種競技団体リンク|鹿児島県スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.kagoshima-sports.jp/kokutai",
+   "title": "国民スポーツ大会 | 鹿児島県スポーツ協会 国民スポーツ大会|鹿児島県スポーツ協会",
+   "relevant": false,
+   "skip_reason": "k=140と同じ県スポーツ協会のサイト(国民スポーツ大会の公開競技の一覧のみ)",
+   "doc_kind": "その他"
+  },
+  {
+   "pdf_url": "https://www.kagoshima-sports.jp/kentairesult/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e3%80%80%e7%ac%ac78%e5%9b%9e%e3%80%80%e7%9c%8c%e6%b0%91%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e5%a4%a7%e4%bc%9a/",
+   "title": "令和8年度 第78回 県民スポーツ大会 | 鹿児島県スポーツ協会 県民体育大会|鹿児島県スポーツ協会",
+   "relevant": false,
+   "skip_reason": "k=140と同じ県スポーツ協会のサイト(県民スポーツ大会の競技一覧のみ)",
+   "doc_kind": "その他"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": [
+  {
+   "pdf_url": "https://www.kagoshima-sports.jp/dantai",
+   "note": "鹿児島県スポーツ協会のサイト(県の団体の一覧・国スポ・県民スポーツ大会)。県レベルのグラウンド・ゴルフ協会・大会の記述で、南九州市の施設・行事ではないため行にしない"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "municipality_code": "16202",
+ "municipality_name": "高岡市",
+ "documents": [
+  {
+   "pdf_url": "https://www.takaoka-sports.jp/?page_id=3",
+   "title": "新着情報|公益財団法人 高岡市スポーツ協会",
+   "relevant": false,
+   "skip_reason": "新着情報の一覧(k=214と同じ中止の見出しなど。個別記事で行にした)",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.takaoka-sports.jp/?p=3122",
+   "title": "高岡市グラウンド・ゴルフ交流大会の中止について|公益財団法人 高岡市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "高岡市グラウンド・ゴルフ場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "公益財団法人 高岡市スポーツ協会",
+   "inquiry_phone": "",
+   "usage_note": "2026年8月の豪雨で被害を受け、利用停止が見込まれた(高岡市グラウンド・ゴルフ交流大会の会場)",
+   "gg_evidence": "今回の豪雨により、会場の高岡市グラウンド・ゴルフ場が被害を受け、利用停止が見込まれたため、",
+   "confidence": "high",
+   "note": "住所・設備は本文に無い。現在の利用可否は要確認",
+   "pdf_url": "https://www.takaoka-sports.jp/?p=3122"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "高岡市グラウンド・ゴルフ交流大会(中止)",
+   "event_kind": "大会",
+   "date_text": "8月30日(日)",
+   "date_start": "2026-08-30",
+   "date_end": "",
+   "venue": "高岡市グラウンド・ゴルフ場",
+   "organizer": "公益財団法人 高岡市スポーツ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "8月30日(日)に開催予定の「高岡市グラウンド・ゴルフ交流大会」は、",
+   "confidence": "high",
+   "note": "豪雨で会場が被害を受け利用停止が見込まれたため中止",
+   "pdf_url": "https://www.takaoka-sports.jp/?p=3122",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

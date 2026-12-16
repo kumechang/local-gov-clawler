@@ -1,0 +1,42 @@
+{
+ "municipality_code": "13208",
+ "municipality_name": "調布市",
+ "documents": [
+  {
+   "pdf_url": "https://www.chofucity-sports.or.jp/tabid/219/Default.aspx",
+   "title": "加盟団体|調布市スポーツ協会 調布市スポーツ協会加盟団体・少年団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.chofucity-sports.or.jp/tabid/403/Default.aspx",
+   "title": "市民スポーツ大会|記録|調布市スポーツ協会 大会記録",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "調布市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "調布市スポーツ協会の加盟団体の一覧(全32団体)。このサイトは台帳では狛江市に紐づいているが、調布市スポーツ協会のサイトなので調布市として記録",
+   "pdf_url": "https://www.chofucity-sports.or.jp/tabid/219/Default.aspx"
+  }
+ ],
+ "unsure": [
+  {
+   "pdf_url": "https://www.chofucity-sports.or.jp/tabid/403/Default.aspx",
+   "note": "市民スポーツ大会の記録ページ。グラウンド・ゴルフの記録が「10月28日掲載」とあるだけで日付・会場は無く、行にしない(調布市スポーツ協会のサイト。台帳では狛江市に紐づく)"
+  }
+ ]
+}

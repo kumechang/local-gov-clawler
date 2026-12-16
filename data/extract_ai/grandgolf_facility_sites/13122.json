@@ -1,0 +1,30 @@
+{
+ "municipality_code": "13122",
+ "municipality_name": "葛飾区",
+ "documents": [
+  {
+   "pdf_url": "https://spo.katsushika-web.net/facility/mizumoto/",
+   "title": "水元総合スポーツセンター体育館 施設紹介 | 施設紹介一覧 | 葛飾区体育施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "水元総合スポーツセンター 多目的広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "115m×84m 人工芝。利用できる種目: サッカー・フットサル・少年軟式野球・ラグビー・グラウンドゴルフ 等",
+   "gg_evidence": "利用できる種目:サッカー・フットサル・少年軟式野球・ラグビー・グラウンドゴルフ 等",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://spo.katsushika-web.net/facility/mizumoto/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}
