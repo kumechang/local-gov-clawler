@@ -326,4 +326,5 @@
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
 - [x] アルティメットの週次への組み込み(PR #58、D-188〜D-190)をマージ
-- [ ] アルティメットの手動の全国1回(D-196): `survey.yml` の手動実行(route `manual_ult_nat1`)。事前基準は `docs/reports/weekly-batch-plan.md`。結果は作業用ブランチへ。終わったら判定して報告 → 15行の確認 → 週次を全国へ広げるか判断
+- [x] アルティメットの手動の全国1回(D-196・D-197): 事前基準のうち機械で測れる M1〜M3・M6 は達成。69自治体で発見、見逃し確認は74%。結果は `docs/reports/ultimate-national-manual-result.md`
+- [ ] ユーザー確認: アルティメットの15行(`/mnt/project-files/ultimate/ultimate_check15.csv`)→ M5 の判定。あわせて、協会・競技の層の扱い・見逃し対策・誤検出の除外・週次を全国へ、の判断(D-197)
