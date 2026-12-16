@@ -323,3 +323,5 @@
 - [x] 体育施設サイトの全国の試し1回目(D-194、`docs/reports/facility-sites-national-trial-result.md`): 649ホスト・ワードがあったページ392・新しいページ234。取得ルールの基準は達成
 - [ ] ユーザー判断待ち: 週次バッチへの組み込み、協会の追加、12/18後の台帳の作り直し
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
+- [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
+- [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)

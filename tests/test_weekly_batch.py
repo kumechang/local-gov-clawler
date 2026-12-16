@@ -400,3 +400,29 @@ def test_weekly_diff_for_extra_keyword(tmp_path):
     assert (tmp_path / "out/ultimate_diff_all.csv").exists() and (tmp_path / "out/ultimate_diff_municipalities.csv").exists()
     assert not (tmp_path / "out/grandgolf_diff_all.csv").exists()
     assert "前週のCSVが無い" in diff_mod.build(tmp_path / "none", new, tmp_path / "o2", "ultimate")
+
+
+def test_facility_sites_stage_is_wired_and_disabled_until_decided():
+    """体育施設サイトの段(D-186〜)。県ごとの調査・詳細がすべて終わったあとに、台帳を作り直して全国を巡回する。"""
+    fsc = CFG["facility_sites"]
+    assert fsc["route"].startswith("weekly_") and fsc["shards"] >= 1 and (ROOT / "config/keywords" / f"{fsc['keywords'][0]}.json").exists()
+    batch = yaml.safe_load((ROOT / ".github/workflows/weekly-batch.yml").read_text(encoding="utf-8"))
+    job = batch["jobs"]["facility_sites"]
+    assert job["uses"] == "./.github/workflows/facility-sites.yml" and set(job["needs"]) == {"plan", "prefecture"}
+    assert job["with"]["prefecture"] == "全国" and job["with"]["rebuild_registry"] == "1" and job["with"]["commit_results"] is True and job["permissions"]["contents"] == "write"
+    assert "fs_enabled" in job["if"] and "details_only" in job["if"]
+    called = yaml.safe_load((ROOT / ".github/workflows/facility-sites.yml").read_text(encoding="utf-8"))
+    inputs = (called.get("on") or called.get(True))["workflow_call"]["inputs"]
+    assert set(job["with"]) <= set(inputs) and all(v.get("type") for v in inputs.values())
+    # 週次の route は weekly_ で始まるが、役所サイトの調査の route(weekly_pdf_* など)とは別の保存先(data/facility_sites/)
+    assert fsc["route"] not in report_mod.routes(CFG, "facility") + report_mod.routes(CFG, "event")
+
+
+def test_plan_outputs_facility_sites_flags(tmp_path, monkeypatch):
+    monkeypatch.chdir(ROOT)
+    assert plan_mod.facility_sites_plan(CFG)["fs_enabled"] == ("1" if CFG["facility_sites"]["enabled"] else "")
+    on = {**CFG, "facility_sites": {**CFG["facility_sites"], "enabled": True}}
+    p = plan_mod.facility_sites_plan(on)
+    assert p == {"fs_enabled": "1", "fs_route": "weekly_facility_sites", "fs_keywords": "grandgolf", "fs_classes": "facility operator", "fs_shards": "12"}
+    assert plan_mod.facility_sites_plan({**on, "enabled": False})["fs_enabled"] == ""  # 週次全体が止まっていれば動かさない
+    assert plan_mod.facility_sites_plan({**on, "facility_sites": {**on["facility_sites"], "keywords": ["none_such"]}})["fs_enabled"] == ""

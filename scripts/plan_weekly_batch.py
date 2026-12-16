@@ -66,11 +66,20 @@ def plan(config_path: str, only_prefecture: str = "") -> tuple[list[dict], list[
     return targets, notes
 
 
+def facility_sites_plan(cfg: dict) -> dict:
+    """体育施設サイトの段(D-186〜)の設定。workflow_call への入力(値はすべて文字列)。enabled でないとき enabled は空。"""
+    fs = cfg.get("facility_sites") or {}
+    keywords = [k for k in fs.get("keywords", [cfg["keyword"]]) if (ROOT / "config/keywords" / f"{k}.json").exists()]
+    on = bool(cfg.get("enabled")) and bool(fs.get("enabled")) and bool(keywords)
+    return {"fs_enabled": "1" if on else "", "fs_route": fs.get("route", "weekly_facility_sites"), "fs_keywords": " ".join(keywords), "fs_classes": fs.get("classes", "facility operator"), "fs_shards": str(fs.get("shards", 12))}
+
+
 def main() -> int:
     targets, notes = plan("config/weekly_batch.json", os.environ.get("PREFECTURE", ""))
     week = datetime.datetime.now(JST).strftime("%Y-%m-%d")
     dummy = {"prefecture": "none", "slug": "none", "shards": "1", "keyword": "none", "from_route": "none", "facility_route": "none", "event_route": "none", "detail_route": "none", "facility_max_pages": "1", "facility_max_pdfs": "1", "follow_external": "", "event_max_pages": "1", "extras": json.dumps({"include": [DUMMY_EXTRA]}), "has_extras": ""}
-    lines = [f"count={len(targets)}", f"week={week}", "matrix=" + json.dumps({"include": targets or [dummy]}, ensure_ascii=False)]
+    fsp = facility_sites_plan(json.loads((ROOT / "config/weekly_batch.json").read_text(encoding="utf-8")))
+    lines = [f"count={len(targets)}", f"week={week}", "matrix=" + json.dumps({"include": targets or [dummy]}, ensure_ascii=False)] + [f"{k}={v}" for k, v in fsp.items()]
     out = os.environ.get("GITHUB_OUTPUT")
     if out:
         with open(out, "a", encoding="utf-8") as f:
@@ -80,7 +89,7 @@ def main() -> int:
     extra_kw = sorted({r["keyword"] for t in targets if t["has_extras"] for r in json.loads(t["extras"])["include"]})
     n_extra = sum(1 for t in targets if t["has_extras"])
     text = f"## 毎週の自動実行の計画({week}、日本時間)\n\n" + (f"- 対象: {len(targets)}県(シャード合計 {sum(int(t['shards']) for t in targets)})\n" if targets else "- 実行する対象なし\n") \
-        + (f"- 追加のワードの調査: {n_extra}県({'、'.join(extra_kw)})\n" if n_extra else "") + "".join(f"- {n}\n" for n in notes)
+        + (f"- 追加のワードの調査: {n_extra}県({'、'.join(extra_kw)})\n" if n_extra else "") + (f"- 体育施設サイトの巡回: 実行する({fsp['fs_keywords']}、{fsp['fs_shards']}シャード)\n" if fsp["fs_enabled"] else "- 体育施設サイトの巡回: enabled が false のため実行しない\n") + "".join(f"- {n}\n" for n in notes)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:
         Path(summary).write_text(text, encoding="utf-8")
