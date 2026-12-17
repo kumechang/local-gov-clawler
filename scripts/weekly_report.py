@@ -115,13 +115,23 @@ def extra_section(cfg: dict, ex: dict, items: list, root: Path) -> list[str]:
     lines += survey_section("ワード調査", surveys, kw, n_target)
     rows = sv.survey_rows(surveys)
     by_pref = Counter(r["prefecture"] for r in rows if r["found"])
-    keys = Counter(k for s_ in surveys for p in s_["pages"] if p.get("hit") for k in (p.get("keys") or []))
     lines += [f"- ワードがあった自治体の県別: " + ("、".join(f"{k} {v}" for k, v in sorted(by_pref.items())) if by_pref else "なし")]
-    if keys:
-        lines.append("- 一致した語(上位): " + "、".join(f"{k} {v}" for k, v in keys.most_common(10)))
+    cats = load_categories(kw)  # 区分(D-199)。区分のあるワードだけ
+    if cats:
+        per = {name: {s_["municipality"]["code"] for s_ in surveys for p in s_["pages"] if name in (p.get("categories") or [])} for name, _ in cats}
+        pages_n = {name: sum(1 for s_ in surveys for p in s_["pages"] if name in (p.get("categories") or [])) for name, _ in cats}
+        both = set.intersection(*per.values()) if per else set()
+        lines += ["- 区分ごとの自治体(ページ・PDF数): " + "、".join(f"{label} {len(per[name])}自治体({pages_n[name]})" for name, label in cats) + f"。両方 {len(both)}自治体"]
+        lines.append("- 区分ごとの県別(上位): " + " / ".join(f"{label}: " + ("、".join(f"{k} {v}" for k, v in Counter(m["prefecture"] for m in (x["municipality"] for x in surveys) if m["code"] in per[name]).most_common(8)) or "なし") for name, label in cats))
     lines.append("")
     lines += compliance_section(*load_compliance(root, kw, rts, surveys))
     return lines
+
+
+def load_categories(keyword: str) -> list[tuple[str, str]]:
+    """ワード設定の区分(名前, 表示名)。区分が無いワードは空。"""
+    d = json.loads((ROOT / "config/keywords" / f"{keyword}.json").read_text(encoding="utf-8"))
+    return [(c["name"], c.get("label", c["name"])) for c in d.get("categories", [])]
 
 
 def extra_slugs_of(cfg: dict, ex: dict) -> list[str]:

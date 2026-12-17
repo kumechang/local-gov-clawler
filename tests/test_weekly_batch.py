@@ -362,7 +362,7 @@ def test_report_has_extra_section_from_stored_surveys(tmp_path):
     shutil.copytree(src, tmp_path / "data/survey/grandgolf/weekly_pdf_fukui")
     shutil.copytree(src, tmp_path / "data/survey/ultimate/weekly_ult_fukui")
     text = report_mod.build(CFG, "2026-12-18", tmp_path)
-    assert "## 追加のワード: アルティメット(フライングディスク) (keyword: ultimate)" in text
+    assert "## 追加のワード: アルティメットとディスク競技(フライングディスク) (keyword: ultimate)" in text
     assert "対象の県: 3県(愛知県、東京都、福井県)。対象の自治体 133" in text and "結果がある自治体: 17 / 対象 133" in text
     assert "ワード調査だけ(PDFを読む=あり、OCR=なし、外部サイト=なし)" in text
     assert text.index("## 追加のワード") < text.index("## 施設の詳細") or text.index("## 施設の詳細") < text.index("## 追加のワード")
@@ -426,3 +426,50 @@ def test_plan_outputs_facility_sites_flags(tmp_path, monkeypatch):
     assert p == {"fs_enabled": "1", "fs_route": "weekly_facility_sites", "fs_keywords": "grandgolf", "fs_classes": "facility operator", "fs_shards": "12"}
     assert plan_mod.facility_sites_plan({**on, "enabled": False})["fs_enabled"] == ""  # 週次全体が止まっていれば動かさない
     assert plan_mod.facility_sites_plan({**on, "facility_sites": {**on["facility_sites"], "keywords": ["none_such"]}})["fs_enabled"] == ""
+
+
+def test_survey_manual_dispatch_has_the_same_options_as_the_weekly_call():
+    """手動実行(workflow_dispatch)でも、週次(workflow_call)と同じ設定(外部サイト・本文の保存・PDFの数)で回せる(D-196)。"""
+    wf = yaml.safe_load((ROOT / ".github/workflows/survey.yml").read_text(encoding="utf-8"))
+    on = wf.get("on") or wf.get(True)
+    assert set(on["workflow_call"]["inputs"]) == set(on["workflow_dispatch"]["inputs"])
+    assert on["workflow_dispatch"]["inputs"]["max_pdfs"]["default"] == "20"
+
+
+def test_extra_report_shows_category_counts(tmp_path):
+    """区分のあるワード(D-199)のレポートに、区分ごとの自治体数・県別・両方の数が出る。区分の無い主のワードのレポートには出ない。"""
+    from conftest import make_fetcher
+    from localgov_crawler import survey as sv
+    from localgov_crawler.municipalities import Municipality
+    page = lambda title, body: (200, "text/html; charset=utf-8", f"<html><head><title>{title}</title></head><body><main>{body}</main></body></html>")
+    spec = sv.KeywordSpec.load(ROOT / "config/keywords/ultimate.json")
+    for code, name, body in (("18201", "福井市", "サッカー、アルティメット"), ("18202", "敦賀市", "ディスクゴルフ教室"), ("18203", "小浜市", "アルティメットとドッヂビー")):
+        m = Municipality(code, name, name, "18", "福井県", "city", "municipality", "", f"https://www.city.{code}.jp/", "", "")
+        routes = {"/robots.txt": (404, "text/plain", ""), "/sports/": page("スポーツ", '<a href="/f/1">運動広場</a>'), "/f/1": page("運動広場", f"<p>{body}</p>")}
+        r = {"nav_links": [], "genre_entrypoints": [{"selected": None, "candidates": [dict(url=f"https://www.city.{code}.jp/sports/", text="スポーツ", kind="sports_pure", score=20)]}]}
+        out = sv.survey_municipality(m, r, make_fetcher(routes, host=f"www.city.{code}.jp"), spec, sv.SurveyConfig(route="weekly_ult_fukui", retry_wait=0))
+        sv.write_survey(tmp_path / "data/survey", out, "18")
+    text = "\n".join(report_mod.extra_section(CFG, EX, [], tmp_path))
+    assert "アルティメット 2自治体" in text and "アルティメット以外のディスク競技 2自治体" in text and "両方 1自治体" in text
+    assert "県別" in text
+
+
+def test_export_keyword_all_adds_categories_from_saved_text_or_snippet():
+    """区分つきの全件CSV(D-199)。本文があれば本文全体で、無い・当たらないときは抜粋・題名で区分を付ける。グラウンドゴルフのような区分の無いワードでも落ちない。"""
+    ex = load("export_keyword_all")
+    from localgov_crawler import survey as sv
+    spec = sv.KeywordSpec.load(ROOT / "config/keywords/ultimate.json")
+    m = {"code": "13210", "name": "福生市", "prefecture": "東京都", "official_url": "https://x.jp/"}
+    s = {"municipality": m, "run": {"route": "r", "finished_at": "2026-12-16T00:00:00Z"}, "pdf_link_hits": [], "pages": [
+        {"url": "https://x.jp/a", "hit": True, "title": "競技場", "kind": "facility", "role": "facility", "snippets": ["サッカー、アルティメット"], "count": 1},
+        {"url": "https://x.jp/b", "hit": True, "title": "教室", "kind": "event", "role": "event", "snippets": ["フライングディスク協会"], "count": 1},
+        {"url": "https://x.jp/c", "hit": True, "title": "一覧", "kind": "other", "role": "listing", "snippets": [], "link_hits": [{"text": "アルティメット教室", "url": "https://x.jp/c2"}], "count": 0},
+        {"url": "https://x.jp/d", "hit": False, "title": "x", "kind": "other", "role": "listing", "snippets": []}]}
+    texts = {("13210", "https://x.jp/b"): ("ディスクゴルフ教室。アルティメット体験もあります", "data/survey/ultimate/r/_pagetext/13/13210.json")}
+    rows = {r["page_url"]: r for r in ex.build_rows(spec, [s], texts)}
+    assert set(rows) == {"https://x.jp/a", "https://x.jp/b", "https://x.jp/c"}
+    assert rows["https://x.jp/a"]["category"] == "ultimate" and rows["https://x.jp/a"]["category_label"] == "アルティメット"
+    assert rows["https://x.jp/b"]["category"] == "ultimate|other_disc" and rows["https://x.jp/b"]["text_file"].endswith("13210.json")  # 本文のほうが抜粋より広く見える
+    assert rows["https://x.jp/c"]["category"] == "ultimate"  # リンク文言だけで当たった
+    muni = ex.municipality_rows(list(rows.values()))
+    assert muni == [{"prefecture": "東京都", "municipality_code": "13210", "municipality_name": "福生市", "categories": "ultimate|other_disc", "ultimate_pages": 3, "other_disc_pages": 1, "pages": 3, "page_kinds": "event|facility|other", "first_url": "https://x.jp/a"}]

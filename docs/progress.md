@@ -325,3 +325,9 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
+- [x] アルティメットの週次への組み込み(PR #58、D-188〜D-190)をマージ
+- [x] アルティメットの手動の全国1回(D-196・D-197): 事前基準のうち機械で測れる M1〜M3・M6 は達成。69自治体で発見、見逃し確認は74%。結果は `docs/reports/ultimate-national-manual-result.md`
+- [ ] ユーザー確認: アルティメットの15行(`/mnt/project-files/ultimate/ultimate_check15.csv`)→ M5 の判定。あわせて、協会・競技の層の扱い・見逃し対策・誤検出の除外・週次を全国へ、の判断(D-197)
+- [x] アルティメットの15行の確認(D-198): アルティメットの層10/10が○。ユーザー判断で2区分(アルティメット/アルティメット以外のディスク競技)に変更。区分を実装(D-199)、既存の結果を区分つきの全件CSVに出力(100行・69自治体)
+- [x] 区分つきの全国の再実行(`manual_ult_nat2`、D-200): R1・R2・R5(アルティメット)・R6 達成。346自治体・783行。結果は `docs/reports/ultimate-national-categories-result.md`
+- [ ] ユーザー確認: `ultimate_nat2_check20.csv`(アルティメット10行・ディスク競技10行)→ R3・R4 の判定 → 週次を全国へ広げるか(D-200)
