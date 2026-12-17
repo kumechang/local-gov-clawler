@@ -76,12 +76,29 @@ class KeywordSpec:
     external_deny_hosts: list[str] = field(default_factory=list)  # 外部サイトをたどるとき、除くホスト(全国組織のサイトなど。D-161)
     exclude_patterns: list[re.Pattern] = field(default_factory=list)  # 別の意味で使われる語を除く(D-189)。一致の前後 exclude_window 文字の範囲で、この正規表現が一致と重なったら、その一致は捨てる
     exclude_window: int = 12
+    categories: list[tuple[str, str, list[re.Pattern]]] = field(default_factory=list)  # 区分(D-199)。(名前, 表示名, 正規表現)。前の区分が優先。無指定(グラウンドゴルフ)なら区分なしで、出力は変わらない
 
     @classmethod
     def load(cls, path: str | Path) -> "KeywordSpec":
         d = json.loads(Path(path).read_text(encoding="utf-8"))
-        return cls(d["name"], d.get("label", d["name"]), [re.compile(p) for p in d["patterns"]], [re.compile(p) for p in d.get("ocr_patterns", [])], list(d.get("external_deny_hosts", [])),
-                   [re.compile(p) for p in d.get("exclude_patterns", [])], int(d.get("exclude_window", 12)))
+        cats = [(c["name"], c.get("label", c["name"]), [re.compile(p) for p in c["patterns"]]) for c in d.get("categories", [])]
+        patterns = [re.compile(p) for p in d.get("patterns", [])] + [p for _, _, ps in cats for p in ps]  # 区分の語は、そのまま探す語にもなる
+        return cls(d["name"], d.get("label", d["name"]), patterns, [re.compile(p) for p in d.get("ocr_patterns", [])], list(d.get("external_deny_hosts", [])),
+                   [re.compile(p) for p in d.get("exclude_patterns", [])], int(d.get("exclude_window", 12)), cats)
+
+    def category_of(self, matched: str) -> str:
+        """一致した語の区分の名前。どの区分にも当たらない(OCRのゆるいパターンなど)ときは最初の区分。区分が無ければ空。"""
+        if not self.categories:
+            return ""
+        t = norm_text(matched)
+        return next((name for name, _, ps in self.categories if any(p.search(t) for p in ps)), self.categories[0][0])
+
+    def categories_in(self, matches) -> list[str]:
+        """一致(re.Match)の並びの区分の名前(重複なし。区分の定義順)。"""
+        if not self.categories:
+            return []
+        got = {self.category_of(m.group(0)) for m in matches}
+        return [name for name, _, _ in self.categories if name in got]
 
     def _excluded(self, t: str, m: re.Match) -> bool:
         """一致の前後(exclude_window文字)の範囲で除外の正規表現を探し、**一致と重なる**ものがあれば捨てる。
@@ -104,7 +121,10 @@ class KeywordSpec:
 
     def find(self, text: str) -> list[re.Match]:
         t = norm_text(text)
-        return sorted(self._finditer(self.patterns, t), key=lambda m: m.start())
+        out = sorted(self._finditer(self.patterns, t), key=lambda m: m.start())
+        if self.categories:  # 区分ごとの語が重なる(『ultimate frisbee』と『frisbee』など)ときは、長い方だけ残す
+            out = [m for m in out if not any(o is not m and o.start() <= m.start() and m.end() <= o.end() and (o.end() - o.start()) > (m.end() - m.start()) for o in out)]
+        return out
 
     def in_text(self, text: str) -> bool:
         return bool(self.find(text))
@@ -695,8 +715,11 @@ def _hit_fields(spec: KeywordSpec, cfg: SurveyConfig, final_url: str, title: str
     affirmed = {(l, m.start()) for l, m in hits_b}
     negated_samples = [l[max(0, m.start() - 20): m.end() + 60] for l, m in all_pairs if (l, m.start()) not in affirmed][:2]
     link_hits = [l for l in links if spec.in_text(l.text) and not l.is_pdf and l.region not in ("nav", "header", "footer")]
-    return dict(title=title[:80], kind=classify_page(title, final_url), text_len=len(body), hit=bool(hits_t or hits_b or link_hits), count=len(hits_b) + len(hits_t), negated=negated, negated_samples=negated_samples,
-                in_title=bool(hits_t), snippets=snippets(spec, body, cfg.snippet_chars, affirmative=True), keys=match_keys(spec, body, affirmative=True), link_hits=[{"text": l.text[:60], "url": l.url} for l in link_hits[:5]])
+    fields = dict(title=title[:80], kind=classify_page(title, final_url), text_len=len(body), hit=bool(hits_t or hits_b or link_hits), count=len(hits_b) + len(hits_t), negated=negated, negated_samples=negated_samples,
+                  in_title=bool(hits_t), snippets=snippets(spec, body, cfg.snippet_chars, affirmative=True), keys=match_keys(spec, body, affirmative=True), link_hits=[{"text": l.text[:60], "url": l.url} for l in link_hits[:5]])
+    if spec.categories and fields["hit"]:  # 区分(D-199)。区分の無いワード(グラウンドゴルフ)には項目を足さない
+        fields["categories"] = spec.categories_in([m for _, m in hits_b] + hits_t + [m for l in link_hits for m in spec.find(l.text)])
+    return fields
 
 
 def _fallback_entrances(m: Municipality, result: dict, ctx: _Ctx, cfg: SurveyConfig, out: dict, site_host: str, fresh: bool = False) -> list[dict] | None:
@@ -893,6 +916,8 @@ def _read_pdfs(pdf_queue: dict, ctx: _Ctx, spec: KeywordSpec, cfg: SurveyConfig,
                     negated_samples=[l[max(0, m.start() - 20): m.end() + 60] for l, m in all_pairs if (l, m.start()) not in affirmed][:2], in_title=bool(spec.in_text(title)),
                     snippets=(snippets(spec, text, cfg.snippet_chars, affirmative=True) if not ocr else _ocr_snippets(spec, text, cfg.snippet_chars)),
                     keys=(match_keys(spec, text, affirmative=True) if not ocr else sorted({m.group(0) for m in spec.find_ocr(text)})[:5]), link_hits=[], ocr=ocr)
+        if spec.categories and page["hit"]:  # 区分(D-199)
+            page["categories"] = spec.categories_in([m for _, m in hits_b])
         out["pages"].append(page)
         if page["hit"]:
             out.setdefault("_pdf_texts", {})[url] = pdf_text_record(page, text, res.body, link_text, parent, ocr)
@@ -1112,6 +1137,7 @@ def export_rows(s: dict) -> list[dict]:
             "prefecture": m["prefecture"], "municipality_code": m["code"], "municipality_name": m["name"], "page_kind": p.get("kind", "other"),
             "page_title": p.get("title", ""), "page_url": p["url"], "matched_text": matched, "match_count": p.get("count", 0), "in_title": "1" if p.get("in_title") else "",
             "found_via": p.get("role", ""), "via_link_text": p.get("via", ""), "site_url": m["official_url"], "survey_route": s["run"]["route"], "surveyed_at": s["run"]["finished_at"],
+            **({"category": "|".join(p["categories"])} if p.get("categories") else {}),  # 区分のあるワードだけ(D-199)。グラウンドゴルフのCSVは変わらない
         })
     if not rows:
         for l in s.get("pdf_link_hits", []):

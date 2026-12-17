@@ -397,9 +397,10 @@ def cmd_survey_export(args) -> int:
             groups[{"facility": "places", "event": "events"}.get(row["page_kind"], "others")].append(row)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    with_cat = any("category" in r for rows in groups.values() for r in rows)  # 区分のあるワード(D-199)だけ、列を足す
     for name, rows in groups.items():
         with open(out / f"{args.keyword}_{name}.csv", "w", encoding="utf-8-sig", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=sv.EXPORT_COLUMNS)
+            w = csv.DictWriter(f, fieldnames=sv.EXPORT_COLUMNS + (["category"] if with_cat else []), restval="")
             w.writeheader()
             w.writerows(rows)
         print(f"{args.keyword}_{name}.csv: {len(rows)}行({len({r['municipality_code'] for r in rows})}自治体)")
