@@ -10,5 +10,5 @@
 
 ## outcome別
 
-- no_seed: 1
+- fetch_failed: 1
 - surveyed: 43
