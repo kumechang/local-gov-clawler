@@ -325,3 +325,6 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
+- [x] 都道府県の公式サイトの巡回(パイロット3県。D-201・D-202): 県の台帳 `data/input/prefectures_master.csv`(別ファイル)・`--scope prefecture`・手動実行の `prefecture-sites.yml`・テスト(`tests/test_prefecture_sites.py`、モック)。今夜(12/18)の週次バッチには入れない。
+- [ ] PRのマージ後、`prefecture-sites` を手動で1回(パイロット3県・`commit_results=true`)実行し、`docs/reports/weekly-batch-plan.md` の『県サイトのパイロットの事前基準』で判定して報告(県のURLの確認、入口の判定、ワードがあったページ、所要時間)
+- [ ] 基準を満たしたら、別のPRで: 週次への組み込み(`enabled=false`の段として)・残り44県の台帳への追加(ユーザーの判断後)

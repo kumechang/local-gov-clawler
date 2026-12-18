@@ -1,0 +1,139 @@
+name: prefecture-sites
+# 都道府県の公式サイトの巡回(D-201。パイロット)。市区町村の巡回(weekly-batch.yml)とは別の、手動実行(workflow_dispatch)だけのワークフロー。
+#  - 台帳は data/input/prefectures_master.csv(市区町村の台帳とは別。record_scope=prefecture)。--master で指す。市区町村の実行(survey.yml など)は --scope municipality なので、混ざらない
+#  - 入口の判定(ハブ。run → redecide)は市区町村と同じ処理。route は pref_hub / pref_redecide_v12_1(市区町村のrouteと名前が衝突しない)
+#  - 調査は市区町村の週次と同じ設定: ワード調査(PDFを読む・OCR・本文を保存。route=pref_pdf)→ イベント探索(route=pref_ev)。同じ県サイトへ同時にアクセスしないよう、1つのジョブの中で順番に動かす(D-159)
+#  - 外部サイトはたどらない(follow_external なし)。取得ルール(robots.txt・1ホスト1リクエスト/秒以下・予約やログインに入らない)は市区町村と同じコードが守る
+#  - 結果は data/results/pref_*、data/survey/<keyword>/pref_*、data/summary/ へ。commit_results=true でこのブランチへコミットする
+on:
+  workflow_dispatch:
+    inputs:
+      prefecture:
+        description: 対象の都道府県名(例 福井県)。空なら台帳(prefectures_master.csv)の全行(パイロットは3県)
+        default: ""
+      keyword:
+        description: ワードの設定名(config/keywords/<名前>.json)
+        default: grandgolf
+      facility_max_pages:
+        description: ワード調査(施設側)で1県あたり取得するページ数の上限
+        default: "200"
+      event_max_pages:
+        description: イベント探索で1県あたり取得するページ数の上限
+        default: "300"
+      max_pdfs:
+        description: 1県で読むPDFの数
+        default: "40"
+      ocr_pdf:
+        description: 空でなければ、画像だけのPDFをOCRで読む(市区町村の週次と同じ。時間がかかる)
+        default: "1"
+      commit_results:
+        description: 結果とサマリをこのブランチへコミットする
+        type: boolean
+        default: false
+
+concurrency:
+  group: prefecture-sites
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  prefecture_sites:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    permissions:
+      contents: write
+    env:
+      MASTER: data/input/prefectures_master.csv
+      HUB_ROUTE: pref_hub
+      DECIDED_ROUTE: pref_redecide_v12_1
+      FACILITY_ROUTE: pref_pdf
+      EVENT_ROUTE: pref_ev
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[headless,pdf]"
+      - name: install OCR (tesseract 日本語 + RapidOCR)
+        if: ${{ inputs.ocr_pdf != '' }}
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q tesseract-ocr tesseract-ocr-jpn
+          pip install "rapidocr>=3" onnxruntime
+      - name: install chromium (JS描画のサイト用)
+        run: |
+          # survey.yml と同じ(D-183): Microsoftのaptリポジトリは使わず、失敗したら待って再試行する
+          sudo rm -f /etc/apt/sources.list.d/microsoft-prod.list /etc/apt/sources.list.d/microsoft-prod.sources /etc/apt/sources.list.d/microsoft*.list /etc/apt/sources.list.d/microsoft*.sources || true
+          for i in 1 2 3; do
+            python -m playwright install --with-deps chromium && exit 0
+            echo "chromium のインストールに失敗($i/3)。待って再試行する" >&2
+            sleep $((i * 20))
+          done
+          exit 1
+      - name: 入口の判定(トップページ → ハブ)
+        env:
+          PREFECTURE: ${{ inputs.prefecture }}
+        run: |
+          sel=(--master "$MASTER")
+          if [ -n "$PREFECTURE" ]; then sel+=(--prefecture "$PREFECTURE"); fi
+          localgov-crawler list "${sel[@]}"
+          localgov-crawler run "${sel[@]}" --route "$HUB_ROUTE" --out out/results
+          localgov-crawler redecide --results out/results --out out/results --route "$DECIDED_ROUTE" --from-routes "$HUB_ROUTE"
+      - name: ワード調査(施設側。PDF・本文つき)
+        env:
+          PREFECTURE: ${{ inputs.prefecture }}
+          KEYWORD: ${{ inputs.keyword }}
+          MAX_PAGES: ${{ inputs.facility_max_pages }}
+          MAX_PDFS: ${{ inputs.max_pdfs }}
+          OCR_PDF: ${{ inputs.ocr_pdf }}
+        run: |
+          args=(survey --master "$MASTER" --keywords "config/keywords/$KEYWORD.json" --route "$FACILITY_ROUTE" --from-route "$DECIDED_ROUTE" --results out/results --max-pages "$MAX_PAGES" --max-pdfs "$MAX_PDFS" --read-pdf --save-text --out out/survey --headless)
+          if [ -n "$PREFECTURE" ]; then args+=(--prefecture "$PREFECTURE"); fi
+          if [ -n "$OCR_PDF" ]; then args+=(--ocr-pdf); fi
+          localgov-crawler "${args[@]}"
+      - name: ワード調査(イベント探索)
+        env:
+          PREFECTURE: ${{ inputs.prefecture }}
+          KEYWORD: ${{ inputs.keyword }}
+          MAX_PAGES: ${{ inputs.event_max_pages }}
+        run: |
+          args=(survey --master "$MASTER" --keywords "config/keywords/$KEYWORD.json" --route "$EVENT_ROUTE" --from-route "$DECIDED_ROUTE" --results out/results --max-pages "$MAX_PAGES" --event-focus --save-text --out out/survey --headless)
+          if [ -n "$PREFECTURE" ]; then args+=(--prefecture "$PREFECTURE"); fi
+          localgov-crawler "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: prefecture-sites-${{ inputs.keyword }}
+          path: out
+          retention-days: 30
+      - name: 結果をまとめる
+        env:
+          KEYWORD: ${{ inputs.keyword }}
+        run: |
+          mkdir -p data/results data/survey
+          cp -r "out/results/$HUB_ROUTE" "out/results/$DECIDED_ROUTE" data/results/
+          localgov-crawler survey-merge --src out/survey --dst data/survey
+          for route in "$FACILITY_ROUTE" "$EVENT_ROUTE"; do
+            localgov-crawler survey-compliance --collected out/survey --keyword "$KEYWORD" --route "$route"
+            localgov-crawler survey-summary --keyword "$KEYWORD" --route "$route" >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: commit results
+        if: ${{ inputs.commit_results }}
+        env:
+          KEYWORD: ${{ inputs.keyword }}
+          BRANCH: ${{ github.ref_name }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/results data/survey data/summary
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "data: prefecture sites (keyword=$KEYWORD)"
+          # ほかの実行が同時にコミットすることがあるので、押し返されたら取り込み直して再試行する
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            git pull --rebase origin "$BRANCH" && git push origin "HEAD:$BRANCH" && exit 0
+            sleep $((i * 3 + RANDOM % 5))
+          done
+          echo "push に失敗しました" >&2
+          exit 1
