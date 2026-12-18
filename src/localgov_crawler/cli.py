@@ -674,7 +674,7 @@ def main(argv: list[str] | None = None) -> int:
         sp.add_argument("--prefecture", help="都道府県名または2桁コード")
         sp.add_argument("--code", action="append", help="自治体コード(複数指定可)")
         sp.add_argument("--shard", help="i/n 形式(例: 0/4)")
-        sp.add_argument("--scope", choices=["municipality", "designated_city_ward"], help="municipality=区を除く / designated_city_ward=政令市の区のみ")
+        sp.add_argument("--scope", choices=["municipality", "designated_city_ward", "prefecture"], help="municipality=区を除く / designated_city_ward=政令市の区のみ / prefecture=都道府県(--master data/input/prefectures_master.csv と組み合わせる。D-201)")
 
     sp = sub.add_parser("list"); add_select(sp); sp.set_defaults(fn=cmd_list)
     sp = sub.add_parser("run"); add_select(sp)

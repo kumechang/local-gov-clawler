@@ -16,6 +16,8 @@ robots.txt遵守、1ホスト1req/秒以下、UAに連絡先、自治体単位�
 ## 入力
 `data/input/municipalities_master.csv`(1,918行 = 市区町村1,747 + 政令市の区171)。主な列: 地方公共団体コード、名称、`official_website_url`、`xml_sitemap_url` / `xml_sitemap_candidate_url`。
 
+`data/input/prefectures_master.csv`(都道府県の台帳。D-201。パイロット3行。列は同じで `record_scope=prefecture`、コードは下3桁000の5桁)。市区町村の台帳とは別ファイルで、`--master` で指したときだけ使う(`prefecture-sites.yml`)。
+
 ## 1自治体の処理(`pipeline.analyze`)
 1. robots.txt取得・解釈 → 2. トップページ取得(リダイレクト先・ステータス・所要時間) → 3. JS描画要否判定(本文もリンクも少なく画像も少ない場合のみ) → 4. 同一サイトのリンク抽出(文言・URL・領域。画像のみのリンクはファイル名を仮ラベルに) + メニュー区分の検出 → 5. サイトマップ(robots記載 → CSVの候補 → /sitemap.xml の順に最大3件試行、indexは子5件まで)→ 件数・lastmod分布・トップレベルパス別件数 → 6. CMS推定(generator/HTML/URL形式のシグネチャ) → 7. ハブ探索 → 8. 判定。
 
