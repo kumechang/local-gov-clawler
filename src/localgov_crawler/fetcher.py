@@ -100,12 +100,14 @@ class Fetcher:
         timeout: float = 20.0,
         min_interval: float = 1.0,
         max_bytes: int = 5_000_000,
+        max_seconds: float = 120.0,
         transport: httpx.BaseTransport | None = None,
     ):
         self.user_agent = user_agent or build_user_agent()
         self.min_interval = min_interval
         self.max_redirects = 5
         self.max_bytes = max_bytes
+        self.max_seconds = max_seconds  # 1リクエストの合計時間の上限。httpxのtimeoutは1回の読み取りごとなので、少しずつ送り続けるサイトで止まらなくなるのを防ぐ(D-196)
         self.used_proxy = bool(proxy)
         self._host_delay: dict[str, float] = {}
         self._last: dict[str, float] = {}
@@ -169,6 +171,8 @@ class Fetcher:
                     res.retry_after = float(ra) if ra.strip().isdigit() else None
                     chunks, size = [], 0
                     for chunk in r.iter_bytes():
+                        if time.monotonic() - start > self.max_seconds:
+                            raise httpx.ReadTimeout(f"total time over {self.max_seconds:.0f}s", request=r.request)
                         size += len(chunk)
                         if size > self.max_bytes:
                             res.truncated = True

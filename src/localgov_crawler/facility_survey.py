@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import json
 import re
+import time
 from collections import deque
 from dataclasses import dataclass
 from pathlib import Path
@@ -26,6 +27,7 @@ FOLLOW_FACILITY = re.compile(
 )
 NEWS_LISTING = re.compile(r"お知らせ|ニュース|新着|トピックス|情報一覧")
 BLOCKED_LIMIT = 3  # 続けて403・429が返ったら、そのホストは止める
+DEAD_LIMIT = 6  # 続けて応答が無い(タイムアウト・接続失敗)ときも止める。1ページ約20秒×100ページで30分以上かかったホストがあった(D-196)
 SITE_DIR = "sites"
 TEXT_DIR = "_pagetext"
 REQUESTS_DIR = "_requests"
@@ -37,6 +39,7 @@ class SiteConfig:
     max_entries: int = 10  # 1ホストで入口にするエントリの数
     max_pages_per_entry: int = 25
     max_pages_per_host: int = 100
+    max_seconds_per_host: float = 600.0  # 1ホストにかける時間の上限(秒)。遅いサイトで1つのシャードが止まらなくなるのを防ぐ(D-196)
     depth: int = 2  # 入口から何階層たどるか
     snippet_chars: int = 30
     retry_wait: float = 2.0
@@ -91,6 +94,17 @@ def survey_site(site: dict, fetcher: Fetcher, specs: list[sv.KeywordSpec], cfg: 
     return out
 
 
+def failed_site(site: dict, specs: list[sv.KeywordSpec], cfg: SiteConfig, exc: Exception) -> dict:
+    """巡回の途中で予期しない例外が出たホストの記録。結果は空で、原因を残して先へ進む。"""
+    now = _now()
+    return {
+        "schema_version": FACILITY_SITE_SCHEMA, "host": site["host"], "class": site.get("class", ""), "municipalities": site.get("municipalities", []), "keywords": [s.name for s in specs],
+        "run": {"route": cfg.route, "started_at": now, "finished_at": now, "max_pages_per_entry": cfg.max_pages_per_entry, "max_pages_per_host": cfg.max_pages_per_host, "depth": cfg.depth, "request_count": 0},
+        "outcome": "error", "failure_class": "exception", "error": f"{type(exc).__name__}: {exc}"[:300], "entries": [], "pages": [], "pdf_link_hits": [], "stopped": "exception", "requests": [], "page_texts": [],
+        "hit_keywords": [], "found": False,
+    }
+
+
 def _robots_error(ctx: _Ctx) -> str:
     return next((q.get("error_class") or f"http_{q.get('status')}" for q in reversed(ctx.log) if q.get("url", "").endswith("/robots.txt")), "")
 
@@ -107,6 +121,8 @@ def _survey_site(site: dict, ctx: _Ctx, specs: list[sv.KeywordSpec], cfg: SiteCo
         out["robots_error"] = _robots_error(ctx)  # 届かなかった原因(tls・dns・timeout・http_5xxなど。D-183と同じ)
         return
     seen: set[str] = set()
+    t0 = time.monotonic()
+    dead = 0  # 続けて応答が無かった回数
     blocked = 0  # 続けて403・429が返った回数。WAF・遮断は突破しないので、続くホストはそこで止める(D-192)
     for entry in entries:
         out["entries"].append({"url": entry["url"], "link_text": entry.get("link_text", ""), "municipality_code": entry.get("municipality_code", "")})
@@ -122,15 +138,23 @@ def _survey_site(site: dict, ctx: _Ctx, specs: list[sv.KeywordSpec], cfg: SiteCo
             if count >= cfg.max_pages_per_entry or len([p for p in out["pages"] if p.get("fetched")]) >= cfg.max_pages_per_host:
                 out["stopped"] = "max_pages"
                 break
+            if time.monotonic() - t0 > cfg.max_seconds_per_host:
+                out["stopped"] = "max_seconds"
+                return
             seen.add(url)
             if ctx.load_robots(url).unreachable:  # www の有無などでホストが変わっても、そのホストのロボットファイルを確認してから取る
                 out["pages"].append({"url": url, "depth": depth, "link_text": link_text[:60], "status": 0, "error_class": "robots_unreachable", "fetched": False})
                 continue
             res = ctx.get(url)
             if res.error_class == "budget_exceeded":
-                out["stopped"] = "max_requests"
+                out["stopped"], out["outcome"] = "max_requests", "surveyed"
                 return
             page = {"url": url, "depth": depth, "link_text": link_text[:60], "status": res.status, "error_class": res.error_class, "fetched": False}
+            dead = dead + 1 if res.status is None else 0
+            if dead >= DEAD_LIMIT:
+                out["pages"].append(page)
+                out["stopped"], out["outcome"], out["failure_class"] = "unresponsive", "fetch_failed", res.error_class or "no_response"
+                return
             blocked = blocked + 1 if res.status in (403, 429) else 0
             if blocked >= BLOCKED_LIMIT:
                 out["pages"].append(page)

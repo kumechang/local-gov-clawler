@@ -402,7 +402,7 @@ def test_weekly_diff_for_extra_keyword(tmp_path):
     assert "前週のCSVが無い" in diff_mod.build(tmp_path / "none", new, tmp_path / "o2", "ultimate")
 
 
-def test_facility_sites_stage_is_wired_and_disabled_until_decided():
+def test_facility_sites_stage_is_wired():
     """体育施設サイトの段(D-186〜)。県ごとの調査・詳細がすべて終わったあとに、台帳を作り直して全国を巡回する。"""
     fsc = CFG["facility_sites"]
     assert fsc["route"].startswith("weekly_") and fsc["shards"] >= 1 and (ROOT / "config/keywords" / f"{fsc['keywords'][0]}.json").exists()
