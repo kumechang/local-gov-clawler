@@ -163,3 +163,47 @@ def test_select_sites_classes_option_adds_associations():
                      {"host": "b.example.jp", "class": "association", "municipalities": [], "entries": [{"url": "https://b.example.jp/", "municipality_code": "13210"}]}]}
     assert [s["host"] for s in fs.select_sites(reg, "13")] == ["a.example.jp"]
     assert [s["host"] for s in fs.select_sites(reg, "13", classes=("facility", "association"))] == ["a.example.jp", "b.example.jp"]
+
+
+def test_slow_drip_response_is_cut_off_by_total_time_limit():
+    """少しずつ送り続けるサイトで、1つのシャードが止まらなくなるのを防ぐ(D-196)。"""
+    import time
+
+    import httpx
+
+    from localgov_crawler.fetcher import Fetcher
+
+    class Slow(httpx.SyncByteStream):
+        def __iter__(self):
+            for _ in range(50):
+                time.sleep(0.02)
+                yield b"x" * 10
+
+    f = Fetcher(min_interval=0, max_seconds=0.1, transport=httpx.MockTransport(lambda req: httpx.Response(200, headers={"content-type": "text/html"}, stream=Slow())))
+    res = f.get("https://slow.example.jp/")
+    assert res.error_class == "timeout" and res.elapsed_ms < 800
+
+
+def test_survey_site_stops_after_the_time_budget_for_one_host():
+    routes = {"/robots.txt": (404, "text/plain", ""), "/": page("体育館", '<a href="/a">施設案内</a>')}
+    out = fv.survey_site(_site(), make_fetcher(routes), [SPEC], fv.SiteConfig(route="t", retry_wait=0, max_seconds_per_host=-1))
+    assert out["stopped"] == "max_seconds" and not [p for p in out["pages"] if p.get("fetched")]
+
+
+def test_survey_site_stops_after_consecutive_no_response_and_a_crash_is_recorded():
+    import httpx
+
+    from localgov_crawler.fetcher import Fetcher
+
+    def handler(req):
+        if req.url.path == "/robots.txt":
+            return httpx.Response(404, text="")
+        raise httpx.ConnectTimeout("slow", request=req)
+
+    f = Fetcher(min_interval=0, transport=httpx.MockTransport(handler))
+    site = _site()
+    site["entries"] = [{"url": f"https://gym.example.jp/e{i}", "link_text": "体育館", "municipality_code": "13210"} for i in range(10)]
+    out = fv.survey_site(site, f, [SPEC], fv.SiteConfig(route="t", retry_wait=0))
+    assert out["stopped"] == "unresponsive" and out["outcome"] == "fetch_failed" and out["failure_class"] == "timeout"
+    failed = fv.failed_site(site, [SPEC], fv.SiteConfig(route="t"), RuntimeError("boom"))
+    assert failed["outcome"] == "error" and "boom" in failed["error"] and failed["pages"] == []
