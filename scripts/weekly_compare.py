@@ -388,8 +388,12 @@ def write_csv(path: Path, rows: list[dict], cols: list[str] | None = None) -> No
 
 
 def write_xlsx(path: Path, sheets: list[tuple[str, list[dict]]]) -> None:
-    from openpyxl import Workbook
-    from openpyxl.styles import Font
+    try:
+        from openpyxl import Workbook
+        from openpyxl.styles import Font
+    except ImportError:  # openpyxl はプロジェクトの依存ではない。無ければExcelは作らない(CSVは出ている)
+        print("openpyxl が無いので Excel は作らない(pip install openpyxl で作れる)", file=sys.stderr)
+        return
     wb = Workbook()
     wb.remove(wb.active)
     for name, rows in sheets:

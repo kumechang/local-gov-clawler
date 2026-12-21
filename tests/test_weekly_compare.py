@@ -117,4 +117,5 @@ def test_compare_pages_municipalities_words_robots(tmp_path):
     u = list(csv.DictReader(open(out / "ultimate_pages.csv", encoding="utf-8-sig")))
     assert u and all(r["区分"] == "初回(比較なし)" for r in u)
     assert "アルティメット" in u[0]["ワードの表記"] and "フライングディスク協会" in u[0]["ワードの表記"]
-    assert (out / "weekly_compare_x.xlsx").exists()
+    if importlib.util.find_spec("openpyxl"):  # 無い環境では、Excelは作らずCSVだけ
+        assert (out / "weekly_compare_x.xlsx").exists()
