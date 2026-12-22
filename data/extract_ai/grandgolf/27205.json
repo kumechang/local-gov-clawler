@@ -92,6 +92,62 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040782.html",
+      "title": "【東佐井寺小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040804.html",
+      "title": "【北山田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1044889.html",
+      "title": "【佐竹台小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040769.html",
+      "title": "【千二小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040802.html",
+      "title": "【東山田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040430.html",
+      "title": "【吹二小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040771.html",
+      "title": "【千里新田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://playground.suita-shisetsu.com",
+      "title": "吹田市立総合運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [],
@@ -155,6 +211,86 @@
       "evidence": "グラウンドゴルフ教室 | 第3日曜 9時~13時 | 一般",
       "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040396.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室(東山田小学校)",
+      "event_kind": "教室",
+      "date_text": "5月31日 日曜 9時~12時",
+      "date_start": "2026-05-31",
+      "date_end": "2026-05-31",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "東山田小学校",
+      "organizer": "学校体育施設開放運営委員会",
+      "target": "一般、小学生",
+      "fee": "",
+      "entry": "直接、開催日時に開催場所へお越しください。",
+      "deadline": "",
+      "contact_dept": "都市魅力部 文化スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ教室 | 5月31日 日曜 9時~12時 9月27日 日曜 9時~12時 11月1日 日曜 9時~12時",
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040802.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室(東山田小学校)",
+      "event_kind": "教室",
+      "date_text": "9月27日 日曜 9時~12時",
+      "date_start": "2026-09-27",
+      "date_end": "2026-09-27",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "東山田小学校",
+      "organizer": "学校体育施設開放運営委員会",
+      "target": "一般、小学生",
+      "fee": "",
+      "entry": "直接、開催日時に開催場所へお越しください。",
+      "deadline": "",
+      "contact_dept": "都市魅力部 文化スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ教室 | 5月31日 日曜 9時~12時 9月27日 日曜 9時~12時 11月1日 日曜 9時~12時",
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040802.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室(東山田小学校)",
+      "event_kind": "教室",
+      "date_text": "11月1日 日曜 9時~12時",
+      "date_start": "2026-11-01",
+      "date_end": "2026-11-01",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "東山田小学校",
+      "organizer": "学校体育施設開放運営委員会",
+      "target": "一般、小学生",
+      "fee": "",
+      "entry": "直接、開催日時に開催場所へお越しください。",
+      "deadline": "",
+      "contact_dept": "都市魅力部 文化スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ教室 | 5月31日 日曜 9時~12時 9月27日 日曜 9時~12時 11月1日 日曜 9時~12時",
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040802.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "アウトドア教室(グラウンドゴルフ他)(吹二小学校)",
+      "event_kind": "教室",
+      "date_text": "日・祝 9時~17時",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "吹二小学校",
+      "organizer": "学校体育施設開放運営委員会",
+      "target": "一般",
+      "fee": "",
+      "entry": "直接、開催日時に開催場所へお越しください。",
+      "deadline": "",
+      "contact_dept": "都市魅力部 文化スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "アウトドア教室 (グラウンドゴルフ他) | 日・祝 9時~17時 | 一般",
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040430.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -162,6 +298,10 @@
     {
       "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040803.html",
       "note": "日付は年なし(4/5〜3/14)。更新日2026年8月5日で、4/5・5/24・6/7・7/5・9/27・10/11・11/22・12/20は2026年、1/31・3/14は2027年とすると全て日曜日になるため令和8年度(2026年度)と判断。1行にまとめ date_start=初回、date_end=最終日とした。問い合わせ電話は窓口が複数(施設管理/推進事業/スタジアム)でどれか確定できないため空。"
+    },
+    {
+      "pdf_url": "https://playground.suita-shisetsu.com",
+      "note": "グラウンド・ゴルフ(共催教室)は、日時・対象・申込方法が本文に無く、会場が総合運動場かどうかも確定できない"
     }
   ]
 }

@@ -71,6 +71,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/kaigo_korei/1012804.html",
+      "title": "菖蒲老人福祉センター|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -171,6 +178,17 @@
       "usage_note": "利用時間 9時から18時まで。メイングラウンド1面1時間 一般500円・高校生以下250円(半面は一般250円・高校生以下125円、市内・広域の方)。多目的グラウンドもグラウンドゴルフなどに利用可(1面1時間 一般500円)。久喜市公共施設予約システムで予約。硬式野球、ゴルフ等は利用不可。",
       "gg_evidence": "メイングラウンド 各種陸上競技、サッカー、フットサル、グラウンドゴルフ、各種レクリエーション(地域のイベントなど)",
       "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006628.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "菖蒲老人福祉センター グラウンドゴルフ場",
+      "address": "久喜市菖蒲町三箇2904",
+      "phone": "0480-85-1205",
+      "inquiry_dept": "福祉部 高齢者福祉課 高齢者福祉係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "使用する場合は事前に予約。開所日は火曜日から日曜日(休所日 月曜日・祝日・年末年始)、利用時間は午前9時30分から午後4時。使用料は60歳以上等は無料、上記以外の市町村在住者は100円または200円。施設は令和9年3月31日をもって廃止予定。",
+      "gg_evidence": "グラウンドゴルフ場(使用する場合は事前に予約をしてください。)",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/kaigo_korei/1012804.html",
       "confidence": "high"
     }
   ],

@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?type=2&year=2027&month=1",
+      "title": "イベントカレンダー|豊島区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.toshima.lg.jp/136/2608060959.html",
+      "title": "としまスポーツまつり2026|豊島区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toshima.lg.jp/136/bunka/sports/sportsclub/003503.html",
+      "title": "豊島区スポーツ推進委員|豊島区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -57,6 +78,46 @@
       "contact_phone": "",
       "evidence": "年間を通じて、各種大会を行ないます。主な種目は、各種釣り大会、歩こう会、グラウンドゴルフ、バウンドテニス、ラジオ体操、カラオケ大会などです。",
       "pdf_url": "https://www.city.toshima.lg.jp/136/bunka/sports/sports/2004281514.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "としまスポーツまつり2026 グラウンド・ゴルフ(スポーツ体験コーナー、AMのみ)",
+      "event_kind": "体験会",
+      "date_text": "令和8年10月12日(月曜日、祝日)",
+      "date_start": "2026-10-12",
+      "date_end": "2026-10-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "豊島区立総合体育場(東池袋4-41-30)",
+      "organizer": "としまスポーツまつり実行委員会",
+      "target": "どなたでも",
+      "fee": "入場無料",
+      "entry": "当日、直接会場へお越しください。各体験については当日受付です。",
+      "deadline": "",
+      "contact_dept": "生涯学習・スポーツ課スポーツ推進グループ",
+      "contact_phone": "03-4566-2764",
+      "evidence": "グラウンド・ゴルフ〈AMのみ〉",
+      "pdf_url": "https://www.city.toshima.lg.jp/136/2608060959.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "シニアグラウンド・ゴルフ教室(豊島区スポーツ推進委員協議会 事業部)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "豊島区スポーツ推進委員協議会 事業部",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習・スポーツ課スポーツ推進グループ",
+      "contact_phone": "03-4566-2764",
+      "evidence": "シニアグラウンド・ゴルフ教室、ウォーキング教室、ボッチャ体験教室、ポールウォーキング教室等",
+      "pdf_url": "https://www.city.toshima.lg.jp/136/bunka/sports/sportsclub/003503.html",
       "confidence": "medium"
     }
   ],

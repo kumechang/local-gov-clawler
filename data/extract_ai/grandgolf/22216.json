@@ -36,6 +36,13 @@
       "relevant": false,
       "skip_reason": "用具貸出の一覧に名前があるだけで、場所・大会・団体の記述がない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://fukuroi-comicen.jp/comicen/asabawest/",
+      "title": "浅羽西コミュニティセンター - 袋井市コミュニティセンター 浅羽西 コミュニティ センター COMMUNITY CENTER",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -85,6 +92,23 @@
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "西遊会",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "毎週水・土曜日",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "西遊会\nグランドゴルフ\n毎週水・土曜日\n25人",
+      "pdf_url": "https://fukuroi-comicen.jp/comicen/asabawest/",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://fukuroi-comicen.jp/comicen/asabawest/",
+      "note": "クラブ・サークル一覧の表が1項目1行に崩れている。活動場所は本文から確定できないため空(同ページの『多目的運動広場』との対応は不明)"
+    }
+  ]
 }

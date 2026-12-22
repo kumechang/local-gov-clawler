@@ -99,6 +99,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/shisetu/supotu/sonota/kitatama.html",
+      "title": "小柳町運動広場 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/sport/osirase/s_sidousyahakenn.html",
+      "title": "スポーツ指導者派遣 東京都府中市ホームページ",
+      "relevant": false,
+      "skip_reason": "指導者派遣の指導種目一覧の一言のみ(2022年更新)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/chuo/index.html",
+      "title": "中央文化センターの催し 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/index.html",
+      "title": "四谷文化センターの催し 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/index.html",
+      "title": "スポーツ 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -123,6 +158,17 @@
       "gg_evidence": "5月23日(土曜日) | 軽スポーツの集い (グラウンドゴルフ) | 武蔵台少年野球場",
       "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/musashidai-gyojiyotei.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "小柳町運動広場",
+      "address": "府中市小柳町6丁目6番地",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ部 スポーツタウン推進課",
+      "inquiry_phone": "",
+      "usage_note": "利用時間: 午前9時から午後5時まで。無料施設。市内団体のみ。3か月ごとにまとめて予約を受け付け。",
+      "gg_evidence": "ゲートボール・グラウンドゴルフ等でご利用いただけます。",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/shisetu/supotu/sonota/kitatama.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -370,6 +416,46 @@
       "evidence": "5月23日(土曜日) | 軽スポーツの集い (グラウンドゴルフ) | 武蔵台少年野球場",
       "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/musashidai-gyojiyotei.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフの集い",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフの集い(中央文化センター)",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/chuo/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ大会(四谷文化センター)",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -390,6 +476,14 @@
     {
       "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",
       "note": "グラウンドゴルフの集いは12/2・12/16・12/23(いずれも水曜)の3回。主催・時間・対象・申込は一覧に無く空欄。同内容が全分類のカレンダー(list_calendar)にもある。中央文化センターをGG施設とは断定しない"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/chuo/index.html",
+      "note": "グラウンドゴルフの集いの日付・会場が本文にない。括弧内の(中央文化センター)は掲載元の表記で、開催場所かは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/index.html",
+      "note": "グラウンドゴルフ大会の日付・会場が本文にない。括弧内の(四谷文化センター)は掲載元の表記で、開催場所かは確定できない。スポーツ一覧ページ(event/suport/index.html)にも同名の2件が載るため1行にまとめた"
     }
   ]
 }

@@ -161,6 +161,20 @@
       "relevant": false,
       "skip_reason": "公園内行為許可申請の手続き説明の一例として触れるだけで、場所・大会・団体の記述がない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://akitasports.com/athletic/",
+      "title": "競技施設|合宿情報|秋田県スポーツステーション つながる、広がる、スポーツの輪。",
+      "relevant": false,
+      "skip_reason": "競技の絞り込み一覧に名前があるだけで、施設との対応が本文から確定できない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/reiki_int/reiki_honbun/c302RG00000488.html",
+      "title": "秋田市都市公園条例",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -319,6 +333,17 @@
       "gg_evidence": "硬式テニス、ソフトテニス、軟式野球(制限あり)、サッカー、フットサル、ラグビー、グラウンドゴルフ、ハンドボール、",
       "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006409.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "太平山リゾート公園 グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用料金(限度額): 一般 1人1日につき471円、小学生・中学生および高校生 235円",
+      "gg_evidence": "グラウンド・ゴルフ場 | 一般 | 1人1日につき | 471円",
+      "pdf_url": "https://www.city.akita.lg.jp/reiki_int/reiki_honbun/c302RG00000488.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -356,6 +381,10 @@
     {
       "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/202/kawabe.pdf",
       "note": "河辺ブロックのウオーキングマップは平成24年3月発行。スポパークかわべの説明文は同じ地図の注記として並ぶ"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/reiki_int/reiki_honbun/c302RG00000488.html",
+      "note": "別表第2の表で、グラウンド・ゴルフ場の行に公園名の列が無く、直前に続く行(太平山リゾート公園)に属すると読み取った。表の抜粋のため公園名の対応は要確認"
     }
   ]
 }

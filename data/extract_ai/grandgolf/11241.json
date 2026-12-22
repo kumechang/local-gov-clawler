@@ -15,6 +15,20 @@
       "relevant": false,
       "skip_reason": "公園の団体利用の申請例にグラウンドゴルフが挙がるのみ(場所・大会・団体の記載なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tsurugashima.lg.jp/bunka-sports-kankou/sports/shisetu/page000508.html",
+      "title": "よくある質問-スポーツ施設 | 鶴ヶ島市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ用具の貸出の記載のみで、できる場所・行事の記載がない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsurugashima.lg.jp/kenkou-iryou-fukushi/koureisha-kaigo/sakasagisou/page005889.html",
+      "title": "老人福祉センター「逆木荘」をご利用ください | 鶴ヶ島市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -27,6 +41,17 @@
       "usage_note": "",
       "gg_evidence": "サブグラウンド | ソフトボール、野球(少年)グラウンドゴルフなど球技を中心とした多目的利用",
       "pdf_url": "https://www.city.tsurugashima.lg.jp/kurashi-tetsuduki/kouen-ryokuchi/other/page000474.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "老人福祉センター「逆木荘」(広場)",
+      "address": "",
+      "phone": "049-286-3301",
+      "inquiry_dept": "健康長寿課",
+      "inquiry_phone": "049-271-1111",
+      "usage_note": "施設利用時間 9時から16時。市内在住の60歳以上の方は無料。休館日 毎月第1土曜日、第3土曜日、祝日、年末年始",
+      "gg_evidence": "グラウンドゴルフなどに利用されています。",
+      "pdf_url": "https://www.city.tsurugashima.lg.jp/kenkou-iryou-fukushi/koureisha-kaigo/sakasagisou/page005889.html",
       "confidence": "high"
     }
   ],

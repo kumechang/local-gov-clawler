@@ -70,6 +70,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2014070400040/",
+      "title": "事業の紹介(鵜住居地区生活応援センター【鵜住居公民館】) | 釜石市",
+      "relevant": false,
+      "skip_reason": "2014年公開の古い資料(仮設住宅時点の活動紹介)。今も活動しているか不明",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -340,6 +347,10 @@
     {
       "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202611.pdf",
       "note": "令和8年12月5日の大会は、その行の日付と会場が同じ記事内にある。電話52-0074は市外局番なしの原文のまま"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2014070400040/",
+      "note": "自主活動グループ『コスモス倶楽部』(活動場所 日向グラウンド、毎週月・木曜日 午前10時から12時、活動内容 グラウンドゴルフ)の記載があるが、公開日が2014年07月04日で仮設住宅時代の資料のため行にしていない。代表者は個人名・個人の電話のため省略"
     }
   ]
 }

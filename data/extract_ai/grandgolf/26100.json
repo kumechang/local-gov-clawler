@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000003210.html",
+      "title": "京都市:京都市市民スポーツ振興計画 用語解説",
+      "relevant": false,
+      "skip_reason": "計画の用語解説(ニュースポーツの例として一言触れているだけ。2007年)",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

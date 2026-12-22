@@ -78,6 +78,13 @@
       "relevant": false,
       "skip_reason": "用具の貸出回数ランキングのみ(場所・大会・団体の記述なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/newsports/newsports.html",
+      "title": "安城市/ニュースポーツの紹介",
+      "relevant": false,
+      "skip_reason": "備品の貸出一覧に名前があるだけ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

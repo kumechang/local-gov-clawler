@@ -78,6 +78,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/index.html",
+      "title": "施設|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/kurashi/sports/1011705.html",
+      "title": "桐生市スポーツ推進委員会|桐生市ホームページ",
+      "relevant": false,
+      "skip_reason": "区対抗大会への協力の一言のみ(令和元年度の活動紹介、団体・大会の記述なし)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -283,6 +297,10 @@
     {
       "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/kouen/index.html",
       "note": "「さくら遊園(グラウンドゴルフ場) 施設案内」の見出しのみ。さくら遊園(グラウンドゴルフ場)の行は公園の使用・申請ページの表を根拠に1行にまとめた"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/index.html",
+      "note": "施設一覧ページ(更新日 令和3年1月29日)の項目名のみで、さくら遊園の所在地や貸出の詳細は本文に無い"
     }
   ]
 }

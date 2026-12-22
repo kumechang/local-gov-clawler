@@ -28,6 +28,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kizugawa.lg.jp/0000001522.html",
+      "title": "ニュースポーツ用具の貸出について | 木津川市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名前があるだけ(場所・大会・団体ではない)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://kyoto-sa.com/w/aboutus/",
+      "title": "公益財団法人 京都府スポーツ協会KYOTO SPORT ASSOCIATION 京都府スポーツ協会について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -79,6 +93,18 @@
       "evidence": "グラウンド・ゴルフ協会",
       "pdf_url": "https://www.kizugawa-sports-association.or.jp/",
       "confidence": "medium"
+    },
+    {
+      "org_name": "京都府グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "0774-30-9628",
+      "evidence": "京都府グラウンド・ゴルフ協会 TEL 0774-30-9628 FAX 0774-30-9628",
+      "pdf_url": "https://kyoto-sa.com/w/aboutus/",
+      "confidence": "medium",
+      "note": "京都府の加盟団体の一覧。木津川市のページではなく府の協会"
     }
   ],
   "unsure": [

@@ -62,6 +62,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.sanko-shizuoka.jp/",
+      "title": "有度山総合公園運動施設 城北運動場 清水長崎新田スポーツ広場 -",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/s5423/s005313.html",
+      "title": "スポーツ施設一覧(所在地別):静岡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.sanko-shizuoka.jp/",
+      "title": "有度山総合公園運動施設 城北運動場 清水長崎新田スポーツ広場 -",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -162,6 +183,10 @@
     {
       "pdf_url": "https://www.city.shizuoka.lg.jp/p0000022.html",
       "note": "三保真崎グラウンドゴルフ場の直下の「環境創造課(三保貝島)」が問合せ先か別の項目か本文から確定できない。住所・料金は不明"
+    },
+    {
+      "pdf_url": "http://www.sanko-shizuoka.jp/",
+      "note": "三幸の運営サイトで『グラウンドゴルフ場』は有度山・城北運動場・清水長崎新田スポーツ広場の3施設共通の施設種別一覧に出るだけで、どの施設のものか本文から確定できない(有度山は市の一覧ページで確認できたため行にした)。城北運動場・清水長崎新田スポーツ広場は行にしていない"
     }
   ]
 }

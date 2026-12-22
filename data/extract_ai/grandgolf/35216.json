@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sanyo-onoda.lg.jp/soshiki/22/kenkousuisinninn.html",
+      "title": "健康推進員について - 山口県山陽小野田市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "健康推進員の自主活動の例として一言触れているだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.morioka-sportspal.jp/facilities",
+      "title": "ポイント対象施設(受付窓口) | 盛岡広域スポーツパル",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.morioka-sportspal.jp/facilities-2",
+      "title": "ポイント対象施設(受付窓口) | 盛岡広域スポーツパル",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -28,9 +42,25 @@
       "gg_evidence": "フットサル、テニス、ゲートボール、グラウンドゴルフなど様々なスポーツで使用可能です。",
       "pdf_url": "https://www.town.shiwa.iwate.jp/soshiki/5/2_3/821.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "雫石町総合運動公園グラウンドゴルフ場",
+      "address": "雫石町高前田104番地",
+      "phone": "019-692-5030",
+      "inquiry_dept": "総合運動公園体育館",
+      "inquiry_phone": "019-692-5030",
+      "usage_note": "",
+      "gg_evidence": "雫石町 | 雫石町総合運動公園グラウンドゴルフ場 | 雫石町高前田104番地 | 総合運動公園体育館 | 019-692-5030",
+      "pdf_url": "https://www.morioka-sportspal.jp/facilities",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.morioka-sportspal.jp/facilities",
+      "note": "盛岡広域の複数市町の施設一覧で、このグラウンドゴルフ場の所在は雫石町(紫波町の施設ではない)。表の見出し行が本文に無く、受付窓口・電話の列の意味はページ題名から推測。/facilities-2 は同内容"
+    }
+  ]
 }

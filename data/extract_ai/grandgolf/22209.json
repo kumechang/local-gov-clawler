@@ -29,6 +29,20 @@
       "relevant": false,
       "skip_reason": "公園利用のQ&Aで大会開催に許可が必要と触れるだけ(施設・行事・団体の記載なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shimada.shizuoka.jp/kanko/leisure/kanko_sports/",
+      "title": "スポーツ - 島田市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "メニュー項目名「グラウンドゴルフ場」のみで施設名・詳細が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shimada.shizuoka.jp/kanko/leisure/",
+      "title": "レジャー・スポーツ - 島田市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "メニュー項目名「グラウンドゴルフ場」のみで施設名・詳細が無い",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -83,5 +97,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shimada.shizuoka.jp/kanko/leisure/kanko_sports/",
+      "note": "リンク項目「グラウンドゴルフ場」はあるが、施設名・所在地が本文に無い(リンク先ページ未取得)"
+    }
+  ]
 }

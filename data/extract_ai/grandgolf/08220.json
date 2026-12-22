@@ -57,6 +57,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://tsukuba-wp.com/facility/",
+      "title": "つくばウェルネスパーク » 施設 施設案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

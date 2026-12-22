@@ -148,6 +148,34 @@
       "relevant": false,
       "skip_reason": "ニュースポーツの名前の一覧だけで、場所・大会・団体の記述がない(2024年4月更新)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/index.html",
+      "title": "産業文化スポーツ部 スポーツ魅力創造課/厚木市",
+      "relevant": false,
+      "skip_reason": "課のトップページ。グラウンド・ゴルフはニュースポーツ紹介の目次とパブリックコメントの見出しにあるだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/5/index.html",
+      "title": "ニュースポーツ紹介/厚木市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ名の目次のみ(同内容の別URLあり)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/7/index.html",
+      "title": "ニュースポーツ紹介/厚木市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ名の目次のみ(同内容の別URLあり)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/index.html",
+      "title": "スポーツ/厚木市",
+      "relevant": false,
+      "skip_reason": "スポーツのトップページ。グラウンド・ゴルフはニュースポーツ紹介の目次にあるだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -386,6 +414,10 @@
     {
       "pdf_url": "https://www.atsugi-sports.com/mail/index.html",
       "note": "教室の年が本文に書かれておらず(4月~9月の前期)、4/23の曜日の記載もないため date_start は空。会場のツユキ及川球技場が、別ページの及川グラウンド・ゴルフ場と同じ施設かは本文から確定できない。"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/index.html",
+      "note": "「(仮称)及川グラウンド・ゴルフ場整備に関する基本方針(案)に対するパブリックコメント実施結果について」の見出しのみ。整備中・計画の施設で、供用の有無・場所は本文から分からないため行にしない"
     }
   ]
 }

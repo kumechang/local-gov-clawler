@@ -1,0 +1,52 @@
+{
+  "municipality_code": "46452",
+  "municipality_name": "湧水町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yusui.kagoshima.jp/site/jyumin/376.html",
+      "title": "多目的緑地広場 - 湧水町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yusui.kagoshima.jp/site/jyumin/list15.html",
+      "title": "施設紹介 - いきいきセンターくりの郷 - 湧水町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的緑地広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "健康増進課",
+      "inquiry_phone": "0995-74-1811",
+      "usage_note": "使用料は無料となっております。スティック・ボールも貸し出していますので、お気軽にご利用ください。",
+      "gg_evidence": "グラウンドゴルフ場としてご利用できます。",
+      "pdf_url": "https://www.town.yusui.kagoshima.jp/site/jyumin/376.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "いきいきセンターくりの郷 グラウンドゴルフ",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.town.yusui.kagoshima.jp/site/jyumin/list15.html",
+      "confidence": "low"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.yusui.kagoshima.jp/site/jyumin/list15.html",
+      "note": "施設紹介の一覧に「グラウンドゴルフ」の項目があるが、多目的緑地広場のページ(376.html)と同じ施設か本文から確定できない。"
+    }
+  ]
+}

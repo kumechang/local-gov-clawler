@@ -22,6 +22,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.katc98.com/common/activities",
+      "title": "活動内容|神戸アスリートタウンクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://faq.city.kobe.lg.jp/faq/show/1231?site_domain=default",
+      "title": "神戸市生涯体育大学について教えてください。 | 神戸市FAQ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.kobe-spokyo.jp/comista/shisetsu_guide/syougaitaiiku",
+      "title": "神戸市生涯体育大学同窓会 | 各施設(案内&予約) | コミスタこうべ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://faq.city.kobe.lg.jp/category/show/111?site_domain=default",
+      "title": "スポーツ | 神戸市FAQ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -85,9 +113,41 @@
       "evidence": "卓球、民踊、ハイキング、ボウリング、バドミントン、グラウンドゴルフ、弓道、社交ダンス、フォークダンスの9種目について入門体験していただきます。",
       "pdf_url": "https://www.city.kobe.lg.jp/a27565/kanko/sport/syougai.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "神戸市生涯体育大学 2026秋の講座(グラウンドゴルフ入門講座を含む9種目)",
+      "event_kind": "教室",
+      "date_text": "9月8日(火)~10月29日(木)の間で、11回開催します。",
+      "date_start": "2026-09-08",
+      "date_end": "2026-10-29",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "開・閉講式は生涯学習支援センター(コミスタこうべ)。他の講座は中央体育館、王子弓道場ほか市内各所(グラウンドゴルフの会場は記載なし)",
+      "organizer": "",
+      "target": "60歳以上で各種目を受講可能な神戸市民",
+      "fee": "5,000円",
+      "entry": "原則としてWEB申込(神戸市生涯学習支援センター(コミスタこうべ)HPより)。困難な方は普通ハガキ",
+      "deadline": "7月24日(金)(WEB申込は21:00まで)",
+      "contact_dept": "公益財団法人 神戸市スポーツ協会",
+      "contact_phone": "078-261-3620",
+      "evidence": "体験できるスポーツは、9種目(卓球、民謡、ハイキング、ボウリング、バドミントン、グラウンドゴルフ、社交ダンス、フォークダンス、弓道)です。",
+      "pdf_url": "https://faq.city.kobe.lg.jp/faq/show/1231?site_domain=default",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "神戸市生涯体育大学同窓会 グラウンドゴルフ部",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "各部毎に開催日、曜日、会場、クラス分け等を決めています(毎月発行の行事表)",
+      "contact_dept": "神戸市生涯体育大学同窓会 事務局",
+      "contact_phone": "078-251-5581",
+      "evidence": "・卓球部 ・民踊部 ・ハイキング部 ・ボウリング部 ・バドミントン部 ・グラウンドゴルフ部",
+      "pdf_url": "https://www.kobe-spokyo.jp/comista/shisetsu_guide/syougaitaiiku",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf",

@@ -22,9 +22,35 @@
       "relevant": false,
       "skip_reason": "競技名の見出しのみで、大会名・日付・場所の記述なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yao.osaka.jp/bunka_sports_event/sports/1015360/1011050.html",
+      "title": "ニュースポーツ用具の利用|大阪府八尾市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具貸出の案内。グラウンドゴルフは競技の説明のみで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.mk-bousai.sakura.ne.jp/",
+      "title": "八尾市立南木の本防災公園・体育館",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "八尾市立南木の本防災公園 屋根付き広場",
+      "address": "八尾市南木の本3-1-1(公園)",
+      "phone": "072-924-6657",
+      "inquiry_dept": "八尾市立南木の本防災公園・体育館",
+      "inquiry_phone": "072-924-6657",
+      "usage_note": "令和8年度7月1日より、屋根付き広場でスパイク及びトレーニングシューズを着用しての利用は禁止",
+      "gg_evidence": "屋根付き広場での利用可能種目は以下の通りです。\n・ゲートボール\n・グラウンドゴルフ",
+      "pdf_url": "http://www.mk-bousai.sakura.ne.jp/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "八尾市GG協会 第37回グラウンド・ゴルフ大会",

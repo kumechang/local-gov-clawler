@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000003425.html",
+      "title": "嵐山町スポーツ協会をご紹介します | 嵐山町(らんざんまち)ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -83,7 +90,19 @@
       "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ連盟\n各種大会開催、各種大会出場、諸事業運営協力等",
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000003425.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.ranzan.saitama.jp/0000007571.html",

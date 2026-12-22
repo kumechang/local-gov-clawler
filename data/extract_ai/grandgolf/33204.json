@@ -64,6 +64,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/soshiki/list1-5.html",
+      "title": "お知らせ - 玉野市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -193,6 +200,10 @@
     {
       "pdf_url": "https://www.city.tamano.lg.jp/site/community/list38-122.html",
       "note": "地域交流グラウンドゴルフ大会は開催済みの記事の一覧のみで、開催日・会場が本文にない(同じ行が list5-1.html にもある)"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/soshiki/list1-5.html",
+      "note": "お知らせ一覧の題名のみ(2026年11月11日更新)。開催日・会場は本文に無い"
     }
   ]
 }

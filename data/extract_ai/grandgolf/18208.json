@@ -29,6 +29,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "アンケートの自由意見での一言の言及"
+    },
+    {
+      "pdf_url": "https://www.city.awara.lg.jp/mokuteki/education/education03/education0301/p015717.html",
+      "title": "AWARAんぴっく~スポーツの祭典~たくさんのご来場、ありがとうございました! | あわら市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -45,7 +52,33 @@
       "note": "申請書の様式。料金・所在地の記載はない"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "AWARAんぴっく~スポーツの祭典~(グラウンドゴルフ体験)",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "トリムパーク",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市スポーツ協会事務局(スポーツ課内)",
+      "contact_phone": "0776-73-8043",
+      "evidence": "(グラウンドゴルフ体験の様子)",
+      "pdf_url": "https://www.city.awara.lg.jp/mokuteki/education/education03/education0301/p015717.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.awara.lg.jp/mokuteki/education/education03/education0301/p015717.html",
+      "note": "開催日は入力の本文(冒頭が抜粋で欠けている)から確認できない。会場は「トリムパークの各エリアにスポーツ体験ブース」とあり、GG体験ブースの位置までは確定できない。"
+    }
+  ]
 }

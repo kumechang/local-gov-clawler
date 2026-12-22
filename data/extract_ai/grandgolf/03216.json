@@ -1,0 +1,17 @@
+{
+  "municipality_code": "03216",
+  "municipality_name": "滝沢市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.takizawa.iwate.jp/kurashi/manabu-atsumaru/sport-suishin",
+      "title": "スポーツ推進 | 滝沢市",
+      "relevant": false,
+      "skip_reason": "2024年以前(たきざわスポーツフェスティバル2021の結果報告のみ)",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

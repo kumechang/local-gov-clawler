@@ -1,0 +1,65 @@
+{
+  "municipality_code": "37406",
+  "municipality_name": "まんのう町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.manno.lg.jp/page/9277.html",
+      "title": "琴南でスポーツ(令和8年度後期) - まんのう町(地域振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.manno.lg.jp/page/1234.html",
+      "title": "スポーツ部会 - まんのう町(地域振興課)",
+      "relevant": false,
+      "skip_reason": "2024年12月更新の部会紹介。定例のグラウンドゴルフは9277の行に記録",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "琴南グラウンドゴルフ大会(未来館の日)",
+      "event_kind": "大会",
+      "date_text": "令和8年12月5日土曜日 午前8時30分からグラウンドで受付。競技は午前9時からスタート",
+      "date_start": "2026-12-05",
+      "date_end": "2026-12-05",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "グラウンド(ことなみ未来館)",
+      "organizer": "ことなみ未来会議 スポーツ部会",
+      "target": "",
+      "fee": "無料",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "琴南地区地域活性化センター未来館",
+      "contact_phone": "0877−89-4626",
+      "evidence": "琴南グラウンドゴルフ大会(未来館の日)",
+      "pdf_url": "https://www.town.manno.lg.jp/page/9277.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフ(毎月第2・第4月曜日)",
+      "event_kind": "教室",
+      "date_text": "毎月第2月曜日、第4月曜日 9時から11時頃まで開催",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "グラウンド(ことなみ未来館)",
+      "organizer": "ことなみ未来会議 スポーツ部会",
+      "target": "どなたでも",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "琴南地区地域活性化センター未来館",
+      "contact_phone": "0877−89-4626",
+      "evidence": "日時:毎月第2月曜日、第4月曜日 9時から11時頃まで開催",
+      "pdf_url": "https://www.town.manno.lg.jp/page/9277.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

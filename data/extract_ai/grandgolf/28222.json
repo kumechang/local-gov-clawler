@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yabu.hyogo.jp/iryo_kenko_fukushi/kenko/kenkozukuri/5218.html",
+      "title": "「養父市自然を活かした健康づくり推進条例」を制定/養父市",
+      "relevant": false,
+      "skip_reason": "条例の紹介で一言触れているだけ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

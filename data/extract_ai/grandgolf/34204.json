@@ -22,6 +22,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/162591.html",
+      "title": "第18回三原市民体育大会を開催します! - 三原市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/life/sub/10/34/164/",
+      "title": "スポーツ施設 - 三原市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/life/5/34/164/",
+      "title": "スポーツ施設 - 三原市ホームページ",
+      "relevant": true,
+      "skip_reason": "同じ内容の別URL(代表は life/sub/10/34/164/)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/soshiki/22/hcenter-hcenter.html",
+      "title": "三原市本郷人権文化センター - 三原市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/list270-703.html",
+      "title": "スポーツ - 三原市教育委員会 - 三原市ホームページ",
+      "relevant": false,
+      "skip_reason": "お知らせ一覧の題名のみ。グラウンド・ゴルフ場の記事は2022年で、大会・教室・団体の記述なし",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -50,12 +85,65 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第18回三原市民体育大会(ゲートボール、グラウンド・ゴルフ競争)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月11日(日曜日)",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "やまみ三原運動公園 陸上競技場(三原市沼田東町釜山10253番地1)",
+      "organizer": "",
+      "target": "60歳以上性別問わず計6人(うち小学生2人参加可)(出場地区以外からの参加種目)",
+      "fee": "参加無料",
+      "entry": "出場地区以外からの参加は申込フォーム(申込期限後は受付終了)",
+      "deadline": "9月18日(金曜日)",
+      "contact_dept": "スポーツ振興課スポーツ振興係",
+      "contact_phone": "0848-64-7219",
+      "evidence": "(4) ゲートボール、グラウンド・ゴルフ競争 (60歳以上性別問わず計6人(うち小学生2人参加可))",
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/162591.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会(本郷人権文化センター 地域交流事業)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "三原市本郷人権文化センター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "人権推進課本郷人権文化センター",
+      "contact_phone": "0848-86-3333",
+      "evidence": "グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/soshiki/22/hcenter-hcenter.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.mihara.hiroshima.jp/map/kitagataggzyou.html",
       "note": "題名は北方グラウンドゴルフ場(所在地 広島県三原市本郷町上北方1001番地1、電話 0848-86-0920)だが、本文にグラウンドゴルフの記述がなく根拠を引用できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/site/kyouiku/162591.html",
+      "note": "グラウンド・ゴルフ競争が『出場地区以外からの参加を募集する種目』の一覧にあるため、10月11日当日の競技種目として実施されるかは本文から断定できない(受付は終了済み)。申込期限9月18日は出場地区以外からの参加の期限"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/soshiki/22/hcenter-hcenter.html",
+      "note": "センターの活動項目に『グラウンドゴルフ大会』とあるだけで、開催日・会場・年度は本文にない。センターは2026年4月から2027年2月まで一時移転(耐震改修)"
+    },
+    {
+      "pdf_url": "https://www.city.mihara.hiroshima.jp/life/sub/10/34/164/",
+      "note": "北方グラウンドゴルフ場は施設名の一覧に出るだけで、所在地・料金・連絡先は本文にない"
     }
   ]
 }

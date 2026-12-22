@@ -1,0 +1,29 @@
+{
+  "municipality_code": "46502",
+  "municipality_name": "南種子町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.minamitane.kagoshima.jp/education/sports.html",
+      "title": "スポーツ活動 南種子町役場|鹿児島|種子島",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ(南種子町スポーツ協会加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "・ソフトテニス ・グラウンドゴルフ ・バスケットボール",
+      "pdf_url": "http://www.town.minamitane.kagoshima.jp/education/sports.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

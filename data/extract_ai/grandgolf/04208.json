@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/soshiki/12/17072.html",
+      "title": "健康ポイント事業 - 角田市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "ポイント事業の対象事業の説明の中で「グランドゴルフ大会」と一言触れるのみ(名称・日付・場所なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/site/kokokakuda/1006.html",
+      "title": "角田のスポーツ~運動施設などの情報 - 角田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -25,5 +39,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/soshiki/12/17072.html",
+      "note": "「自治センター等運動教室」の例として「グランドゴルフ大会」とあるが、大会名・日付・場所は本文に無いため行にしない"
+    }
+  ]
 }

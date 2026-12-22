@@ -1,0 +1,36 @@
+{
+  "municipality_code": "37207",
+  "municipality_name": "東かがわ市",
+  "documents": [
+    {
+      "pdf_url": "https://hksz.or.jp/pages/68/",
+      "title": "白鳥スポーツセンター|一般財団法人 東かがわ市スポーツ財団",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://hksz.or.jp/",
+      "title": "一般財団法人 東かがわ市スポーツ財団(トップページ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "白鳥スポーツセンター 多目的広場",
+      "address": "香川県東かがわ市帰来1101",
+      "phone": "(0879)24-1522",
+      "inquiry_dept": "一般財団法人東かがわ市スポーツ財団 白鳥スポーツセンター",
+      "inquiry_phone": "(0879)24-1522",
+      "usage_note": "面積16,500m2、両翼90m、センター115m",
+      "gg_evidence": "軟式野球やグランドゴルフなどが出来る「多目的広場」",
+      "pdf_url": "https://hksz.or.jp/pages/68/",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

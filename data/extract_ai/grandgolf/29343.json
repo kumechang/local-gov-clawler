@@ -1,0 +1,29 @@
+{
+  "municipality_code": "29343",
+  "municipality_name": "三郷町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.sango.nara.jp/soshiki/27/2110.html",
+      "title": "三郷中央公園多目的広場 - 三郷町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "三郷中央公園多目的広場",
+      "address": "三郷町勢野東1丁目1番1号",
+      "phone": "0745-32-2992",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0745-43-7332",
+      "usage_note": "使用時間 午前9時~午後6時(4月~9月は午後7時まで)。休園日 12月29日~1月3日。町内在住者のみの使用の場合、使用料を全額免除",
+      "gg_evidence": "三郷中央公園多目的広場は、グラウンドゴルフやサッカー、野球などのスポーツのほか、",
+      "pdf_url": "https://www.town.sango.nara.jp/soshiki/27/2110.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

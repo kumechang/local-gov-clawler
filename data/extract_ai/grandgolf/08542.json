@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/kaiyou/page002594.html",
+      "title": "五霞町B&G海洋センターについて | 五霞町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "本文は体育館・プールの案内。グラウンド・ゴルフ場はメニューの項目名のみ(詳細は別ページ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/kaiyou/",
+      "title": "B&G海洋センター | 五霞町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/",
+      "title": "スポーツ | 五霞町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -26,5 +47,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/kaiyou/",
+      "note": "丸池台グラウンド・ゴルフ場はメニューの項目名のみで、所在地・料金などの本文が無い(別ページ)。/sports/ のページも同じ項目名のみ"
+    }
+  ]
 }

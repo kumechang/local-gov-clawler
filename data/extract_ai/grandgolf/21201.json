@@ -78,6 +78,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1012734/1041626.html",
+      "title": "岐阜市スポーツリーダーバンク(指導者を探したい)|岐阜市公式ホームページ-Gifu city",
+      "relevant": false,
+      "skip_reason": "指導者登録制度の部会の説明の中で一言触れるだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1012734/1040976.html",
+      "title": "第12回岐阜市スポーツ指導員養成講習会(指導者になりたい)|岐阜市公式ホームページ-Gifu city",
+      "relevant": false,
+      "skip_reason": "指導員養成講習会の案内で、部会の説明にグラウンド・ゴルフが一言出るだけ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1011948/1005246.html",
+      "title": "岐阜市スポーツ推進委員と連絡協議会|岐阜市公式ホームページ-Gifu city",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -148,6 +169,23 @@
       "confidence": "high"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "岐阜市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "岐阜市グラウンド・ゴルフ協会(平成3年4月)と岐阜ミニテニス協会(平成12年4月)が設立されました。",
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1011948/1005246.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1011948/1005246.html",
+      "note": "協会の設立の沿革のみ(令和3年更新のページ)。活動場所・連絡先は本文に無い"
+    }
+  ]
 }

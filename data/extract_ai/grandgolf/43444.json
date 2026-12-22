@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kosa.lg.jp/q/aview/125/5482.html",
+      "title": "「緑川流域アウトドア施設」パンフレット&動画について|甲佐町",
+      "relevant": false,
+      "skip_reason": "グラウンド・ゴルフ場は右側の他記事リンクの題名にあるだけ(本文はキャンプ場)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kosa.lg.jp/q/aview/125/6336.html",
+      "title": "古民家交流拠点施設(「宿屋kugurido」・「trattoria San Vito」)|甲佐町",
+      "relevant": false,
+      "skip_reason": "グラウンド・ゴルフ場は他記事リンクの題名にあるだけ(本文は宿泊・飲食施設)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -44,6 +58,10 @@
     {
       "pdf_url": "https://www.town.kosa.lg.jp/q/list/118.html",
       "note": "グリーンパル甲佐は一覧の見出しのみで、所在地・料金などの詳細は本文にない"
+    },
+    {
+      "pdf_url": "https://www.town.kosa.lg.jp/q/aview/125/6336.html",
+      "note": "「カテゴリ内 他の記事」に『2026年11月17日 安津橋健康広場グラウンド・ゴルフ場「グリーンパル甲佐」』の記事題名があるが、そのページ本文は入力にないため施設の行にしない(同じ一覧が 5482.html にもある)"
     }
   ]
 }

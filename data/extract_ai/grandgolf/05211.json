@@ -120,6 +120,20 @@
       "relevant": false,
       "skip_reason": "賛助会員・功労賞受賞者の一覧に団体名があるのみ(団体は別ページで記録済み)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6109.html",
+      "title": "昭和介護予防センター/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/6110.html",
+      "title": "昭和介護予防センター/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -283,6 +297,17 @@
       "gg_evidence": "潟上市には、野球場、サッカー場、陸上競技場、グラウンドゴルフ場をはじめ、バーベキュー広場や健康広場などさまざまな施設が沢山あります。",
       "pdf_url": "https://www.katagamipark.jp/",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "昭和介護予防センター",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部 文化スポーツ課 スポーツ振興班",
+      "inquiry_phone": "018-853-5363",
+      "usage_note": "使用可能時間 午前9時~午後9時、休館日 月曜日(祝日の場合は翌日)と12月29日~1月3日、1時間当たり 一般 個人100円・市内団体600円・市外団体1,800円、予約は団体登録が必要",
+      "gg_evidence": "野球(軟式球のみ)、サッカー、ラグビー、テニス、ゲートボール、グラウンドゴルフ、ウオーキングなど",
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6109.html",
+      "confidence": "high"
     }
   ],
   "events": [

@@ -36,6 +36,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1005584.html",
+      "title": "地区ふれあいスポレク大会|武蔵村山市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/index.html",
+      "title": "イベント|武蔵村山市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1021889/index.html",
+      "title": "スポーツ推進委員|武蔵村山市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1006278.html",
+      "title": "地区スポーツ協力員連絡会|武蔵村山市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -280,6 +308,46 @@
       "evidence": "第10回 | 3月13日(土曜日)",
       "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1001764.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第21回地区ふれあいスポレク大会(中藤地区 ミニ・グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月18日(日曜日) 午前9時から正午まで 雨天中止",
+      "date_start": "2026-10-18",
+      "date_end": "2026-10-18",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "第一中学校校庭",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会教育部スポーツ振興課スポーツ振興係",
+      "contact_phone": "042-565-1111",
+      "evidence": "種目 | ミニ・グラウンドゴルフ パン食い 玉入れ みーつけた! 「クッブ」をやってみよう!",
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1005584.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "心身障害者(児)グラウンド・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "令和7年9月13日(土曜日)",
+      "date_start": "2025-09-13",
+      "date_end": "2025-09-13",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "スポーツ推進委員(主催・主管事業)",
+      "target": "心身障害者(児)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会教育部スポーツ振興課スポーツ振興係",
+      "contact_phone": "042-565-1111",
+      "evidence": "令和7年9月13日(土曜日) | 心身障害者(児)グラウンド・ゴルフ教室",
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1021889/index.html",
+      "confidence": "high"
     }
   ],
   "organizations": [
@@ -293,6 +361,17 @@
       "evidence": "バウンドテニス協会 | ハンドボール協会 | グラウンド・ゴルフ協会 | ターゲットバードゴルフ協会",
       "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011915/1012612.html",
       "confidence": "medium"
+    },
+    {
+      "org_name": "地区スポーツ協力員連絡会",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会教育部スポーツ振興課スポーツ振興係",
+      "contact_phone": "042-565-1111",
+      "evidence": "各地区で、グランドゴルフやボッチャなどの事業・イベントを行っています",
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1006278.html",
+      "confidence": "low"
     }
   ],
   "unsure": [
@@ -303,6 +382,14 @@
     {
       "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011915/1012612.html",
       "note": "体育協会加盟団体(令和8年4月1日現在)の一覧に「グラウンド・ゴルフ協会」と載るのみ。協会自体の連絡先・活動場所は不明(体育協会の連絡先 042-516-8501 は協会全体のもので、GG協会のものとは確定できないため入れていない)"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1005584.html",
+      "note": "表の種目・会場は地区ごとに ' | ' で区切られた4列で、列の順で対応づけた(中藤=第一中学校校庭、北部=雷塚公園野球場)。西部・南部の『ホールインワン競争/大会』はグラウンドゴルフと書かれておらず行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/index.html",
+      "note": "イベント一覧に『心身障害者(児)グラウンド・ゴルフ教室』の名称のみ(日付なし)。日付つきの行はスポーツ推進委員のページから出した"
     }
   ]
 }

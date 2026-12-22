@@ -43,6 +43,13 @@
       "relevant": false,
       "skip_reason": "施設の種別メニューに『グランドゴルフ場』とあるだけで、個別の施設が特定できない",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-3/d-3-2/266.html",
+      "title": "各種スポーツ用具貸出 – 教育・文化・スポーツ",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名前があるだけで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

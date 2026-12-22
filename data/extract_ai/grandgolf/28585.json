@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/soshiki/shogaigakushu/2/2/581.html",
+      "title": "広井多目的山村広場/香美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/soshiki/shogaigakushu/2/2/582.html",
+      "title": "香美町小代健康公園/香美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

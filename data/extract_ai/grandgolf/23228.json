@@ -113,6 +113,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_21.html",
+      "title": "秘書人事課 | 令和3年のイベント | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2024年以前(市民グラウンド・ゴルフ大会 令和3年11月21日)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_19.html",
+      "title": "秘書人事課 | 令和5年のイベント | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2024年以前(市民グラウンドゴルフ大会 令和5年11月19日)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_20.html",
+      "title": "秘書人事課 | 令和4年のイベント | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2024年以前(市民グラウンドゴルフ大会 令和4年11月20日)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_23.html",
+      "title": "秘書人事課 | 平成31年(令和元年)のイベント | 岩倉市",
+      "relevant": false,
+      "skip_reason": "2024年以前(市民グラウンドゴルフ大会 令和元年11月17日)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

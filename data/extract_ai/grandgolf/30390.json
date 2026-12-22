@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000178.html",
+      "title": "スポーツ(社会体育) | 印南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -60,6 +67,18 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グランドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "印南町教育委員会",
+      "contact_phone": "0738-42-1700",
+      "evidence": "グランドゴルフ協会",
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000178.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

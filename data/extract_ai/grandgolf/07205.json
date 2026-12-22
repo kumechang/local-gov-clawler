@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.shirakawa.fukushima.jp/page/page009042.html",
+      "title": "令和8年度スポーツ教室受講者募集 | 白河市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -38,6 +45,26 @@
       "evidence": "グラウンドゴルフ | 6月2日(火曜日) 9時30分 ※予備日 6月3日(水曜日) | 陸上競技場 | 5月20日(水曜日)",
       "pdf_url": "https://www.city.shirakawa.fukushima.jp/page/page009084.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室(スポーツスマイリィクラブ 短期タイプ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "NPO法人白河市スポーツ協会(スポーツスマイリィクラブ)",
+      "target": "",
+      "fee": "",
+      "entry": "中央体育館窓口、ネット",
+      "deadline": "",
+      "contact_dept": "NPO法人白河市スポーツ協会事務局(中央体育館内)",
+      "contact_phone": "0248-29-8655",
+      "evidence": "グラウンドゴルフ教室",
+      "pdf_url": "https://www.city.shirakawa.fukushima.jp/page/page009042.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -45,6 +72,10 @@
     {
       "pdf_url": "https://www.city.shirakawa.fukushima.jp/data/doc/1692244373_doc_132_0.pdf",
       "note": "教室一覧の「37 グラウンドゴルフ教室 白河市総合運動公園 多目的グラウンド 一般男女」は開催日・年度が抜粋から確定できず、計画の資料のため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.shirakawa.fukushima.jp/page/page009042.html",
+      "note": "グラウンドゴルフ教室は短期タイプの教室名の一覧のみで、日時・会場・料金は本文に無い(詳細はスポーツスマイリィクラブのホームページ・要項PDF)"
     }
   ]
 }

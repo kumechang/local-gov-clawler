@@ -36,6 +36,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/1499.html",
+      "title": "施設のご案内(総合運動公園) - 敦賀市ホームページ(総合運動公園)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/life/8/42/",
+      "title": "観光施設・名所 - 敦賀市ホームページ",
+      "relevant": false,
+      "skip_reason": "お知らせ見出しの一覧に指定管理者の選定結果報告の題名があるだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/life/7/31/134/",
+      "title": "行政運営・公共施設 - 敦賀市ホームページ",
+      "relevant": false,
+      "skip_reason": "個別施設計画のお知らせ見出しの一覧に題名があるだけ(計画)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/3354.html",
+      "title": "敦賀市公共施設マネジメントについて - 敦賀市ホームページ(契約管理課)",
+      "relevant": false,
+      "skip_reason": "公共施設マネジメント計画の施設名一覧に名前があるだけ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [
@@ -49,6 +77,17 @@
       "gg_evidence": "敦賀市グラウンド・ゴルフ場(リラ・グリーン)について、現状の課題や施設の状態を踏まえ",
       "pdf_url": "https://www.city.tsuruga.lg.jp/page/28508.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "総合運動公園 修景池芝生広場(グラウンド・ゴルフ利用)",
+      "address": "敦賀市 沓見149号1番地",
+      "phone": "0770-23-6638",
+      "inquiry_dept": "体育館管理事務所",
+      "inquiry_phone": "0770-23-6638",
+      "usage_note": "全5コース(Aコース一般開放専用、B~Eコース団体使用専用)。利用期間 1月4日から12月28日まで、8時30分から17時まで。一般開放 各部1人200円、専用使用 各部1コース2,000円",
+      "gg_evidence": "グラウンド・ゴルフ利用\nAコース・Bコース・Cコース・Dコース・Eコース 全5コース",
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/1499.html",
+      "confidence": "high"
     }
   ],
   "events": [],

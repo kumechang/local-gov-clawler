@@ -1,0 +1,55 @@
+{
+  "municipality_code": "22210",
+  "municipality_name": "富士市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fuji.shizuoka.jp/1015400000/p003479.html",
+      "title": "富士市民エンジョイスポーツデー | 静岡県富士市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ交流試合体験教室(富士市民エンジョイスポーツデー)",
+      "event_kind": "体験会",
+      "date_text": "9時30分から11時30分 (受付:9時15分から)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "富士総合運動公園 運動広場",
+      "organizer": "富士市グラウンド・ゴルフ協会",
+      "target": "小学生以上",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "富士市グラウンド・ゴルフ協会",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ交流試合体験教室 | 9時30分から11時30分 (受付:9時15分から) | 体験教室・ゲーム (小学生以上)",
+      "pdf_url": "https://www.city.fuji.shizuoka.jp/1015400000/p003479.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "富士市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "体験教室・ゲーム (小学生以上) | 富士市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.fuji.shizuoka.jp/1015400000/p003479.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fuji.shizuoka.jp/1015400000/p003479.html",
+      "note": "本文の抜粋に開催日・年が無いため日付不明とした。問い合わせ先は個人の携帯電話のため省略(個人の連絡先のため省略)"
+    }
+  ]
+}

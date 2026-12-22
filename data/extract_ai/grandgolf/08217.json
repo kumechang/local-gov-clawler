@@ -120,6 +120,265 @@
       "relevant": false,
       "skip_reason": "他競技(マラソン)の記事。グラウンドゴルフは本文になし",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/r8pool.html",
+      "title": "取手市/JSPI取手グリーンスポーツセンター遊水プールを開放します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/2026softvolleyball.html",
+      "title": "取手市/第34回取手市ソフトバレーボール大会を開催しました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/17minamisoumabaseball.html",
+      "title": "取手市/災害協定市区交流少年野球大会に取手市選抜チームが出場しました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/bowling26.html",
+      "title": "取手市/取手二中の生徒がボウリング全国大会で準優勝",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/softball23.html",
+      "title": "取手市/第23回取手市民親睦ソフトボール大会を開催しました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/kendou.html",
+      "title": "取手市/取手一高女子剣道部が全国大会に出場します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/2025minamisouma.html",
+      "title": "取手市/福島県南相馬市「第38回野馬追の里健康マラソン大会」に取手市の中学生が参加しました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/ketsudan.html",
+      "title": "取手市/災害協定市区交流少年野球大会の結団式を行いました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/petanque2026.html",
+      "title": "取手市/第21回取手市民ペタンク大会を開催しました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/mizutomidori/shisetsu/011.html",
+      "title": "取手市/取手緑地運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/wanpaku.html",
+      "title": "取手市/市小学生が相撲の全国大会に出場します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/2026dodgeball.html",
+      "title": "取手市/第31回取手市小学生ドッジボール大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/26softball.html",
+      "title": "取手市/第23回取手市民親睦ソフトボール大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/life-long/bunkakatsudo/shogaigakushu/sportsoshirase/r7gakkokaiho.html",
+      "title": "取手市/令和7年度空調設備設置工事に伴い取手市立小中学校体育施設開放を停止します(2月3日時点)",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(学校体育施設の開放停止期間のみ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/petanque26.html",
+      "title": "取手市/第21回取手市民ペタンク大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/softvolleyball2026.html",
+      "title": "取手市/第34回取手市ソフトバレーボール大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/marathon2027.html",
+      "title": "取手市/第55回取手市新春健康マラソン大会",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/anzen-anshin/kurashi/anzen/oshirase/syouwamura.html",
+      "title": "取手市/群馬県昭和村施設の優待が受けられます",
+      "relevant": false,
+      "skip_reason": "他自治体(群馬県昭和村)の施設の優待案内で取手市の施設ではない(unsureに記録)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/mizutomidori/shisetsu/ichiran1.html",
+      "title": "取手市/取手小学校、取手東小学校の学区内の公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/monkahyosho.html",
+      "title": "取手市/取手市のスポーツ推進委員が文部科学大臣表彰を受けました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/bunkakatsudo/shogaigakushu/sportsoshirase/index.html",
+      "title": "取手市/「スポーツ」のお知らせ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/r8kendou.html",
+      "title": "取手市/取手一高女子剣道部がインターハイに出場します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/shinchaku/index.html",
+      "title": "取手市/新着情報一覧",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/ketsudan.html",
+      "title": "取手市/災害協定市区交流少年野球大会の結団式を行いました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/petanque2026.html",
+      "title": "取手市/第21回取手市民ペタンク大会を開催しました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/mizutomidori/shisetsu/011.html",
+      "title": "取手市/取手緑地運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/wanpaku.html",
+      "title": "取手市/市小学生が相撲の全国大会に出場します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/2026dodgeball.html",
+      "title": "取手市/第31回取手市小学生ドッジボール大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/26softball.html",
+      "title": "取手市/第23回取手市民親睦ソフトボール大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/life-long/bunkakatsudo/shogaigakushu/sportsoshirase/r7gakkokaiho.html",
+      "title": "取手市/令和7年度空調設備設置工事に伴い取手市立小中学校体育施設開放を停止します(2月3日時点)",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(学校体育施設の開放停止期間のみ) (同じ本文の別URL)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/petanque26.html",
+      "title": "取手市/第21回取手市民ペタンク大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/softvolleyball2026.html",
+      "title": "取手市/第34回取手市ソフトバレーボール大会を開催します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/marathon2027.html",
+      "title": "取手市/第55回取手市新春健康マラソン大会",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/mizutomidori/shisetsu/ichiran1.html",
+      "title": "取手市/取手小学校、取手東小学校の学区内の公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/monkahyosho.html",
+      "title": "取手市/取手市のスポーツ推進委員が文部科学大臣表彰を受けました",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ) (同じ本文の別URL)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/r8kendou.html",
+      "title": "取手市/取手一高女子剣道部がインターハイに出場します",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述なし(共通リンク一覧の題名のみ。代表行は「スポーツ」のお知らせ一覧ページ) (同じ本文の別URL)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/bunkakatsudo/shogaigakushu/sportsoshirase/index.html",
+      "title": "取手市/「スポーツ」のお知らせ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -132,6 +391,17 @@
       "usage_note": "ピクニック広場 14,000平方メートル",
       "gg_evidence": "(グランドゴルフ、ターゲットバードゴルフ等に使用できます)",
       "pdf_url": "http://www.city.toride.ibaraki.jp/life-long-fujishiro/shisetsu/sports/huzisupogaiyou.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "取手緑地運動公園 グラウンドゴルフ場",
+      "address": "茨城県取手市取手1丁目地先",
+      "phone": "",
+      "inquiry_dept": "水とみどりの課",
+      "inquiry_phone": "0297-74-2141(代表)",
+      "usage_note": "無料施設。利用は平日午前9時から午後4時30分の間に電話で水とみどりの課へ連絡(利用予定日の1ヶ月前から受付、独占的・優先的な利用の約束はなし)",
+      "gg_evidence": "園路広場 グラウンドゴルフ場 ゲートボール場 多目的広場",
+      "pdf_url": "http://www.city.toride.ibaraki.jp/mizutomidori/shisetsu/011.html",
       "confidence": "high"
     }
   ],
@@ -176,6 +446,26 @@
       "evidence": "令和8年11月7日(土曜日)に「第27回取手市民グラウンドゴルフ大会」を開催します。",
       "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/groundgolf2026.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "第27回取手市民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第27回取手市民グラウンドゴルフ大会を開催します",
+      "pdf_url": "https://www.city.toride.ibaraki.jp/bunkakatsudo/shogaigakushu/sportsoshirase/index.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -187,6 +477,14 @@
     {
       "pdf_url": "https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/hula.html",
       "note": "サイドバーのお知らせ一覧に『第27回取手市民グラウンドゴルフ大会を開催します/開催しました』のタイトルだけがある(日付・会場は一覧からは不明)。大会ページ自体は今回の入力に含まれないため行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/bunkakatsudo/shogaigakushu/sportsoshirase/index.html",
+      "note": "第27回取手市民グラウンドゴルフ大会は一覧の題名(「開催します」「開催しました」)だけで、日付・会場・申込などは本文に無い。個別ページは入力に含まれない"
+    },
+    {
+      "pdf_url": "https://www.city.toride.ibaraki.jp/anzen-anshin/kurashi/anzen/oshirase/syouwamura.html",
+      "note": "群馬県昭和村のグラウンドゴルフ場(16ホール・砂コート、昭和村糸井5895)は、取手市民が村民料金で使える優待施設。取手市内の施設ではないため行にしない"
     }
   ]
 }

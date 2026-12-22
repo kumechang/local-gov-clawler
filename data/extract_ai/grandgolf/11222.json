@@ -64,6 +64,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/chiikishimin/13chikudantai/kawayanagi/chikudayori/kawadayori.html",
+      "title": "川柳地区センターだより 越谷市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "広報(地区センターだより)の目次の一項目のみ。日付・場所の記載なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/kosodate/bunkasports/sportstorikumi/index.html",
+      "title": "スポーツ 越谷市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -227,5 +241,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/chiikishimin/13chikudantai/kawayanagi/chikudayori/kawadayori.html",
+      "note": "令和8年度11月号の目次に「第71回 市民体育祭・地区対抗グラウンド・ゴルフ大会試合」とあるが、開催日・会場は本文に無い(広報の目次のため行にしない)"
+    }
+  ]
 }

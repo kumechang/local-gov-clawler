@@ -85,6 +85,62 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/riyou-iji/bo-ruasobi.html",
+      "title": "公園でのボール遊び 松山市公式ホームページ PCサイト",
+      "relevant": false,
+      "skip_reason": "公園のボール遊び規制の説明の中で、グランドゴルフは規制対象外と一言あるだけ(特定の施設・大会・団体なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/hodo/202606/r8sumousoutai.html",
+      "title": "令和8年 松山市小学校総合体育大会(第38回すもうの部)を開催します 松山市公式ホームページ PCサイト",
+      "relevant": false,
+      "skip_reason": "すもう大会の記事。グラウンド・ゴルフ大会は別記事の見出しがサイドの一覧に並ぶだけ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/hodo/202606/16308120260602111413.html",
+      "title": "第74回松山港まつり・三津浜花火大会の募金箱を設置します 松山市公式ホームページ PCサイト",
+      "relevant": false,
+      "skip_reason": "港まつりの記事。グラウンド・ゴルフ大会は別記事の見出しがサイドの一覧に並ぶだけ",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/tyuuoukouen.html",
+      "title": "松山中央公園 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/index.html",
+      "title": "市内スポーツ施設 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisei/shiminkatsudo/sports/supo-tusuisinniinn.html",
+      "title": "スポーツ推進委員 松山市公式ホームページ PCサイト",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の活動内容に公民館対抗大会の種目として一言あるだけ(グラウンド・ゴルフの団体・大会の記述なし)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/index.html",
+      "title": "各施設 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/index.html",
+      "title": "文化・芸術・スポーツ・観光 松山市公式ホームページ PCサイト",
+      "relevant": false,
+      "skip_reason": "お知らせの見出し一覧に大会名が1つ載るだけ(日付・会場なし)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -307,6 +363,17 @@
       "gg_evidence": "グランドゴルフ18コースが整備された芝生広場などがあり",
       "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/tateiwakawa.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "松山中央公園 屋内運動場",
+      "address": "松山市市坪西町625番地1",
+      "phone": "089-965-3000",
+      "inquiry_dept": "坊っちゃんスタジアム管理事務所(指定管理者(公財)松山市文化・スポーツ振興財団)",
+      "inquiry_phone": "089-965-3000",
+      "usage_note": "使用時間 午前9時から午後9時まで。休場日 月曜日(祝日を除く)及び12月29日から翌年1月3日まで。グラウンド 人工芝、約40m×約50m、照明設備あり",
+      "gg_evidence": "野球、ソフトボール、フットサル、ゲートボール、グラウンド・ゴルフ、ハンドボール、ホッケー、運動会、各種催し物",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/tyuuoukouen.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -365,6 +432,18 @@
     {
       "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/kounobefupark.html",
       "note": "利用種目はページ全体で1行のみで、市民グランド・サブグランドのどちらでグラウンド・ゴルフができるかは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/index.html",
+      "note": "『グラウンド・ゴルフができる施設』の見出しの下に、重信川ソフトボール広場、石手川スポーツパーク、石手川テニスコート、中島B&G海洋センター、法橋運動広場、北条体育館、湯月公園テニスコート、空港東第四公園テニスコート、拓川市民運動広場、別府市民運動広場、松山市総合コミュニティセンター、松山市野外活動センター、北条スポーツセンター、松山中央公園、河野別府公園(文化の森公園)が並ぶ。テニスコートなども含まれ、見出しとの対応(ページのメニューの並びか、GGができる施設の一覧か)が本文から確定できないため、松山中央公園以外は行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/index.html",
+      "note": "上のページと同じ一覧(『グラウンド・ゴルフができる施設』の見出しと15施設名)。対応が確定できないため松山中央公園以外は行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/index.html",
+      "note": "お知らせ一覧に『第38回 松山市民グラウンド・ゴルフ大会を延期します』の見出しのみ(日付・会場・年度の記述なし)。同じ大会の『開催します』『延期します』の見出しが、すもう大会・港まつりの記事ページのサイド一覧にもある。行にしない"
     }
   ]
 }

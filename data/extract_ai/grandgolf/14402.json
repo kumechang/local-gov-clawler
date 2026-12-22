@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "http://www.town.kiyokawa.kanagawa.jp/Sightseeing/sports/index.html",
+      "title": "スポーツ/清川村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kiyokawa.kanagawa.jp/Sightseeing/sports/index.html",
+      "title": "スポーツ/清川村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -35,5 +49,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "http://www.town.kiyokawa.kanagawa.jp/Sightseeing/sports/index.html",
+      "note": "清川村グラウンド・ゴルフ大会は本文に【雨天により中止】と書かれている(開催されなかった)。"
+    }
+  ]
 }

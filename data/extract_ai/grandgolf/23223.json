@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.obu.aichi.jp/bunka/sports/sports_dantai/1007110.html",
+      "title": "共和西・共長地区とうちゃんソフトボール|大府市",
+      "relevant": false,
+      "skip_reason": "ソフトボール団体の紹介で、グラウンドゴルフは地区のイベントとして一言触れるだけ(2018年更新)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

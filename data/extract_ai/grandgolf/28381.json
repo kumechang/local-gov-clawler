@@ -57,6 +57,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000005984.html",
+      "title": "稲美中央公園(多目的グラウンド、テニスコート、ゲートボール場、アーバンスポーツ施設) | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000001611.html",
+      "title": "稲美町都市公園施設の管理運営が指定管理者になります。 | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/soshiki/4-2-0-0-0_11.html",
+      "title": "都市計画課 | 公園の整備・管理 | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "万葉森林浴グラウンドゴルフ場の名称のみ。行は 0000001611.html にまとめた",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/category/2-25-7-0-0-0-0-0-0-0.html",
+      "title": "公園 | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "万葉森林浴グラウンドゴルフ場の名称のみ。行は 0000001611.html にまとめた",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/category/8-7-0-0-0-0-0-0-0-0.html",
+      "title": "公園 | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "万葉森林浴グラウンドゴルフ場の名称のみ。行は 0000001611.html にまとめた",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/category/8-0-0-0-0-0-0-0-0-0.html",
+      "title": "施設情報 | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "万葉森林浴グラウンドゴルフ場の名称のみ。行は 0000001611.html にまとめた",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000002009.html",
+      "title": "サン・スポーツランドいなみ | 稲美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -182,6 +231,10 @@
     {
       "pdf_url": "https://www.kakogun-sjc.org",
       "note": "フェスタの開催日・場所・主催は本文に書かれていない(2026年12月01日はお知らせの掲載日)ため空。詳細ページは入力に無い。"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000001611.html",
+      "note": "万葉森林浴グラウンドゴルフ場の所在地・料金・利用時間は本文にない(稲美中央公園内は一覧ページの表記)"
     }
   ]
 }

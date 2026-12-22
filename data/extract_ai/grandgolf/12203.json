@@ -50,6 +50,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/6352.html",
+      "title": "広尾防災公園 「健康の広場」 - 市川市公式Webサイト(スポーツ施設課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -96,6 +103,17 @@
       "gg_evidence": "土のグラウンドを整備し、フットベースボールやグラウンドゴルフなどの活動の場として使用できる",
       "pdf_url": "https://www.city.ichikawa.lg.jp/page/1322.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "広尾防災公園「健康の広場」",
+      "address": "市川市広尾2丁目3番2号",
+      "phone": "047-359-0155",
+      "inquiry_dept": "スポーツ部スポーツ施設課",
+      "inquiry_phone": "047-373-3112",
+      "usage_note": "団体利用は練習に限る(グラウンドゴルフ・ゲートボール)。団体利用日は毎週土曜日 午前9時から午後5時(2時間1コマ)、団体登録と施設予約が必要。使用料金 無料(個人・団体)。用具類の貸し出しは行っていない",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/6352.html",
+      "confidence": "medium"
     }
   ],
   "events": [

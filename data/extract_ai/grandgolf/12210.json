@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.mobara.chiba.jp/0000009811.html",
+      "title": "令和8年10月15日号(広報もばら No.1236) | 千葉県茂原市の公式サイトへようこそ!",
+      "relevant": false,
+      "skip_reason": "広報の目次(P6の見出しに「グラウンド・ゴルフ体験教室」とあるのみ)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -25,5 +32,10 @@
       "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.mobara.chiba.jp/0000009811.html",
+      "note": "広報もばら令和8年10月15日号のP6の目次に「グラウンド・ゴルフ体験教室」があるが、日時・会場などは本文(PDF)になく行にできない。"
+    }
+  ]
 }

@@ -29,6 +29,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kota.lg.jp/life/4/34/197/",
+      "title": "公園・スポーツ施設 - 幸田町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kota.lg.jp/soshiki/10/541.html",
+      "title": "幸田町障害者地域活動支援センター「つどいの家」 - 幸田町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kota.lg.jp/site/chocho/28670.html",
+      "title": "町長フォトニュース2026.10月 - 幸田町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kota.lg.jp/life/1/16/91/",
+      "title": "スポーツ - 幸田町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -43,9 +71,41 @@
       "pdf_url": "https://www.town.kota.lg.jp/soshiki/24/820.html",
       "confidence": "high",
       "note": "ページの更新は2020年"
+    },
+    {
+      "facility_name": "幸田町障害者地域活動支援センター「つどいの家」",
+      "address": "幸田町大字菱池字城山143番地1",
+      "phone": "0564-63-2941",
+      "inquiry_dept": "健康福祉部 福祉課",
+      "inquiry_phone": "",
+      "usage_note": "対象者: 幸田町在住で、身体障害者手帳又は療育手帳を持つ18歳以上の方。利用料金は原則無料。",
+      "gg_evidence": "卓球、グラウンドゴルフ、カラオケ",
+      "pdf_url": "https://www.town.kota.lg.jp/soshiki/10/541.html",
+      "confidence": "low"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "永野区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月11日",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "永野区グラウンドゴルフ大会に出席しました。",
+      "pdf_url": "https://www.town.kota.lg.jp/site/chocho/28670.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "幸田町グラウンド・ゴルフ協会",

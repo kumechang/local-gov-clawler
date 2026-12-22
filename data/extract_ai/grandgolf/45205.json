@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kobayashi.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/3435.html",
+      "title": "大塚原運動広場/宮崎県小林市公式ホームページ -Kobayashi City-",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "大塚原運動広場",
+      "address": "宮崎県小林市野尻町三ヶ野山4336",
+      "phone": "",
+      "inquiry_dept": "野尻庁舎地域振興課",
+      "inquiry_phone": "0984-44-1100",
+      "usage_note": "人工芝のグラウンド施設。照明を利用する場合は照明番号が必要(野尻庁舎地域振興課へ連絡、平日午前8時30分~午後5時15分)。使用料は市内料金と市外料金に区分",
+      "gg_evidence": "人工芝のグラウンド施設であり、サッカーやグラウンドゴルフなどにご利用いただけます。",
+      "pdf_url": "https://www.city.kobayashi.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/3435.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "新市誕生20周年小林市グラウンド・ゴルフ大会",

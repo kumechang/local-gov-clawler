@@ -85,6 +85,20 @@
       "relevant": false,
       "skip_reason": "総合型クラブの活動種目の一つ。表が2列に崩れて対応が確定できない",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji00348308/index.html",
+      "title": "令和8年度(2026年度)熊本市民スポーツフェスタについて / 熊本市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kumamoto.jp/kiji003639/index.html",
+      "title": "スポーツ用具無料貸出・ニュースポーツ紹介 / 熊本市公式サイト",
+      "relevant": false,
+      "skip_reason": "用具貸出・ニュースポーツ紹介PDFの一覧で、グラウンド・ゴルフはリンク名のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

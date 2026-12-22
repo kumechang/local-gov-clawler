@@ -8,10 +8,38 @@
       "relevant": false,
       "skip_reason": "2024年以前(2023年6月28日開催の結果報告)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.hakone.kanagawa.jp/www/contents/1776995674625/index.html",
+      "title": "はこね健康ポイント対象事業",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グランドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "(85)7601",
+      "evidence": "29 | グランドゴルフ大会 | 生涯学習課 (85)7601",
+      "pdf_url": "https://www.town.hakone.kanagawa.jp/www/contents/1776995674625/index.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

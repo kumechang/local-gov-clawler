@@ -64,6 +64,20 @@
       "relevant": false,
       "skip_reason": "用具貸出の一覧に名前が並ぶのみ(施設・行事・団体の記述なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.odawara.kanagawa.jp/msec/index.php?msection_id=3&p2=0&p3=0&disp=1&p1=2",
+      "title": "小田原市 | 文化部:スポーツ課",
+      "relevant": false,
+      "skip_reason": "課の担当ページ一覧に『グラウンドゴルフ(屋外)』の項目名があるだけ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.odawara.kanagawa.jp/qjp/KG538",
+      "title": "小田原市 | ニュースポーツ用具",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具の貸出案内のみ(場所・大会・団体ではない)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

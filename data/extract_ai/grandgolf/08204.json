@@ -29,10 +29,99 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/6/704.html",
+      "title": "三和農村環境改善センター/古河市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/17686.html",
+      "title": "スポーツフェスタ古河2023/古河市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年11月3日の結果)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/17682.html",
+      "title": "スポーツフェスタ古河2023/古河市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年11月3日の結果)。17686と同内容",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/20205.html",
+      "title": "スポーツフェスタ古河2025/古河市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/17582.html",
+      "title": "スポーツフェスタ古河(SFK)| ココロとカラダを動かす日/古河市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "体験種目は過去の実績の一覧のみ(日付・年が特定できない)。2025年開催分は20205の行に記録",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/index.html",
+      "title": "スポーツフェスタ古河(SFK)| ココロとカラダを動かす日/古河市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "17582と同内容。体験種目は過去の実績の一覧のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/19045.html",
+      "title": "スポーツフェスタ古河2024/古河市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年11月4日)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/bunrui/kenkofukushi/sports/17582.html",
+      "title": "スポーツフェスタ古河(SFK)| ココロとカラダを動かす日/古河市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "17582と同内容。体験種目は過去の実績の一覧のみ",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "三和農村環境改善センター グラウンドゴルフ場",
+      "address": "古河市東山田1808‐12",
+      "phone": "0280-78-1815",
+      "inquiry_dept": "古河市 スポーツ振興課",
+      "inquiry_phone": "0280-22-5111",
+      "usage_note": "グラウンドゴルフ場 1人400円(午前9時から正午まで・午後1時から午後5時まで)。利用時間 午前9時から午後5時まで(夜間枠は午後6時から午後9時30分まで)。休場日 12月28日から翌年1月4日まで。申込期間 利用日の属する日の2か月前の1日から、利用日まで。市民以外の料金は2倍",
+      "gg_evidence": "グラウンドゴルフ場 | 1人400円 | 1人400円",
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/6/704.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "スポーツフェスタ古河2025(体験種目にグラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年11月3日(月曜日・祝日)",
+      "date_start": "2025-11-03",
+      "date_end": "2025-11-03",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "古河市イーエス中央運動公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "古河市 スポーツ振興課",
+      "contact_phone": "0280-22-5111",
+      "evidence": "マレットゴルフ・グラウンドゴルフ・ターゲットディス9",
+      "pdf_url": "https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/20205.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [
     {
       "org_name": "古河グラウンド・ゴルフ協会",

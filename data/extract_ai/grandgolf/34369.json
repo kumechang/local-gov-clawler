@@ -29,6 +29,20 @@
       "relevant": false,
       "skip_reason": "2024年以前のオープニングイベントの一言(2022年)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.kitahiroshima.lg.jp/soshiki/17/13913.html",
+      "title": "大朝地域支部対抗球技大会2019 - 北広島町ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2019年の大会結果)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.town.kitahiroshima.lg.jp/site/sports/1531.html",
+      "title": "チャレンジデー2023 - 北広島町ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2023年のイベント)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

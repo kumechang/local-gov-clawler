@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagakute.lg.jp/soshiki/kurashibunkabu/bunkazaisupo-tuka/1/1/supoutusuisinniinnkai/2040.html",
+      "title": "第2回長久手市スポーツ推進計画策定委員会/長久手市",
+      "relevant": false,
+      "skip_reason": "計画策定委員会の議事録の中の発言で一言触れているだけ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [],

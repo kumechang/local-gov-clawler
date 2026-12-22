@@ -49,6 +49,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=121",
+      "title": "スポーツ振興 / 雲仙市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/list00121.html",
+      "title": "スポーツ振興 / 雲仙市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

@@ -85,6 +85,20 @@
       "relevant": false,
       "skip_reason": "プール利用の案内でグラウンドゴルフの記述なし(周辺施設の説明は同内容の別URLの1006332に記録)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/1001503/1002095/1002108/1003651.html",
+      "title": "ナイスアリーナ(由利本荘アリーナ)の概要|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/1001503/1002090/1011650.html",
+      "title": "由利本荘市スポーツ推進委員会|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -165,9 +179,41 @@
       "gg_evidence": "サッカー場、ソフトボール場、グラウンドゴルフ場、公園などがあるサンライフスポーツプラザ",
       "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002023/1006332.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "ナイスアリーナ(由利本荘アリーナ)屋根付きグラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "観光文化スポーツ部スポーツ振興課",
+      "inquiry_phone": "0184-74-8038",
+      "usage_note": "床に人工芝を敷き詰めた別棟のグラウンド。主要用途にフットサル、テニス、グラウンドゴルフ、各種競技の練習など。",
+      "gg_evidence": "フットサル\nテニス\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/1001503/1002095/1002108/1003651.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "室内グラウンドゴルフ教室【鳥海】",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "観光文化スポーツ部スポーツ振興課",
+      "contact_phone": "0184-74-8038",
+      "evidence": "室内グラウンドゴルフ教室【鳥海】",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/1001503/1002090/1011650.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
@@ -181,6 +227,10 @@
     {
       "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/index.html",
       "note": "施設一覧の目次に『パークゴルフ場・グランドゴルフ場』の項目名のみ。個別施設の記述がないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/1001503/1002090/1011650.html",
+      "note": "『各地域の活動の様子』にリンク名として『室内グラウンドゴルフ教室【鳥海】』があるだけで、日付・会場・主催は本文から確定できない"
     }
   ]
 }

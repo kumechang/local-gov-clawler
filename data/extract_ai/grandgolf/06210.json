@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/index.html",
+      "title": "山形県天童市/スポーツ・文化",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/iryo/aed.html",
+      "title": "山形県天童市/救命救急講習会・AED(自動体外式除細動器)について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -102,6 +116,17 @@
       "gg_evidence": "少年サッカー1面、ソフトボール1面、ゲートボール8面、グラウンドゴルフ1面",
       "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "天童市グランドゴルフ場",
+      "address": "天童市大字高擶字立谷川原北3402−2",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "天童市グランドゴルフ場 | 管理棟 | 天童市大字高擶字立谷川原北3402−2 | 8時30分~16時30分 12月~3月は使用不可",
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/iryo/aed.html",
+      "confidence": "medium"
     }
   ],
   "events": [

@@ -36,6 +36,20 @@
       "relevant": false,
       "skip_reason": "2024年以前(令和5年11月4日)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwara.lg.jp/docs/2023060900040/",
+      "title": "片山青少年運動広場 | 大阪府柏原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwara.lg.jp/docs/2014041100030/",
+      "title": "円明運動広場(ナイター利用可能期間 7月1日~11月30日) | 大阪府柏原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

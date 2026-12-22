@@ -57,6 +57,55 @@
       "relevant": false,
       "skip_reason": "実施種目の一覧に名前があるだけ(場所・日程・団体の記載なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2026040700012/",
+      "title": "知多市健康グランプリ2026 | 知多市",
+      "relevant": false,
+      "skip_reason": "表彰された取り組み紹介の中で個人・グループの活動として触れるのみ",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2025042300015/",
+      "title": "令和8年度スポーツ推進委員会 活動報告 | 知多市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300117/",
+      "title": "スポーツ運営委員会 | 知多市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2019042100010/",
+      "title": "令和元年度スポーツ推進委員会 活動報告 | 知多市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2018042400021/",
+      "title": "平成30年度スポーツ推進委員会 活動報告 | 知多市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2022041900031/",
+      "title": "令和4年度スポーツ推進委員会 活動報告 | 知多市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2023041200015/",
+      "title": "令和5年度スポーツ推進委員会 活動報告 | 知多市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -148,9 +197,41 @@
       "evidence": "ペタンク、レク・インディアカ、グラウンド・ゴルフ、キンボールスポーツなど",
       "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200127/",
       "confidence": "low"
+    },
+    {
+      "event_name": "第25回市ウォーキングデー(公園でグラウンドゴルフ等の体験)",
+      "event_kind": "体験会",
+      "date_text": "令和8年4月29日(祝・水)",
+      "date_start": "2026-04-29",
+      "date_end": "2026-04-29",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "佐布里緑と花のふれあい公園、ベティさんの家旭公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "各公園では、グラウンドゴルフ・モルック・ストラックアウトなど、レクリエーションスポーツを体験できるようになっており、大勢の方が楽しんでいました。",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2025042300015/",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ運営委員会(レクリエーション・スポーツ運営委員会の1つ)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "健康文化部 生涯学習スポーツ課(メディアス体育館ちた内)",
+      "contact_phone": "0562-33-3362",
+      "evidence": "とうちゃんソフトボール、グラウンドゴルフ、ビーチボールバレー、レクインディアカの4運営委員会があります。",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300117/",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200127/",
@@ -159,6 +240,10 @@
     {
       "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200134/",
       "note": "知多市で実施している屋外スポーツの種目にグラウンド・ゴルフがあるが、場所・日程の記載が無く行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2025042300015/",
+      "note": "本文の抜粋は冒頭が欠けており、最初の大会(30チームが参加)の種目・日付は確認できない。ウォーキングデーの主催者・問合せ先も抜粋に無い"
     }
   ]
 }

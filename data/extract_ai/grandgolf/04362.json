@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.yamamoto.miyagi.jp/soshiki/20/29350.html",
+      "title": "山元町町民グラウンドのご案内 - 山元町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "山元町町民グラウンド(町民運動場)",
+      "address": "宮城県亘理郡山元町高瀬字合戦原100番地1",
+      "phone": "0223-37-2919",
+      "inquiry_dept": "山元町役場生涯学習課",
+      "inquiry_phone": "0223-36-8948",
+      "usage_note": "利用時間 4月~9月は4時00分~19時00分、10月~3月は6時00分~18時00分。休業日 年末年始(12月28日~1月4日)。申請は令和7年7月1日よりLINEで可能(窓口はタブレット申請)。お電話での予約は受け付けていません。",
+      "gg_evidence": "ソフトボール、軟式少年野球、軟式野球、グラウンドゴルフ、陸上(トラック:ライン無)などにご利用いただけます。",
+      "pdf_url": "https://www.town.yamamoto.miyagi.jp/soshiki/20/29350.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [
     {

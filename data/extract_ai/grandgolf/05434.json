@@ -15,6 +15,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-2613/",
+      "title": "美郷町屋内スポーツ館 | 秋田県美郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-1350",
+      "title": "スポーツ・文化・観光施設 | 秋田県美郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-3623",
+      "title": "健康増進ウォーキングコース | 秋田県美郷町",
+      "relevant": true,
+      "skip_reason": "ページ末尾の関連施設紹介(あったか山グリーンパーク)が美郷町屋内スポーツ館ページ(contents-2613)と同一内容。1行にまとめた",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-3867",
+      "title": "★スポーツ振興事業の紹介 | 秋田県美郷町",
+      "relevant": false,
+      "skip_reason": "町民スポーツ大会の種目一覧の一言のみ(日付・会場なし、2019年更新)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-1350/",
+      "title": "スポーツ・文化・観光施設 | 秋田県美郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-3867/",
+      "title": "★スポーツ振興事業の紹介 | 秋田県美郷町",
+      "relevant": false,
+      "skip_reason": "町民スポーツ大会の種目一覧の一言のみ(日付・会場なし、2019年更新) (同じ本文の別URL)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -48,6 +90,10 @@
     {
       "pdf_url": "https://www.town.misato.akita.jp/archive/contents-2613",
       "note": "ページ本体の美郷町屋内スポーツ館の利用種目(フットサル・テニス・ゲートボール・野球など)にグラウンドゴルフはない。関連施設の紹介文のみから2施設を出した(所在地・料金は本文にない)"
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-3867",
+      "note": "町民スポーツ大会の種目の列挙(…ゴルフ、グラウンドゴルフ、マレットゴルフ…)に含まれるのみで、グラウンドゴルフ大会の日付・会場・主催が書かれていないため行にしなかった"
     }
   ]
 }

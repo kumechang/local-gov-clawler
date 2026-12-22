@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/shisetsuannai/1439.html",
+      "title": "文化・スポーツ施設/埼玉県神川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/soshiki/sougouseisaku/5506.html",
+      "title": "公共施設の相互利用/埼玉県神川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/kanko_bunka_sports/sports/1080.html",
+      "title": "スポーツ活動/埼玉県神川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -39,9 +60,41 @@
       "gg_evidence": "グラウンドゴルフ場(16ホール)",
       "pdf_url": "https://www.town.kamikawa.saitama.jp/shisetsuannai/5509.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "神川町営神泉運動公園",
+      "address": "神川町大字下阿久原586-1",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0495-77-4651",
+      "usage_note": "利用時間 午前9時~午後5時。使用料 半日につき1000円。サッカーでの使用はできません。水道、トイレは現在使用できません。",
+      "gg_evidence": "芝生を敷きつめソフトボール、グランドゴルフ等に使用。",
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/shisetsuannai/1439.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0495-77-4651",
+      "evidence": "グラウンド・ゴルフ大会等詳しくは、生涯学習課まで お問い合わせください。",
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/kanko_bunka_sports/sports/1080.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "グラウンドゴルフ愛好会",
@@ -55,5 +108,10 @@
       "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/soshiki/sougouseisaku/5506.html",
+      "note": "相互利用の一覧に、深谷市の「川本グラウンド・ゴルフ場」(芝コース8面、土コース4面)と上里町の「忍保パブリック公園」(グラウンドゴルフ場16ホール)がある。神川町内の施設ではなく、神川町の施設としては行にしなかった。"
+    }
+  ]
 }

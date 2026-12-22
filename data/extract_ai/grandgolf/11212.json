@@ -29,6 +29,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/43702.html",
+      "title": "令和7年度スポーツイベント写真集 - 東松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/site/circle/list286-35.html",
+      "title": "スポーツ・登山 - サークル紹介 - 東松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/24/",
+      "title": "地域支援課 野本市民活動センター - 東松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/26/",
+      "title": "地域支援課 平野市民活動センター - 東松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/site/koho/57153.html",
+      "title": "令和8(2026)年広報ひがしまつやま10月号 - 広報ひがしまつやま - 東松山市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "広報の目次に大会名が1つ載るだけ(日付・会場なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/sdgs/list/goal03/",
+      "title": "3 すべての人に健康と福祉を - SDGsでさがす - 東松山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -97,6 +139,27 @@
       "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
       "confidence": "medium",
       "note": "依頼を受けた出前講座の開催報告。公園内で実施とあるが公園名は不明。年は題名の令和8年度から補った"
+    },
+    {
+      "event_name": "第32回東松山市グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "4月22日",
+      "date_start": "2025-04-22",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "都幾川リバーサイドパーク",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課スポーツ推進グループ",
+      "contact_phone": "0493-21-1439",
+      "evidence": "4月22日 第32回東松山市グラウンド・ゴルフ大会\n都幾川リバーサイドパークにて4コース32ホールのグラウンド・ゴルフ大会を開催しました。",
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/43702.html",
+      "confidence": "medium",
+      "note": "ページは令和7年度の写真集(月日のみ、4月が年度の最初)なので2025年と補った。結果報告(開催済み)。参加者130人"
     }
   ],
   "organizations": [
@@ -153,6 +216,10 @@
     {
       "pdf_url": "https://www.city.higashimatsuyama.lg.jp/soshiki/56/53432.html",
       "note": "出前講座(5月28日)の会場は『公園内』とあるだけで公園名が確定できないため空欄。施設行は大会会場の都幾川リバーサイドパークのみ。"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsuyama.lg.jp/site/koho/57153.html",
+      "note": "広報10月号の目次に「第12回リバーサイドカップ秋季大会(グラウンド・ゴルフ大会)」とあるが、日付・会場が本文にない(目次のみ)。行にしない"
     }
   ]
 }

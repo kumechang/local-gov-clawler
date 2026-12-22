@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/class.html",
+      "title": "教室|(公財)伊東市振興公社",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -30,7 +37,33 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ(令和8年度の教室名の一覧に掲載)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "(公財)伊東市振興公社",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/class.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/class.html",
+      "note": "『グラウンドゴルフ』は教室名の並び(ウェルネス教室・ボッチャ・ラケットテニス教室・グラウンドゴルフ・レクリエーションスポーツ教室…)に1語出るだけで、日程・会場・参加費などの詳細が本文にない。実施の有無・年度も確定できない"
+    }
+  ]
 }

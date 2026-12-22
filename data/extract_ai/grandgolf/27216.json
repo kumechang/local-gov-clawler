@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/taisisougouunndoujyou.html",
+      "title": "大師総合運動場 - 河内長野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/simozatosougouunndoujyou.html",
+      "title": "下里総合運動場 - 河内長野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/soshiki/47/3841.html",
+      "title": "南河内3市2町1村のスポーツ施設は広域利用が可能です - 河内長野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -64,6 +85,39 @@
       "gg_evidence": "軟式野球、ソフトボール、サッカー1面、グラウンドゴルフなど",
       "pdf_url": "https://www.city.kawachinagano.lg.jp/map/kidohigashiunndoujyou.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "大師総合運動場",
+      "address": "河内長野市大師町885-2",
+      "phone": "0721-65-0121",
+      "inquiry_dept": "スポーツ施設指定管理者SSKクリーン工房共同事業体(市民総合体育館)",
+      "inquiry_phone": "0721-65-0121",
+      "usage_note": "開場時間 4月1日~9月30日は7時00分~19時00分、10月1日~3月31日は7時00分~17時00分(いずれも日没まで)。利用料金 2時間 4分の1面 1,000円。申込は市民総合体育館の窓口またはオーパス・スポーツ施設情報システム(事前登録が必要)",
+      "gg_evidence": "軟式野球、硬式野球(練習)、サッカー、ラグビー、ラクロス、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/taisisougouunndoujyou.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "下里総合運動場",
+      "address": "河内長野市下里町892-3",
+      "phone": "0721-65-0121",
+      "inquiry_dept": "スポーツ施設指定管理者SSKクリーン工房共同事業体(市民総合体育館)",
+      "inquiry_phone": "0721-65-0121",
+      "usage_note": "開場時間 【AB面】4月~9月 7時00分~19時00分、10月~3月 7時00分~17時00分、【CD面】7時00分~21時00分。利用料金 2時間 4分の1面 1,000円。申込は市民総合体育館の窓口またはオーパス・スポーツ施設情報システム(事前登録が必要)",
+      "gg_evidence": "ソフトボール、軟式野球、サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/simozatosougouunndoujyou.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "河南町グラウンド・ゴルフ場",
+      "address": "河南町大字寺田553番地の1",
+      "phone": "0721-93-8866",
+      "inquiry_dept": "河南町ぷくぷくドーム",
+      "inquiry_phone": "0721-93-8866",
+      "usage_note": "南河内3市2町1村の広域利用可能スポーツ施設の一覧に掲載(受付は河南町ぷくぷくドーム)",
+      "gg_evidence": "河南町 | グラウンド・ゴルフ場 | 河南町大字寺田553番地の1 | 0721-93-8866 | 受付は河南町ぷくぷくドーム",
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/soshiki/47/3841.html",
+      "confidence": "medium"
     }
   ],
   "events": [],

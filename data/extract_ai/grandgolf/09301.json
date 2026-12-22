@@ -22,9 +22,56 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0344/info-0000000496-0.html",
+      "title": "蓼沼親水公園 | 上三川町公式ホームページ|ORIGAMIのまち",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0311/info-0000002989-0.html",
+      "title": "スポーツ教室 | 上三川町公式ホームページ|ORIGAMIのまち",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0142/info-0000003127-0.html",
+      "title": "第16回スポ・レク祭 | 上三川町公式ホームページ|ORIGAMIのまち",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0142/info-0000004139-0.html",
+      "title": "第17回スポ・レク祭 | 上三川町公式ホームページ|ORIGAMIのまち",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0142/info-0000001011-0.html",
+      "title": "第11回スポ・レク祭 | 上三川町公式ホームページ|ORIGAMIのまち",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和元(2019)年の大会)",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "蓼沼親水公園(多目的ゾーン)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市建設課 管理係",
+      "inquiry_phone": "0285-56-9146",
+      "usage_note": "多目的ゾーン(ステージと芝生広場)。町民スポーツ・レクリエーション祭のグラウンドゴルフの会場にもなっている",
+      "gg_evidence": "ステージと芝生広場があり、各種イベント、グラウンドゴルフ等の多目的に利用できます。",
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0344/info-0000000496-0.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第12回瑞香堂杯グラウンドゴルフ大会",
@@ -171,6 +218,48 @@
       "evidence": "蓼沼親水公園多目的広場",
       "pdf_url": "https://www.town.kaminokawa.lg.jp/manage/contents/upload/6997f49d662fe.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第16回町民スポーツ・レクリエーション祭 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月12日(日曜日)※小雨決行",
+      "date_start": "2025-10-12",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "蓼沼親水公園",
+      "organizer": "",
+      "target": "どなたでも参加できます。(種目によっては人数制限、年齢制限等あり)",
+      "fee": "無料",
+      "entry": "事前申し込みが必要な種目(グラウンドゴルフの要項・申込書あり)。申込先 生涯学習課スポーツ係",
+      "deadline": "申込み期間は、8月8日(金曜日)~9月12日(金曜日)",
+      "contact_dept": "生涯学習課スポーツ係",
+      "contact_phone": "0285-56-9170",
+      "evidence": "7 | グラウンドゴルフ | 蓼沼親水公園 | 午前8時 | 午後3時",
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0142/info-0000003127-0.html",
+      "confidence": "high",
+      "note": "年は本文にないが、10月12日(日曜日)・8月8日(金曜日)・9月12日(金曜日)が2025年の曜日と一致し、第17回が2026年のため2025年と補った。受付開始は午前8時、終了予定は午後3時(表の列)"
+    },
+    {
+      "event_name": "第17回町民スポーツ・レクリエーション祭 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月11日(日曜日)※小雨決行",
+      "date_start": "2026-10-11",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "蓼沼親水公園",
+      "organizer": "",
+      "target": "どなたでも参加できます。(種目によっては人数制限、年齢制限等あり)",
+      "fee": "無料",
+      "entry": "事前申し込みが必要な種目(グラウンド・ゴルフの要項・申込書あり)。申込先 生涯学習課スポーツ係",
+      "deadline": "申込み期間は、8月7日(金曜日)~9月11日(金曜日)",
+      "contact_dept": "生涯学習課スポーツ係",
+      "contact_phone": "0285-56-9170",
+      "evidence": "6 | グラウンド・ゴルフ | 蓼沼親水公園 | 午前8時 | 午後3時",
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0142/info-0000004139-0.html",
+      "confidence": "high",
+      "note": "ページ内に『20261011スポーツレクリエーション祭(YouTube動画)』があり2026年。開催済み(天候に恵まれ、とある)。受付開始は午前8時、終了予定は午後3時(表の列)"
     }
   ],
   "organizations": [

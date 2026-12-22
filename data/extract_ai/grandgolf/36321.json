@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.vill.sanagochi.lg.jp/category/kurashi/more@docs_1.p9.html",
+      "title": "暮らしのガイド | 佐那河内村",
+      "relevant": false,
+      "skip_reason": "2024年以前(第3回佐那河内村長杯グラウンドゴルフ大会、2020年10月27日の一覧)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

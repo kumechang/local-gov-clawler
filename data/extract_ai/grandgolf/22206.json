@@ -43,6 +43,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/2561.html",
+      "title": "南二日町広場 - 三島市公式ホームページ(スポーツまちづくり課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/34284.html",
+      "title": "三島市体育振興会連絡協議会について - 三島市公式ホームページ(スポーツまちづくり課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/life/1/5/",
+      "title": "教育・文化・スポーツ - 三島市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "新着情報の見出し一覧のみ(選手の優勝報告の見出しが1件。同じ大会は別ページの行にした)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/soshiki/16/",
+      "title": "スポーツまちづくり課 - 三島市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "新着情報の見出し一覧のみ(選手の優勝報告の見出しが1件。同じ大会は別ページの行にした)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/life/1/5/32/",
+      "title": "スポーツ - 三島市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -90,6 +125,17 @@
       "usage_note": "利用時間 9時~13時・13時~17時、料金 無料。市民以外は利用不可。休場日 毎月第3月曜日・年末年始。利用日の前月1日から予約、団体登録が必要、三島市民体育館受付で予約(電話予約なし)",
       "gg_evidence": "【種目】 グラウンドゴルフ、各種イベント等",
       "pdf_url": "https://www.city.mishima.shizuoka.jp/page/1680.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南二日町広場 人工芝グラウンド",
+      "address": "三島市南二日町22番10号",
+      "phone": "055-987-7570",
+      "inquiry_dept": "指定管理者「シンコー・アズビル・三島体協グループ」(市民体育館受付)",
+      "inquiry_phone": "055-987-7570",
+      "usage_note": "利用時間 午前8時~午後9時。休場日 毎月第3月曜日、年末年始(12月31日・1月1日)。団体での予約(団体登録が必要)。夜間利用は別途照明カードが必要。",
+      "gg_evidence": "人工芝グラウンド・・・サッカー、フットサル、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/2561.html",
       "confidence": "high"
     }
   ],
@@ -141,6 +187,10 @@
     {
       "pdf_url": "https://www.city.mishima.shizuoka.jp/page/39690.html",
       "note": "優勝報告のページ。大会は2026年11月開催(報告が12月2日(水)=2026年)だが日は不明。団体『三島グラウンドゴルフ愛好会』は活動場所・日が無いため団体の行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/life/1/5/32/",
+      "note": "第14回三島市長杯グラウンドゴルフ大会は見出し(更新日2026年9月30日)のみで、開催日・会場が本文にない。更新日は開催日ではないため日付不明とした。"
     }
   ]
 }

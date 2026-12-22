@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "出前講座の利用の手引き。種目紹介・事例の一言で、具体の日時・会場なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.joetsu.niigata.jp/soshiki/sports/joetsu-newsports2019.html",
+      "title": "ニュースポーツとは - 上越市ホームページ",
+      "relevant": false,
+      "skip_reason": "ニュースポーツの種目紹介のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

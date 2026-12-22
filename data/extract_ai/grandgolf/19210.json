@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/16260.html",
+      "title": "公園の利用に関する手続きについて - 甲斐市公式ウェブサイト(都市計画課)",
+      "relevant": false,
+      "skip_reason": "公園の行為許可手続きで、競技会の例として一言触れているだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/4489.html",
+      "title": "「甲斐市健康ポイント事業」について - 甲斐市公式ウェブサイト(健康増進課)",
+      "relevant": false,
+      "skip_reason": "健康ポイント事業の対象例として一言触れているだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

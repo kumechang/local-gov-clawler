@@ -1,0 +1,29 @@
+{
+  "municipality_code": "40210",
+  "municipality_name": "八女市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yame.fukuoka.jp/kenko/apoort/7579.html",
+      "title": "八女東部スポーツ公園「グリーンフィールド八女」/八女市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "八女東部スポーツ公園「グリーンフィールド八女」",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "社会教育課 スポーツ振興係",
+      "inquiry_phone": "0943-24-1230",
+      "usage_note": "利用時間 4月〜9月 8時00分〜19時00分、10月〜3月 8時00分〜17時00分。予約は利用日の6か月前から7日前まで「八女市体育施設予約システム」(事前登録が必要)",
+      "gg_evidence": "サッカーやグラウンドゴルフのほか、芝生を傷めないイベントにご利用できます。",
+      "pdf_url": "https://www.city.yame.fukuoka.jp/kenko/apoort/7579.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

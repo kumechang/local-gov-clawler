@@ -1,0 +1,47 @@
+{
+  "municipality_code": "08233",
+  "municipality_name": "行方市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.namegata.ibaraki.jp/sports/sports-asoundou/page008580.html",
+      "title": "麻生運動場 | 行方市スポーツ推進室 | 行方市公式ホームページ 行方市生涯学習課 スポーツ推進室ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.namegata.ibaraki.jp/sports/sports-kitauraundou/page008582.html",
+      "title": "北浦運動場 | 行方市スポーツ推進室 | 行方市公式ホームページ 行方市生涯学習課 スポーツ推進室ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "麻生運動場 多目的グラウンド(多目的広場)",
+      "address": "〒311-3836 行方市南269-1",
+      "phone": "0299-77-0791",
+      "inquiry_dept": "生涯学習課 スポーツ推進室",
+      "inquiry_phone": "0291-35-2120",
+      "usage_note": "使用時間 午前8時30分から午後10時まで。休館日 毎週月曜日・年末年始(12月28日から翌年1月4日まで)。多目的広場の管理人は平日夜間(17:00~22:00)・土日祝のみ常駐、平日昼間は麻生運動場体育館に問い合わせ(多目的グラウンド TEL 0299-72-3955)",
+      "gg_evidence": "グラウンドゴルフ(5コース×8コース)等に利用できます。",
+      "pdf_url": "https://www.city.namegata.ibaraki.jp/sports/sports-asoundou/page008580.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北浦運動場 第1グラウンド",
+      "address": "〒311-1704 行方市山田2175",
+      "phone": "0291-35-2120",
+      "inquiry_dept": "生涯学習課 スポーツ推進室",
+      "inquiry_phone": "0291-35-2120",
+      "usage_note": "使用時間 午前8時30分から午後10時まで。休館日 毎週月曜日・年末年始(12月28日から翌年1月4日まで)。第1グラウンドは天然芝の管理上、利用を制限しているため利用時は問い合わせ",
+      "gg_evidence": "サッカーやグラウンド・ゴルフなど広いフィールドを必要とするスポーツが楽しめます。",
+      "pdf_url": "https://www.city.namegata.ibaraki.jp/sports/sports-kitauraundou/page008582.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

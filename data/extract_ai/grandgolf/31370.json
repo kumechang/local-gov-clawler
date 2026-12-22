@@ -199,6 +199,13 @@
       "relevant": false,
       "skip_reason": "2021年の表彰記事で、施設・大会・団体の具体的な記述が無い(2024年以前)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.yurihama.jp/life/12/",
+      "title": "スポーツ・生涯学習 - 湯梨浜町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -307,6 +314,27 @@
       "evidence": "◆開催期間・場所 2027年5月28日(金曜日)、29日(土曜日)場所 潮風の丘とまり",
       "pdf_url": "https://www.yurihama.jp/soshiki/20/24278.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "第39回グラウンド・ゴルフ発祥地大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "参加者募集",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第39回グラウンド・ゴルフ発祥地大会【参加者募集】",
+      "pdf_url": "https://www.yurihama.jp/life/12/",
+      "confidence": "medium",
+      "note": "2026年11月27日更新は更新日で、開催日は本文に無い"
     }
   ],
   "organizations": [],

@@ -78,9 +78,42 @@
       "relevant": false,
       "skip_reason": "野球・サッカー練習の回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q0002.html",
+      "title": "公園に車で行きたいのですが、駐車場はありますか/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "駐車場のQ&A。グラウンドゴルフは関連質問の見出しに出るだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/doboku/kaigan_ka/shisetsu/koen-sports/kaigan.html",
+      "title": "大蔵海岸多目的広場/明石市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/faq/machizukuri/koen/index.html",
+      "title": "よくある質問:公園/明石市",
+      "relevant": false,
+      "skip_reason": "FAQ見出しの一覧に出るだけ",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "明石市立大蔵海岸多目的広場",
+      "address": "明石市大蔵海岸通2丁目5番",
+      "phone": "078-914-0800",
+      "inquiry_dept": "明石市都市局公園・海岸課",
+      "inquiry_phone": "078-918-5042",
+      "usage_note": "営業時間 9時から22時まで。休場日 1月1日から1月3日まで。予約受付 電話予約は9時から22時まで、インターネット予約は24時間受付可。利用料金は大蔵海岸多目的広場ホームページ参照",
+      "gg_evidence": "グラウンドゴルフ(8ホール×2コース)ほか輪投げ、軽体操等地域の行事などにも利用していただけます。",
+      "pdf_url": "https://www.city.akashi.lg.jp/doboku/kaigan_ka/shisetsu/koen-sports/kaigan.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

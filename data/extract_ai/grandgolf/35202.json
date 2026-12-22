@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/kenkou/kenkouzukuri/1020764/1017786/index.html",
+      "title": "運動|宇部市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -111,6 +118,27 @@
       "evidence": "グラウンドゴルフ:年齢を問わず誰でも楽しめます。",
       "pdf_url": "https://www.city.ube.yamaguchi.jp/kyouyou/sports/1016150/1024624.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "恩田地区3世代グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【恩田】「恩田地区3世代グラウンドゴルフ大会」を開催しました",
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/kenkou/kenkouzukuri/1020764/1017786/index.html",
+      "confidence": "medium",
+      "note": "開催済みの報告で、日付は本文に無い"
     }
   ],
   "organizations": [],

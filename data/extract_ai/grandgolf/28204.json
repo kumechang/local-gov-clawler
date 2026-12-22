@@ -98,6 +98,167 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hukazu.html",
+      "title": "深津スポーツクラブ21|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kamikoshien.html",
+      "title": "スポーツクラブ21上甲子園|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/komatsu.html",
+      "title": "スポーツクラブ21こまつ|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hamawaki.html",
+      "title": "スポーツクラブ21浜脇|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawaragi.html",
+      "title": "瓦木スポーツクラブ21|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/danjonishi.html",
+      "title": "スポーツクラブ21段上西|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/yasui.html",
+      "title": "スポーツクラブ21安井|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hinokuchi.html",
+      "title": "樋ノ口スポーツクラブ21|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/koto.html",
+      "title": "スポーツクラブ21甲東|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/taisha.html",
+      "title": "スポーツクラブ21大社|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/naruokita.html",
+      "title": "スポーツクラブ21鳴尾北|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawarabe.html",
+      "title": "スポーツクラブ21瓦林|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/danjo.html",
+      "title": "スポーツクラブ21段上|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/shiose.html",
+      "title": "塩瀬中央公園多目的広場|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/nishinomiyahama.html",
+      "title": "西宮浜総合公園北多目的広場|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/hamakaihin.html",
+      "title": "甲子園浜海浜公園多目的広場|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/baseball/bunkanunndouzyou.html",
+      "title": "中央体育館分館・運動場|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/baseball/centerground.html",
+      "title": "中央多目的グラウンド|西宮市ホームページ",
+      "relevant": false,
+      "skip_reason": "利用終了(令和6年4月1日から利用できず、再建されない)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/baseball/yamagutityouhunasaka.html",
+      "title": "山口町船坂多目的グラウンド|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/kyogijo/rikujo.html",
+      "title": "陸上競技場|西宮市ホームページ",
+      "relevant": false,
+      "skip_reason": "利用停止中(令和6年4月1日から。再開は令和10年4月予定)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/higashiyamadai.html",
+      "title": "スポーツクラブ21東山台|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/kyogijo/noto.html",
+      "title": "能登運動場|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/baseball/hamakoground.html",
+      "title": "浜甲子園多目的グラウンド|西宮市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -143,6 +304,39 @@
       "usage_note": "運動場 9時から11時。2時間あたり平日1,200円、土日祝1,500円(改定なし)。市外の方は倍額。予約は分館受付窓口。施設周囲にフェンスがなく、運動場の外にボールが出る使い方は禁止",
       "gg_evidence": "運動場 | グラウンド・ゴルフ、ゲートボール、トレーニング 等",
       "pdf_url": "https://www.nishi.or.jp/access/sports/taiikukan/bunkan.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "山口町船坂多目的グラウンド",
+      "address": "西宮市山口町船坂1958-11",
+      "phone": "078-903-3801",
+      "inquiry_dept": "流通東体育館(受付窓口)",
+      "inquiry_phone": "078-903-3801",
+      "usage_note": "利用時間は9時から17時(6・7・8月は9時から19時)。使用料(2時間)はA面 平日1,600円・土日祝4,600円、B面 平日1,000円・土日祝2,800円、市外の方は倍額。予約はスポーツネットにしのみや",
+      "gg_evidence": "サッカー、軟式、硬式(練習のみ)、ソフトボール、ラグビー(ゴール無)、ラクロス、ペタンク、ゲートボール、グラウンドゴルフ",
+      "pdf_url": "https://www.nishi.or.jp/access/sports/baseball/yamagutityouhunasaka.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "能登運動場",
+      "address": "西宮市能登町14番26号",
+      "phone": "0798-74-3472",
+      "inquiry_dept": "能登運動場",
+      "inquiry_phone": "0798-74-3472",
+      "usage_note": "運動場は9時から19時(夜間照明なし)。使用料(2時間)は全面 平日1,700円・土日祝2,100円、半面 平日850円・土日祝1,050円",
+      "gg_evidence": "ゲートボール(2)、グラウンド・ゴルフ(2)、小学生ラグビー(1)",
+      "pdf_url": "https://www.nishi.or.jp/access/sports/kyogijo/noto.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浜甲子園多目的グラウンド",
+      "address": "西宮市枝川町20番",
+      "phone": "0798-43-8787",
+      "inquiry_dept": "浜甲子園体育館",
+      "inquiry_phone": "0798-43-8787",
+      "usage_note": "予約は浜甲子園体育館の窓口または電話のみ(利用前月の10日から)。使用料(2時間)はグラウンドA 平日4,400円・土日祝5,500円、グラウンドB 平日3,100円・土日祝3,800円、市外の方は倍額",
+      "gg_evidence": "ラクロス(2)、グラウンド・ゴルフ(2)、ペタンク(2)",
+      "pdf_url": "https://www.nishi.or.jp/access/sports/baseball/hamakoground.html",
       "confidence": "high"
     }
   ],
@@ -246,6 +440,158 @@
       "evidence": "グラウンドゴルフ | 中学生以上 | 第1・2・4・5土曜 | 14時30分~16時30分 | 夙川小グラウンド",
       "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/shukugawa.html",
       "confidence": "high"
+    },
+    {
+      "org_name": "深津スポーツクラブ21(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "深津小グラウンド",
+      "activity_schedule": "中学生以上 第1・2・4日曜 13時00分~16時00分",
+      "contact_dept": "深津スポーツクラブ21",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1・2・4日曜 | 13時00分~16時00分 | 深津小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hukazu.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため省略(携帯電話番号)"
+    },
+    {
+      "org_name": "スポーツクラブ21上甲子園(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "上甲子園小グラウンド",
+      "activity_schedule": "中学生以上 火曜・木曜 13時00分~15時00分、土曜 9時00分~11時30分",
+      "contact_dept": "スポーツクラブ21上甲子園",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 火曜・木曜 | 13時00分~15時00分 | 上甲子園小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kamikoshien.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため省略(携帯電話番号)"
+    },
+    {
+      "org_name": "スポーツクラブ21こまつ(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "小松小グラウンド",
+      "activity_schedule": "中学生以上 第1・4土曜 第2日曜 13時00分~16時00分",
+      "contact_dept": "スポーツクラブ21こまつ",
+      "contact_phone": "0798-56-7760",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1・4土曜 第2日曜 | 13時00分~16時00分 | 小松小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/komatsu.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "スポーツクラブ21浜脇(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "浜脇小グラウンド",
+      "activity_schedule": "中学生以上 日曜 8時30分~10時30分",
+      "contact_dept": "スポーツクラブ21浜脇",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 日曜 | 8時30分~10時30分 | 浜脇小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hamawaki.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため省略(携帯電話番号)"
+    },
+    {
+      "org_name": "瓦木スポーツクラブ21(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "瓦木小グラウンド",
+      "activity_schedule": "中学生以上 第1土曜 13時00分~16時00分、第2土曜 9時00分~12時00分、第3・4日曜 13時00分~16時00分",
+      "contact_dept": "瓦木スポーツクラブ21",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1土曜 | 13時00分~16時00分 | 瓦木小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawaragi.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "スポーツクラブ21段上西(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "段上西小グラウンド",
+      "activity_schedule": "中学生以上 第1・2・4土曜 12時30分~15時00分、第3日曜 9時00分~11時30分",
+      "contact_dept": "スポーツクラブ21段上西",
+      "contact_phone": "0798-53-1348",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1・2・4土曜 | 12時30分~15時00分 | 段上西小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/danjonishi.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "スポーツクラブ21安井(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "安井小グラウンド",
+      "activity_schedule": "中学生以上 第1~4土曜 12時00分~14時30分",
+      "contact_dept": "スポーツクラブ21安井",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1~4土曜 | 12時00分~14時30分 | 安井小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/yasui.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため省略(携帯電話番号)"
+    },
+    {
+      "org_name": "樋ノ口スポーツクラブ21(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "樋ノ口小グラウンド",
+      "activity_schedule": "中学生以上 第1・3・5土曜 第2・5日曜 8時30分~10時30分、第4土曜・第1日曜 10時00分~12時00分",
+      "contact_dept": "樋ノ口スポーツクラブ21",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1・3・5土曜 第2・5日曜 | 8時30分~10時30分 | 樋ノ口小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hinokuchi.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "スポーツクラブ21甲東(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "甲東小グラウンド",
+      "activity_schedule": "中学生以上 第1・3・5日曜 9時00分~11時00分、第2・4日曜 8時00分~10時00分",
+      "contact_dept": "スポーツクラブ21甲東",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1・3・5日曜 | 9時00分~11時00分 | 甲東小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/koto.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため省略(携帯電話番号)"
+    },
+    {
+      "org_name": "スポーツクラブ21大社(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "大社小グラウンド",
+      "activity_schedule": "中学生以上 第1・3・5日曜 9時00分~11時00分",
+      "contact_dept": "スポーツクラブ21大社",
+      "contact_phone": "0798-72-5113",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1・3・5日曜 | 9時00分~11時00分 | 大社小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/taisha.html",
+      "confidence": "high",
+      "note": "電話は土曜日、日曜日のみ"
+    },
+    {
+      "org_name": "スポーツクラブ21鳴尾北(グラウンドゴルフ部)",
+      "org_kind": "クラブ",
+      "activity_place": "鳴尾北小北グラウンド",
+      "activity_schedule": "中学生以上 日曜 8時30分~11時00分(8月は休止)",
+      "contact_dept": "スポーツクラブ21鳴尾北",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 日曜 | 8時30分~11時00分 | 鳴尾北小北グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/naruokita.html",
+      "confidence": "high",
+      "note": "個人の連絡先のため省略(携帯電話番号)"
+    },
+    {
+      "org_name": "スポーツクラブ21瓦林(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "瓦林小グラウンド",
+      "activity_schedule": "中学生以上 第1・4土曜 10時00分~12時00分、第2・3日曜 13時00分~16時00分",
+      "contact_dept": "スポーツクラブ21瓦林",
+      "contact_phone": "0798-64-9009",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第1・4土曜 | 10時00分~12時00分 | 瓦林小グラウンド",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawarabe.html",
+      "confidence": "high",
+      "note": "本文は抜粋(冒頭が欠けている)"
+    },
+    {
+      "org_name": "スポーツクラブ21東山台(グラウンドゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "東山台小グラウンド",
+      "activity_schedule": "中学生以上 第2・4・5土曜 9時00分~12時00分(活動休止 8月1日~8月31日、12月28日~2月28日)",
+      "contact_dept": "スポーツクラブ21東山台",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 中学生以上 | 第2・4・5土曜 (活動休止 8月1日~8月31日、 12月28日~2月28日)",
+      "pdf_url": "https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/higashiyamadai.html",
+      "confidence": "medium",
+      "note": "本文は抜粋(冒頭と末尾が欠けている)。クラブ名は題名から"
     }
   ],
   "unsure": [

@@ -64,6 +64,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/2751.html",
+      "title": "霧島酒造スポーツランド都城(山之口運動公園)を紹介します",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/22/78062.html",
+      "title": "都城市山田元気な高齢者健康増進センターを紹介します",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -164,6 +178,28 @@
       "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備あり(ナイターコインの購入が必要、現金のみ、中郷地区公民館で購入可能。事前にスポーツ政策課へ相談)。利用日程は地区体育協会の利用調整会議で決定",
       "gg_evidence": "軟式野球1面、ソフトボール1面、グラウンドゴルフなど",
       "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9638.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "霧島酒造スポーツランド都城(山之口運動公園) 芝生広場",
+      "address": "都城市山之口町花木2381番地4",
+      "phone": "0986-57-2800",
+      "inquiry_dept": "霧島酒造スポーツランド都城(山之口運動公園)管理事務所",
+      "inquiry_phone": "0986-57-2800",
+      "usage_note": "利用時間 午前8時~午後10時。休館日 毎月第3水曜日、12月29日~1月3日。施設管理者へ申請書を提出し利用許可を受けた後に利用。利用月の前月15日頃から公共施設予約システム(よやっくん)で予約可。料金は料金表PDFによる。",
+      "gg_evidence": "グラウンドゴルフ1面",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/2751.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "都城市山田元気な高齢者健康増進センター(遊学の杜やまだ)",
+      "address": "都城市山田町中霧島1912番地",
+      "phone": "64-3881",
+      "inquiry_dept": "地域生活課(山田総合支所)市民生活担当",
+      "inquiry_phone": "0986-64-1114",
+      "usage_note": "利用できる人: 都城市に住所がある・65歳以上・介護保険の認定(要介護、要支援)を受けていない人(事業対象者は可)。利用時間 午前9時30分~午後3時。定休日 土曜日・日曜日・祝日、毎月第3水曜日、年末年始(12月29日から1月3日まで)。利用料金(1日) 健康の館利用料220円。センターへ連絡のうえ利用申請書を提出。",
+      "gg_evidence": "健康体操・ウォーキング・健康ゲーム・グランドゴルフ",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/22/78062.html",
       "confidence": "high"
     }
   ],

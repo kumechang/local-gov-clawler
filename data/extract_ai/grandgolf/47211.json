@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "スポーツ推進委員の募集で、グラウンドゴルフはニュースポーツの例として一言触れるだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.okinawa.okinawa.jp/k030/sportsbunka/sports/sportssuishin/168.html",
+      "title": "社会体育用品の貸出しについて | 沖縄市役所",
+      "relevant": false,
+      "skip_reason": "用具の貸出の案内のみ(グラウンドゴルフができる場所・大会の記述なし、更新2022年)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

@@ -43,6 +43,20 @@
       "relevant": false,
       "skip_reason": "禁止事項の例外として『グラウンドゴルフを除く』とあるのみで、GGができる施設とは書かれていない",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/soshiki/1026/gyomu/2/1/2377.html",
+      "title": "龍野公園:グラウンド/たつの市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/soshiki/1026/gyomu/2/1/1675.html",
+      "title": "龍野公園/たつの市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

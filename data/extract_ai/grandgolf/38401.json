@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/list7-1.html",
+      "title": "新着情報(イベント・募集) - 松前町公式ホームページ|四国・愛媛 まさき",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/list8-2.html",
+      "title": "新着情報(お知らせ) - 松前町公式ホームページ|四国・愛媛 まさき",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -66,8 +80,33 @@
       "evidence": "自治公民館対抗で、運動場ではグラウンド・ゴルフ、体育館ではボッチャが行われました。",
       "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/39/33885.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度第3回北伊予小学校放課後子ども教室【グラウンドゴルフ】",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年度第3回北伊予小学校放課後子ども教室【グラウンドゴルフ】",
+      "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/list7-1.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/list7-1.html",
+      "note": "見出しの前の「2026年11月12日更新」は掲載日で、教室の開催日ではない。開催日・会場は本文にない(list8-2の同じ見出しは同内容なので1行にまとめた)"
+    }
+  ]
 }

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/shimin/sports/1023197.html",
+      "title": "川西市スポーツ振興事業補助金(文化・スポーツ課)|川西市",
+      "relevant": false,
+      "skip_reason": "補助金の採択団体一覧(開催日・会場の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -34,5 +41,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/shimin/sports/1023197.html",
+      "note": "採択団体に川西市グラウンド・ゴルフ協会(春季・新緑・秋季・設立記念・早春オープン大会)があるが、補助金一覧で日付・会場が無いため行にしていない"
+    }
+  ]
 }

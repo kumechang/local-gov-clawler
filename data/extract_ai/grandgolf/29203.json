@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/5981.html",
+      "title": "生涯スポーツのご案内/大和郡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -133,9 +140,43 @@
       "note": "競技種目の一覧にグラウンド・ゴルフ。総合開会式は令和8年5月10日だが、グラウンド・ゴルフ自体の開催日は本文になし。結果ページ(16389.html)にグラウンドゴルフの部門別優勝者の表あり(同じ第75回)",
       "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsevent/11455.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "軽スポーツ教室(グラウンドゴルフ講習会)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "大和郡山市(スポーツ振興事業)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "軽スポーツ教室\nグラウンドゴルフ\n講習会他",
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/5981.html",
+      "confidence": "low",
+      "note": "主なスポーツ行事の一覧の項目。日程・会場の記載なし。「軽スポーツ教室」と「グラウンドゴルフ講習会他」の区切りが本文から確定できない"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(大和郡山市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/5981.html",
+      "confidence": "medium",
+      "note": "大和郡山市スポーツ協会の加盟団体一覧に記載"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html",

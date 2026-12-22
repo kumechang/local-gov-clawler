@@ -57,6 +57,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kimitsu.lg.jp/life/3/10/119/",
+      "title": "スポーツ施設 - 君津市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kimitsu.lg.jp/soshiki/2/71296.html",
+      "title": "指定管理者制度導入施設に対する事業評価書の公表(令和7年度) - 君津市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kimitsu.lg.jp/soshiki/3/21623.html",
+      "title": "広報きみつの入手方法(紙・電子版) - 君津市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "広報の配布場所一覧の一項目(施設としての案内ではない)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kimitsu.lg.jp/soshiki/list2-18.html",
+      "title": "お知らせ - 君津市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "お知らせ一覧の見出しのみ(2024年12月)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kimitsu.lg.jp/soshiki/23/",
+      "title": "健康スポーツ課 - 君津市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -127,6 +162,10 @@
     {
       "pdf_url": "https://www.city.kimitsu.lg.jp/site/kyoiku/35181.html",
       "note": "グラウンドゴルフ体験の実施日が書かれていない(令和7年度八重原小学校の活動内容として記載)"
+    },
+    {
+      "pdf_url": "https://www.city.kimitsu.lg.jp/soshiki/3/21623.html",
+      "note": "広報の配布場所一覧に「市営グラウンド・ゴルフ場」(作木201-3)が載るが、君津グラウンド・ゴルフ場と同じ施設か本文から確定できない。住所は採用しない。"
     }
   ]
 }

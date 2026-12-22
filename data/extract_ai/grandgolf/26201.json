@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fukuchiyama.lg.jp/soshiki/7/2025.html",
+      "title": "三段池公園 - 福知山市オフィシャルホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuchiyama.lg.jp/soshiki/26/2002.html",
+      "title": "大呂自然休養村センター - 福知山市オフィシャルホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuchiyama.lg.jp/life/sub/4/27/103/",
+      "title": "その他施設 - 福知山市オフィシャルホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fukuchiyama.lg.jp/life/4/27/103/",
+      "title": "その他施設 - 福知山市オフィシャルホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -22,6 +50,17 @@
       "pdf_url": "https://www.city.fukuchiyama.lg.jp/soshiki/26/2037.html",
       "confidence": "high",
       "note": "ページの更新は2018年"
+    },
+    {
+      "facility_name": "三段池冨士興業フィールド(三段池公園)",
+      "address": "福知山市字猪崎377番地の1",
+      "phone": "0773-23-6295",
+      "inquiry_dept": "文化・スポーツ振興室",
+      "inquiry_phone": "0773-24-7069",
+      "usage_note": "開館時間 富士興業フィールド9時00分~17時00分。利用料金は問い合わせ先に確認。申込はH.U.F(三段池再生創造共同事業体)のホームページ・電話・扶桑化学工業アリーナ窓口。休館日 年末年始(12月28日から1月3日)",
+      "gg_evidence": "野球2面、ソフトボール2面、サッカー(一般2面、少年4面)、ゲートボール、グラウンドゴルフ、ラグビーほか",
+      "pdf_url": "https://www.city.fukuchiyama.lg.jp/soshiki/7/2025.html",
+      "confidence": "high"
     }
   ],
   "events": [],

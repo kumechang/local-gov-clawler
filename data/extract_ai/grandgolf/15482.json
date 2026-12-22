@@ -1,0 +1,38 @@
+{
+  "municipality_code": "15482",
+  "municipality_name": "津南町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.tsunan.niigata.jp/site/kyoiku/sports-koshu.html",
+      "title": "スポーツ出前講習 - 津南町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "スポーツ出前講習(グラウンドゴルフ等)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "津南町スポーツ推進委員会",
+      "target": "町民",
+      "fee": "",
+      "entry": "スポーツ出前講座申込書を提出(提出前に事務局へ連絡)",
+      "deadline": "",
+      "contact_dept": "教育委員会生涯学習班(津南町総合センター)",
+      "contact_phone": "025-765-5776",
+      "evidence": "キンボール、グラウンドゴルフ、ディスゲッターなど希望するニュースポーツを持ってスポーツ推進委員が出張いたします",
+      "pdf_url": "https://www.town.tsunan.niigata.jp/site/kyoiku/sports-koshu.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

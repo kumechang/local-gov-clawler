@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.tsushiundoshisetsu.jp/",
+      "title": "津市運動施設 津市運動施設(津地域)",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年度)のグラウンド・ゴルフ教室の投稿の一言だけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004432/1014041.html",
+      "title": "地区体育振興会振興事業補助金について|津市公式ウェブサイト-Official Website of Tsu City",
+      "relevant": false,
+      "skip_reason": "補助金の対象事業の例として一言触れているだけ",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

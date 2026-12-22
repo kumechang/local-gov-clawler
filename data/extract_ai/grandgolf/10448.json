@@ -71,6 +71,13 @@
       "relevant": false,
       "skip_reason": "令和6年6月のカレンダー(2024年・過去)。2024年以前の資料のためスキップ",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/2017-0228-1823-29.html",
+      "title": "スポーツ施設の貸出|教育・文化・スポーツ |群馬県昭和村公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -143,5 +150,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/2017-0228-1823-29.html",
+      "note": "グラウンドゴルフ場の所在地(総合運動公園内か等)は本文に書かれておらず確定できない"
+    }
+  ]
 }

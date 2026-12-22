@@ -50,6 +50,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.itoshima.lg.jp/c006/index.html",
+      "title": "加布里コミュニティセンター歌舞里",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

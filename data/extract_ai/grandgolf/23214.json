@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/kaiyou/",
+      "title": "海陽多目的広場 - 愛知県蒲郡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -114,6 +121,17 @@
       "usage_note": "ゲートボール場4面。夜間照明設備なし。",
       "gg_evidence": "ゲートボール場 4面 他に、グラウンドゴルフの利用可",
       "pdf_url": "https://www.city.gamagori.lg.jp/site/tamokutekihirobatou",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "海陽多目的広場",
+      "address": "蒲郡市海陽町三丁目 ( 海陽学園北 )",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "0533-66-1222",
+      "usage_note": "利用時間 午前9時から午後5時。使用料 各区分1面につき4,000円(午前 AM9時からPM1時/午後 PM1時からPM5時)。予約は利用日の2か月前から5日前まで、市民体育センター窓口またはe-あいち",
+      "gg_evidence": "■利用可能種目■ サッカー、グラウンドゴルフ、ゲートボール 等",
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/kaiyou/",
       "confidence": "high"
     }
   ],

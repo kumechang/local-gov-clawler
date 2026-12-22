@@ -84,6 +84,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/life/sub/2/70/",
+      "title": "生涯学習・スポーツ - 多久市ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(グリーンパークグラウンドゴルフ大会の開催報告が2024年10月31日更新)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/life/sub/4/70/",
+      "title": "生涯学習・スポーツ - 多久市ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(市民グラウンド・ゴルフ大会の開催報告が2024年2月7日更新)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/life/4/24/",
+      "title": "広報・広聴 - 多久市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/soshiki/list1-1.html",
+      "title": "新着情報 - 多久市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

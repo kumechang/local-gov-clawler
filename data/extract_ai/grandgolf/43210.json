@@ -71,6 +71,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/category/list/1156.html",
+      "title": "障がい者福祉|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -234,6 +241,26 @@
       "evidence": "九州大会は11月28日に大分県別府市で開催され、各県から勝ち抜いたチームによる熱戦が繰り広げられます。",
       "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1163/15298.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "九州身体障害者グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "九州身体障害者グラウンド・ゴルフ大会出場",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/category/list/1156.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -253,6 +280,10 @@
     {
       "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/1200.html",
       "note": "グラウンドゴルフの料金の備考がどのグラウンドに当たるか、表からは確定できない(個別のグラウンドの行にはしていない)"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/category/list/1156.html",
+      "note": "記事一覧の題名のみ(掲載日2025年09月25日)。大会の開催日・会場・主催は本文に無い"
     }
   ]
 }

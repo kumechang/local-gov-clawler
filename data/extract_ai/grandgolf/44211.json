@@ -78,6 +78,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/2_1/23975.html",
+      "title": "宇佐市スポーツ施設の目的外使用に関する要綱を制定しました/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/index.html",
+      "title": "スポーツ振興係/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -156,6 +170,10 @@
     {
       "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/supokyou/19288.html",
       "note": "県民スポーツ大会のグラウンド・ゴルフの開催日・会場は本文にない(競技別要項は県教育委員会のページ)"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/index.html",
+      "note": "スポーツ施設の紹介一覧に「はちまんの郷グラウンド・ゴルフ場」の名称のみ(同じ施設なので上の行にまとめた)。所在地・料金は本文にない"
     }
   ]
 }

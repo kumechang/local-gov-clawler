@@ -57,6 +57,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/2643.html",
+      "title": "群馬地域のスポーツ大会 - 高崎市公式ホームページ(群馬支所)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/2642.html",
+      "title": "群馬地域のスポーツ教室 - 高崎市公式ホームページ(群馬支所)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/site/jougesuidou/1993.html",
+      "title": "阿久津水処理センター - 上下水道 - 高崎市公式ホームページ(施設課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/4962.html",
+      "title": "倉渕サッカー場 - 高崎市公式ホームページ(倉渕支所)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/2666.html",
+      "title": "軽スポーツ用具の貸し出し - 高崎市公式ホームページ(スポーツ課)",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/3294.html",
+      "title": "高崎市群馬地域スポーツ振興会 - 高崎市公式ホームページ(群馬支所)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -161,6 +203,17 @@
       "gg_evidence": "西国分グラウンドゴルフ場",
       "pdf_url": "https://www.city.takasaki.gunma.jp/life/1/6/34/",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "倉渕サッカー場",
+      "address": "高崎市倉渕町水沼2930番地",
+      "phone": "027-378-3836",
+      "inquiry_dept": "相間川温泉(株)ふれあい館(予約)",
+      "inquiry_phone": "027-378-3836",
+      "usage_note": "開場時間 午前6時から午後5時まで。予約は随時受け付け。利用料金 市民、市内に在学の高校生以下は無料、上記以外の方は2,090円",
+      "gg_evidence": "サッカーの他、多目的グラウンドとしても利用可能(グラウンドゴルフ2面、ゲートボール6面など)",
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/4962.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -203,9 +256,61 @@
       "evidence": "グラウンドゴルフ教室(5月・6月)",
       "pdf_url": "https://www.city.takasaki.gunma.jp/page/6430.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "7月8日(水曜日)",
+      "date_start": "2026-07-08",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "金古運動広場",
+      "organizer": "高崎・はにわ郷グラウンドゴルフ協会",
+      "target": "群馬地域在住者",
+      "fee": "300円",
+      "entry": "6月10日(水曜日)までに下記担当へ",
+      "deadline": "6月10日(水曜日)",
+      "contact_dept": "高崎市群馬支所地域振興課",
+      "contact_phone": "027-373-2604",
+      "evidence": "グラウンドゴルフ大会\n期日:7月8日(水曜日)",
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/2643.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "5月14日(木曜日)",
+      "date_start": "2026-05-14",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "群馬体育館、金古運動広場",
+      "organizer": "高崎・はにわ郷グラウンドゴルフ協会",
+      "target": "群馬地域在住者",
+      "fee": "500円",
+      "entry": "5月13日(水曜日)までに下記担当へ",
+      "deadline": "5月13日(水曜日)",
+      "contact_dept": "高崎市群馬支所地域振興課",
+      "contact_phone": "027-373-2604",
+      "evidence": "グラウンドゴルフ教室\n期日:5月14日(木曜日)",
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/2642.html",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "高崎はにわ郷グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "高崎市群馬支所地域振興課",
+      "contact_phone": "027-373-2604",
+      "evidence": "高崎はにわ郷グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/3294.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.takasaki.gunma.jp/page/6430.html",

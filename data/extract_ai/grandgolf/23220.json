@@ -50,6 +50,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.sobuenomori-pool.jp/profile.html",
+      "title": "祖父江の森温水プールのホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -151,6 +158,17 @@
       "gg_evidence": "主な施設=グラウンドゴルフ場 約6,530m2、芝生広場 約4,500m2",
       "pdf_url": "https://www.city.inazawa.aichi.jp/0000001167.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "多目的運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "要予約。サッカーコート2面。(祖父江の森温水プールのページに掲載)",
+      "gg_evidence": "※その他の使用例\nグランドゴルフ、ソフトボールなど",
+      "pdf_url": "http://www.sobuenomori-pool.jp/profile.html",
+      "confidence": "medium"
     }
   ],
   "events": [],

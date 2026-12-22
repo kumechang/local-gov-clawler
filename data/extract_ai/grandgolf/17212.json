@@ -78,6 +78,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/list1-5.html",
+      "title": "新着更新情報 - 野々市市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/list1-10.html",
+      "title": "新着更新情報 - 野々市市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -167,6 +181,66 @@
       "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/37/67652.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "郷地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年6月1日更新郷地区グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/list1-5.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "第32回押野地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2025年4月1日更新第32回押野地区グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/list1-10.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "第27回本町地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2025年4月1日更新第27回本町地区グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/list1-10.html",
+      "confidence": "low"
     }
   ],
   "organizations": [
@@ -210,6 +284,10 @@
     {
       "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/38/1433.html",
       "note": "本文は途中からの抜粋で、協会一覧の見出し(加盟団体の一覧であること)が本文に含まれない。一覧の並びから協会として記録"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/list1-10.html",
+      "note": "各地区グラウンドゴルフ大会は新着一覧の見出しのみで、開催日・会場は本文に無い(更新日は掲載日であり開催日ではない)"
     }
   ]
 }

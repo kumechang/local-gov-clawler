@@ -50,9 +50,46 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/shisetu/fukushikenko/koreishafukushi/azumaso.html",
+      "title": "所沢市ホームページ あづま荘",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/shisetu/fukushikenko/koreishafukushi/ushinumaso.html",
+      "title": "所沢市ホームページ うしぬま荘",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "あづま荘(ゲートボールコート)",
+      "address": "埼玉県所沢市大字久米2263番地の1",
+      "phone": "04-2928-1466",
+      "inquiry_dept": "所沢市 福祉部 高齢者支援課",
+      "inquiry_phone": "04-2998-9120",
+      "usage_note": "老人福祉センター・老人憩の家。ゲートボールコート1面。利用手続や利用時間等は別ページ",
+      "gg_evidence": "ゲートボールコート:1面(グラウンドゴルフができます)",
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/shisetu/fukushikenko/koreishafukushi/azumaso.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "うしぬま荘(ゲートボールコート)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "所沢市 福祉部 高齢者支援課",
+      "inquiry_phone": "04-2998-9120",
+      "usage_note": "老人福祉センター・老人憩の家。利用手続や利用時間等は別ページ",
+      "gg_evidence": "ゲートボールコート:(グラウンドゴルフができます)",
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/shisetu/fukushikenko/koreishafukushi/ushinumaso.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [
     {

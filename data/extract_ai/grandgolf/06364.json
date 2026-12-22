@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.mamurogawa.yamagata.jp/kurashi_tetsuzuki/shogai/1901.html",
+      "title": "社会教育施設・社会体育施設/真室川町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -36,6 +43,17 @@
       "pdf_url": "https://www.town.mamurogawa.yamagata.jp/material/files/group/6/2109taiikusisetusiyouryou.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "町民グラウンドゴルフ場(真室川町総合運動公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "真室川町民体育館",
+      "inquiry_phone": "0233-62-3411",
+      "usage_note": "8時30分~日没までの利用",
+      "gg_evidence": "町民グラウンドゴルフ場は8時30分~日没までの利用となります",
+      "pdf_url": "https://www.town.mamurogawa.yamagata.jp/kurashi_tetsuzuki/shogai/1901.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -74,5 +92,10 @@
       "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mamurogawa.yamagata.jp/kurashi_tetsuzuki/shogai/1901.html",
+      "note": "町民グラウンドゴルフ場自体の所在地は書かれていない(総合運動公園の提出・問合せ先として町民体育館の住所・電話のみ)。問合せ先は総合運動公園の項の記載を使用"
+    }
+  ]
 }

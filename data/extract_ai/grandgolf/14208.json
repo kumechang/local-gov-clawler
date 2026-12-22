@@ -71,6 +71,27 @@
       "relevant": false,
       "skip_reason": "2015年のイベント(2024年以前)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1007948/1004513.html",
+      "title": "スポーツの祭典2021 スポーツの力で元気になろう|逗子市公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(2021年12月12日開催・終了)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1004512.html",
+      "title": "スポーツの祭典2022 みんな集まれ!スポーツの力で元気になろう≪終了≫|逗子市公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(2022年のイベント・終了。抜粋のため開催日は本文に見えない)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1004528.html",
+      "title": "スポーツの祭典2014《終了》|逗子市公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(平成26年11月15日開催・終了)",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],

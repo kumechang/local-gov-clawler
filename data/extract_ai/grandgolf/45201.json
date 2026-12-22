@@ -50,6 +50,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
+      "title": "このはなの湯 (宮崎市自然休養村センター) - 宮崎市 [Miyazaki City]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/",
+      "title": "ホーム&新着情報 - 東大宮スポーツクラブ NPO法人 東大宮スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -62,6 +76,17 @@
       "usage_note": "",
       "gg_evidence": "穆佐運動広場 | 高岡町小山田975番地2 | グラウンドゴルフ等",
       "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/8689.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "宮崎市自然休養村センター 多目的広場",
+      "address": "〒889-2161 宮崎県宮崎市大字加江田6896番地",
+      "phone": "0985-65-1921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "休憩室・会議室と並んで掲載された多目的広場。料金・利用時間の記載なし(センターの営業時間は午前10時から午後9時、定休日は毎週火曜日)。",
+      "gg_evidence": "またグラウンドゴルフが楽しめる多目的広場、採れたての野菜の販売も行っております。",
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html",
       "confidence": "high"
     }
   ],
@@ -225,6 +250,26 @@
       "evidence": "R8年11月29日(日) 第6回 ライフ親子グラウンド・ゴルフ大会in宮崎 開催予定",
       "pdf_url": "https://www.m-hsc.com/大会-イベント/",
       "confidence": "high"
+    },
+    {
+      "event_name": "第6回ライフ親子グラウンド・ゴルフ大会in宮崎",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "申込開始(R8年10月27日)",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "R8年10月27日NEW第6回ライフ親子グラウンド・ゴルフ大会in宮崎申込開始!",
+      "pdf_url": "https://www.m-hsc.com/",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -256,6 +301,10 @@
     {
       "pdf_url": "https://www.m-hsc.com/大会-イベント/",
       "note": "会場・主催・申込方法は本文にない"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/",
+      "note": "第6回ライフ親子グラウンド・ゴルフ大会in宮崎は新着情報の見出しのみで、開催日・会場・主催が本文にない。東大宮スポーツクラブが主催かは確定できない"
     }
   ]
 }

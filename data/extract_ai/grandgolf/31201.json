@@ -68,6 +68,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50286.html",
+      "title": "宮ノ下校区体育会 - 宮下地区公民館 - 鳥取市公式ウェブサイト(宮下地区公民館)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/page/6163.html",
+      "title": "ニュースポーツ用具を貸し出します! - 鳥取市公式ウェブサイト(生涯学習・スポーツ課)",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具の貸出案内のみ(場所・大会・団体ではない)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50041.html",
+      "title": "文化健康部会 - 宮下地区公民館 - 鳥取市公式ウェブサイト(宮下地区公民館)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -250,6 +271,26 @@
       "evidence": "9月6日(日曜日) | グラウンド・ゴルフ",
       "pdf_url": "https://www.city.tottori.lg.jp/page/20664.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "宮下地区文化祭グランドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "宮下地区公民館 文化健康部会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "・宮下地区文化祭グランドゴルフ大会",
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50041.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],

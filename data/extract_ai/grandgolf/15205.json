@@ -92,6 +92,34 @@
       "relevant": false,
       "skip_reason": "同内容の別URL。ルールマニュアル一覧の1項目のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/index.html",
+      "title": "ニュースポーツ/柏崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportstaikai_event/7/index.html",
+      "title": "ニュースポーツ/柏崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportssuishiniin/12897.html",
+      "title": "スポーツ推進委員とは/柏崎市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の活動紹介の中で一言触れているだけ(グラウンドゴルフの団体・日付つき大会ではない)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportsshinkokakaranooshirase/21465.html",
+      "title": "スポーツ用具を貸し出しています/柏崎市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧の一項目(施設・大会・団体ではない)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -189,6 +217,26 @@
       "evidence": "2027年2月17日 | 室内グラウンドゴルフ大会【1/12~申込開始】",
       "pdf_url": "https://www.ksz.or.jp/soutai/event/",
       "confidence": "high"
+    },
+    {
+      "event_name": "2026柏崎スポーツレクリエーショングランプリ「グラウンドゴルフ大会」",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026柏崎スポーツレクリエーショングランプリ「グラウンドゴルフ大会」【開催中止】",
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -200,6 +248,10 @@
     {
       "pdf_url": "https://www.ksz.or.jp/soutai/event/",
       "note": "会場はこの表に書かれていないため空(柏崎市総合体育館のページだが会場とは明記なし)"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/index.html",
+      "note": "グラウンドゴルフ大会は本文に【開催中止】と書かれている。開催日は本文に無い。"
     }
   ]
 }

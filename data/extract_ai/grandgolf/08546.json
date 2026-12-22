@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "2016年掲載の写真ページで、会場・日付(年)なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.ibaraki-sakai.lg.jp/page/dir000008.html",
+      "title": "教育・文化・スポーツのお知らせ | 境町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(グラウンドゴルフ大会の掲載は2016年3月6日)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

@@ -28,6 +28,13 @@
       "relevant": false,
       "skip_reason": "備品の貸出一覧にグラウンド・ゴルフ用具があるだけで、場所・大会・団体の記述なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://ryuoh.or.jp",
+      "title": "HOME | 竜王町地域振興事業団",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -51,6 +58,17 @@
       "usage_note": "使用時間 午前8時30分から午後5時まで。休園日 木曜日および12月29日から翌年1月3日まで(木曜日が祝日の場合はその翌日)。使用は町長に申請し許可を受ける",
       "gg_evidence": "竜王町祖父川公園 グラウンド・ゴルフ場",
       "pdf_url": "https://www.town.ryuoh.shiga.jp/life/education/sofugawakouen_riyou/jyourei.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "自由広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公益財団法人 竜王町地域振興事業団",
+      "inquiry_phone": "0748-58-3172",
+      "usage_note": "バックネットなどが設置されている",
+      "gg_evidence": "野球やサッカー・グラウンドゴルフ・ゲートボールなどに利用することができます",
+      "pdf_url": "http://ryuoh.or.jp",
       "confidence": "medium"
     }
   ],

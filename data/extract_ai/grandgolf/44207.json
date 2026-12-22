@@ -29,6 +29,34 @@
       "relevant": false,
       "skip_reason": "2024年以前(2018年の県民体育大会の得点報告)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/7/5478.html",
+      "title": "県民体育大会 閉幕 - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/7/5556.html",
+      "title": "津久見身障協Aチーム 九州大会へ - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/7/14514.html",
+      "title": "九州大会 準優勝 津久見市身体障害者福祉協議会 - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/list6-10.html",
+      "title": "つくみフォトニュース - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2019年の記事一覧の見出し)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hashimoto.lg.jp/guide/kyoikuiinkai/syougaku/sports/hashimotoshisupotushou/1475808210350.html",
+      "title": "平成27年スポーツ賞/橋本市",
+      "relevant": false,
+      "skip_reason": "2024年以前(平成27年の表彰の記録。協会会長の功績紹介のみ)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

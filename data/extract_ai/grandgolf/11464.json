@@ -50,6 +50,48 @@
       "relevant": false,
       "skip_reason": "2024年以前",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/22179.html",
+      "title": "【中止】スポーツフェスティバル2025開催!(10月12日 日曜日)(社会教育課)",
+      "relevant": false,
+      "skip_reason": "中止(開催されなかった)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/14268.html",
+      "title": "第51回スポーツ大会(体協祭)(社会教育課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/1376.html",
+      "title": "【中央地区】国体記念運動広場(社会教育課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/28370.html",
+      "title": "スポーツフェスティバル2026!【10月11日 日曜日開催】(社会教育課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11563.html",
+      "title": "生田目靖雄様に感謝状授与(南グラウンド共用ベンチ修理)(社会教育課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/1968.html",
+      "title": "温故知新...杉戸町スポーツミュージアム開館中!(社会教育課)",
+      "relevant": false,
+      "skip_reason": "2004年の国体デモンストレーション競技の歴史的な記述のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -107,9 +149,63 @@
       "gg_evidence": "利用可能種目 | グラウンド・ゴルフ | 2面",
       "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11230.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "国体記念運動広場(A・B面)",
+      "address": "杉戸町杉戸3149-1",
+      "phone": "",
+      "inquiry_dept": "生涯学習センター(カルスタすぎと)(予約についての問合せ)",
+      "inquiry_phone": "0480(31)2111",
+      "usage_note": "A・Bの2面がグラウンド・ゴルフ専用。利用時間 9時~17時(6月~8月は7時~19時)、利用期間 4月1日~3月31日(12月29日~1月3日は除く)。予約は公共施設予約システム(利用者登録が必要、電話での仮予約不可)。料金 1面1時間500円・4時間1800円(児童・生徒・65歳以上は半額)。スパイクシューズ禁止。",
+      "gg_evidence": "A・Bの2面 ⇒ グラウンド・ゴルフ専用の運動場",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/1376.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第51回スポーツ大会(体協祭) グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "8月から10月までを開催期間とし、加盟団体による11競技が各会場で開催されます",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "杉戸町スポーツ協会",
+      "target": "原則、杉戸町在住・在勤・在学の方 または杉戸町スポーツ協会加盟の各連盟・協会に所属している方",
+      "fee": "1人300円(参加賞、賞品、運営費、保険代等)",
+      "entry": "申込書(団体用・個人用)を記入して受付場所(西公民館ホール)へ。受付日時 7月18日(土曜日)16時30分~18時30分",
+      "deadline": "",
+      "contact_dept": "杉戸町スポーツ協会事務局(社会教育課スポーツ振興担当内)",
+      "contact_phone": "0480-33-1111(内線493)",
+      "evidence": "バスケットボール、ソフトテニス、ソフトボール、グラウンド・ゴルフ、テニス(硬式)、卓球、クロスカントリー、少年野球、サッカー、空手道、剣道",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/14268.html",
+      "confidence": "medium",
+      "note": "年は本文に明記なし(更新日2026年7月3日から2026年度とした)。グラウンド・ゴルフの具体的な日程・会場は本文になし(実施種目一覧はPDF)"
+    },
+    {
+      "event_name": "杉戸町スポーツフェスティバル2026(グラウンド・ゴルフ体験ブース)",
+      "event_kind": "体験会",
+      "date_text": "2026年10月11日(日曜日)8時45分~12時",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "生涯学習センター・国体記念運動広場",
+      "organizer": "杉戸町教育委員会",
+      "target": "",
+      "fee": "事前申込不要・参加費無料",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "杉戸町教育委員会 社会教育課 スポーツ振興担当",
+      "contact_phone": "0480-33-1111(内線493)",
+      "evidence": "・バスケットボール ・剣道 ・空手道 ・卓球 ・グラウンド・ゴルフ ・ディスクゴルフ",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/28370.html",
+      "confidence": "medium",
+      "note": "種目等紹介の一覧にグラウンド・ゴルフがある。会場は催し全体の会場(ブース個別の場所は不明)。荒天中止"
+    }
+  ],
   "organizations": [
     {
       "org_name": "杉戸町グラウンド・ゴルフ協会",
@@ -121,6 +217,18 @@
       "evidence": "7 | 杉戸町グラウンド・ゴルフ協会 | グラウンド・ゴルフ",
       "pdf_url": "https://www.town.sugito.lg.jp/page/1043.html",
       "confidence": "high"
+    },
+    {
+      "org_name": "堤グラウンドゴルフ愛好会",
+      "org_kind": "同好会",
+      "activity_place": "南グラウンド(南地区)",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "当該施設利用登録団体である「堤グラウンドゴルフ愛好会」所属の",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11563.html",
+      "confidence": "medium",
+      "note": "2024年3月の記事。南グラウンドの利用登録団体として記載"
     }
   ],
   "unsure": []

@@ -8,6 +8,27 @@
       "relevant": false,
       "skip_reason": "広場内行為許可の手続き案内の参考例に「グランドゴルフ等」とあるのみで、施設・大会・団体の記述なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.inzai.lg.jp/0000000606.html",
+      "title": "印西市都市公園での手続き | 印西市ホームページ",
+      "relevant": false,
+      "skip_reason": "公園行為許可の参考例に一語のみ(施設・大会・団体の記載なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.inzai.lg.jp/0000020474.html",
+      "title": "【開催中止】スポーツ健康フェス2026開催のお知らせ | 印西市ホームページ",
+      "relevant": false,
+      "skip_reason": "開催中止(グラウンドゴルフ体験は予定のみで実施されない)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.inzai.lg.jp/0000000606.html",
+      "title": "印西市都市公園での手続き | 印西市ホームページ",
+      "relevant": false,
+      "skip_reason": "公園行為許可の参考例に一語のみ(施設・大会・団体の記載なし) (同じ本文の別URL)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

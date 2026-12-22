@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/20493.html",
+      "title": "豊後高田よっちょくれ祭りが今年も盛大に開催されました! - 今日の出来事",
+      "relevant": false,
+      "skip_reason": "2024年以前(2023年10月29日の開催報告)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

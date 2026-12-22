@@ -85,6 +85,27 @@
       "relevant": false,
       "skip_reason": "2024年10月の予定(過去)",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.trymu.com/index.html",
+      "title": "とらい夢-認定NPO法人新発田市総合型地域スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.trymu.com/",
+      "title": "とらい夢-認定NPO法人新発田市総合型地域スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.trymu.com/index.html",
+      "title": "とらい夢-認定NPO法人新発田市総合型地域スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -191,6 +212,26 @@
       "evidence": "5月21日 (水) グランドゴルフ協会春の定期大会",
       "pdf_url": "https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.5.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "チャレンジスポーツ2026(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "27 チャレンジスポーツ2026(2026年12月のスケジュール、日曜)",
+      "date_start": "2026-12-27",
+      "date_end": "2026-12-27",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "五十公野レクリエーションセンター(2階)",
+      "organizer": "とらい夢(認定NPO法人新発田市総合型地域スポーツクラブ)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "チャレンジスポーツ2026 時間...10:30~11:30 場所...五十公野レクリエーションセンター(2階) 内容...グラウンドゴルフ",
+      "pdf_url": "http://www.trymu.com/index.html",
+      "confidence": "high"
     }
   ],
   "organizations": [

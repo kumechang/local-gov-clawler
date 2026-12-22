@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/page/2348.html",
+      "title": "糸魚川市内体育施設の案内 - 糸魚川市ホームページ(スポーツ振興係)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/page/2326.html",
+      "title": "ニュースポーツの紹介 - 糸魚川市ホームページ(スポーツ振興係)",
+      "relevant": false,
+      "skip_reason": "用具の保管場所の紹介のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/soshiki/list5-3.html",
+      "title": "新着情報(お知らせ) - 糸魚川市ホームページ",
+      "relevant": false,
+      "skip_reason": "新着一覧の見出し1行のみ(日付・場所など詳細なし)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -83,6 +104,10 @@
     {
       "pdf_url": "https://www.city.itoigawa.lg.jp/site/itoigawa-sports/list178-340.html",
       "note": "出場者情報の見出し一覧で、大会の開催日は書かれていない(2026年10月19日は記事の更新日)。日付不明とした"
+    },
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/soshiki/list5-3.html",
+      "note": "「2026年10月19日更新★全国大会優勝おめでとう★ 国民スポーツ大会【グラウンド・ゴルフ】」は見出しのみで、大会の日付・場所・主催が分からないため行にしない"
     }
   ]
 }

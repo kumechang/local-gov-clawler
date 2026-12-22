@@ -1,0 +1,34 @@
+{
+  "municipality_code": "12227",
+  "municipality_name": "浦安市",
+  "documents": [
+    {
+      "pdf_url": "https://www.urayasu-zaidan.or.jp/undo/index.html",
+      "title": "浦安市運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "浦安市運動公園 グラウンドゴルフ場",
+      "address": "〒279-0031千葉県浦安市舞浜2番地27",
+      "phone": "",
+      "inquiry_dept": "運動公園管理棟",
+      "inquiry_phone": "047-350-9829",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフ場",
+      "pdf_url": "https://www.urayasu-zaidan.or.jp/undo/index.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.urayasu-zaidan.or.jp/undo/index.html",
+      "note": "グラウンドゴルフ場は施設名の一覧に名前のみ。所在地・管理棟の電話は公園全体のもので、グラウンドゴルフ場個別の記載ではない"
+    }
+  ]
+}

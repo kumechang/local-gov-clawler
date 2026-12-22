@@ -22,6 +22,34 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出用具(室内グラウンド・ゴルフセット)のみで場所・日時なし"
+    },
+    {
+      "pdf_url": "http://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/20.html",
+      "title": "主な公共体育施設 | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/1103.html",
+      "title": "【各種様式】生涯学習課(体育施設関係) | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/20",
+      "title": "主な公共体育施設 | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/1103",
+      "title": "【各種様式】生涯学習課(体育施設関係) | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -48,6 +76,18 @@
       "pdf_url": "https://www.city.niimi.okayama.jp/media_images/files/ryokinhyo_shimin_undou_koen.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "facility_name": "憩いとふれあいの公園",
+      "address": "新見市正田330",
+      "phone": "0867-72-6102",
+      "inquiry_dept": "教育委員会教育部 生涯学習課 文化スポーツ係",
+      "inquiry_phone": "0867-72-6148",
+      "usage_note": "開館時間 8:30〜22:00、休館日 年末年始(12/29〜1/3)。利用施設に新見ピオーネ球場、多目的広場、ゲートボール場、グラウンドゴルフ場、管理棟会議室 等。空き状況の照会・予約は事務所(72-6102)へ",
+      "gg_evidence": "野球場、多目的広場、グラウンドゴルフ場、ゲートボール場などがあります。",
+      "pdf_url": "http://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/20.html",
+      "confidence": "high",
+      "note": "同じ内容が http/https の2つのURLと、各種様式のページ(利用施設の一覧にグラウンドゴルフ場)にある。市外局番0867は様式ページの電話表記による"
     }
   ],
   "events": [],

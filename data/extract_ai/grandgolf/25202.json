@@ -139,6 +139,13 @@
       "relevant": false,
       "skip_reason": "用具の貸出し備品一覧に競技名があるのみ(場所・大会・団体の記述なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kanko/4/1/20055.html",
+      "title": "ニュースポーツ用具の貸出し/彦根市",
+      "relevant": false,
+      "skip_reason": "用具貸出の物品一覧にあるのみで、できる場所・行事の記載がない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

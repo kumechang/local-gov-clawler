@@ -112,6 +112,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3070paraspo/2023-0113-1020-282.html",
+      "title": "久留米市:パラスポーツ備品の紹介",
+      "relevant": false,
+      "skip_reason": "用具(備品)の設置施設の一覧のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3200yogu/",
+      "title": "久留米市:スポーツ用具・備品",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3200yogu/index.html",
+      "title": "久留米市:スポーツ用具・備品",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(同内容の別URL)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/2020-0721-1009-282.html",
+      "title": "久留米市:ニュースポーツ",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1050kurashi/2090suidougasu/3240gesuidou/center.html",
+      "title": "久留米市:久留米市の下水処理場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -179,6 +214,17 @@
       "usage_note": "広さ200m。全面使用 最初の2時間410円、半面使用 最初の2時間210円。受付時間 9:00~20:30。予約は調整会議",
       "gg_evidence": "トラックを作ることが出来、軟式野球や、サッカー、グラウンドゴルフなどで活用されるグラウンドです。",
       "pdf_url": "https://ssk-miduma-gym.com/mizuma-sports-facilities/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南部浄化センター 西広場",
+      "address": "久留米市安武町住吉1900",
+      "phone": "0942-26-2111",
+      "inquiry_dept": "南部浄化センター事務所",
+      "inquiry_phone": "0942-26-2111",
+      "usage_note": "利用料金 無料。南部浄化センター事務所で所定の用紙にて申し込み。利用日前月の平日初日の10時30分から受付開始、希望時間が重複する場合は抽選。",
+      "gg_evidence": "西広場:ターゲットバードゴルフ、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1050kurashi/2090suidougasu/3240gesuidou/center.html",
       "confidence": "high"
     }
   ],

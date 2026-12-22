@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki.osaka.jp/kikou/shimin/sports_suishin/menu/newsports/new_sports/newsports.html",
+      "title": "ニュースポーツ紹介/茨木市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツの競技紹介のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

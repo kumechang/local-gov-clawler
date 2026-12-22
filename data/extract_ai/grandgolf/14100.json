@@ -113,6 +113,41 @@
       "relevant": false,
       "skip_reason": "イベント案内の目次。「青葉区民グラウンドゴルフ大会 参加者を募集します!」のリンク題名のみで日付・内容なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/index.html",
+      "title": "スポーツ 横浜市青葉区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/20141030173058.html",
+      "title": "青葉スポーツプラザ 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "関連ページ一覧のリンク題名に出るだけで、ページ本体はグラウンドゴルフと無関係(同じ大会はindexの行にまとめた)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/sinisikawa.html",
+      "title": "新石川スポーツ会館 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "関連ページ一覧のリンク題名に出るだけで、利用種目にグラウンドゴルフはない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/marinos30.html",
+      "title": "青葉区制30周年記念横浜F・マリノスのサッカー試合観戦招待企画 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "サッカー観戦企画(2024年)。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.hamaspo.com/search/event",
+      "title": "スポーツ関連情報検索 / 横浜スポーツ情報サイト[ハマスポ]",
+      "relevant": false,
+      "skip_reason": "検索フォームの種目選択肢に「グラウンド・ゴルフ」があるだけで、個別の施設・イベントの記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -233,6 +268,10 @@
     {
       "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/sports/index.html",
       "note": "「青葉区民グラウンドゴルフ大会 参加者を募集します!」(青葉区のイベント)のリンク題名のみ。開催日・会場等は本文に無く、行にできない。リンク先ページの取得が必要(青葉区のスポーツ関連ページ一覧にも同題名あり)"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/index.html",
+      "note": "「青葉区民グラウンドゴルフ大会 参加者を募集します!」はリンクの題名のみで、開催年・日付・会場が本文に無い(開催時期不明)"
     }
   ]
 }

@@ -78,6 +78,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.mizuno.co.jp/school/facility/shisetsu_06/",
+      "title": "原池公園 | ミズノ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/newsports/new-shokai.html",
+      "title": "ニュースポーツの紹介 堺市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具貸出と種目紹介の一覧(場所・大会・団体の記載なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://shisetsu.mizuno.jp/m-7311/aboutus",
+      "title": "施設について|原池公園 | ミズノ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/sports2.html",
+      "title": "スポーツをはじめよう! 堺市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツの一般紹介(場所・大会・団体の記載なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://shisetsu.mizuno.jp/m-7311",
+      "title": "原池公園 | ミズノ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

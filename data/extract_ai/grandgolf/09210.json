@@ -50,6 +50,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773432/",
+      "title": "須賀川地区公民館(黒羽農業構造改善センター) | 大田原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/",
+      "title": "大田原市湯津上農村環境改善センター(湯津上地区公民館) | 大田原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hidaka.lg.jp/health_welfare/10/sougouhukusi/3512.html",
+      "title": "総合福祉センター「高麗の郷」利用のご案内/日高市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -38,6 +45,17 @@
       "usage_note": "利用できる種目はグラウンドゴルフ、ゲートボール、ソフトボール、サッカーなど。利用日の3か月前から受け付け。団体登録が必要",
       "gg_evidence": "グラウンドゴルフ、ゲートボールなどの練習場として、市内2か所に運動場があり",
       "pdf_url": "https://www.city.hidaka.lg.jp/culture_sports/1/3591.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "総合福祉センター「高麗の郷」 多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "屋外。主な用途はグラウンドゴルフ、ゲートボール、臨時駐車場。事前申し込みできる施設の一覧に掲載。貸し出しは1時間単位。",
+      "gg_evidence": "多目的グラウンド | なし | 屋外 | グラウンドゴルフ、ゲートボール、臨時駐車場 | 特になし",
+      "pdf_url": "https://www.city.hidaka.lg.jp/health_welfare/10/sougouhukusi/3512.html",
       "confidence": "high"
     }
   ],

@@ -162,6 +162,48 @@
       "relevant": false,
       "skip_reason": "本文にグラウンドゴルフの記述なし(ナビの別施設名のみ。ゲートボールのみ)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/mizobe-kyouiku/kurashi/koen/mizobe/uwatoko.html",
+      "title": "鹿児島県霧島市|上床公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/chikubetsu.html",
+      "title": "鹿児島県霧島市|スポーツ施設のご案内(地区別)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/shisetsubetsu.html",
+      "title": "鹿児島県霧島市|スポーツ施設のご案内(施設別)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/kyudojo.html",
+      "title": "鹿児島県霧島市|溝辺弓道場",
+      "relevant": false,
+      "skip_reason": "弓道場のページで、グラウンドゴルフ場は案内メニューの施設名のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hisyokouhou/shisetsu/sports/index.html",
+      "title": "鹿児島県霧島市|スポーツ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/kirikan/kanko/leisure/camp.html",
+      "title": "鹿児島県霧島市|キャンプ場施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -330,6 +372,17 @@
       "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
       "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/114.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "霧島緑の村",
+      "address": "霧島市霧島田口2583-13",
+      "phone": "0995-57-0364",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "野外緑地広場。営業時間 午前8時30分から午後10時まで。休業日 火曜日(休日の場合はその翌日)及び12月29日から翌年の1月3日まで(バンガローは除く)",
+      "gg_evidence": "野外緑地広場(ゲートボール8面、グランドゴルフ、サッカー〈子ども用〉等)",
+      "pdf_url": "https://www.city-kirishima.jp/kirikan/kanko/leisure/camp.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -367,5 +420,10 @@
       "confidence": "medium"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/shisetsubetsu.html",
+      "note": "「溝辺グラウンドゴルフ場」は施設名の一覧にあるだけで、所在地等がない。上床公園のグラウンドゴルフ場と同じ施設かどうか本文から確定できない(同じ名前は施設一覧ページにも出る)"
+    }
+  ]
 }

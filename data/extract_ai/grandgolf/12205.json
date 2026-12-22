@@ -85,6 +85,27 @@
       "relevant": false,
       "skip_reason": "公園使用届の例示として一言触れるだけで、グラウンドゴルフができる場所が特定できない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100740.html",
+      "title": "令和7年度 スポーツ年表 | 館山市役所",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100630.html",
+      "title": "令和5年度 館山市スポーツ年表 | 館山市役所",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年度、GG大会は中止)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100352.html",
+      "title": "令和元年 館山市スポーツ年表 | 館山市役所",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和元年)",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -191,6 +212,10 @@
     {
       "pdf_url": "http://spowan.com/109-lesson-program-.html",
       "note": "わかしお事務局の電話は080で始まる番号のため省略(個人の連絡先の可能性)。ページには2016年・2019年の追記があり、グランドゴルフ教室の現在の開催状況・日時は本文から確認できない"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100740.html",
+      "note": "親子グラウンドゴルフ大会の開催日・会場は年表の題名のみで本文にない(令和7年度のページに掲載)"
     }
   ]
 }

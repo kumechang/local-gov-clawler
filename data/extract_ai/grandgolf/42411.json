@@ -85,6 +85,13 @@
       "relevant": false,
       "skip_reason": "2024年以前: 2013年(平成25年)の結果報告",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_kurashi.php?wcid=i00003",
+      "title": "健康・福祉 | くらしの情報 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和4年の町長杯大会の報告の見出しのみ)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

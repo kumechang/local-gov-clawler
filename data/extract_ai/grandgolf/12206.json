@@ -50,9 +50,28 @@
       "relevant": false,
       "skip_reason": "用具の貸出のみで、グラウンド・ゴルフができる場所の記述なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.kisarazu-sports.jp/egawa_athletic/",
+      "title": "オーエンススポーツフィールド(江川総合運動場) | 木更津市営体育施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "オーエンススポーツフィールド(江川総合運動場) 多目的広場",
+      "address": "〒292-0063 木更津市江川959-1",
+      "phone": "0438-41-9641",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館時間 8:30~17:00、休館日 年末年始(12月29日から1月3日)、使用料 無料。事前予約は木更津市公共施設予約システム(電話不可)、当日空きは管理棟で申込",
+      "gg_evidence": "少年野球やグラウンドゴルフで使用できる施設になります。",
+      "pdf_url": "https://www.kisarazu-sports.jp/egawa_athletic/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "木更津市スポーツ・レクリエーション大会(グラウンド・ゴルフ)",

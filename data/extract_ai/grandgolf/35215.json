@@ -57,6 +57,13 @@
       "relevant": false,
       "skip_reason": "申請事例の具体例として一言あるのみ(特定の施設なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.ssf.or.jp/thinktank/sports_life/datalist/2022/index.html",
+      "title": "スポーツライフ・データ 2022 コロナ禍を経験した「スポーツライフ」の現状と今後 - 調査・研究 - 笹川スポーツ財団",
+      "relevant": false,
+      "skip_reason": "全国調査の実施率表(周南市の施設・大会・団体の記述なし。2022年)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

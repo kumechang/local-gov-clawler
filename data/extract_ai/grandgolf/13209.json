@@ -78,6 +78,13 @@
       "relevant": false,
       "skip_reason": "競技種目メニューに名前があるだけで、グラウンドゴルフの大会・団体の記述がない",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.machida-taikyo.com/pages/3/",
+      "title": "町田市スポーツ協会概要|一般財団法人町田市スポーツ協会(公式ホームページ)",
+      "relevant": false,
+      "skip_reason": "評議員名簿の所属団体表記に「グラウンド・ゴルフ協会」とあるのみ(名簿)",
+      "doc_kind": "名簿"
     }
   ],
   "facilities": [
@@ -213,6 +220,10 @@
     {
       "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/chiikisportclub/chiiki-sportsclub.html",
       "note": "総合型の地域スポーツクラブで、グラウンドゴルフは活動種目の一つ。「主な活動場所」が複数の地名で区切りが確定できない(町田スポーツ文化ネットワークの活動場所は本文のまま)"
+    },
+    {
+      "pdf_url": "https://www.machida-taikyo.com/pages/3/",
+      "note": "評議員の所属団体に「グラウンド・ゴルフ協会」がある(町田市スポーツ協会の加盟団体と思われるが、活動場所・連絡先は本文にない)。"
     }
   ]
 }

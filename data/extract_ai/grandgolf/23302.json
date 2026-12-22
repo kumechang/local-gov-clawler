@@ -92,6 +92,20 @@
       "relevant": false,
       "skip_reason": "マレットゴルフ場。グランドゴルフ用の用具でも利用可との記述のみで、グラウンドゴルフ場とは読み取れない",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/index.html",
+      "title": "スポーツ事業/東郷町",
+      "relevant": false,
+      "skip_reason": "『グラウンドゴルフ備品贈呈式』の題名のみで、大会・教室・施設・団体の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.togo-tis.co.jp/institution_cat/lending-togo-gym-outdoor/",
+      "title": "屋外の貸出施設 | 東郷町施設サービス株式会社",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

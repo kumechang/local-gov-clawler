@@ -49,6 +49,34 @@
       "title": "令和7年度施設利用予約状況【福田運動場(野球場)】 (PDF 35.3 KB)",
       "relevant": true,
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/shisetsu/kouen/1001068.html",
+      "title": "総合公園|野田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/shisetsu/kouen/1050211.html",
+      "title": "野田市営関宿スポーツパーク|野田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.sekiyado-sogopark.com/",
+      "title": "ピックルボールのご利用ご案内 - sekiyado-sogokouen ページ!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.noda.chiba.jp/kurashi/oshirase/kyoikubunka/1050189.html",
+      "title": "関宿スポーツパークが4月1日から供用開始|野田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -74,6 +102,39 @@
       "gg_evidence": "グラウンドゴルフ場(16ホール)、フットサル場(1面)、ゲートボールコートなどの施設",
       "pdf_url": "https://www.city.noda.chiba.jp/shisetsu/kouen/1001069.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "芝生広場(野田市総合公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 9時から18時まで、定休日 火曜日(祝日の場合は翌日)・年末年始、利用料 無料、利用申込は「利用申し込みについて」を参照",
+      "gg_evidence": "体育館脇にあります。グラウンド・ゴルフなどが行えます。",
+      "pdf_url": "https://www.city.noda.chiba.jp/shisetsu/kouen/1001068.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "野田市営関宿スポーツパーク 多目的グラウンド",
+      "address": "〒270-0221 野田市古布内1943番地2",
+      "phone": "04-7198-8500",
+      "inquiry_dept": "関宿パーク MOPS(関宿総合公園)",
+      "inquiry_phone": "04-7198-8500",
+      "usage_note": "利用時間 8時30分から18時まで、休場日 年末年始、利用料 無料。土日祝日(終日)・平日午前は予約制、平日午後は一般開放。令和8年4月1日供用開始",
+      "gg_evidence": "少年野球、ソフトボール、少年サッカー、フットサル、グラウンドゴルフ等に利用できるほか、バスケットゴール(ジュニア用)も1台設置しています。",
+      "pdf_url": "https://www.city.noda.chiba.jp/shisetsu/kouen/1050211.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "関宿総合公園 グラウンドゴルフ場(館外施設)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "関宿総合公園",
+      "inquiry_phone": "04-7198-8500",
+      "usage_note": "",
+      "gg_evidence": "(グラウンドゴルフ場・フットサル場・関宿ふれあい広場・関宿みんなのスポーツの広場・市営関宿少年野球場)",
+      "pdf_url": "https://www.sekiyado-sogopark.com/",
+      "confidence": "medium"
     }
   ],
   "events": [

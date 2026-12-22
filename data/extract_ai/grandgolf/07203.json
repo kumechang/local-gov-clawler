@@ -106,6 +106,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50255.html",
+      "title": "三穂田スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50241.html",
+      "title": "多田野運動広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/57535.html",
+      "title": "日和田スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/sdgs/list/goal03/",
+      "title": "3 すべての人に健康と福祉を - SDGsでさがす - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -218,6 +246,39 @@
       "gg_evidence": "サッカー1面\nグラウンドゴルフ 等",
       "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50436.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "三穂田スポーツ広場",
+      "address": "〒963-0128郡山市三穂田町駒屋字赤場40番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで。冬期閉場12月1日から3月31日まで。使用料 無料。夜間照明設備 30分につき500円。予約はスポーツ振興課・三穂田公民館窓口",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50255.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "多田野運動広場",
+      "address": "〒963-0213郡山市逢瀬町多田野字柳河原100番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後6時まで。冬期閉場12月1日から3月31日まで。使用料 無料。申請はスポーツ振興課・逢瀬公民館",
+      "gg_evidence": "グラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50241.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "日和田スポーツ広場",
+      "address": "〒963-0534郡山市日和田町字菖蒲池52番地の13",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで。冬期閉場12月1日から3月31日まで。使用料 無料。夜間照明設備 30分につき500円(令和8年9月からQRコード式)。令和8(2026)年9月7日から利用再開。申請はスポーツ振興課・日和田公民館窓口",
+      "gg_evidence": "グラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/57535.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -283,8 +344,53 @@
       "pdf_url": "https://www.city.koriyama.lg.jp/site/manabi/117914.html",
       "confidence": "high",
       "note": "開催報告。グラウンド・ゴルフは23名参加"
+    },
+    {
+      "event_name": "第46回郡山市老人クラブ連合会グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "郡山市老人クラブ連合会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年11月5日更新第46回郡山市老人クラブ連合会グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.koriyama.lg.jp/sdgs/list/goal03/",
+      "confidence": "low"
+    },
+    {
+      "event_name": "第45回郡山市老人クラブ連合会グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "郡山市老人クラブ連合会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年6月29日更新第45回郡山市老人クラブ連合会グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.koriyama.lg.jp/sdgs/list/goal03/",
+      "confidence": "low"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/sdgs/list/goal03/",
+      "note": "第45回・第46回グラウンド・ゴルフ大会は一覧の題名と更新日だけで、開催日・会場が確定できない(更新日は開催日ではない)。第46回が第45回の後の更新になっている理由も不明"
+    }
+  ]
 }

@@ -140,6 +140,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/sc/s/sh/c/index.html",
+      "title": "スポーツ関連施設/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/sc/s/sh/index.html",
+      "title": "スポーツ関連施設/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/sc/s/p/s/sk/60909.html",
+      "title": "スポーツ振興くじ助成事業一覧 スポーツ課/大津市",
+      "relevant": false,
+      "skip_reason": "助成事業一覧(補助金)で、施設の利用情報ではない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

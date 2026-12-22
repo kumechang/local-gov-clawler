@@ -36,6 +36,13 @@
       "relevant": false,
       "skip_reason": "用具貸出の案内。グラウンドゴルフはルールPDFのリンク題名のみ(場所・大会・団体の記述なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://kowaki-park.com/index.html",
+      "title": "小脇公園|常滑市の体験型自然公園・海のみえるふるさと体験農園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

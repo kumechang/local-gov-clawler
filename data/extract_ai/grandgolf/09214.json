@@ -85,6 +85,20 @@
       "relevant": false,
       "skip_reason": "個人の出場実績の名簿で、会場なし",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p005412.html",
+      "title": "サトケン presents 第22回さくら市民体育祭を開催しました! | さくら市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000247/p003258.html",
+      "title": "スポーツ教室一覧(令和8年度) | さくら市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -154,6 +168,46 @@
       "evidence": "グラウンド・ゴルフ結果(令和7年9月21日(日曜日))",
       "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p004710.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ大会(第22回さくら市民体育祭 夏季球技大会)",
+      "event_kind": "大会",
+      "date_text": "9月13日(掲載日 令和8年9月17日)",
+      "date_start": "2026-09-13",
+      "date_end": "2026-09-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ振興課 生涯スポーツ係",
+      "contact_phone": "028-682-8888",
+      "evidence": "グラウンド・ゴルフ大会(9月13日)",
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p005412.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "スポーツ教室(グラウンド・ゴルフ)令和8年度",
+      "event_kind": "教室",
+      "date_text": "令和8年度",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "参加申込みは、教室開催時に会場で受付します。",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ振興課",
+      "contact_phone": "028-682-8888",
+      "evidence": "空手道、ゲートボール、グラウンド・ゴルフ、太極拳、体操",
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000247/p003258.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -165,6 +219,10 @@
     {
       "pdf_url": "https://www.city.tochigi-sakura.lg.jp/manage/contents/upload/63e225723405e.pdf",
       "note": "優秀選手名簿に『さくら市グラウンド・ゴルフ協会氏家支部』『喜連川支部』の名があるが、活動場所・日の記載がなく団体行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000247/p003258.html",
+      "note": "教室の開催日・会場・団体名は別紙PDFにあり本文にないため空欄"
     }
   ]
 }

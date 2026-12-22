@@ -14,6 +14,13 @@
       "title": "サウンディング型市場調査 実施要領",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumiyama.lg.jp/0000000253.html",
+      "title": "久御山まなび教室 | 久御山町ホームページ",
+      "relevant": false,
+      "skip_reason": "子ども向け教室の活動例にグラウンドゴルフが並ぶだけ(グラウンドゴルフの行事ではない)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
