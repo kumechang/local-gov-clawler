@@ -113,6 +113,13 @@
       "relevant": false,
       "doc_kind": "大会要項",
       "skip_reason": "国スポ公開競技(蟻尾山公園・9月21日・22日)の日程だが、年の記載が無く令和6年(2024年)の過去の大会(隣の様式の令和6年・曜日から)"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/main/21850.html",
+      "title": "令和9年度社会体育施設利用調査 | 鹿島市[佐賀県]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -500,6 +507,10 @@
     {
       "pdf_url": "https://www.city.saga-kashima.lg.jp/site_files/file/syougai/kokuspo/ggnittei.pdf",
       "note": "蟻尾山公園の9月21日(土)・22日(日)のGG日程。年の記載が無く、曜日と同じ組の資料から2024年(期間外)と読めるため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.saga-kashima.lg.jp/main/21850.html",
+      "note": "施設利用調査のページで、グラウンド・ゴルフ場は調査対象外という注記のみ。施設名の存在だけを根拠にした行"
     }
   ]
 }

@@ -14,6 +14,13 @@
       "title": "体育施設利用許可申請書及び誓約書",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.hodatsushimizu.jp/gyosei/kanko_bunka_supotsu/sports/1999.html",
+      "title": "指定管理者による体育施設等の管理/宝達志水町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -47,6 +54,10 @@
     {
       "pdf_url": "https://www.hodatsushimizu.jp/material/files/group/15/0000021364.pdf",
       "note": "申請書様式で、グラウンドゴルフ場の所在地・料金・利用時間は本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.hodatsushimizu.jp/gyosei/kanko_bunka_supotsu/sports/1999.html",
+      "note": "住所は『同上』を一覧の(1)(今浜イ4番地1)までたどって補った。ページは2022年3月更新で指定管理期間は3年間(現在も同じかは不明)"
     }
   ]
 }

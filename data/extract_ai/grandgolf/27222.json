@@ -518,6 +518,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/kokyo_sports/index.html",
+      "title": "公共スポーツ施設/羽曳野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.habikino.lg.jp/kurashi/shisetsuannai/9626.html",
+      "title": "公共スポーツ施設/羽曳野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

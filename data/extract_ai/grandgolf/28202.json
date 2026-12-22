@@ -71,6 +71,34 @@
       "relevant": false,
       "skip_reason": "施設誘致への意見と市の回答。多目的広場の活動例としてグラウンドゴルフが挙がるだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/1030189.html",
+      "title": "ニュースポーツ用具貸出|尼崎市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内のみで、場所・大会・団体の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/107ivento/index.html",
+      "title": "イベント・お知らせ|尼崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/107ivento/1017923.html",
+      "title": "2026スポーツのまち尼崎フェスティバル|尼崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029711/1013152.html",
+      "title": "尼崎市体育協会|尼崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -209,9 +237,61 @@
       "evidence": "3.第3期",
       "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ月例大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ月例大会",
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/107ivento/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ体験(2026スポーツのまち尼崎フェスティバル)",
+      "event_kind": "体験会",
+      "date_text": "2026年10月12日(月曜日) 午前10時 から 午後3時 まで",
+      "date_start": "2026-10-12",
+      "date_end": "2026-10-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "尼崎市記念公園施設 他",
+      "organizer": "尼崎市、尼崎市教育委員会、公益財団法人尼崎市スポーツ振興事業団",
+      "target": "一般",
+      "fee": "",
+      "entry": "自由参加の種目(時間内は自由に参加できます)",
+      "deadline": "",
+      "contact_dept": "公益財団法人尼崎市スポーツ振興事業団",
+      "contact_phone": "06-6489-2027",
+      "evidence": "グラウンド・ゴルフ体験",
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/107ivento/1017923.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "ニュースポーツ(フリーテニス・グラウンド・ゴルフ)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ニュースポーツ(フリーテニス・グラウンド・ゴルフ)",
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029711/1013152.html",
+      "confidence": "low"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html",
@@ -220,6 +300,18 @@
     {
       "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/1014192/index.html",
       "note": "市民スポーツ祭・体協会長杯・マスターズのグラウンド・ゴルフは種目名のみで日付・会場が本文にない(大会予定表は別PDF)"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/107ivento/1017923.html",
+      "note": "開催場所『尼崎市記念公園施設 他』はフェスティバル全体の場所で、グラウンド・ゴルフ体験の会場が同じと確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029711/1013152.html",
+      "note": "体育協会の加盟団体はニュースポーツ(フリーテニス・グラウンド・ゴルフ)として1項目。グラウンド・ゴルフ単独の協会名は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/1030189.html",
+      "note": "地区体育館・スポーツ推進課でグラウンド・ゴルフ用具を貸し出す記載はあるが、競技ができる場所の記載ではないため行にしない"
     }
   ]
 }

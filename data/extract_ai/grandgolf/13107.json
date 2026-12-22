@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://sumida-sports.gr.jp/event-search",
+      "title": "イベント・教室検索|すみスポ",
+      "relevant": false,
+      "skip_reason": "検索フォームのスポーツ種目の選択肢に名前があるだけで、グラウンドゴルフの大会・施設・団体の記述がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.sumida.lg.jp/kurashi/sports/shinkou/chottano.html",
+      "title": "区民健康教室「ちょっと楽しいスポーツ教室」",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -24,7 +38,33 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "区民健康教室「ちょっと楽しいスポーツ教室」",
+      "event_kind": "教室",
+      "date_text": "月に1回から2回程度で、土曜日の午後2時から4時まで(年間15回程度)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "北部会場 第四吾嬬小学校 (墨田区京島3-64-9)、南部会場 外手小学校 (墨田区本所2-1-16)、合同教室 錦糸公園野球場・フクシ・エンタープライズ墨田フィールド",
+      "organizer": "",
+      "target": "区内在住、在勤又は在学の満18歳以上の方",
+      "fee": "64歳以下 年間4,350円、65歳以上 年間3,550円",
+      "entry": "毎年3月中旬から下旬にかけて参加者を募集。定員 各会場40名まで(超えた場合は抽選)",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課スポーツ振興担当",
+      "contact_phone": "03-5608-6312",
+      "evidence": "ビーチボールバレー、バドミントン、ラージボール卓球、ミニテニス、グラウンド・ゴルフなどのスポーツを年間15回程度で開催しています。",
+      "pdf_url": "https://www.city.sumida.lg.jp/kurashi/sports/shinkou/chottano.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sumida.lg.jp/kurashi/sports/shinkou/chottano.html",
+      "note": "複数競技の教室で、どの会場・どの回でグラウンド・ゴルフを行うか、開催年度・日付が本文から確定できない(日付不明、会場は教室全体のもの)"
+    }
+  ]
 }

@@ -36,9 +36,190 @@
       "relevant": false,
       "skip_reason": "GG用具などの貸出案内のみで、施設・大会・団体の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50244.html",
+      "title": "白岩運動広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50254.html",
+      "title": "安積スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50435.html",
+      "title": "片平スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/57546.html",
+      "title": "富久山スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/58264.html",
+      "title": "湖南スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/58269.html",
+      "title": "中田スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50433.html",
+      "title": "逢瀬スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50238.html",
+      "title": "丸守少年運動広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/58266.html",
+      "title": "田村スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50436.html",
+      "title": "喜久田スポーツ広場 - 郡山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "白岩運動広場",
+      "address": "郡山市白岩町字堺之内18番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後6時まで/冬期閉場12月1日から3月31日まで/使用料 無料/施設に設置してある使用報告書に記入し、利用",
+      "gg_evidence": "グラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50244.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "安積スポーツ広場",
+      "address": "郡山市安積町成田字北山崎25番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(安積公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後6時まで(例外として午前5時から午前9時まで利用可)/冬期閉場12月1日から3月31日まで/使用料 無料/申請はスポーツ振興課・安積公民館窓口(安積公民館 024-945-6466)",
+      "gg_evidence": "ゲートボール\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50254.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "片平スポーツ広場",
+      "address": "郡山市片平町字小林1番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(片平公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後6時まで(例外として午前5時から午前9時まで利用可)/冬期閉場12月1日から3月31日まで/使用料 無料/設備使用料 夜間照明整備 30分につき500円/申請はスポーツ振興課・片平公民館(024-951-5730)",
+      "gg_evidence": "サッカー2面\nグラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50435.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "富久山スポーツ広場",
+      "address": "郡山市富久山町福原字古舘6番地の1",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(富久山公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで(例外として午前5時から午前9時まで利用可)/冬期閉場12月1日から3月31日まで/使用料 無料/設備使用料 夜間照明設備 30分につき500円/申請はスポーツ振興課・富久山公民館(024-925-1500)",
+      "gg_evidence": "サッカー1面\nグラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/57546.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "湖南スポーツ広場",
+      "address": "郡山市湖南町三代字西ノ内200番地の1",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(湖南公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで(例外として午前5時から午前9時まで利用可)/冬期閉場12月1日から3月31日まで/使用料 無料/設備使用料 夜間照明設備 30分につき500円/申請はスポーツ振興課・湖南公民館(024-983-2543)",
+      "gg_evidence": "サッカー1面\nグラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/58264.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中田スポーツ広場",
+      "address": "郡山市中田町下枝字沢目木227番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(中田公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで(例外として午前5時から午前9時まで利用可)/12月1日から3月31日まで(冬季閉場)/使用料 無料/設備使用料 夜間照明設備 30分につき500円/申請はスポーツ振興課・中田公民館(024-973-2951)",
+      "gg_evidence": "ソフトボール2面\nグラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/58269.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "逢瀬スポーツ広場",
+      "address": "郡山市逢瀬町多田野字竹柄沢1番地の1",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(逢瀬公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで(例外として午前5時から午前9時まで利用可)/冬期閉場12月1日から3月31日まで/使用料 無料/設備使用料 夜間照明設備 30分につき500円/申請はスポーツ振興課・逢瀬公民館(024-957-2417)",
+      "gg_evidence": "サッカー1面\nグラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50433.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "丸守少年運動広場",
+      "address": "郡山市熱海町安子島字輪ノ内1番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後6時まで(例外として午前5時から午前9時まで利用可)/冬期閉場12月1日から3月31日まで/使用料 無料/施設に設置してある使用報告書に記入し、利用",
+      "gg_evidence": "グラウンドゴルフ、ゲートボール等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50238.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "田村スポーツ広場",
+      "address": "郡山市田村町守山字権現坦内1番地の5",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(田村公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで(例外として午前5時から午前9時まで利用可)/12月1日から3月31日まで(冬季閉場)/使用料 無料/設備使用料 夜間照明設備 30分につき500円/申請はスポーツ振興課・田村公民館(024-955-3842)",
+      "gg_evidence": "ソフトボール4面\nグラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/58266.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "喜久田スポーツ広場",
+      "address": "郡山市喜久田町堀之内字下河原22番地の3",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課(喜久田公民館窓口でも申請可)",
+      "inquiry_phone": "024-924-3441",
+      "usage_note": "開場時間 午前9時から午後9時まで(例外として午前5時から午前9時まで利用可)/冬期閉場12月1日から3月31日まで/使用料 無料/設備使用料 夜間照明設備 30分につき500円/申請はスポーツ振興課・喜久田公民館(024-959-2205)",
+      "gg_evidence": "サッカー1面\nグラウンドゴルフ 等",
+      "pdf_url": "https://www.city.koriyama.lg.jp/soshiki/44/50436.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第45回郡山市老人クラブ連合会グラウンド・ゴルフ大会",

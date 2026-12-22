@@ -50,6 +50,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/marathon/1906",
+      "title": "第47回全国花笠マラソン大会 | 尾花沢市",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年)のマラソン大会要項。グラウンドゴルフの行事ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/marathon/624",
+      "title": "徳良湖築堤100周年記念事業 第46回全国花笠マラソン大会 | 尾花沢市",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和4年)のマラソン大会要項。グラウンドゴルフの行事ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/marathon/2759",
+      "title": "第48回全国花笠マラソン大会 | 尾花沢市",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年)のマラソン大会要項。グラウンドゴルフの行事ではない",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/marathon/3411",
+      "title": "第49回全国花笠マラソン大会 | 尾花沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/marathon/4118",
+      "title": "第50回全国花笠マラソン大会 結果と感謝とお詫び | 尾花沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -97,6 +132,10 @@
     {
       "pdf_url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/3001",
       "note": "グラウンド・ゴルフの実施日・会場は「競技団体毎に別に定める」とあり本文にない。申込締切(令和8年6月26日)は競技団体が実施計画書を出す期限で、参加者の締切ではないため deadline は空にした。fiscal_yearは申込締切の令和8年からの推定"
+    },
+    {
+      "pdf_url": "https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/marathon/4118",
+      "note": "マラソン大会の発着地点の名称にのみ「花笠グランドゴルフ場」が出る。グラウンドゴルフの実施・所在地・利用方法は本文に無い"
     }
   ]
 }

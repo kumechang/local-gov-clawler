@@ -8,15 +8,47 @@
       "relevant": false,
       "doc_kind": "料金表",
       "skip_reason": "表が崩れて、GG(コード625)と対応する施設列が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki.osaka.jp/kikou/shimin/sports_suishin/menu/newsports/sports_suishin_committee_member/1408086495665.html",
+      "title": "スポーツ推進委員とは?/茨木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "市内公民館で行われている講座・講習等(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "市内公民館",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "各公民館までお問い合わせ",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課",
+      "contact_phone": "072-620-1608",
+      "evidence": "グラウンドゴルフ | ゲートボール | ゴルフ | ファミリーバドミントン",
+      "pdf_url": "https://www.city.ibaraki.osaka.jp/kikou/shimin/sports_suishin/menu/newsports/sports_suishin_committee_member/1408086495665.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.ibaraki.osaka.jp/material/files/group/84/riyousyumoku.pdf",
       "note": "利用種目表。グラウンドゴルフ625の●が15個あるが、どの施設の列か本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ibaraki.osaka.jp/kikou/shimin/sports_suishin/menu/newsports/sports_suishin_committee_member/1408086495665.html",
+      "note": "公民館講座の種目一覧にグラウンドゴルフが並ぶのみで、開催日・会場の公民館名が分からない(更新日2021年)"
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "24324",
+  "municipality_name": "東員町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.toin.lg.jp/bunka_sports/koen/2481.html",
+      "title": "笹尾中央公園/東員町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "笹尾中央公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "東員町 建設課",
+      "inquiry_phone": "0594-86-2809",
+      "usage_note": "トイレ有り。駐車場は公園の南西側",
+      "gg_evidence": "滑り台、ブランコ、鉄棒などの遊具があり、グランドではサッカー、グランドゴルフなどが楽しめます。",
+      "pdf_url": "https://www.town.toin.lg.jp/bunka_sports/koen/2481.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

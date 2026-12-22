@@ -33,6 +33,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/kankou/kankou_spot/asobu/sougou_undoukouen.html",
+      "title": "奈義町/総合運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

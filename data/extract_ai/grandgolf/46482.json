@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.higashikushira.com/categories/bunya/kankoubunka/kankoujouhou/",
+      "title": "観光情報(観光・イベント) | 東串良町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -32,8 +39,33 @@
       "pdf_url": "https://www.higashikushira.com/docs/2025061800015/",
       "confidence": "medium",
       "note": "令和7年。延期後の日付を採用"
+    },
+    {
+      "event_name": "マルマリンカップ(グラウンドゴルフ)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "企画課",
+      "contact_phone": "",
+      "evidence": "マルマリンカップ(グラウンドゴルフ)開催について(2025年08月12日 企画課)",
+      "pdf_url": "https://www.higashikushira.com/categories/bunya/kankoubunka/kankoujouhou/",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.higashikushira.com/categories/bunya/kankoubunka/kankoujouhou/",
+      "note": "新着情報の見出しのみで、開催日・会場は本文にない(2025年08月12日は掲載日)"
+    }
+  ]
 }

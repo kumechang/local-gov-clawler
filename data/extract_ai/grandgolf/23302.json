@@ -64,6 +64,34 @@
       "relevant": false,
       "skip_reason": "総合型クラブの紹介で、グラウンドゴルフは人気種目として一言触れるのみ(グラウンドゴルフの団体・教室の記述ではない)",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5576.html",
+      "title": "町民運動広場/東郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5577.html",
+      "title": "愛知池運動公園/東郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/shogaigakushuka/gyomuannai/2/1/index.html",
+      "title": "スポーツ施設/東郷町",
+      "relevant": false,
+      "skip_reason": "施設・お知らせの目次。「ホールインワン基金グラウンドゴルフ備品贈呈式」のリンク題名のみで日付・内容なし",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/shizen_koen_seibutsu/koen/5988.html",
+      "title": "境川マレットゴルフ場/東郷町",
+      "relevant": false,
+      "skip_reason": "マレットゴルフ場。グランドゴルフ用の用具でも利用可との記述のみで、グラウンドゴルフ場とは読み取れない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -202,6 +230,18 @@
     {
       "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
       "note": "『春木中学校 諸輪中学校』の行は列数が少なく、運動場の開放種目が書かれているか確定できないため行にしなかった"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/soshikikarasagasu/shogaigakushuka/gyomuannai/2/1/index.html",
+      "note": "「ホールインワン基金グラウンドゴルフ備品贈呈式」のリンク題名のみ。日付・内容は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/shizen_koen_seibutsu/koen/5988.html",
+      "note": "境川マレットゴルフ場: 「グランドゴルフ用の用具でも利用いただけます」とあるが、マレットゴルフ場でありグラウンドゴルフ施設かは確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5577.html",
+      "note": "愛知池運動公園の所在地・問合せ先は抜粋の範囲に無く空にした"
     }
   ]
 }

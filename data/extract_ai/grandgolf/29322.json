@@ -1,0 +1,29 @@
+{
+  "municipality_code": "29322",
+  "municipality_name": "山添村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.yamazoe.nara.jp/life/shisetsu/spocen",
+      "title": "山添村総合スポーツセンター | 山添村 | 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "山添村総合スポーツセンター グラウンド・ゴルフコース",
+      "address": "〒630-2344 奈良県山辺郡山添村大字大西69番地",
+      "phone": "",
+      "inquiry_dept": "山辺高等学校山添分校",
+      "inquiry_phone": "0743-85-0214",
+      "usage_note": "利用時間 午前9時〜午後10時。休館日 毎年12月29日〜1月3日。料金(1時間あたり)使用料300円・照明料200円、全天候型。",
+      "gg_evidence": "グラウンド・ゴルフコース | 300円 | 200円 | 全天候型",
+      "pdf_url": "https://www.vill.yamazoe.nara.jp/life/shisetsu/spocen",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

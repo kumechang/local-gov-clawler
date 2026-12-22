@@ -1,0 +1,58 @@
+{
+  "municipality_code": "40223",
+  "municipality_name": "古賀市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.koga.fukuoka.jp/mayor/002.php",
+      "title": "市長のスケジュール| ようこそ市長室へ| 古賀市オフィシャルページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第1回古賀市民オープングラウンド・ゴルフ記念交歓大会",
+      "event_kind": "交流会",
+      "date_text": "13 (日)(令和8年12月の予定)",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "13 (日) | 第1回古賀市民オープングラウンド・ゴルフ記念交歓大会",
+      "pdf_url": "https://www.city.koga.fukuoka.jp/mayor/002.php",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "古賀市スポーツ協会グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "12 (木)(11月の予定)",
+      "date_start": "2026-11-12",
+      "date_end": "2026-11-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "12 (木) | 古賀市スポーツ協会グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.koga.fukuoka.jp/mayor/002.php",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

@@ -92,6 +92,20 @@
       "relevant": false,
       "doc_kind": "料金表",
       "skip_reason": "令和元年10月改定の料金表。GGの個人利用の予約方法の注記のみで、GGができる施設名と対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7498.html",
+      "title": "下垂木多目的広場「ゆうゆうパーク」 - 掛川市 くらし・行政情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/kakekko/docs/303834.html",
+      "title": "放課後子ども教室について - 掛川市 くらし・行政情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -105,9 +119,63 @@
       "gg_evidence": "グラウンドゴルフ場 天然芝コート 2面(全32ホール・築山8カ所あり)",
       "pdf_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/9384.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "掛川市下垂木多目的広場「ゆうゆうパーク」",
+      "address": "〒436-0222 静岡県掛川市下垂木2243番地の1",
+      "phone": "0537-22-5553",
+      "inquiry_dept": "さんりーな事務所(利用受付)",
+      "inquiry_phone": "0537-22-5553",
+      "usage_note": "芝生広場8,269平方メートル(サッカー1面、またはグラウンドゴルフ2面)。利用時間 芝生広場・ランニングコース 午前8時30分から午後5時。休場日 月曜日と火曜日の終日、および金曜日の午後。予約はファックス・メール・来館等",
+      "gg_evidence": "広場の整備形態上、サッカー、グラウンドゴルフ、ゲートボールの使用に適した施設となっています。",
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/gyosei/docs/7498.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "冀北学園放課後子ども教室 グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "冀北学園放課後子ども教室",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "冀北学園放課後子ども教室では、小学校や地区センターを使い、グラウンドゴルフ教室や、",
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/kakekko/docs/303834.html",
+      "confidence": "medium",
+      "note": "実施日・場所(小学校か地区センターか)は本文にない"
+    },
+    {
+      "event_name": "若つつじ学園放課後子ども教室 グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "小学校",
+      "organizer": "若つつじ学園放課後子ども教室",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "若つつじ学園放課後子ども教室では、小学校を使い、グラウンドゴルフ教室や解体教室、フーバ教室等",
+      "pdf_url": "https://www.city.kakegawa.shizuoka.jp/kakekko/docs/303834.html",
+      "confidence": "medium",
+      "note": "実施日は本文にない"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

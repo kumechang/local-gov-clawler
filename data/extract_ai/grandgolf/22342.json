@@ -43,6 +43,13 @@
       "relevant": false,
       "skip_reason": "評価調書で中止大会として触れるだけ。過去資料",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://sports-nagaizumi.com/tournament-information/",
+      "title": "大会情報 | NPO法人 長泉町スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],

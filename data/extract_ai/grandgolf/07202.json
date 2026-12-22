@@ -8,10 +8,34 @@
       "relevant": false,
       "skip_reason": "ニュースポーツ用具の貸出一覧(グランドゴルフ用具の貸出のみ)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2015062600028/",
+      "title": "会津若松市スポーツ協会 | 会津若松市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "会津若松市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "33 | 会津若松市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2015062600028/",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2015062600028/",
+      "note": "会津若松市スポーツ協会の加盟団体一覧の1行のみ。連絡先は協会事務局のもので、グラウンド・ゴルフ協会専用ではないため空にした。"
+    }
+  ]
 }

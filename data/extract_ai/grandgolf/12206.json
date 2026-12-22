@@ -15,10 +15,86 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "様式の記入例のみ"
+    },
+    {
+      "pdf_url": "https://www.city.kisarazu.lg.jp/kanko_bunka_sports/sports/sportsshinko/5280.html",
+      "title": "スポーツ・レクリエーションの振興/木更津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kisarazu.lg.jp/soshiki/kenkokodomo/sportsshinko/1/1330.html",
+      "title": "スポーツ・レクリエーションの振興/木更津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kisarazu.lg.jp/soshiki/kankyo/kankyoseisaku/1/14407.html",
+      "title": "木更津市エコイベント開催指針/木更津市",
+      "relevant": false,
+      "skip_reason": "エコイベント指針。認定イベント一覧に大会名が並ぶのみ(日付・場所の記述なし)",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.kisarazu.lg.jp/kanko_bunka_sports/sports/sportsshinko/5281.html",
+      "title": "スポーツ用具の貸出/木更津市",
+      "relevant": false,
+      "skip_reason": "用具の貸出のみで、グラウンド・ゴルフができる場所の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kisarazu.lg.jp/soshiki/kenkokodomo/sportsshinko/1/1331.html",
+      "title": "スポーツ用具の貸出/木更津市",
+      "relevant": false,
+      "skip_reason": "用具の貸出のみで、グラウンド・ゴルフができる場所の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "木更津市スポーツ・レクリエーション大会(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "5月 23日(土曜日)",
+      "date_start": "2026-05-23",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "健康づくり部スポーツ振興課",
+      "contact_phone": "0438-23-5328",
+      "evidence": "23日(土曜日) 木更津市スポーツ・レクリエーション大会(グラウンド・ゴルフ)",
+      "pdf_url": "https://www.city.kisarazu.lg.jp/kanko_bunka_sports/sports/sportsshinko/5280.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "君津地区スポーツ・レクリエーション祭",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月 25日(日曜日)",
+      "date_start": "2026-10-25",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "健康づくり部スポーツ振興課",
+      "contact_phone": "0438-23-5328",
+      "evidence": "25日(日曜日) 君津地区スポーツ・レクリエーション祭\n(ボッチャ、モルック、グラウンド・ゴルフ)",
+      "pdf_url": "https://www.city.kisarazu.lg.jp/kanko_bunka_sports/sports/sportsshinko/5280.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

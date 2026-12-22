@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://www.town.kagoshima-osaki.lg.jp/kh_shougaisports/kyoiku-bunka/shiyoryo/taikukan.html",
+      "title": "体育施設・総合体育館|鹿児島県大崎町",
+      "relevant": false,
+      "skip_reason": "用具の貸出一覧にグラウンドゴルフ用具があるのみで、グラウンドゴルフができる場所・大会・団体の記述ではない",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [],

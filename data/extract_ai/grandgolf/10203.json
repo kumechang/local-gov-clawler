@@ -29,6 +29,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/kurashi/sports/1006428/1000847.html",
+      "title": "令和8年度桐生市長杯スポーツ交流大会|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/kouen/1004601.html",
+      "title": "公園の使用・申請|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/kurashi/sports/1006428/1010020.html",
+      "title": "桐生市民体育大会|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/1005117.html",
+      "title": "新里サッカー場 施設案内|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/taiiku/1002873.html",
+      "title": "黒保根運動公園 施設案内|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/kouen/index.html",
+      "title": "公園・緑地に関する施設|桐生市ホームページ",
+      "relevant": false,
+      "skip_reason": "リンク集の見出し(用具貸出のリンク名)のみで、場所・大会・団体の詳細なし",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/kouen/index.html",
+      "title": "公園内スポーツ施設|桐生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -155,7 +204,48 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第25回桐生市長杯スポーツ交流大会(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "5月20日(令和8年度)",
+      "date_start": "2026-05-20",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "桐生ガススポーツセンター",
+      "organizer": "桐生グラウンド・ゴルフ協会(主管団体)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民生活部 スポーツ・文化振興課 スポーツ振興担当",
+      "contact_phone": "0277-32-3895",
+      "evidence": "グラウンド・ゴルフ | 5月20日 | 桐生ガススポーツセンター | 桐生グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.kiryu.lg.jp/kurashi/sports/1006428/1000847.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第79回桐生市民体育大会(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "9月24日(木曜日)(令和8年8月1日現在の競技日程)",
+      "date_start": "2026-09-24",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ユーユー広場",
+      "organizer": "桐生市・公益財団法人桐生市スポーツ文化事業団(主催)、各競技団体(主管)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ・文化振興課スポーツ振興担当",
+      "contact_phone": "0277-32-3895",
+      "evidence": "グラウンド・ゴルフ | 9月24日(木曜日) | ユーユー広場",
+      "pdf_url": "https://www.city.kiryu.lg.jp/kurashi/sports/1006428/1010020.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [
     {
       "org_name": "昭和グラウンドゴルフ愛好会",
@@ -167,6 +257,18 @@
       "evidence": "27 昭和グラウンドゴルフ愛好会 グラウンドゴルフ 毎週 火・金 8:30~11:00 〇",
       "pdf_url": "https://www.city.kiryu.lg.jp/_res/projects/default_project/_page_/001/001/082/r8showasaakuru.pdf",
       "confidence": "high"
+    },
+    {
+      "org_name": "桐生グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "市民生活部 スポーツ・文化振興課 スポーツ振興担当",
+      "contact_phone": "0277-32-3895",
+      "evidence": "グラウンド・ゴルフ | 5月20日 | 桐生ガススポーツセンター | 桐生グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.kiryu.lg.jp/kurashi/sports/1006428/1000847.html",
+      "confidence": "medium",
+      "note": "第25回桐生市長杯スポーツ交流大会グラウンド・ゴルフの主管団体"
     }
   ],
   "unsure": [
@@ -177,6 +279,10 @@
     {
       "pdf_url": "https://www.city.kiryu.lg.jp/_res/projects/default_project/_page_/001/001/082/r8showasaakuru.pdf",
       "note": "昭和公民館加盟サークルだが、活動場所(会場)の記載は一覧になく空にした"
+    },
+    {
+      "pdf_url": "https://www.city.kiryu.lg.jp/shisetsu/sports/kouen/index.html",
+      "note": "「さくら遊園(グラウンドゴルフ場) 施設案内」の見出しのみ。さくら遊園(グラウンドゴルフ場)の行は公園の使用・申請ページの表を根拠に1行にまとめた"
     }
   ]
 }

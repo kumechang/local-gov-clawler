@@ -29,6 +29,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/soshiki/sports_bunka/sports/gyomu/sports_shisetsu/index.html",
+      "title": "スポーツ施設(利用)案内/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/1447731254392.html",
+      "title": "巨石の森公園多目的広場/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254392.html",
+      "title": "巨石の森公園多目的広場/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(代表URLの行にまとめた)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/sportsclub/1447731269096.html",
+      "title": "藤枝市内の総合型地域スポーツクラブ/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/index.html",
+      "title": "施設案内/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/1447731254280.html",
+      "title": "生涯学習センターグラウンド/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254280.html",
+      "title": "生涯学習センターグラウンド/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(代表URLの行にまとめた)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -77,10 +126,44 @@
       "gg_evidence": "陸上競技場 線 グラウンドゴルフ場",
       "pdf_url": "https://www.city.fujieda.shizuoka.jp/material/files/group/114/haichi.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "巨石の森公園多目的広場",
+      "address": "〒421-1122 藤枝市岡部町子持坂143-1",
+      "phone": "054-643-3487",
+      "inquiry_dept": "花と緑の課",
+      "inquiry_phone": "054-643-3487",
+      "usage_note": "有料。入場料を徴収しない場合 昼間(午前8時30分~午後5時)2,160円、全日5,440円など。申込は藤枝市公共施設予約システム",
+      "gg_evidence": "野球やサッカー、グラウンドゴルフなどに利用(有料)できます",
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/1447731254392.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "生涯学習センターグラウンド",
+      "address": "〒426-0025藤枝市藤枝3-14",
+      "phone": "054-643-3126",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "054-643-3126",
+      "usage_note": "開場時間 午前9時~日没",
+      "gg_evidence": "施設の内容\nグラウンドゴルフ\nゲートボール など",
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/1447731254280.html",
+      "confidence": "high"
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "岡部スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "巨石の森公園、岡部支所文館",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "陸上、 ヨガ、フラダンス、グラウンドゴルフ、キックゴルフ",
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/sportsclub/1447731269096.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/BE003/1447731254326.html",

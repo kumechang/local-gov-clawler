@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suishinnshitsu/event/1590034241146.html",
+      "title": "ニュースポーツ用具の貸出/袋井市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名前があるだけで、場所・大会・団体の記述がない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

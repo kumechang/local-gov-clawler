@@ -1,0 +1,24 @@
+{
+  "municipality_code": "20205",
+  "municipality_name": "飯田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.iida.lg.jp/site/sports/sports-yougu.html",
+      "title": "ニュースポーツ用具を貸し出します - スポーツ関連情報 - 飯田市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名前があるだけで、場所・大会・団体の記述がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iida.lg.jp/soshiki/38/new-sports.html",
+      "title": "ニュースポーツガイド - 飯田市ホームページ",
+      "relevant": false,
+      "skip_reason": "競技の紹介表の一項目のみで、場所・大会・団体の記述がない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

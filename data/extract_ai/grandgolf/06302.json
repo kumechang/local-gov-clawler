@@ -50,6 +50,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/supotsushisetsu/1610.html",
+      "title": "スポーツ施設/『いも煮会発祥のまち』山形県中山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/syogaigakusyu_sports/supotsukyokai/818.html",
+      "title": "中山町スポーツ協会/『いも煮会発祥のまち』山形県中山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

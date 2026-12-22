@@ -1,0 +1,41 @@
+{
+  "municipality_code": "22429",
+  "municipality_name": "川根本町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kawanehon.shizuoka.jp/shisetsu/2/918.html",
+      "title": "生涯スポーツ広場/川根本町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kawanehon.shizuoka.jp/shisetsu/8_2/1383.html",
+      "title": "社会体育施設・健康増進施設_利用料/川根本町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "生涯スポーツ広場",
+      "address": "川根本町上岸11-5地先",
+      "phone": "",
+      "inquiry_dept": "川根本町本川根B&G海洋センター",
+      "inquiry_phone": "0547-59-3332",
+      "usage_note": "一級河川 大井川河川敷の芝生広場。キャンプは禁止。夜間照明は有料(午後6時30分~午後9時30分、1時間当たり500円)。2026年4月1日から予約システムで申請。",
+      "gg_evidence": "グランドゴルフやサッカー、イベントに使用できます。(キャンプは禁止)",
+      "pdf_url": "https://www.town.kawanehon.shizuoka.jp/shisetsu/2/918.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kawanehon.shizuoka.jp/shisetsu/8_2/1383.html",
+      "note": "生涯スポーツ広場の夜間照明(グラウンドゴルフほか)の町外料金が、この2024年4月更新の料金表では1時間2,000円、2026年更新の施設ページでは町内・町外とも1時間500円で食い違う。施設の行は新しい施設ページの値を使った。"
+    }
+  ]
+}

@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/taiiku/sportsassociation.html",
+      "title": "蒲郡市スポーツ協会 - 体育関連団体 - 愛知県蒲郡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/tamokutekihirobatou",
+      "title": "その他多目的広場・ゲートボール - 愛知県蒲郡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/tamokutekihirobatou/",
+      "title": "その他多目的広場・ゲートボール - 愛知県蒲郡市公式ホームページ(末尾スラッシュ付きの同一内容ページ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -72,10 +93,44 @@
       "gg_evidence": "他にソフトボール・少年野球・少年サッカー・グラウンドゴルフ・ゲートボールの利用可。",
       "pdf_url": "https://www.city.gamagori.lg.jp/site/yakyuujou/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "浜町多目的広場(県営施設)",
+      "address": "蒲郡市浜町93",
+      "phone": "",
+      "inquiry_dept": "市民体育センター代表",
+      "inquiry_phone": "0533-69-3241",
+      "usage_note": "サッカー場1面。夜間照明設備なし。",
+      "gg_evidence": "サッカー場 1面 他に、少年サッカー・グラウンドゴルフの利用可",
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/tamokutekihirobatou",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南明柄ゲートボール場",
+      "address": "蒲郡市西浦町南明柄8",
+      "phone": "",
+      "inquiry_dept": "市民体育センター代表",
+      "inquiry_phone": "0533-69-3241",
+      "usage_note": "ゲートボール場4面。夜間照明設備なし。",
+      "gg_evidence": "ゲートボール場 4面 他に、グラウンドゴルフの利用可",
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/tamokutekihirobatou",
+      "confidence": "high"
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "蒲郡市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "21 | 蒲郡市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.gamagori.lg.jp/site/taiiku/sportsassociation.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.gamagori.lg.jp/site/yakyuujou",

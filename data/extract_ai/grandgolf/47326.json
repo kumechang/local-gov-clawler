@@ -1,0 +1,43 @@
+{
+  "municipality_code": "47326",
+  "municipality_name": "北谷町",
+  "documents": [
+    {
+      "pdf_url": "https://www.chatan.jp/kosodate/kyouiku/sports/taikai_event/shaktai220.html",
+      "title": "令和8年度「第47回北谷町民運動会」開催しました! 北谷町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第47回北谷町民運動会 グラウンドゴルフリレー",
+      "event_kind": "複数競技の大会",
+      "date_text": "11月1日(日曜日)(令和8年度11月1日)",
+      "date_start": "2026-11-01",
+      "date_end": "2026-11-01",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "北谷町教育委員会 社会教育課",
+      "contact_phone": "098-982-7707",
+      "evidence": "北谷音頭やグラウンドゴルフリレーではおじいちゃん・おばあちゃんの元気な姿が見られました。",
+      "pdf_url": "https://www.chatan.jp/kosodate/kyouiku/sports/taikai_event/shaktai220.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.chatan.jp/kosodate/kyouiku/sports/taikai_event/shaktai220.html",
+      "note": "会場は本文に書かれていないため空にした"
+    }
+  ]
+}

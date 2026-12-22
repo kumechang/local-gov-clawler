@@ -71,9 +71,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386763460128.html",
+      "title": "スポーツクラブ21神津/伊丹市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "神津小の芝生グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局生涯学習部スポーツ振興課",
+      "inquiry_phone": "072-784-8088",
+      "usage_note": "スポーツクラブ21神津の活動場所(グランドゴルフやソフトボール大会)",
+      "gg_evidence": "グランドゴルフやソフトボール大会は神津小の芝生グランドで行なっています。",
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386763460128.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "グランドゴルフ大会(スポーツクラブ21有岡)",
@@ -188,6 +207,10 @@
     {
       "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386758477436.html",
       "note": "つくし会のグラウンドゴルフの行に場所の列が無く、場所が確定できないため空にした"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386763460128.html",
+      "note": "スポーツクラブ21神津は複数種目のクラブで、グラウンドゴルフ専用の団体・大会日程は書かれていない。ページ更新は2024年6月(令和6年度事業計画)"
     }
   ]
 }

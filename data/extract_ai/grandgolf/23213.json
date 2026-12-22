@@ -169,6 +169,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/index.html",
+      "title": "屋外スポーツ施設|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

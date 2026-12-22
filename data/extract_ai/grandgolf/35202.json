@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/kenkou/kenkouzukuri/kenkoutorikumi/1026431.html",
+      "title": "健康教室(うべポイント対象)|宇部市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "健康教室の開催場所に『グラウンドゴルフ場』と書かれるのみで、グラウンドゴルフの行事ではなく施設も特定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009961.html",
+      "title": "恩田運動公園多目的グラウンド|宇部市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -64,6 +78,17 @@
       "gg_evidence": "テニス 3面\nグラウンドゴルフ\nクロッケー",
       "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009954.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "恩田運動公園多目的グラウンド",
+      "address": "〒755-0023 宇部市恩田町四丁目1番",
+      "phone": "0836-31-1507",
+      "inquiry_dept": "観光スポーツ文化部 スポーツ振興課",
+      "inquiry_phone": "0836-34-8614",
+      "usage_note": "利用時間 午前8時00分~午後9時00分。夜間照明あり。公共施設予約(オンライン予約)又は利用申込先(ユーピーアールスタジアム 0836-31-1507)",
+      "gg_evidence": "グラウンドゴルフなど",
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009961.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -89,5 +114,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/kenkou/kenkouzukuri/kenkoutorikumi/1026431.html",
+      "note": "白鳥健康教室の開催場所に『ときわスポーツ広場、グラウンドゴルフ場』とあるが、グラウンドゴルフ場の正式名称・所在地が本文から確定できず、行にしていない"
+    }
+  ]
 }

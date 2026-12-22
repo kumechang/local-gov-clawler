@@ -1,0 +1,104 @@
+{
+  "municipality_code": "27217",
+  "municipality_name": "松原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.matsubara.lg.jp/docs/2859249.html",
+      "title": "令和8年度 市民スポーツ大会・後期スポーツ教室のご案内 - 松原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.matsubara.lg.jp/docs/page4058.html",
+      "title": "【案内】三宅東公園多目的広場のご利用 - 松原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsubara.lg.jp/docs/2527799.html",
+      "title": "令和8年度 市民スポーツ大会・前期スポーツ教室のご案内 (3月広報掲載分) - 松原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "三宅東公園多目的広場(多目的広場A・B)",
+      "address": "松原市三宅東3・4丁目地内",
+      "phone": "072-335-3188",
+      "inquiry_dept": "みち・みどり整備課",
+      "inquiry_phone": "",
+      "usage_note": "天然芝の多目的広場A(7,300平方メートル)、人工芝の多目的広場B(3,700平方メートル)。利用者登録が必要。施設予約システムで2時間単位の抽選予約。市内外問わず使用可能。電話は管理棟。",
+      "gg_evidence": "少年野球・ソフトボール・少年サッカー・フットサル・グラウンドゴルフ等",
+      "pdf_url": "https://www.city.matsubara.lg.jp/docs/page4058.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "令和8年度 市民スポーツ大会 グラウンド・ゴルフ(前期)",
+      "event_kind": "大会",
+      "date_text": "4月19日(日)",
+      "date_start": "2026-04-19",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市民運動広場",
+      "organizer": "松原市・松原市体育協会",
+      "target": "市内在住、在職、在学の人",
+      "fee": "800円",
+      "entry": "松原市体育協会へ(松原市体育協会事務局(市民体育館内))",
+      "deadline": "3月3日(火)から29日(日)まで",
+      "contact_dept": "松原市体育協会事務局",
+      "contact_phone": "072-330-8370",
+      "evidence": "グラウンド・ゴルフ | 4月19日(日) | 800円 | 市民運動広場 | 3月3日(火)から29日(日)までに松原市体育協会へ",
+      "pdf_url": "https://www.city.matsubara.lg.jp/docs/2527799.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度 前期スポーツ教室 グラウンド・ゴルフ",
+      "event_kind": "教室",
+      "date_text": "4月4日(土)・11日(土)・18日(土)・25日(土)(全4回)午前8時 ~10時",
+      "date_start": "2026-04-04",
+      "date_end": "2026-04-25",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市民運動広場",
+      "organizer": "松原市・松原市体育協会",
+      "target": "中学生以上・先着30人",
+      "fee": "1,000円",
+      "entry": "3月3日(火)から申し込み開始。松原市体育協会事務局へ",
+      "deadline": "",
+      "contact_dept": "松原市体育協会事務局",
+      "contact_phone": "072-330-8370",
+      "evidence": "グラウンド・ゴルフ | 4月4日(土)・11日(土)・18日(土)・25日(土)(全4回)午前8時 ~10時 | 1,000円",
+      "pdf_url": "https://www.city.matsubara.lg.jp/docs/2527799.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度 後期スポーツ教室 グラウンド・ゴルフ",
+      "event_kind": "教室",
+      "date_text": "9/5,12,19,26の土曜日全4回 午前8時~10時",
+      "date_start": "2026-09-05",
+      "date_end": "2026-09-26",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市民運動広場",
+      "organizer": "松原市・松原市体育協会",
+      "target": "中学生以上 30人",
+      "fee": "1,000円",
+      "entry": "松原市体育協会事務局(市民体育館内)へお申し込み",
+      "deadline": "",
+      "contact_dept": "松原市体育協会事務局",
+      "contact_phone": "072-330-8370",
+      "evidence": "グラウンド・ゴルフ | 市民運動広場 | 9/5,12,19,26の土曜日全4回 午前8時~10時 | 1,000円",
+      "pdf_url": "https://www.city.matsubara.lg.jp/docs/2859249.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

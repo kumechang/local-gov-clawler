@@ -8,10 +8,45 @@
       "relevant": false,
       "skip_reason": "団体登録申請書の様式(利用種目の選択肢のみ)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fujimi.saitama.jp/miru_tanoshimu/festival/matsuri/2012-0905-1618-126.html",
+      "title": "秋の農業イベント『なんばた青空市場』|富士見市",
+      "relevant": false,
+      "skip_reason": "2024年以前(平成23年度開催の内容)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/kouminkan/04higashi/2012-0528-1426-127/2014-0407-1523-70.html",
+      "title": "地域スポーツ支援事業|富士見市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "水谷東地区親睦スポーツフェスティバル(グラウンドゴルフ大会)",
+      "event_kind": "大会",
+      "date_text": "令和7年3月9日(日曜日)",
+      "date_start": "2025-03-09",
+      "date_end": "",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "水谷東公民館",
+      "contact_phone": "048-473-8717",
+      "evidence": "グラウンドゴルフ大会もモルック体験会も盛り上がり",
+      "pdf_url": "https://www.city.fujimi.saitama.jp/madoguchi_shisetsu/02shisetsu/kouminkan/04higashi/2012-0528-1426-127/2014-0407-1523-70.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

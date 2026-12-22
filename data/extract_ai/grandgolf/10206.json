@@ -36,6 +36,41 @@
       "relevant": false,
       "skip_reason": "行事名の一覧のみ(日付・会場なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/shisetsu/kouen/1001674.html",
+      "title": "施設案内 十王公園|沼田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/shisetsu/kouen/1001675.html",
+      "title": "施設案内 利根川河川広場|沼田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1018104.html",
+      "title": "令和8年度 第56回沼田市民スポーツ大会|沼田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1016160.html",
+      "title": "令和6年度 第54回沼田市民体育大会|沼田市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1009418.html",
+      "title": "令和7年度 第55回沼田市民スポーツ大会|沼田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -49,6 +84,28 @@
       "gg_evidence": "グラウンドゴルフコース8コース、ターゲットバードゴルフコース8コース(グラウンドゴルフと共用)",
       "pdf_url": "https://www.city.numata.gunma.jp/shisetsu/taiiku/1001645.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "十王公園",
+      "address": "沼田市高橋場町1997番地",
+      "phone": "",
+      "inquiry_dept": "都市建設部 都市計画課 都市施設係",
+      "inquiry_phone": "0278-23-2111",
+      "usage_note": "近隣公園。広場・遊具・東屋・花壇・駐車場(50台)・トイレ等",
+      "gg_evidence": "桜の名所で、ゲートボール、グラウンドゴルフなどスポーツや遊具で楽しめます。",
+      "pdf_url": "https://www.city.numata.gunma.jp/shisetsu/kouen/1001674.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "利根川河川広場",
+      "address": "沼田市薄根町3430番地先",
+      "phone": "",
+      "inquiry_dept": "都市建設部 都市計画課 都市施設係",
+      "inquiry_phone": "0278-23-2111",
+      "usage_note": "近隣公園。広場は自由広場3面。サイクリングロードに隣接。トイレ1箇所、バリアフリートイレあり",
+      "gg_evidence": "ランニング、ウォーキング、グラウンドゴルフなどを楽しめます。",
+      "pdf_url": "https://www.city.numata.gunma.jp/shisetsu/kouen/1001675.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -114,6 +171,46 @@
       "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1018133.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "令和8年度 第56回沼田市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年8月23日(日曜日)\n、8月29日(土曜日)\n、8月30日(日曜日)\n、9月5日(土曜日)\n、9月6日(日曜日)\n、9月13日(日曜日)\n、9月20日(日曜日)\n、9月27日(日曜日)",
+      "date_start": "2026-08-23",
+      "date_end": "2026-09-27",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "市民の方",
+      "fee": "",
+      "entry": "各支部で取りまとめの上、NPO法人沼田市スポーツ協会事務局(ZACROSアリーナぬまた内)まで(オープン競技を除く)。",
+      "deadline": "",
+      "contact_dept": "NPO法人沼田市スポーツ協会事務局",
+      "contact_phone": "0278-24-9444",
+      "evidence": "ゲートボール\nグラウンド・ゴルフ\n弓道",
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1018104.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "令和7年度 第55回沼田市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年8月24日(日曜日)\n、8月30日(土曜日)\n、8月31日(日曜日)\n、9月6日(土曜日)\n、9月7日(日曜日)\n、9月14日(日曜日)",
+      "date_start": "2025-08-24",
+      "date_end": "2025-09-14",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "市民の方",
+      "fee": "",
+      "entry": "各支部で取りまとめの上、NPO法人沼田市スポーツ協会事務局(ZACROSアリーナぬまた内)まで(オープン競技を除く)。",
+      "deadline": "",
+      "contact_dept": "NPO法人沼田市スポーツ協会事務局",
+      "contact_phone": "0278-24-9444",
+      "evidence": "ゲートボール\nグラウンド・ゴルフ\n弓道",
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1009418.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -121,6 +218,14 @@
     {
       "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/index.html",
       "note": "『令和8年度 第34回沼田市民グラウンド・ゴルフ大会』『【中止】令和7年度 第33回沼田市民グラウンド・ゴルフ大会』は題名のみで、日付・会場が確定できないため行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1018104.html",
+      "note": "開催日は大会全体の日付で、グラウンド・ゴルフの実施日と会場(『各競技ごとに開催場所が異なります。』)は確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.numata.gunma.jp/event/taiiku/1009418.html",
+      "note": "開催日は大会全体の日付で、グラウンド・ゴルフの実施日と会場は確定できない"
     }
   ]
 }

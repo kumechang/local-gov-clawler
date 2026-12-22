@@ -50,6 +50,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/8/1619.html",
+      "title": "伏木多目的交流館 - 日田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/28/1826.html",
+      "title": "大分県民スポーツ大会 - 日田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/8/2741.html",
+      "title": "羽田多目的交流館 - 日田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -129,9 +150,61 @@
       "gg_evidence": "サッカー・ソフトボール・軟式野球・グラウンドゴルフなど、様々なスポーツに利用されています",
       "pdf_url": "https://www.city.hita.oita.jp/site/sports/1855.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "伏木多目的交流館(グラウンド)",
+      "address": "大分県日田市大字花月3512番地(伏木町)",
+      "phone": "0973-24-9719",
+      "inquiry_dept": "伏木町まちづくり委員会",
+      "inquiry_phone": "0973-24-9719",
+      "usage_note": "グラウンド 880円(4時間まで)。予約は伏木町まちづくり委員会へ電話",
+      "gg_evidence": "グラウンド・ゴルフやレクリエーションなどにご利用いただけます。",
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/8/1619.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "羽田多目的交流館(グラウンド)",
+      "address": "大分県日田市大字羽田2463番地1",
+      "phone": "0973-24-8421",
+      "inquiry_dept": "羽田多目的交流館運営協議会",
+      "inquiry_phone": "0973-24-8421",
+      "usage_note": "グラウンド 880円(4時間まで)。予約は羽田多目的交流館運営協議会へ電話。同ページに運動やスポーツを目的とした利用(館内)はお断りとの記述あり",
+      "gg_evidence": "グラウンド・ゴルフやレクリエーションなどにご利用いただけます。",
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/8/2741.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第79回(令和8年度)大分県民スポーツ大会 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "日田市スポーツ協会",
+      "contact_phone": "0973-24-2202",
+      "evidence": "36グラウンドゴルフ [PDFファイル/150KB]",
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/28/1826.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/28/1826.html",
+      "note": "グラウンドゴルフの日程・会場はプログラムPDFにあり、本文には無い(日付不明)"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/soshiki/8/2741.html",
+      "note": "同ページに『運動やスポーツを目的としたご利用はお断り』とあるが、グラウンド項目はグラウンド・ゴルフ可と記載"
+    }
+  ]
 }

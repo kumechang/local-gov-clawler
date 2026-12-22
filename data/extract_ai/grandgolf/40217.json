@@ -1,0 +1,36 @@
+{
+  "municipality_code": "40217",
+  "municipality_name": "筑紫野市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.chikushino.fukuoka.jp/soshiki/15/3735.html",
+      "title": "カミーリヤ施設使用料 - 筑紫野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.chikushino.fukuoka.jp/soshiki/15/1903.html",
+      "title": "カミーリヤ施設案内 - 筑紫野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "カミーリヤ 多目的コート",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "健康福祉部健康推進課",
+      "inquiry_phone": "092-920-8611",
+      "usage_note": "使用料 無料、要予約(使用料表の記載)。屋外の多目的コート(グラウンドゴルフ・ゲートボール・ソフトテニス等)",
+      "gg_evidence": "多目的コート (グラウンドゴルフ、ゲートボール等) | 無料 | - | 要予約",
+      "pdf_url": "https://www.city.chikushino.fukuoka.jp/soshiki/15/3735.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

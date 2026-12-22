@@ -43,6 +43,76 @@
       "relevant": false,
       "skip_reason": "野球体験イベントのページ。関連ページ一覧のリンク題名に一言あるだけ(同じ題名は別ページで記録)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/aoba30boccia.html",
+      "title": "青葉区制30周年記念青葉みんなでボッチャ大会 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "ボッチャ大会(2024年)。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/aobamarathon12.html",
+      "title": "第12回青葉区民マラソン大会(令和7年11月30日開催) 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "マラソン大会。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/aobamarathon11.html",
+      "title": "第11回青葉区民マラソン大会 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "マラソン大会。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/aobamarathon13.html",
+      "title": "第13回青葉区民マラソン大会(令和8年11月29日開催) 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "マラソン大会。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/marathon9.html",
+      "title": "第9回青葉区民マラソン大会 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "マラソン大会(2024年以前)。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/aobamarathon10.html",
+      "title": "第10回青葉区民マラソン大会 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "マラソン大会(2024年以前)。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/R8keibi.html",
+      "title": "【公募型指名競争入札】「第13回青葉区民マラソン大会」警備業務委託 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "入札公告(マラソンの警備委託)。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/13marathon-kaijou.html",
+      "title": "【入札終了】【公募型指名競争入札】「第13回青葉区民マラソン大会」イベント会場設営等業務委託 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "入札公告(マラソンの会場設営委託)。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/13marathon-entry.html",
+      "title": "【入札終了】【公募型指名競争入札】「第13回青葉区民マラソン大会」エントリー受付・記録計測等業務委託 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "入札公告(マラソンのエントリー受付委託)。グラウンドゴルフは関連ページ一覧のリンク題名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/sports/index.html",
+      "title": "スポーツ 横浜市",
+      "relevant": false,
+      "skip_reason": "イベント案内の目次。「青葉区民グラウンドゴルフ大会 参加者を募集します!」のリンク題名のみで日付・内容なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -159,6 +229,10 @@
     {
       "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/sports/calendar/list_calendar.html",
       "note": "青葉区民グラウンドゴルフ大会は関連ページ一覧のリンク題名のみ。開催日・年度・会場は本文に無く、他の項目の日付は根拠にしない"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/sports/index.html",
+      "note": "「青葉区民グラウンドゴルフ大会 参加者を募集します!」(青葉区のイベント)のリンク題名のみ。開催日・会場等は本文に無く、行にできない。リンク先ページの取得が必要(青葉区のスポーツ関連ページ一覧にも同題名あり)"
     }
   ]
 }

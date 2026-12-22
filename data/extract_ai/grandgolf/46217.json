@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.soo.kagoshima.jp/kurashi/koukyousisetu/unndoushisetu/unndousisetuich.html",
+      "title": "運動施設一覧|くらしの情報|曽於市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,6 +28,17 @@
       "gg_evidence": "主な施設 | 健康相談室、大広間など 食堂 市特産品コーナー グランドゴルフ、ゲートボール場など",
       "pdf_url": "https://www.city.soo.kagoshima.jp/kankou_event/nyuuyokusyukuhaku/takarabeonsen.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "新地公園グラウンド・ゴルフ場",
+      "address": "末吉町二之方2340",
+      "phone": "0986-76-8337",
+      "inquiry_dept": "曽於市教育委員会 生涯学習課",
+      "inquiry_phone": "0986-76-8873",
+      "usage_note": "",
+      "gg_evidence": "新地公園グラウンド・ゴルフ場 | 0986-76-8337 | 末吉町二之方2340",
+      "pdf_url": "https://www.city.soo.kagoshima.jp/kurashi/koukyousisetu/unndoushisetu/unndousisetuich.html",
+      "confidence": "high"
     }
   ],
   "events": [],

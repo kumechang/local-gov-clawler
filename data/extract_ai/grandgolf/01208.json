@@ -1,0 +1,17 @@
+{
+  "municipality_code": "01208",
+  "municipality_name": "北見市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kitami.lg.jp/administration/education/detail.php?content=446",
+      "title": "レクリエーションスポーツ | 北見市 ひと・まち・自然きらめくオホーツク中核都市",
+      "relevant": false,
+      "skip_reason": "レクリエーションスポーツの種目一覧の一言のみ(施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

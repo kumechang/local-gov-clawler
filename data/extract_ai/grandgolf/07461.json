@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/4950.html",
+      "title": "スポーツに参加したい・学びたい(団体・クラブ・サークル活動)/西郷村",
+      "relevant": false,
+      "skip_reason": "他競技と並ぶ一覧の一言のみ。グラウンド・ゴルフの団体名・場所の記載なし",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -55,6 +62,10 @@
     {
       "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/1925.html",
       "note": "各団体の事務局連絡先は文化スポーツ課から案内とあり、グラウンド・ゴルフ協会個別の連絡先は本文にない。contact は課の代表連絡先(協会全体の入会案内先)"
+    },
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/4950.html",
+      "note": "「一般の方を対象としたもの」の一覧にグラウンド・ゴルフとあるが、団体名・活動場所が確定できない"
     }
   ]
 }

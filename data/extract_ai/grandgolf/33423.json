@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shizen_koen/koen/5533.html",
+      "title": "公園・広場/早島町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/shisetsu/2/index.html",
+      "title": "スポーツ施設/早島町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -117,6 +131,17 @@
       "gg_evidence": "深砂グランド | 軟式野球、ソフトボール、グラウンドゴルフ 等 | 1時間あたり250円 | なし",
       "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/3488.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "真磯台公園",
+      "address": "早島町早島734-1ほか",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "広場と休憩所があり、地域のお祭りやグラウンドゴルフなどが行える町民の憩いの場として利用いただけます。",
+      "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/shizen_koen/koen/5533.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -125,6 +150,10 @@
     {
       "pdf_url": "https://www.town.hayashima.lg.jp/kanko_bunka_sports/sports/2997.html",
       "note": "宮山グランドは利用種目表(3488)ではサッカー等のみでGGの記載なし。紹介ページの記述のみを根拠にmediumとした。深砂運動公園と深砂グランドの同一性は本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.town.hayashima.lg.jp/soshiki/syogai_gakusyu/gyomu/shisetsu/2/index.html",
+      "note": "矢尾グラウンド・ゴルフ場はリンク見出しのみで、住所・利用条件の本文が無い"
     }
   ]
 }

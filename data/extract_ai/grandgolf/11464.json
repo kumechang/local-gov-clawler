@@ -1,0 +1,127 @@
+{
+  "municipality_code": "11464",
+  "municipality_name": "杉戸町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11182.html",
+      "title": "【東地区】北小跡地グラウンド(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11194.html",
+      "title": "【南地区】南グラウンド(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11229.html",
+      "title": "【泉地区】目沼グラウンド(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11170.html",
+      "title": "【西地区】西仮グラウンド(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11230.html",
+      "title": "【泉地区】深輪産業団地多目的グラウンド(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/page/1043.html",
+      "title": "杉戸町スポーツ協会(社会教育課) - 杉戸町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11449.html",
+      "title": "レクリエーションスポーツフェア2024大盛況!(報告:R6.3.24)(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "北小跡地グラウンド",
+      "address": "杉戸町大字佐左エ門1372-1",
+      "phone": "",
+      "inquiry_dept": "社会教育課スポーツ振興担当",
+      "inquiry_phone": "0480-33-1111",
+      "usage_note": "利用料無料。利用期間 4月1日~3月31日(12月29日~1月3日を除く)、6時~18時(この時間帯のうち3時間以内)。18歳以下の利用はご遠慮下さい(成人の保護者とともに利用する場合は可能)。社会教育課で「社会体育施設利用登録申請」が必要",
+      "gg_evidence": "北小跡地グラウンドは、主にグラウンド・ゴルフを楽しめるグラウンドとなっています。",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11182.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南グラウンド",
+      "address": "杉戸町大字堤根2764",
+      "phone": "",
+      "inquiry_dept": "社会教育課スポーツ振興担当",
+      "inquiry_phone": "0480-33-1111",
+      "usage_note": "利用料無料。利用期間 4月1日~3月31日(12月29日~1月3日を除く)、6時~18時(この時間帯のうち3時間以内)。18歳以下の利用はご遠慮下さい(成人の保護者とともに利用する場合は可能)。社会教育課で「社会体育施設利用登録申請」が必要",
+      "gg_evidence": "南グラウンドは、主にグラウンド・ゴルフを楽しめるグラウンドとなっています。",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11194.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "目沼グラウンド",
+      "address": "杉戸町大字目沼337",
+      "phone": "",
+      "inquiry_dept": "社会教育課スポーツ振興担当",
+      "inquiry_phone": "0480-33-1111",
+      "usage_note": "利用料無料。利用期間 4月1日~3月31日(12月29日~1月3日を除く)、6時~18時(この時間帯のうち3時間以内)。18歳以下の利用はご遠慮下さい(成人の保護者とともに利用する場合は可能)。社会教育課で「社会体育施設利用登録申請」が必要",
+      "gg_evidence": "利用可能種目 | グラウンド・ゴルフ | 2面",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11229.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西仮グラウンド",
+      "address": "杉戸町高野台南5-10-2",
+      "phone": "",
+      "inquiry_dept": "社会教育課スポーツ振興担当",
+      "inquiry_phone": "0480-33-1111",
+      "usage_note": "利用料無料。利用期間 4月1日~3月31日(12月29日~1月3日を除く)、6時~18時(この時間帯のうち3時間以内)。18歳以下の利用はご遠慮下さい(成人の保護者とともに利用する場合は可)。社会教育課で「社会体育施設利用登録申請」が必要",
+      "gg_evidence": "グラウンド・ゴルフ | 4面",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11170.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "深輪産業団地多目的グラウンド",
+      "address": "杉戸町大字深輪737-1",
+      "phone": "",
+      "inquiry_dept": "社会教育課スポーツ振興担当",
+      "inquiry_phone": "0480-33-1111",
+      "usage_note": "利用料無料。利用期間 6月1日から12月29日まで(12月29日から翌年の5月31日までは芝の養成期間として原則貸し出しを控える)。18歳以下の利用はご遠慮下さい(成人の保護者とともに利用する場合は可能)。調整池のため降雨・増水により冠水・水没することがある。社会教育課で「社会体育施設利用登録申請」が必要",
+      "gg_evidence": "利用可能種目 | グラウンド・ゴルフ | 2面",
+      "pdf_url": "https://www.town.sugito.lg.jp/site/kyouiku/11230.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "杉戸町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "杉戸町教育委員会 社会教育課 スポーツ振興担当(スポーツ協会事務局)",
+      "contact_phone": "0480-33-1111 内線493",
+      "evidence": "7 | 杉戸町グラウンド・ゴルフ協会 | グラウンド・ゴルフ",
+      "pdf_url": "https://www.town.sugito.lg.jp/page/1043.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

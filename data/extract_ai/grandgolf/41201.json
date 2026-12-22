@@ -8,9 +8,60 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://sctaikyo2255.wixsite.com/mysite/県民スポーツ大会",
+      "title": "県民スポーツ大会 | 公益財団法人佐賀市スポーツ協会 in 佐賀アリーナ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/3/7739.html",
+      "title": "【R8.8.3競技結果更新】第79回佐賀市民スポーツ大会について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/4/1/561.html",
+      "title": "佐賀市立春日運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/4/4275.html",
+      "title": "スポーツ施設案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "佐賀市立春日運動広場",
+      "address": "佐賀市大和町大字久池井ニ本松地内",
+      "phone": "0952-62-3491",
+      "inquiry_dept": "地域共創部 スポーツ振興課 管理係",
+      "inquiry_phone": "0952-40-7361",
+      "usage_note": "時間: 日の出から日没まで。定休日: 毎週火曜日(祝日の場合は翌日)、12月29日から1月3日。受付: 施設予約システムまたは大和勤労者体育センター(電話 0952-62-3491)。夜間照明設備はありません。",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/4/1/561.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "佐賀市立川副運動広場",
+      "address": "川副町大字大詫間5633",
+      "phone": "",
+      "inquiry_dept": "スポーツパーク川副",
+      "inquiry_phone": "0952-45-8910",
+      "usage_note": "",
+      "gg_evidence": "ゲートボール_1面、グラウンドゴルフ_各1面",
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/4/4275.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンド・ゴルフ",
@@ -31,6 +82,46 @@
       "evidence": "期日:令和8年5月10日(日) 予備日 5月17日(日)",
       "pdf_url": "https://www.city.saga.lg.jp/material/files/group/62/guraunndo.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第79回佐賀市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "7月26日をもって全ての得点競技の日程を終了しました",
+      "date_start": "",
+      "date_end": "2026-07-26",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "市民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "佐賀市スポーツ協会または各競技団体",
+      "contact_phone": "",
+      "evidence": "15.グラウンド・ゴルフ (PDFファイル: 41.0KB)",
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/3/7739.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第78回県民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月17日(土)・18日(日)・11月8日(日) に、第78回 県民スポーツ大会が開催されました",
+      "date_start": "2026-10-17",
+      "date_end": "2026-11-08",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "20グラウンド・ゴルフ",
+      "pdf_url": "https://sctaikyo2255.wixsite.com/mysite/県民スポーツ大会",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -38,6 +129,14 @@
     {
       "pdf_url": "https://www.city.saga.lg.jp/material/files/group/62/guraunndo.pdf",
       "note": "資料は種目別の要項/組合せ表の一部(題名『15.グラウンド・ゴルフ』)で、大会の正式名・主催は本文に無い。校区名のA・Bパート表から校区対抗の大会とみられるが本文に明記は無いため event_name は題名のまま"
+    },
+    {
+      "pdf_url": "https://sctaikyo2255.wixsite.com/mysite/県民スポーツ大会",
+      "note": "県民スポーツ大会のグラウンド・ゴルフの実施日・会場が確定できない(日付は大会全体の期間、「20グラウンド・ゴルフ」は写真の見出しのみ)"
+    },
+    {
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/3/7739.html",
+      "note": "市民スポーツ大会のグラウンド・ゴルフの実施日・会場が確定できない(7月26日は全得点競技の終了日)"
     }
   ]
 }

@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2026090800021/",
+      "title": "第79回大分県民スポーツ大会が行われました。 | 大分県中津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2024103100113/",
+      "title": "中津市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -89,7 +103,20 @@
       "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "中津市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "中津市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2024103100113/",
+      "confidence": "high",
+      "note": "中津市スポーツ協会の加盟競技団体一覧に記載"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city-nakatsu.jp/doc/2026092800029/",

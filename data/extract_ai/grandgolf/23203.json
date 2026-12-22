@@ -106,6 +106,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/shisetsu/1008918/1044560/1009376.html",
+      "title": "施設案内 九品地公園競技場|一宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/sports/1000193/1061106/1020772.html",
+      "title": "第25回スポーツ少年フェスティバル|一宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/sports/1000193/1061111/1000089/1005266.html",
+      "title": "一宮市スポーツ施設 利用方法について|一宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -229,9 +250,52 @@
       "gg_evidence": "主な使用可能種目\n軟式野球、ソフトボール、グラウンド・ゴルフ",
       "pdf_url": "https://www.city.ichinomiya.aichi.jp/shisetsu/1008918/1044560/1009368.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "九品地公園競技場",
+      "address": "一宮市文京1丁目3番1号",
+      "phone": "",
+      "inquiry_dept": "スポーツ課 施設グループ",
+      "inquiry_phone": "0586-85-7079",
+      "usage_note": "九品地公園内に東面・西面と2面ある多目的広場。利用許可時間 午前9時~午後9時。無人無料施設(夜間照明使用時は無人有料施設)",
+      "gg_evidence": "軟式野球、ソフトボール、サッカー、ゲートボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/shisetsu/1008918/1044560/1009376.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "木曽川グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "一宮市スポーツ・公園施設予約システムの予約対象施設からは除かれている",
+      "gg_evidence": "木曽川グラウンドゴルフ場、東加賀野井パークゴルフ場は除きます。",
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/sports/1000193/1061111/1000089/1005266.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第25回スポーツ少年フェスティバル(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "2026年9月6日(日曜日)",
+      "date_start": "2026-09-06",
+      "date_end": "2026-09-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "五城公園芝生広場",
+      "organizer": "",
+      "target": "市内在住の保育園児・幼稚園児・小学生とその保護者",
+      "fee": "無料",
+      "entry": "8月1日(土曜日)から17日(月曜日)までに電子申請(LoGoフォームより)",
+      "deadline": "2026年8月17日(月曜日)",
+      "contact_dept": "スポーツ課 スポーツ振興グループ",
+      "contact_phone": "0586-85-7078",
+      "evidence": "〇五城公園芝生広場\nグラウンド・ゴルフ",
+      "pdf_url": "https://www.city.ichinomiya.aichi.jp/katsuryokusouzou/sports/1000193/1061106/1020772.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

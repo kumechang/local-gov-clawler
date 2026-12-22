@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300101/",
+      "title": "八戸いこいの広場 | 日之影町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -38,6 +45,17 @@
       "usage_note": "使用時間 8:30~22:00 ※休館日なし。グラウンド 町内者 1時間 無料、町外者 1時間 800円",
       "gg_evidence": "種目 | 野球/ソフトボール/ゲートボール/グラウンドゴルフ/サッカー等",
       "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300118/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "八戸いこいの広場",
+      "address": "日之影町大字七折1946番地2",
+      "phone": "",
+      "inquiry_dept": "教育委員会",
+      "inquiry_phone": "(0982)87-3807",
+      "usage_note": "使用時間 8:30~22:00 休館日なし。利用料金: 町内者 1時間 無料、町外者 1時間 800円",
+      "gg_evidence": "種目 | 野球/ソフトボール/ゲートボール/グラウンドゴルフ/サッカー等",
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300101/",
       "confidence": "high"
     }
   ],

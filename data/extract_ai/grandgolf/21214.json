@@ -1,0 +1,43 @@
+{
+  "municipality_code": "21214",
+  "municipality_name": "可児市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kani.lg.jp/23931.htm",
+      "title": "行事・イベント予定/可児市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "帷子グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年度の予定 10月4日(日曜日) 受付8時30分 開会式9時00分 閉会式13時00分",
+      "date_start": "2026-10-04",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "帷子地区センター",
+      "contact_phone": "0574-65-2007",
+      "evidence": "■帷子グラウンドゴルフ大会\n日にち:10月4日(日曜日)",
+      "pdf_url": "https://www.city.kani.lg.jp/23931.htm",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kani.lg.jp/23931.htm",
+      "note": "帷子グラウンドゴルフ大会の会場が本文に書かれていないため空にした。『申込方法は各自治会から案内があります。』はドッジボール大会の項の直後で、どの行事の記述か確定できないため使わなかった"
+    }
+  ]
+}

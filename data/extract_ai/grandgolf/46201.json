@@ -64,6 +64,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/40063_40063_162.html",
+      "title": "広場|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/bunka/sports/shisetsu/sagaso/fureai.html",
+      "title": "フレッシュ青果スポーツランド(鹿児島ふれあいスポーツランド)|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -143,6 +157,17 @@
       "usage_note": "利用料金 広場:無料。休業日 特にありません。駐車場 無し",
       "gg_evidence": "広場ではグランドゴルフや小学生以下のソフトボール・サッカーの練習ができます。",
       "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/40063.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "林間スポーツ広場(フレッシュ青果スポーツランド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "建設局建設管理部公園緑化課",
+      "inquiry_phone": "099-216-1366",
+      "usage_note": "無料施設",
+      "gg_evidence": "林間スポーツ広場\nグラウンドゴルフが楽しめる広場",
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/bunka/sports/shisetsu/sagaso/fureai.html",
       "confidence": "high"
     }
   ],

@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/kanko_bunka_sports/sports/1888.html",
+      "title": "スポーツの振興/東庄町",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ用具の貸出の記載のみで、場所・大会・団体の記述がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/soshiki/machikominkan/gyomu/sports/595.html",
+      "title": "スポーツの振興/東庄町",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ用具の貸出の記載のみで、場所・大会・団体の記述がない(上のページと同内容)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

@@ -1,0 +1,54 @@
+{
+  "municipality_code": "47325",
+  "municipality_name": "嘉手納町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kadena.okinawa.jp/facility/shi3276.html",
+      "title": "嘉手納町多目的広場 | 沖縄県嘉手納町(かでな町)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kadena-sports.com/facility/sportsdome.html",
+      "title": "嘉手納町スポーツドーム | かでなスポーツ施設NAVI",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kadena.okinawa.jp/facility/shi69.html",
+      "title": "嘉手納町スポーツドーム | 沖縄県嘉手納町(かでな町)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "嘉手納町多目的広場",
+      "address": "嘉手納町字屋良875番地",
+      "phone": "098-956-1152",
+      "inquiry_dept": "嘉手納町スポーツドーム",
+      "inquiry_phone": "098-956-1152",
+      "usage_note": "利用時間 午前8時~午後10時。利用手続 嘉手納町スポーツドーム(電話098-956-1152)へお問い合わせください。",
+      "gg_evidence": "野球の試合前の練習、グラウンドゴルフ、ウォーキング、少年サッカーなどで利用されている多目的広場です。",
+      "pdf_url": "https://www.town.kadena.okinawa.jp/facility/shi3276.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "嘉手納町スポーツドーム",
+      "address": "嘉手納町字屋良875番地",
+      "phone": "098-956-1152",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 午前8時~午後10時。個人利用、団体利用とも嘉手納町スポーツドーム(電話098-956-1152)で受付。",
+      "gg_evidence": "グラウンドゴルフやウォーキング、運動会、各種レクリエーションなどで利用されております。",
+      "pdf_url": "https://www.town.kadena.okinawa.jp/facility/shi69.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

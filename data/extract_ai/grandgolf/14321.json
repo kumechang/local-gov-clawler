@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://samukawa-sougoutaiikukan.com/tabata/",
+      "title": "シンコースポーツ寒川アリーナ(寒川総合体育館)・田端スポーツ公園|田端スポーツ公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sportsshisetu/tantou/shisetsu/tabatasportspark/1438663772433.html",
+      "title": "田端スポーツ公園/寒川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -55,6 +69,17 @@
       "usage_note": "使用料 無料。年中無休、早朝から午後6時00分。事前に利用者登録が必要(利用できる団体は町内団体のみ)。公共施設利用予約システムで抽選申込(毎月1日から14日、2か月先分)。",
       "gg_evidence": "利用可能種目\nサッカー\nグラウンドゴルフ",
       "pdf_url": "https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sportsshisetu/tantou/shisetsu/kawatonofureaikouen/1361150477510.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "田端スポーツ公園 多目的広場",
+      "address": "神奈川県高座郡寒川町田端2483-1",
+      "phone": "0467-75-6675",
+      "inquiry_dept": "田端スポーツ公園管理棟 / 寒川町スポーツ課スポーツ施設担当",
+      "inquiry_phone": "0467-75-6675 / 0467-37-3733",
+      "usage_note": "多目的広場 5,328.5m2。専用利用の使用料は町内団体500円・町外団体750円(2時間)。個人利用は行っていない。利用登録は町役場スポーツ課。利用時間は3月1日から10月31日は午前8時から午後6時、11月1日から2月末日は午前8時から午後4時(12月29日~1月3日休み)",
+      "gg_evidence": "多目的広場\nグラウンドゴルフなど",
+      "pdf_url": "https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sportsshisetu/tantou/shisetsu/tabatasportspark/1438663772433.html",
       "confidence": "high"
     }
   ],
@@ -76,6 +101,10 @@
     {
       "pdf_url": "https://www.town.samukawa.kanagawa.jp/soshiki/chomin/sports/sports/info/sportskannkeisosikisyoukai/17745.html",
       "note": "場所欄『青少年広場 川とのふれあい公園サッカー場』が1か所か2か所かは本文から確定できないため原文のまま記載"
+    },
+    {
+      "pdf_url": "https://samukawa-sougoutaiikukan.com/tabata/",
+      "note": "住所・面積・管理棟の電話は指定管理者のページ(2か所の同内容ページを1行にまとめた)から補った"
     }
   ]
 }

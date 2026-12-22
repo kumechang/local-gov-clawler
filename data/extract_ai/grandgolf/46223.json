@@ -50,6 +50,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/shakaikyoikuka/sportssuishin/1003.html",
+      "title": "南九州市スポーツ協会/南九州市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/sports/2702.html",
+      "title": "南九州市スポーツ協会/南九州市",
+      "relevant": true,
+      "skip_reason": "同じ内容の別URL(代表は1003.html)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/koen_taiikushisetsu/6592.html",
+      "title": "南九州市体育施設利用案内/南九州市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12182.html",
+      "title": "第5回いきいき大丸未来まつり☆一般募集イベント☆/南九州市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -118,7 +146,19 @@
       "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "南九州市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "社会教育課 スポーツ推進係(南九州市スポーツ協会)",
+      "contact_phone": "0993-78-3066",
+      "evidence": "南九州市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/shakaikyoikuka/sportssuishin/1003.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html",
@@ -127,6 +167,10 @@
     {
       "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/event/2/12183.html",
       "note": "地区グランドゴルフ大会の会場が確定できない(まつりの会場は大丸小学校グラウンドだが、大会の会場とは書かれていない)。日付は『午前中』の記述から祭り当日の令和8年11月22日と読んだ。日付はまつりの日時の欄(14時から18時)の日付で、大会自体の日時の記載ではない"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12182.html",
+      "note": "地区グランドゴルフ大会の会場は書かれていない(まつりの会場は大丸小学校グラウンドだが、大会の会場とは確定できない)。日付はまつりの開催日の午前中という記述から補った"
     }
   ]
 }

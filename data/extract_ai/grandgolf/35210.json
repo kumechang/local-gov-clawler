@@ -64,9 +64,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/kanko_bunka/sports/12166.html",
+      "title": "スポーツ関係団体の紹介/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/1951.html",
+      "title": "スポーツ関係団体の紹介/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/taiikusisetusyoukai/1953.html",
+      "title": "DS Life Design 大和パーク(大和総合運動公園)/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "DS Life Design 大和パーク(大和総合運動公園)",
+      "address": "光市大字岩田849番地",
+      "phone": "0820-48-5500",
+      "inquiry_dept": "大和スポーツセンター(公益財団法人光市スポーツ振興会)",
+      "inquiry_phone": "0820-48-5500",
+      "usage_note": "開館時間 9時00分~21時30分。休館日 毎月火曜日(祝日の場合翌日)、12月29日~1月3日。専用(予約)使用は2ヶ月前から",
+      "gg_evidence": "テニスコート 4面、グラウンドゴルフ場、屋外バスケットボールコート",
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/taiikusisetusyoukai/1953.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "HIKARIスポーツフェスタ2026(競技スポーツの部) グラウンドゴルフ",
@@ -89,6 +122,23 @@
       "confidence": "high"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ソシアルダンス連盟\nグラウンドゴルフ協会\n武術太極拳協会",
+      "pdf_url": "https://www.city.hikari.lg.jp/kanko_bunka/sports/12166.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/kanko_bunka/sports/12166.html",
+      "note": "グラウンドゴルフ協会は光市スポーツ協会の加盟団体一覧の一項目のみ。連絡先・活動場所の記述なし。ページの更新日は2020年03月02日と古い"
+    }
+  ]
 }

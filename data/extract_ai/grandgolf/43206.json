@@ -1,0 +1,123 @@
+{
+  "municipality_code": "43206",
+  "municipality_name": "玉名市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/list/414.html?pg=1",
+      "title": "文化・スポーツ施設|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/429/370.html",
+      "title": "蛇ヶ谷公園|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/408/370.html",
+      "title": "蛇ヶ谷公園|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/414/6651.html",
+      "title": "天水グラウンド|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/429/6651.html",
+      "title": "天水グラウンド|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/325/6651.html",
+      "title": "天水グラウンド|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/list/414.html",
+      "title": "文化・スポーツ施設|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/429/6648.html",
+      "title": "横島グラウンド|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/325/6648.html",
+      "title": "横島グラウンド|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/list/429.html",
+      "title": "公共施設案内|玉名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "蛇ヶ谷公園(グランドゴルフ場)",
+      "address": "玉名市立願寺1598-1",
+      "phone": "0968-72-5655",
+      "inquiry_dept": "蛇ヶ谷公園管理事務所(クラブハウス)",
+      "inquiry_phone": "0968-72-5655",
+      "usage_note": "指定管理者は公益社団法人 玉名市シルバー人材センター(令和6年4月1日から)。市の担当は建設部 都市整備課 0968-75-1122。",
+      "gg_evidence": "野球場やゲートボール場、テニスコート、グランドゴルフ場等が完備され",
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/429/370.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "天水グラウンド",
+      "address": "",
+      "phone": "0968-82-2800",
+      "inquiry_dept": "天水体育館",
+      "inquiry_phone": "0968-82-2800",
+      "usage_note": "有料。営業時間 午前6時から日没まで、休業日 年末年始。グラウンド全面 一般100円・高校生以下50円(前納)。天水体育館窓口または電話で予約(翌月末日まで、午前9時から午後10時)。市の担当は教育委員会 スポーツ振興課 0968-75-1129。",
+      "gg_evidence": "グラウンドゴルフや少年野球などを行うことができます。",
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/414/6651.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "横島グラウンド",
+      "address": "",
+      "phone": "0968-84-3838",
+      "inquiry_dept": "横島体育館",
+      "inquiry_phone": "0968-84-3838",
+      "usage_note": "有料。営業時間 午前6時から午後10時まで、休業日 年末年始。夜間照明あり。グラウンド全面 一般200円・高校生以下100円・夜間照明2,240円。横島体育館窓口または電話で予約(毎月1日から翌月末日まで)。市の担当は教育委員会 スポーツ振興課 0968-75-1129。",
+      "gg_evidence": "グラウンドゴルフ、ソフトボールや少年野球などを行うことができます。",
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/429/6648.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/414/6651.html",
+      "note": "天水グラウンドの所在地は項目名のみで値が本文にない(天水町にある)"
+    },
+    {
+      "pdf_url": "https://www.city.tamana.lg.jp/q/aview/429/6648.html",
+      "note": "横島グラウンドの所在地は本文にない(横島町にある)"
+    }
+  ]
+}

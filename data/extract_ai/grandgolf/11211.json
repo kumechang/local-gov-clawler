@@ -113,9 +113,46 @@
       "relevant": false,
       "skip_reason": "OCRが文字化けして本文が読めない。2015年3月の発行で過去の資料",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/bunka_supotsu_kanko/shizen_koen_seibutsu/koen/17444.html",
+      "title": "公園愛護会/本庄市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/bunka_supotsu_kanko/kokyoshisetsu/koikishisetsuriyo/1378263321061.html",
+      "title": "スポーツ施設/本庄市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "川本グラウンド・ゴルフ場",
+      "address": "深谷市本田501番地先",
+      "phone": "",
+      "inquiry_dept": "川本公民館内",
+      "inquiry_phone": "048-583-3234",
+      "usage_note": "芝コース8面 土コース4面。深谷市の施設(本庄市のページの一覧に掲載)",
+      "gg_evidence": "川本グラウンド・ゴルフ場 深谷市本田501番地先 | 芝コース8面 土コース4面 | 048-583-3234 (川本公民館内)",
+      "pdf_url": "https://www.city.honjo.lg.jp/bunka_supotsu_kanko/kokyoshisetsu/koikishisetsuriyo/1378263321061.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "忍保パブリック公園 グラウンドゴルフ場",
+      "address": "上里町大字忍保地内烏川右岸",
+      "phone": "",
+      "inquiry_dept": "上里町民体育館内",
+      "inquiry_phone": "0495-33-7655",
+      "usage_note": "グラウンドゴルフ場(16ホール)。上里町の施設(本庄市のページの一覧に掲載)。野球場4面(兼用)・ソフトボール場6面(兼用)も併設",
+      "gg_evidence": "グラウンドゴルフ場(16ホール) | 0495-33-7655 (上里町民体育館内)",
+      "pdf_url": "https://www.city.honjo.lg.jp/bunka_supotsu_kanko/kokyoshisetsu/koikishisetsuriyo/1378263321061.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [
     {
@@ -140,12 +177,27 @@
       "evidence": "本庄市グラウンドゴルフ協会 活動場所:若泉運動公園第2グラウンド",
       "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/R8rekudantai.pdf",
       "confidence": "high"
+    },
+    {
+      "org_name": "傍示堂グラウンドゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "傍示堂農村公園(公園愛護会の担当公園)",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "傍示堂農村公園 | 傍示堂自治会 傍示堂グラウンドゴルフクラブ",
+      "pdf_url": "https://www.city.honjo.lg.jp/bunka_supotsu_kanko/shizen_koen_seibutsu/koen/17444.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/R8rekudantai.pdf",
       "note": "連絡先は個人の携帯電話・個人名のため省略"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/bunka_supotsu_kanko/shizen_koen_seibutsu/koen/17444.html",
+      "note": "傍示堂農村公園の愛護会団体名の欄に『傍示堂自治会 傍示堂グラウンドゴルフクラブ』とあるだけで、同公園でグラウンドゴルフをしているか・活動日程は本文に無い"
     }
   ]
 }

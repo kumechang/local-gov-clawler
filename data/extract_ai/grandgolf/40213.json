@@ -8,9 +8,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/41/44519.html",
+      "title": "令和8年度行橋市体育協会主催・後援スポーツ大会【結果】 - 行橋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/site/kennsinn/19621.html",
+      "title": "『健康づくり友の会』会員募集! - 健康づくり - 行橋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ウィズゆくはし屋根付きグラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "健康づくり友の会のグランドゴルフ練習(8回/月)",
+      "gg_evidence": "グランドゴルフ | ウィズゆくはし屋根付きグラウンドにて練習 | 8回/月",
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/site/kennsinn/19621.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "第36回いきいき健康づくりグラウンド・ゴルフ大会(行橋市)",
@@ -32,8 +58,40 @@
       "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/14/33909.html",
       "confidence": "high",
       "note": "成績の掲載。会場は抜粋に無い"
+    },
+    {
+      "event_name": "第86回行橋市グラウンドゴルフ秋季大会",
+      "event_kind": "大会",
+      "date_text": "10月8日開催(令和8年度行橋市体育協会主催・後援のスポーツ大会 結果一覧)",
+      "date_start": "2026-10-08",
+      "date_end": "2026-10-08",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "行橋市体育協会(主催・後援)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課スポーツ推進係",
+      "contact_phone": "0930-25-1111(1335)",
+      "evidence": "10月8日開催 第86回行橋市グラウンドゴルフ秋季大会結果 [PDFファイル/56KB]",
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/41/44519.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "健康づくり友の会",
+      "org_kind": "その他",
+      "activity_place": "ウィズゆくはし屋根付きグラウンド",
+      "activity_schedule": "グランドゴルフ 8回/月",
+      "contact_dept": "行橋市役所 健康づくり推進係(事務局)",
+      "contact_phone": "(0930)23-8888",
+      "evidence": "グランドゴルフ | ウィズゆくはし屋根付きグラウンドにて練習 | 8回/月",
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/site/kennsinn/19621.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

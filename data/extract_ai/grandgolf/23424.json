@@ -15,15 +15,112 @@
       "relevant": false,
       "skip_reason": "過去(2019年)の結果報告",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/2901.htm",
+      "title": "大会結果/大治町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/1001.htm",
+      "title": "イベント・観光情報/大治町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/2518.htm",
+      "title": "多目的スポーツ広場/大治町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/2514.htm",
+      "title": "スポーツ協会/大治町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
-  "events": [],
-  "organizations": [],
+  "facilities": [
+    {
+      "facility_name": "多目的スポーツ広場",
+      "address": "海部郡大治町大字中島字中田79番地の1",
+      "phone": "",
+      "inquiry_dept": "スポーツ課",
+      "inquiry_phone": "052-443-7077",
+      "usage_note": "利用時間 9時00分~11時30分・11時45分~14時15分・14時30分~17時00分(各1,000円)。利用可能期間 1月4日~12月28日。10名以上の町内在住・在勤者の団体が対象。スポーツセンター内1階事務室で受付(電話・メールの予約不可)。",
+      "gg_evidence": "利用競技は、ゲートボール・グラウンドゴルフとなります。",
+      "pdf_url": "https://www.town.oharu.aichi.jp/2518.htm",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第31回町民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "町民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "052-443-7077",
+      "evidence": "第31回町民グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.oharu.aichi.jp/2901.htm",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第30回町民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "町民",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "052-443-7077",
+      "evidence": "第30回町民グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.oharu.aichi.jp/2901.htm",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフクラブ(大治町スポーツ協会加盟)",
+      "org_kind": "クラブ",
+      "activity_place": "多目的スポーツ広場",
+      "activity_schedule": "毎週土・日曜日 9時00分~11時30分 水曜日(7・8・9・1・2月は休み) 13時15分~15時30分",
+      "contact_dept": "スポーツセンター",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフクラブ | 毎週土・日曜日 9時00分~11時30分 水曜日(7・8・9・1・2月は休み) 13時15分~15時30分",
+      "pdf_url": "https://www.town.oharu.aichi.jp/2514.htm",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.oharu.aichi.jp/3044.htm",
       "note": "町民グラウンドゴルフ大会は大治西小学校運動場で毎年開催の様子だが、2021年・2019年の過去資料のみで最新の日程は無い"
+    },
+    {
+      "pdf_url": "https://www.town.oharu.aichi.jp/2901.htm",
+      "note": "第30・31回町民グラウンドゴルフ大会は大会結果の一覧の見出しのみで、開催日・会場が本文にない(1001.htmにも同じ一覧)"
     }
   ]
 }

@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/park/sakurabuchi.html",
+      "title": "桜淵いこいの広場の利用案内:新城市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -45,6 +52,17 @@
       "usage_note": "使用時間:午前9時から午後10時まで。休業日:毎週月曜日と12月29日から翌年1月3日まで。使用料 グラウンド 1団体・1時間 810円(市内)。予約は新城市施設予約システム",
       "gg_evidence": "軟式野球やサッカー、グラウンド・ゴルフなど様々な種目の大会や合宿、練習場所の会場として使用できます。",
       "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/ground.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "桜淵いこいの広場(通称「桜淵公園」)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "新城市 教育部 生涯共育課",
+      "inquiry_phone": "0536-23-7639",
+      "usage_note": "利用料金 無料。夜間照明設備なし(原則昼間)。申込は新城市施設予約システム(使用日の前々月の1日から使用日の5日前まで)。電話等での申し込みや仮予約は不可",
+      "gg_evidence": "軟式野球・ソフトボール・グラウンドゴルフ等に利用されています。",
+      "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/park/sakurabuchi.html",
       "confidence": "high"
     }
   ],

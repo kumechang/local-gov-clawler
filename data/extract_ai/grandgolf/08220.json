@@ -36,6 +36,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsukuba.lg.jp/shisetsu/kouensports/sports/24225.html",
+      "title": "スポーツフィールド(つくばウェルネスパーク)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsukuba.lg.jp/shisetsu/kouensports/sports/1002853.html",
+      "title": "高見原ソフトボール場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/shimimbusportsshisetsuka/gyomuannai/4/1/1002853.html",
+      "title": "高見原ソフトボール場(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -71,6 +92,17 @@
       "usage_note": "時間: 午前9時から午後5時まで。料金: 1時間帯(2時間)=全面1,060円、半面530円。芝生の養生のため利用できない日あり。受付窓口は東光台体育館",
       "gg_evidence": "利用可能種目: フットサル、小学生までのサッカー練習、グラウンドゴルフ、その他管理者が適当と認める競技、イベント",
       "pdf_url": "https://www.city.tsukuba.lg.jp/shisetsu/kouensports/kouen/1002826.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "高見原ソフトボール場",
+      "address": "茨城県つくば市高見原3-5-1",
+      "phone": "029-876-6600",
+      "inquiry_dept": "茎崎運動公園管理事務所",
+      "inquiry_phone": "029-876-6600",
+      "usage_note": "利用可能時間帯 午前8時半から午後5時まで、休場日 年末年始(12月28日から1月4日)、使用料金 1時間帯(2時間30分) 1,060円、利用可能種目 ソフトボール・グランドゴルフ",
+      "gg_evidence": "・グランドゴルフ",
+      "pdf_url": "https://www.city.tsukuba.lg.jp/shisetsu/kouensports/sports/1002853.html",
       "confidence": "high"
     }
   ],

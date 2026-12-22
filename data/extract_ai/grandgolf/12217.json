@@ -91,9 +91,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://kashiwasports.kyoei.tokyo.jp/facility/facility-2/",
+      "title": "柏市富勢運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "柏市富勢運動場(多目的広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "休業日 毎月第一月曜日(ただし、当該月曜日が休日に当たるときを除きます)及び12月28日から1月3日までの年末年始",
+      "gg_evidence": "多目的広場(サッカー、ラグビー、グラウンドゴルフ等)",
+      "pdf_url": "https://kashiwasports.kyoei.tokyo.jp/facility/facility-2/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "ニュースポーツまつり(柏八小・校庭でグラウンドゴルフ)",

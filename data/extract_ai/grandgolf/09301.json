@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0141/info-0000000828-0.html",
+      "title": "上三川町スポーツ協会 | 上三川町公式ホームページ|ORIGAMIのまち",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -166,7 +173,19 @@
       "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(上三川町スポーツ協会の専門部・競技団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "理事 | (グラウンドゴルフ協会)",
+      "pdf_url": "https://www.town.kaminokawa.lg.jp/0141/info-0000000828-0.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.kaminokawa.lg.jp/manage/contents/upload/6997f49d662fe.pdf",

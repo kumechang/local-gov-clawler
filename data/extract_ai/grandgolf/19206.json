@@ -7,6 +7,13 @@
       "title": "大月市地域生活資源マップ",
       "relevant": true,
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsuki.yamanashi.jp/bunka/sports/taiikuyougukasidasi.html",
+      "title": "大月市 スポーツ 軽スポーツ用具の貸し出し 緑とせせらぎと未来のまち",
+      "relevant": false,
+      "skip_reason": "用具の無料貸出の案内(グラウンドゴルフ9セット)のみで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

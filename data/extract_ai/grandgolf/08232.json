@@ -64,6 +64,13 @@
       "relevant": false,
       "skip_reason": "2024年以前",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/living/park/1001229/1013841.html",
+      "title": "施設案内 ピアジュールパーク かみす(波崎総合支所・防災センターしおかぜ広場) / 茨城県神栖市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -87,6 +94,17 @@
       "usage_note": "施設面積1,530平方メートル(8ホール)。利用料金 無料。午前9時から利用でき、季節により利用できる時間が変わる。予約はふれあい館窓口で申し込み。クラブなどの道具は無料で貸し出し(数に限りあり)",
       "gg_evidence": "グラウンドゴルフ場(1,530平方メートル、8ホール)",
       "pdf_url": "https://www.city.kamisu.ibaraki.jp/shisei/p_facility/1002954/1002982/1008670.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ピアジュールパーク かみす(波崎総合支所・防災センターしおかぜ広場)",
+      "address": "茨城県神栖市波崎6530",
+      "phone": "",
+      "inquiry_dept": "市民生活課",
+      "inquiry_phone": "0479-44-6490",
+      "usage_note": "平常時は自由に利用可。広場の全部または一部を占有してイベントなどを実施する場合は事前に許可が必要(市民生活課)。面積約2,500平方メートル",
+      "gg_evidence": "子どもたちの遊び場・グラウンドゴルフの練習など、さまざまな用途で自由に使っていただけますので",
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/living/park/1001229/1013841.html",
       "confidence": "high"
     }
   ],

@@ -1,0 +1,65 @@
+{
+  "municipality_code": "30390",
+  "municipality_name": "印南町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000127.html",
+      "title": "島田運動場 | 印南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000147.html",
+      "title": "古井運動場 | 印南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000150.html",
+      "title": "若もの広場 | 印南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "島田運動場",
+      "address": "印南町大字島田1393番地",
+      "phone": "0738-42-1700",
+      "inquiry_dept": "印南町教育委員会",
+      "inquiry_phone": "0738-42-1700",
+      "usage_note": "利用時間 8:00~22:00、休場日 12月28日~1月4日。使用料 町内 午前・午後とも無料、町外 午前2,200円・午後3,300円",
+      "gg_evidence": "用途 軟式野球、ソフトボール、ゲートボール、グラウンドゴルフ、その他",
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000127.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "古井運動場",
+      "address": "印南町大字古井806番地",
+      "phone": "0738-42-1700",
+      "inquiry_dept": "印南町教育委員会",
+      "inquiry_phone": "0738-42-1700",
+      "usage_note": "利用時間 8:00~22:00、休場日 12月28日~1月4日。夜間照明あり。使用料 町内 午前・午後とも無料(夜間照明 1時間880円)、町外 午前2,200円・午後3,300円(夜間照明 1時間2,560円)",
+      "gg_evidence": "用途 軟式野球、ソフトボール、ゲートボール、グラウンドゴルフ、その他",
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000147.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "若もの広場",
+      "address": "印南町大字山口1580番地1",
+      "phone": "0738-42-1700",
+      "inquiry_dept": "印南町教育委員会",
+      "inquiry_phone": "0738-42-1700",
+      "usage_note": "利用時間 8:00~22:00、休場日 12月28日~1月4日。運動場の使用料 町内 午前・午後とも無料(夜間照明 1時間1,100円)、町外 午前2,200円・午後3,300円(夜間照明 1時間3,300円)",
+      "gg_evidence": "用途 式典・大会、軟式野球、サッカー、ソフトボール、陸上競技、ゲートボール、グラウンドゴルフ、その他",
+      "pdf_url": "https://www.town.wakayama-inami.lg.jp/0000000150.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

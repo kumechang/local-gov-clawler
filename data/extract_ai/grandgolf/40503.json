@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.tachiarai.fukuoka.jp/list00269.html",
+      "title": "スポーツ団体イベント / 大刀洗町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.tachiarai.fukuoka.jp/kiji003349/index.html",
+      "title": "大刀洗町体育協会 / 大刀洗町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -41,11 +55,28 @@
       "note": ""
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "大刀洗町体育協会 グラウンド・ゴルフ部",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "不定期に大会多数",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ部 | 東本郷(寿会) | 不定期に大会多数",
+      "note": "加盟チーム: 東本郷(寿会)、南本郷(南郷シニア)、西本郷、甲条(もりの里)、春日、西栄田、高樋、上高橋、下高橋長生会、北鵜木、山隈クラブ、北山隈(むつみ会)、西大刀洗G・Gクラブ。表の列の対応が崩れているため練習会場は空欄",
+      "pdf_url": "https://www.town.tachiarai.fukuoka.jp/kiji003349/index.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.tachiarai.fukuoka.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=269",
       "note": "一覧ページのため、春季グラウンドゴルフ大会の会場・主催・申込方法は本文にない"
+    },
+    {
+      "pdf_url": "https://www.town.tachiarai.fukuoka.jp/kiji003349/index.html",
+      "note": "グラウンド・ゴルフ部の行は表の列(練習日・時間・会場)との対応が崩れており、練習会場・時間を確定できない"
     }
   ]
 }

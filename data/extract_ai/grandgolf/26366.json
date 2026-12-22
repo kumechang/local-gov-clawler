@@ -1,0 +1,17 @@
+{
+  "municipality_code": "26366",
+  "municipality_name": "精華町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.seika.kyoto.jp/oshirase/9933.html",
+      "title": "精華まなび体験教室について/精華町",
+      "relevant": false,
+      "skip_reason": "活動例の一覧に『ゲ-トボ-ル・グランドゴルフ』と一言あるだけで、グラウンドゴルフの日程・会場の記述なし",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

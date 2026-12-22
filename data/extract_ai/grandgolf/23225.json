@@ -22,6 +22,41 @@
       "relevant": true,
       "skip_reason": "同内容の別URL(行は代表URLの1行に集約)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/sonotasports/1602287868134.html",
+      "title": "各種スポーツ教室について/知立市 -輝くまち、みんなの知立‐",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/1/1451813721587.html",
+      "title": "知立市公園グランド紹介/知立市 -輝くまち、みんなの知立‐",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chiryu.aichi.jp/shisetsu/koen_sports/1453443809250.html",
+      "title": "知立市公園グランド紹介/知立市 -輝くまち、みんなの知立‐",
+      "relevant": true,
+      "skip_reason": "同じ内容の別URL(代表は1451813721587.html)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/sports_ibento/1644736374433.html",
+      "title": "令和8年度知立市総合選手権について/知立市 -輝くまち、みんなの知立‐",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.katch.ne.jp/~chiryu-taikyo/",
+      "title": "知立市体育協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -34,6 +69,50 @@
       "usage_note": "利用料は無料。知立市内に活動拠点がある団体(10名以上で、かつ、市内在住、在勤、在学者が8割以上在籍し、登録をしたもの)が利用できる。利用日の3ヶ月前から市民体育館窓口で申請",
       "gg_evidence": "利用可能種目 | ゲートボール・グラウンドゴルフ・ペタンク など",
       "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/1/1451813692260.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "草刈公園グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習スポーツ課 スポーツ振興係",
+      "inquiry_phone": "0566-82-5151",
+      "usage_note": "利用料金 無料。バックネットあり。スギ薬局知立福祉アリーナ窓口、またはあいち共同利用施設予約システムで手続き",
+      "gg_evidence": "いずれもバックネットを備えており、主にソフトボール、少年野球、サッカー、グランドゴルフ、ゲートボール、運動会会場などで利用いただけます。",
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/1/1451813721587.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "昭和6号公園グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習スポーツ課 スポーツ振興係",
+      "inquiry_phone": "0566-82-5151",
+      "usage_note": "利用料金 無料。バックネットあり。スギ薬局知立福祉アリーナ窓口、またはあいち共同利用施設予約システムで手続き",
+      "gg_evidence": "いずれもバックネットを備えており、主にソフトボール、少年野球、サッカー、グランドゴルフ、ゲートボール、運動会会場などで利用いただけます。",
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/1/1451813721587.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "御林公園グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習スポーツ課 スポーツ振興係",
+      "inquiry_phone": "0566-82-5151",
+      "usage_note": "利用料金 無料。バックネットあり。スギ薬局知立福祉アリーナ窓口、またはあいち共同利用施設予約システムで手続き",
+      "gg_evidence": "いずれもバックネットを備えており、主にソフトボール、少年野球、サッカー、グランドゴルフ、ゲートボール、運動会会場などで利用いただけます。",
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/1/1451813721587.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "ユーテック知立グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習スポーツ課 スポーツ振興係",
+      "inquiry_phone": "0566-82-5151",
+      "usage_note": "第25回知立市総合選手権グラウンド・ゴルフ大会の会場",
+      "gg_evidence": "第25回知立市総合選手権グラウンド・ゴルフ大会 | 9月16日 | ユーテック知立グランド | グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/sports_ibento/1644736374433.html",
       "confidence": "high"
     }
   ],
@@ -58,8 +137,65 @@
       "pdf_url": "https://www.city.chiryu.aichi.jp/material/files/group/27/8groundgolf2026.pdf",
       "confidence": "high",
       "note": "会場は御林公園と昭和グランドの2か所(回ごとに異なる)"
+    },
+    {
+      "event_name": "第25回知立市総合選手権グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "9月16日",
+      "date_start": "2026-09-16",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ユーテック知立グランド",
+      "organizer": "グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "グラウンド・ゴルフ協会(生涯学習スポーツ課 スポーツ振興係)",
+      "contact_phone": "0566-82-5151",
+      "evidence": "第25回知立市総合選手権グラウンド・ゴルフ大会 | 9月16日 | ユーテック知立グランド | グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/sports_ibento/1644736374433.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "知立市",
+      "target": "知立市在住・在勤・在学が基本",
+      "fee": "",
+      "entry": "広報ちりゅうで募集",
+      "deadline": "",
+      "contact_dept": "生涯学習スポーツ課 スポーツ振興係",
+      "contact_phone": "0566-82-5151",
+      "evidence": "グラウンド・ゴルフ教室 (PDFファイル: 211.4KB)",
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/sonotasports/1602287868134.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会(知立市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "知立市スポーツ協会事務局",
+      "contact_phone": "0566-82-8311",
+      "evidence": "第5ブロック 陸上競技協会 エアロビクス部 ゴルフ部 グラウンド・ゴルフ協会",
+      "pdf_url": "http://www.katch.ne.jp/~chiryu-taikyo/",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/sonotasports/1602287868134.html",
+      "note": "グラウンド・ゴルフ教室はPDFへのリンク名のみで、開催日・会場・年度は本文に無い(ページ更新日は2024年2月13日)"
+    }
+  ]
 }

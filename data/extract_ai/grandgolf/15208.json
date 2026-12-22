@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "総合体育館の貸出用具の一覧。GG用具の貸出のみで場所・日時なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ojiya.niigata.jp/soshiki/bunkasports/soutai-yougukasidasi.html",
+      "title": "総合体育館の用具を貸し出します - 小千谷市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の品目の一つにグラウンドゴルフ用具があるだけで、施設・大会・団体の記述がない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

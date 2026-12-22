@@ -167,6 +167,62 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/index.html",
+      "title": "施設案内|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1005542/1002585.html",
+      "title": "施設案内 十文字西スポーツセンター|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/index.html",
+      "title": "屋外スポーツ施設|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001542/1006758.html",
+      "title": "施設案内 大森前田運動場|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1005520/1002601.html",
+      "title": "施設案内 雄物川河川公園(雄物川)|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1006698.html",
+      "title": "施設案内 大雄運動公園(スタジアム大雄、ゲートボール場)|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001528/1002620.html",
+      "title": "施設案内 休養センター さくら荘|横手市公式サイト",
+      "relevant": false,
+      "skip_reason": "宿泊施設のページで、宴会特典の中で大森グラウンドゴルフ場の名前が出るだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001542/1007846.html",
+      "title": "施設案内 休養センター さくら荘|横手市公式サイト",
+      "relevant": false,
+      "skip_reason": "宿泊施設のページで、宴会特典の中で大森グラウンドゴルフ場の名前が出るだけ(同内容の別URL)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -326,6 +382,17 @@
       "gg_evidence": "野球場とゲートボール場のある運動公園です。芝生では、グラウンドゴルフなどもできます。",
       "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002560.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "雄物川河川公園",
+      "address": "秋田県横手市雄物川町深井字郷中島",
+      "phone": "0182-22-2187",
+      "inquiry_dept": "雄物川地域局雄物川地域課産業建設係",
+      "inquiry_phone": "0182-22-2187",
+      "usage_note": "利用料金無料。大人数(概ね20人以上)で使用する際は申請書の提出をお願いします",
+      "gg_evidence": "芝生広場ではグラウンドゴルフ愛好者など、幅広い世代の方々で賑わっている公園です。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1005520/1002601.html",
+      "confidence": "medium"
     }
   ],
   "events": [

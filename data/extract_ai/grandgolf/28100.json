@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.katc98.com/information/list",
+      "title": "お知らせ・イベント情報|神戸アスリートタウンクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kobe.lg.jp/a27565/kanko/sport/syougai.html",
+      "title": "神戸市:生涯スポーツ・健康づくり",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -31,6 +45,46 @@
       "evidence": "グラウンドゴルフ※1",
       "pdf_url": "https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf",
       "confidence": "low"
+    },
+    {
+      "event_name": "グリーンアリーナ杯グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グリーンアリーナ杯グラウンド・ゴルフ大会について",
+      "pdf_url": "https://www.katc98.com/information/list",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "神戸市生涯体育大学 第97回(実技講座にグラウンドゴルフの入門体験を含む)",
+      "event_kind": "教室",
+      "date_text": "2026年度 第97回(2026年9月8日開講) 講座日程 9月8日(火曜日)~10月29日(木曜日)の間で11回開催",
+      "date_start": "2026-09-08",
+      "date_end": "2026-10-29",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "60歳以上の方",
+      "fee": "5,000円",
+      "entry": "WEB申込み(神戸市生涯学習支援センター(コミスタこうべ)HPから)またははがき申込み",
+      "deadline": "募集期間 6月15日(月曜日)~7月24日(金曜日)",
+      "contact_dept": "文化スポーツ局スポーツ交流課",
+      "contact_phone": "",
+      "evidence": "卓球、民踊、ハイキング、ボウリング、バドミントン、グラウンドゴルフ、弓道、社交ダンス、フォークダンスの9種目について入門体験していただきます。",
+      "pdf_url": "https://www.city.kobe.lg.jp/a27565/kanko/sport/syougai.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -38,6 +92,10 @@
     {
       "pdf_url": "https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf",
       "note": "全11講座の1科目(9種目の入門体験)。表が崩れており、グラウンドゴルフの会場(三菱重工和田グラウンド/中央体育館のどちらか)と、講座番号・月日の対応は確定できないため venue は空。9月18日は※1(グラウンドゴルフ※1)の予備日注記から読み取った。同窓会のグラウンドゴルフ部は活動場所・日の記載がなく団体の行にしていない"
+    },
+    {
+      "pdf_url": "https://www.katc98.com/information/list",
+      "note": "グラウンド・ゴルフ大会の一覧見出しのみで、日程・会場・申込が本文にない"
     }
   ]
 }

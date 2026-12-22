@@ -15,6 +15,34 @@
       "relevant": false,
       "skip_reason": "用具貸出の一覧で、施設・大会・団体の場所/日時なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/event/sports/1015186/1015187.html",
+      "title": "宇都宮市内の総合型地域スポーツクラブ|宇都宮市公式Webサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/event/sports/event/1006589.html",
+      "title": "宇都宮市内の総合型地域スポーツクラブ|宇都宮市公式Webサイト(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/event/sports/osusume/1006601.html",
+      "title": "ニュースポーツ用具等を無料貸出しします|宇都宮市公式Webサイト",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(場所・大会・団体の記述なし)、令和6年更新",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.utsunomiya-sponavi.or.jp/facility/",
+      "title": "スポーツ施設を探す | 宇都宮スポーツナビ",
+      "relevant": false,
+      "skip_reason": "利用目的の検索項目に出るだけで、個別の施設の記述なし",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -31,7 +59,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "NPO横川スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "宇都宮市屋板町143番地 横川中学校体育館内(所在)",
+      "activity_schedule": "",
+      "contact_dept": "NPO横川スポーツクラブ",
+      "contact_phone": "028-666-6817",
+      "evidence": "活動種目 グラウンドゴルフ、卓球など12種目",
+      "pdf_url": "https://www.city.utsunomiya.lg.jp/event/sports/1015186/1015187.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.utsunomiya.lg.jp/_res/projects/default_project/_page_/001/015/893/hokuseibukihonhousin2.pdf",

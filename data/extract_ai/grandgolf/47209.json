@@ -1,0 +1,17 @@
+{
+  "municipality_code": "47209",
+  "municipality_name": "名護市",
+  "documents": [
+    {
+      "pdf_url": "https://www.sports-commission.okinawa/sports-facility/",
+      "title": "スポーツ施設一覧 | スポーツコミッション沖縄 スポーツ施設検索",
+      "relevant": false,
+      "skip_reason": "検索の種目選択肢に『グラウンドゴルフ』があるだけで、グラウンドゴルフの施設の記述がない",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/riyou/taiiku/hiroba/16902.html",
+      "title": "米原市番場多目的広場の利用について/米原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.maibara.lg.jp/soshiki/kyoiku/shogai/shisetu/syakaitaiikusisetunituite/banbatamotekihiroba/16890.html",
+      "title": "米原市番場多目的広場の利用について/米原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

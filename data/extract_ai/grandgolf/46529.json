@@ -127,6 +127,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2027&month=2",
+      "title": "イベントカレンダー|鹿児島県喜界町(2027年2月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2026&month=12",
+      "title": "イベントカレンダー|鹿児島県喜界町(2026年12月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -500,6 +514,26 @@
       "evidence": "早町校区壮年・女性グラウンドゴルフ大会",
       "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
       "confidence": "medium"
+    },
+    {
+      "event_name": "協会杯",
+      "event_kind": "大会",
+      "date_text": "2027年2月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "協会杯【グラウンドゴルフ協会】",
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2027&month=2",
+      "confidence": "low"
     }
   ],
   "organizations": [
@@ -523,6 +557,10 @@
     {
       "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
       "note": "2026年10月のカレンダーは表が崩れていて、年代別大会【グラウンドゴルフ協会】(10月4日~10日の週の行)と早町校区壮年・女性グラウンドゴルフ大会(10月25日~31日の週の行)が、何日にあるか確定できない。日付は空、period=日付不明にした"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2027&month=2",
+      "note": "月表示のカレンダーで週の日付行と行事が別の行に並び、協会杯が何日か確定できない(7日~13日の週の付近)。日付は空にした"
     }
   ]
 }

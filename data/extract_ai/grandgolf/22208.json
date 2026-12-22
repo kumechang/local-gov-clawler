@@ -1,0 +1,36 @@
+{
+  "municipality_code": "22208",
+  "municipality_name": "伊東市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ito.shizuoka.jp/gyosei/bunka_sports/sports/sportsshisetsu/5365.html",
+      "title": "伊東市民運動場/伊東市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/cn5/unndoujyou.html",
+      "title": "伊東市民運動場|(公財)伊東市振興公社",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "伊東市民運動場",
+      "address": "静岡県伊東市玖須美元和田716-115",
+      "phone": "0557-36-1178",
+      "inquiry_dept": "伊東市民体育センター内(問い合わせ・申し込み)/生涯学習課 文化・スポーツ係",
+      "inquiry_phone": "0557-36-1178",
+      "usage_note": "使用料 市民 午前4,000円・午後4,000円・夜間3,000円(市民以外は3倍)。利用したい日の2か月前の1日から受付、受付時間 午前9時~午後4時。休場日 年末年始(12月28日~1月4日)",
+      "gg_evidence": "サッカーやグラウンドゴルフ、少年野球など様々な競技が利用できます。",
+      "pdf_url": "https://www.city.ito.shizuoka.jp/gyosei/bunka_sports/sports/sportsshisetsu/5365.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

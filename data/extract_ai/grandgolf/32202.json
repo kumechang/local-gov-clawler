@@ -64,6 +64,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.hamada.shimane.jp/www/contents/1001000002120/index.html",
+      "title": "市民体育館利用及びスポーツ用具貸出について|浜田市",
+      "relevant": false,
+      "skip_reason": "無料貸出する用具の一覧にグラウンドゴルフ名があるだけで、できる場所・行事の記述ではない(https版と同内容)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1001000002120/index.html",
+      "title": "市民体育館利用及びスポーツ用具貸出について|浜田市",
+      "relevant": false,
+      "skip_reason": "無料貸出する用具の一覧にグラウンドゴルフ名があるだけで、できる場所・行事の記述ではない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.aqua-misumi.jp/central_park/",
+      "title": "三隅中央公園 | アクアみすみ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -121,6 +142,17 @@
       "gg_evidence": "利用可能なスポーツジャンル | ゲートボール、グラウンドゴルフ",
       "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1408405465939/index.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "三隅中央公園 多目的広場",
+      "address": "島根県浜田市三隅町古市場589",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "115m×80m サッカーゴール 1対。利用料(令和元年10月1日より、1時間当たり) 市民: 小・中学生550円、高校・一般1,100円。市民外: 小・中学生1,100円、高校・一般2,200円",
+      "gg_evidence": "サッカーや野球の練習に、グランドゴルフやゲートボール、時にはイベント会場や駐車場として利用されることもあります。",
+      "pdf_url": "http://www.aqua-misumi.jp/central_park/",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -183,6 +215,14 @@
     {
       "pdf_url": "https://fureaigym-kanagi.jp",
       "note": "お知らせ(2025.03.25)の見出しのみで、きんた杯の開催日は本文にない。会場の「今福スポーツ広場」はお知らせの分類表示としての記載で、大会会場と確定はできない(medium)"
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1001000002120/index.html",
+      "note": "市民体育館の用具貸出(無料)の一覧にグラウンドゴルフがあるが、貸出用具として並ぶだけで、体育館や旭公園でグラウンドゴルフができるとは書かれていない(館外使用申請書の記載あり)"
+    },
+    {
+      "pdf_url": "http://www.aqua-misumi.jp/central_park/",
+      "note": "ページ末尾の住所(〒699-3225 浜田市三隅町古市場589)が三隅中央公園のものか、運営者のものかは本文から確定できない"
     }
   ]
 }

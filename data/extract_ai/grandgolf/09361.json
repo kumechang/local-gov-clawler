@@ -1,0 +1,29 @@
+{
+  "municipality_code": "09361",
+  "municipality_name": "壬生町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.mibu.tochigi.jp/docs/2024021900031/",
+      "title": "壬生町スポーツ協会について | 壬生町公式WEBサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "壬生町スポーツ協会 グラウンドゴルフ(専門部)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0282-82-2345",
+      "evidence": "ターゲットバードゴルフ・グラウンドゴルフ・陸上競技",
+      "pdf_url": "https://www.town.mibu.tochigi.jp/docs/2024021900031/",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

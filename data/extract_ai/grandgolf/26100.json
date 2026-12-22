@@ -1,0 +1,168 @@
+{
+  "municipality_code": "26100",
+  "municipality_name": "京都市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kyoto.lg.jp/kensetu/page/0000281648.html",
+      "title": "京都市:公園の御利用にあたって",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "title": "京都市:京都市スポーツ施設における利用種目等の拡大について(試行実施)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "京都市の公園(公園の御利用ルール)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "京都市 建設局みどり政策推進室",
+      "inquiry_phone": "075-222-4114",
+      "usage_note": "小学生の利用が少ない時間(おおむね平日の午後2時まで)に行う場合は可。学校の休日は譲り合って利用",
+      "gg_evidence": "(2)グラウンドゴルフなど球を転がす球技を、小学生の利用が少ない時間に行う場合",
+      "pdf_url": "https://www.city.kyoto.lg.jp/kensetu/page/0000281648.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "東野公園野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "勧修寺公園野球場兼運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "小畑川中央公園野球場兼運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "三栖公園野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "吉祥院公園野球場",
+      "address": "南区吉祥院新田下ノ向町",
+      "phone": "075-691-2814",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "横大路運動公園 第1・2・3野球場兼運動場",
+      "address": "伏見区横大路下ノ坪1",
+      "phone": "075-611-9796",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "桂川緑地久我橋東詰公園 第1・2・3球技場及び 運動場兼ソフトボール場",
+      "address": "南区上鳥羽塔ノ森柳原",
+      "phone": "075-681-6465",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "伏見桃山城運動公園 野球場兼運動場 (多目的グラウンド)",
+      "address": "伏見区桃山町大蔵",
+      "phone": "075-602-0605",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "伏見公園野球場兼運動場",
+      "address": "伏見区桃陵町",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "牛ケ瀬公園野球場",
+      "address": "西京区牛ヶ瀬林ノ本町",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "一乗寺公園野球場",
+      "address": "左京区一乗寺御祭田町",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "岩倉東公園野球場兼運動場",
+      "address": "左京区岩倉忠在地町",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "試行実施。平日(月曜日から木曜日)のみ、土日祝日・金曜日・祝前日は不可。令和6年2月1日から当面の間。予約は前月13日から受付",
+      "gg_evidence": "グラウンドゴルフ、運動会、イベント(地域のお祭り、学校行事など)等",
+      "pdf_url": "https://www.city.kyoto.lg.jp/bunshi/page/0000342593.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

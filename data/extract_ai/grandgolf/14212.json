@@ -99,6 +99,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.atsugi-sports.com/mail/index.html",
+      "title": "厚木市スポーツ協会 教室開催日程 【前期】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/3/1/index.html",
+      "title": "スポーツ広場・グラウンド/厚木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/shinseisho/kanko/44067.html",
+      "title": "スポーツ施設利用申請書/厚木市",
+      "relevant": false,
+      "skip_reason": "申請書の案内で、具体的なグラウンドゴルフ場の名前や内容がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/kurashi_tetsuzuki/online/4/1/1/11033.html",
+      "title": "厚木野球場/厚木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/10/1/43820.html",
+      "title": "玉川トライスポーツ球場/厚木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/3/5/6385.html",
+      "title": "玉川トライスポーツ球場/厚木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/5/18510.html",
+      "title": "ニュースポーツの紹介/厚木市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツの名前の一覧だけで、場所・大会・団体の記述がない(2024年4月更新)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -168,6 +217,17 @@
       "usage_note": "料金 2時間につき1,400円(2時間単位の貸出)。開場時間 8時から18時(4月から9月)、9時から17時(10月から3月)。定休日 年末年始(12月29日から1月3日)。公共施設予約システムからお申し込み。",
       "gg_evidence": "グラウンド・ゴルフでも利用可能です。",
       "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/10/1/43819.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "玉川トライスポーツ球場(玉川野球場)",
+      "address": "厚木市小野286-6",
+      "phone": "046-225-2534",
+      "inquiry_dept": "産業文化スポーツ部 スポーツ魅力創造課 スポーツ施設係",
+      "inquiry_phone": "046-225-2530",
+      "usage_note": "公共施設予約システムからお申し込み。グラウンド使用料 2時間につき3,600円(2時間単位の貸出)。利用時間 7時から21時(4月から9月)、9時から21時(10月から3月)",
+      "gg_evidence": "グラウンド・ゴルフでも利用可能です。",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/10/1/43820.html",
       "confidence": "high"
     }
   ],
@@ -291,6 +351,26 @@
       "evidence": "多目的広場(モルック、グラウンド・ゴルフ、ターゲット・バードゴルフほか)",
       "pdf_url": "https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/5/19861.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "4/23 予備日 4/24 | 時間 | 9:30〜12:00",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "ツユキ及川球技場",
+      "organizer": "厚木市スポーツ協会",
+      "target": "一般",
+      "fee": "500円",
+      "entry": "ホームページのほか、官製はがき、FAXでも受け付け",
+      "deadline": "募集期間 3月15日~3月25日",
+      "contact_dept": "公益財団法人 厚木市スポーツ協会事務局",
+      "contact_phone": "",
+      "evidence": "★3 グラウンド・ゴルフ教室",
+      "pdf_url": "https://www.atsugi-sports.com/mail/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -302,6 +382,10 @@
     {
       "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
       "note": "ペア大会・ファミリー選手権は共催・後援事業の表の行で、主催者の記載なし。年は見出しの令和8年度から2026年と補った。"
+    },
+    {
+      "pdf_url": "https://www.atsugi-sports.com/mail/index.html",
+      "note": "教室の年が本文に書かれておらず(4月~9月の前期)、4/23の曜日の記載もないため date_start は空。会場のツユキ及川球技場が、別ページの及川グラウンド・ゴルフ場と同じ施設かは本文から確定できない。"
     }
   ]
 }

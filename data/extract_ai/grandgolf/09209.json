@@ -8,9 +8,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.moka.lg.jp/event_bunka_sports/sports/2/26236.html",
+      "title": "スポーツ施設一覧/真岡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.moka.lg.jp/event_bunka_sports/sports/26377.html",
+      "title": "スポーツ教室の様子/真岡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.moka.lg.jp/kakuka/sports/gyomu/kyousitu/26370.html",
+      "title": "スポーツ教室の様子/真岡市公式ホームページ(同内容の別URL)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "松山公園",
+      "address": "真岡市松山町13",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ振興課 管理係",
+      "inquiry_phone": "0285-84-2811",
+      "usage_note": "施設の予約は基本的に真岡市公共施設予約システムから申請(一部窓口取り扱い)",
+      "gg_evidence": "松山公園 | 真岡市松山町13 | グランドゴルフ専用",
+      "pdf_url": "https://www.city.moka.lg.jp/event_bunka_sports/sports/2/26236.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンド・ゴルフ教室(令和8年度スポーツ教室)",
@@ -32,6 +65,26 @@
       "pdf_url": "https://www.city.moka.lg.jp/material/files/group/33/R8sportskyousituitiran2.pdf",
       "confidence": "medium",
       "note": "令和8年度の教室一覧。年は令和8年度(1〜2月は令和9年)から補った。1月15日(金)は申込日とみられるが断定できない。会場は表の崩れで空"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "どなたでも参加できる教室",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ振興課 指導係",
+      "contact_phone": "0285-84-2811",
+      "evidence": "グラウンド・ゴルフのルールやクラブの持ち方、ボールの打ち方の基本を学びます!",
+      "pdf_url": "https://www.city.moka.lg.jp/event_bunka_sports/sports/26377.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "13115",
+  "municipality_name": "杉並区",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.suginami.tokyo.jp/s032/shisetsu/14538.html",
+      "title": "塚山公園運動場|杉並区公式ホームページ 施設案内 塚山公園運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "塚山公園運動場",
+      "address": "杉並区下高井戸5丁目23番12号",
+      "phone": "03-3302-8989",
+      "inquiry_dept": "区民生活部スポーツ振興課施設管理係",
+      "inquiry_phone": "03-5307-0766",
+      "usage_note": "少年軟式野球場(1面)をグラウンドゴルフでも利用可。利用時間 4月から10月:午前9時から午後5時、11月から3月:午前10時から午後4時。野球場使用料金(2時間あたり)1,300円。予約は杉並区公共施設予約システム「さざんかねっと(スポーツ施設)」",
+      "gg_evidence": "(女子ソフトボール、ターゲットバードゴルフ、グラウンドゴルフでも利用可)",
+      "pdf_url": "https://www.city.suginami.tokyo.jp/s032/shisetsu/14538.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

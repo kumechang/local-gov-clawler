@@ -1,0 +1,72 @@
+{
+  "municipality_code": "14201",
+  "municipality_name": "横須賀市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yokosuka.kanagawa.jp/2130/sports/2023_sportsevent.html",
+      "title": "2026年度スポーツイベントスケジュール|横須賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "横須賀リーフスタジアム",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "11月11日(水曜日) | 第8回横須賀市スポーツ推進委員協議会グラウンド・ゴルフ大会 | 横須賀リーフスタジアム",
+      "pdf_url": "https://www.city.yokosuka.kanagawa.jp/2130/sports/2023_sportsevent.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第8回横須賀市スポーツ推進委員協議会グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月11日(水曜日)",
+      "date_start": "2026-11-11",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "横須賀リーフスタジアム",
+      "organizer": "横須賀市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "046-822-8493",
+      "evidence": "11月11日(水曜日) | 第8回横須賀市スポーツ推進委員協議会グラウンド・ゴルフ大会 | 横須賀リーフスタジアム",
+      "note": "年はページ題名の2026年度と曜日(2026-11-11は水曜日)から補った",
+      "pdf_url": "https://www.city.yokosuka.kanagawa.jp/2130/sports/2023_sportsevent.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第7回横須賀市スポーツ推進委員協議会グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月7日(金曜日)",
+      "date_start": "2025-11-07",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "横須賀リーフスタジアム",
+      "organizer": "横須賀市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "046-822-8493",
+      "evidence": "11月7日(金曜日) | 第7回横須賀市スポーツ推進委員協議会グラウンド・ゴルフ大会 | 横須賀リーフスタジアム",
+      "note": "「【参考】2025年度イベントスケジュール」の表。曜日(2025-11-07は金曜日)と合う",
+      "pdf_url": "https://www.city.yokosuka.kanagawa.jp/2130/sports/2023_sportsevent.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

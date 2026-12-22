@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kanan.osaka.jp/kanko_bunka_sports/sports/1/3162.html",
+      "title": "体育施設利用の申し込み/河南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kanan.osaka.jp/kanko_bunka_sports/sports/1/index.html",
+      "title": "スポーツ施設案内/河南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

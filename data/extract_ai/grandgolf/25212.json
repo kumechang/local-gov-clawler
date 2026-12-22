@@ -43,6 +43,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/kurashi_tetsuzuki/shisetsuannai/1/4628.html",
+      "title": "今津総合運動公園・今津B&G海洋センター/高島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/kurashi_tetsuzuki/shisetsuannai/5081.html",
+      "title": "高島市公共施設使用料の減免申請について/高島市",
+      "relevant": false,
+      "skip_reason": "使用料減免の手続き。グラウンドゴルフ場は減免対象外の注記のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://hibari21.com/kouen/index.html",
+      "title": "今津総合運動公園 | 高島市今津総合運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

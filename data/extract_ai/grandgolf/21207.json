@@ -1,0 +1,95 @@
+{
+  "municipality_code": "21207",
+  "municipality_name": "美濃市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.mino.gifu.jp/docs/815221.html",
+      "title": "藍見地域ふれあいセンター - 美濃市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.mino.gifu.jp/docs/466.html",
+      "title": "大矢田地域ふれあいセンター - 美濃市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.mino.gifu.jp/docs/463.html",
+      "title": "上牧地域ふれあいセンター - 美濃市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ大会(藍見公民館 令和8年度活動予定)",
+      "event_kind": "大会",
+      "date_text": "6月13日(土)",
+      "date_start": "2026-06-13",
+      "date_end": "2026-06-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "藍見公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "6月13日(土) | グラウンドゴルフ大会",
+      "note": "令和8年度活動予定の表。曜日が2026年6月13日(土)と一致",
+      "pdf_url": "https://www.city.mino.gifu.jp/docs/815221.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "大矢田地区スポーツの祭り「グラウンドゴルフ大会」",
+      "event_kind": "大会",
+      "date_text": "11月14日(土)",
+      "date_start": "2026-11-14",
+      "date_end": "2026-11-14",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "大矢田グラウンド",
+      "organizer": "大矢田公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "11月14日(土)大矢田地区スポーツの祭り「グラウンドゴルフ大会」を開催しました。",
+      "note": "開催報告。参加28名。ページ日付2026年12月7日、曜日一致で2026年と判断",
+      "pdf_url": "https://www.city.mino.gifu.jp/docs/466.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "上牧地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月28日(水曜日)",
+      "date_start": "2026-10-28",
+      "date_end": "2026-10-28",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "乙狩生涯学習センター芝生広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "10月28日(水曜日)、乙狩生涯学習センター芝生広場にて上牧地区グラウンドゴルフ大会を開催しました。",
+      "note": "開催報告。参加35名、8チーム。ページ日付2026年11月27日、曜日一致で2026年と判断",
+      "pdf_url": "https://www.city.mino.gifu.jp/docs/463.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

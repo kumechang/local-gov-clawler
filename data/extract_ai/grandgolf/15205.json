@@ -71,9 +71,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/toshiseibibu/toshikeikakuka/2/1/4046.html",
+      "title": "海岸公園/柏崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportssuishiniin/29234.html",
+      "title": "ニュースポーツ「ルール・審判マニュアル」/柏崎市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "ニュースポーツのルールマニュアル一覧の1項目のみ。場所・大会・団体の記述なし(2023年更新)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportstaikai_event/7/29265.html",
+      "title": "ニュースポーツ「ルール・審判マニュアル」/柏崎市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "同内容の別URL。ルールマニュアル一覧の1項目のみ",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "海岸公園(芝生広場)",
+      "address": "柏崎市学校町、栄町、北園町地内",
+      "phone": "",
+      "inquiry_dept": "都市整備部 都市計画課 街路公園係",
+      "inquiry_phone": "0257-21-2298",
+      "usage_note": "",
+      "gg_evidence": "芝生広場では、若者から高齢者までグランドゴルフなどを楽しむ姿が見られます。",
+      "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/toshiseibibu/toshikeikakuka/2/1/4046.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "2026柏崎スポーツレクリエーショングランプリ グラウンドゴルフ大会",

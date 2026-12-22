@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ama.aichi.jp/kurashi/shogai/sport/1007870.html",
+      "title": "あま市スポーツ協会・あま市スポーツ少年団本部|あま市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -24,6 +31,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(あま市スポーツ協会 加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育部 スポーツ課(七宝総合体育館)",
+      "contact_phone": "052-441-5001",
+      "evidence": "弓道クラブ、フルコンタクト空手道、グラウンド・ゴルフとなっております。",
+      "note": "スポーツ協会の加盟団体の種目の一覧にある。団体の個別名称は本文に無い。連絡先はスポーツ協会のページの問い合わせ先",
+      "pdf_url": "https://www.city.ama.aichi.jp/kurashi/shogai/sport/1007870.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

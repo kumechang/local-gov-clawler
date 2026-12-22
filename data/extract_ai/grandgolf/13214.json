@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://www.kokubunji-sports.net/",
+      "title": "国分寺市体育施設 | 国分寺市体育施設スポNAVI",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://kokubunji-taikyo.tokyo/category/event/",
+      "title": "各種大会結果 | 特定非営利活動法人国分寺市スポーツ協会 お知らせ一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -44,7 +58,28 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第33回関東地区グラウンド・ゴルフ山梨大会(結果)",
+      "event_kind": "大会",
+      "date_text": "2026.11.13",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026.11.13第33回関東地区グラウンド・ゴルフ山梨大会(結果)",
+      "pdf_url": "https://kokubunji-taikyo.tokyo/category/event/",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "グラウンドゴルフ連盟",
@@ -70,6 +105,14 @@
     {
       "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011437/1020534/1020535.html",
       "note": "グラウンドゴルフ連盟は加盟団体名の列挙のみで、活動場所・連絡先は本文に無い。ページの問い合わせ先は市のスポーツ課で団体のものではないため記録していない"
+    },
+    {
+      "pdf_url": "http://www.kokubunji-sports.net/",
+      "note": "『テニス・野球・ソフトボール・グラウンドゴルフ・空手・剣道・卓球等』と書かれた説明文があるが、どの施設の説明か見出しがなく、施設名が確定できない"
+    },
+    {
+      "pdf_url": "https://kokubunji-taikyo.tokyo/category/event/",
+      "note": "2026.11.13 はお知らせの掲載日で、大会の開催日かどうか確定できないため date_start は空にした。会場は大会名に山梨とあるのみ"
     }
   ]
 }

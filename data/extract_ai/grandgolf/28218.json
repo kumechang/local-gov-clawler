@@ -43,6 +43,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/shizen_koen_seibutsu/onoshinokoen/index.html",
+      "title": "小野市の公園/兵庫県小野市行政サイト",
+      "relevant": false,
+      "skip_reason": "「グラウンドゴルフのできる公園」というリンク題名のみで、公園名が不明",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/index.html",
+      "title": "スポーツ施設/兵庫県小野市行政サイト",
+      "relevant": false,
+      "skip_reason": "「グラウンドゴルフのできる公園」というリンク題名のみで、公園名が不明",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/soshikikarasagasu/chiikishinkobu_machizukurika/gyomuannai/4/index.html",
+      "title": "公園・景観・ガーデニング/兵庫県小野市行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -135,6 +156,14 @@
     {
       "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/12672.html",
       "note": "こだまの森は「グラウンドゴルフのできる公園」の一覧に名前があるのみ。所在地・料金は本文になし"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/shizen_koen_seibutsu/onoshinokoen/index.html",
+      "note": "「グラウンドゴルフのできる公園」はリンク題名のみ。どの公園かは本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/index.html",
+      "note": "「グラウンドゴルフのできる公園」はリンク題名のみ。どの公園かは本文から確定できない"
     }
   ]
 }

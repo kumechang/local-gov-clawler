@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/sougougatasports.html",
+      "title": "鎌倉市/総合型地域スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/sports_yougu.html",
+      "title": "鎌倉市/スポーツ用具の貸出しについて",
+      "relevant": false,
+      "skip_reason": "用具貸出一覧に「グラウンドゴルフセット」とあるのみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -45,8 +59,33 @@
       "evidence": "室内グラウンド・ゴルフ(午前)",
       "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/2026sporec-1.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グランドゴルフ教室(鎌倉インターナショナルスポーツクラブ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "ゴールドクレストスタジアム鎌倉 (鎌倉市台3-8-43)",
+      "organizer": "鎌倉インターナショナルスポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グランドゴルフ教室 | ゴールドクレストスタジアム鎌倉 (鎌倉市台3-8-43)",
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/sougougatasports.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/sougougatasports.html",
+      "note": "鎌倉インターナショナルスポーツクラブの行は定期活動種目に「グランドゴルフ教室」が並ぶのみで、開催日・頻度は本文に無い(総合型クラブの定期活動種目の一つ)。主たる活動拠点は表の同じ行の記載"
+    }
+  ]
 }

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "03214",
+  "municipality_name": "八幡平市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hachimantai.lg.jp/soshiki/bunkasports/22342.html",
+      "title": "社会教育関係団体を紹介します - 八幡平市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "G・Gの会",
+      "org_kind": "同好会",
+      "activity_place": "松尾総合運動公園",
+      "activity_schedule": "",
+      "contact_dept": "文化スポーツ課スポーツ推進係",
+      "contact_phone": "0195-74-2111",
+      "evidence": "G・Gの会 | グラウンド・ゴルフ | 松尾総合運動公園",
+      "pdf_url": "https://www.city.hachimantai.lg.jp/soshiki/bunkasports/22342.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

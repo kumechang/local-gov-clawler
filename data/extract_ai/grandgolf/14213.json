@@ -85,6 +85,34 @@
       "relevant": false,
       "skip_reason": "令和3年(2021年)の資料で過去",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/bunka_sports/sports/17505.html",
+      "title": "体育関係団体の育成・支援/大和市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/6710.html",
+      "title": "体育関係団体の育成・支援/大和市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/bunka_sports/sports/22433.html",
+      "title": "スポーツをしたい/大和市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/22426.html",
+      "title": "スポーツをしたい/大和市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -184,6 +212,26 @@
       "evidence": "中規模多目的スポーツ広場で「グラウンドゴルフ」、「モルック」、「ラダーゲッタ",
       "confidence": "high",
       "pdf_url": "https://www.city.yamato.lg.jp/material/files/group/49/suposuidayori80.pdf"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会(地区体育振興会の体育事業)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "地区体育振興会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "健幸・スポーツ部 スポーツ×ライフ課",
+      "contact_phone": "046-260-5762",
+      "evidence": "グラウンドゴルフ大会・ふれあい広場",
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/bunka_sports/sports/17505.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -203,6 +251,10 @@
     {
       "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/taikai_event/6712.html",
       "note": "令和8年度 第58回大和市民総合スポーツ選手権のグラウンド・ゴルフ大会要項(PDF)へのリンクはあるが、日付・会場は本文になく(会場は『大和スポーツセンター、市内公立小中学校、スキー場、その他市内スポーツ施設等』と全競技共通の記載のみ)、イベント行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/bunka_sports/sports/17505.html",
+      "note": "グラウンドゴルフ大会は地区体育振興会の主な活動内容の一行で、開催日・会場・各地区のどこが実施かは本文にない。協会は大和市スポーツ協会の23加盟団体の一つで連絡先の記載なし(ページ末尾の問合せ先は市の課)"
     }
   ]
 }

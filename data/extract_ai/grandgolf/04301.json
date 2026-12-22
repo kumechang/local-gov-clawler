@@ -49,6 +49,13 @@
       "relevant": false,
       "doc_kind": "施設案内",
       "skip_reason": "同内容の優待確認書(代表は bgcenter.files/yutai.pdf)"
+    },
+    {
+      "pdf_url": "https://www.town.zao.miyagi.jp/section/sposhin/taiikushisetsu/index.html",
+      "title": "体育施設 蔵王町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

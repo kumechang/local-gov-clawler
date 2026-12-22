@@ -8,9 +8,28 @@
       "relevant": false,
       "doc_kind": "広報誌",
       "skip_reason": "委員名簿の競技欄に名前が出るだけで、GGの場所・日時なし"
+    },
+    {
+      "pdf_url": "https://shisetsu.mizuno.jp/m-7120-0002/gallery",
+      "title": "施設のご案内|KYOEIアリーナ(舞鶴文化公園体育館) 伊佐津川運動公園|ミズノ スポーツサービス",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "伊佐津川運動公園 人工芝グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "80m×120m 約9300m2、分割利用:1/2から可能、サッカーゴール2組",
+      "gg_evidence": "サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://shisetsu.mizuno.jp/m-7120-0002/gallery",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

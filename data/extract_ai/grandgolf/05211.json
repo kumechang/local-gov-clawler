@@ -78,6 +78,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/1469.html",
+      "title": "一般社団法人 潟上市体育協会について/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/lifescene/shogaigakushu/supotsu/2148.html",
+      "title": "一般社団法人 潟上市体育協会について/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/1724.html",
+      "title": "市内の総合型地域スポーツクラブについて/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/lifescene/shogaigakushu/supotsu/2251.html",
+      "title": "市内の総合型地域スポーツクラブについて/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.katagamipark.jp/",
+      "title": "潟上市都市公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://katagami-sports.sunnyday.jp/20anni/20syunen2.html",
+      "title": "一般社団法人 潟上市体育協会 一般社団法人潟上市体育協会",
+      "relevant": false,
+      "skip_reason": "賛助会員・功労賞受賞者の一覧に団体名があるのみ(団体は別ページで記録済み)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -230,6 +272,17 @@
       "gg_evidence": "グラウンドゴルフ | ティーショットはマットを使用",
       "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6123.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "潟上市都市公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "潟上市内の方と市外の方では利用料金が異なる。空き状況をネット上から確認・予約できる",
+      "gg_evidence": "潟上市には、野球場、サッカー場、陸上競技場、グラウンドゴルフ場をはじめ、バーベキュー広場や健康広場などさまざまな施設が沢山あります。",
+      "pdf_url": "https://www.katagamipark.jp/",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -287,6 +340,10 @@
     {
       "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6123.html",
       "note": "施設の所在地は本文にない(末尾の住所は問い合わせ先の課の住所)ため address は空。"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/1724.html",
+      "note": "潟上南スポーツクラブは活動種目にグラウンドゴルフ交流大会があるが「現在、活動休止中」のため行にしない"
     }
   ]
 }

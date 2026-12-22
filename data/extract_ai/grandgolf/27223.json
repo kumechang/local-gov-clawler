@@ -141,9 +141,56 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/29412.html",
+      "title": "令和6(2024)年度 門真市民総合体育大会/門真市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/22870.html",
+      "title": "令和5(2023)年度 門真市民総合体育大会/門真市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/34017.html",
+      "title": "令和7(2025)年度 門真市民総合体育大会/門真市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/38373.html",
+      "title": "令和8(2026)年度 門真市民総合体育大会/門真市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/2/5906.html",
+      "title": "北打越公園/門真市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "北打越公園",
+      "address": "門真市打越町30番",
+      "phone": "",
+      "inquiry_dept": "まちづくり部 道路公園課 公園管理グループ",
+      "inquiry_phone": "06-6902-6242",
+      "usage_note": "料金無料。日曜日のみ使用可能(夏季6月~9月・冬季10月~5月で時間区分が異なる)。公共施設予約システム(スポーツ施設)から予約。野球・サッカーは市内に本拠地のある学童のみ対象",
+      "gg_evidence": "グランドは地域住民の交流や、グランドゴルフや野球、サッカーなどの球技を行う場所としてご利用頂けます。",
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/2/5906.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンドゴルフ体験(かどま市スポーツ・レクリエーションフェスティバル)",
@@ -205,6 +252,26 @@
       "pdf_url": "https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/34016.html",
       "confidence": "medium",
       "note": "年度は令和の年度表記のみ(日付なし)"
+    },
+    {
+      "event_name": "令和8(2026)年度 門真市民総合体育大会 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "市在住・在勤・在学の人",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民文化部 生涯学習課 スポーツ振興グループ",
+      "contact_phone": "06-6902-7195",
+      "evidence": "グラウンドゴルフ\n大会要項 (PDFファイル: 53.9KB)",
+      "pdf_url": "https://www.city.kadoma.osaka.jp/shogaigakushu/supotsu/4/38373.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [

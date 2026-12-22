@@ -1,0 +1,29 @@
+{
+  "municipality_code": "33461",
+  "municipality_name": "矢掛町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yakage.okayama.jp/machi/shisetsu/shisetsu.html",
+      "title": "施設利用案内|矢掛町公式ホームページ 歴史かおる文化の町 矢掛町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "矢掛町総合運動公園 多目的グラウンド",
+      "address": "矢掛町矢掛342",
+      "phone": "0866-82-3311",
+      "inquiry_dept": "矢掛町総合運動公園管理棟",
+      "inquiry_phone": "0866-82-3311",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフができる天然芝グラウンド、約16,000m2",
+      "pdf_url": "https://www.town.yakage.okayama.jp/machi/shisetsu/shisetsu.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

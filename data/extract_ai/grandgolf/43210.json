@@ -50,6 +50,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1248/19826.html",
+      "title": "令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催しました!|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1249/19826.html",
+      "title": "令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催しました!|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/1200.html",
+      "title": "菊池市営グラウンド|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -140,6 +161,17 @@
       "gg_evidence": "泗水グラウンド | ✕ | 〇 | 〇 | 〇 | 〇",
       "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "菊池市営グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊池市役所 教育委員会 社会体育課 社会体育係",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "グラウンドゴルフで利用の場合は1コース1時間100円。利用時間は原則として22時まで。利用はあらかじめ教育委員会の許可が必要",
+      "gg_evidence": "グラウンドゴルフで利用の場合は、1コース1時間100円とします。",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/1200.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -213,6 +245,14 @@
     {
       "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
       "note": "行の根拠は設備表の行(〇/✕)で、「グラウンドゴルフ」の語は別の行の見出し(施設名\\競技 | 硬式野球 | 軟式野球 | サッカー | グラウンドゴルフ | ソフトボール)にある。列の対応(左から4番目の〇)で判断した。施設ごとの詳細はPDF資料で、本文にない"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1248/19826.html",
+      "note": "本文は『令和8年10月12日(日)』だが、2026-10-12は月曜日で曜日が合わない。本文のとおり2026-10-12とした"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/1200.html",
+      "note": "グラウンドゴルフの料金の備考がどのグラウンドに当たるか、表からは確定できない(個別のグラウンドの行にはしていない)"
     }
   ]
 }

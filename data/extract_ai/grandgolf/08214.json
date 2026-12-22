@@ -22,6 +22,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画内のアンケート(不足している施設)の選択肢のみ"
+    },
+    {
+      "pdf_url": "https://www.city.takahagi.ibaraki.jp/edu/shougaigakushuka/sports_g/dantai/page002880.html",
+      "title": "スポーツ協会・スポーツ少年団一覧 | 高萩市教育委員会 | 高萩市公式ホームページ 高萩市教育委員会公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -60,6 +67,18 @@
       "note": ""
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ(高萩市スポーツ協会の団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0293-23-1132",
+      "evidence": "グラウンドゴルフ | 山口 猛",
+      "pdf_url": "https://www.city.takahagi.ibaraki.jp/edu/shougaigakushuka/sports_g/dantai/page002880.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

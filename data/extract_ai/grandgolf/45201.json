@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/",
+      "title": "大会・イベントのご案内 - 東大宮スポーツクラブ NPO法人 東大宮スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -198,6 +205,26 @@
       "evidence": "地区対抗グラウンド・ゴルフ大会 (令和9年3月14日(日))",
       "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/205079.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "第6回 ライフ親子グラウンド・ゴルフ大会in宮崎",
+      "event_kind": "大会",
+      "date_text": "R8年11月29日(日)",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "親子",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "R8年11月29日(日) 第6回 ライフ親子グラウンド・ゴルフ大会in宮崎 開催予定",
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -225,6 +252,10 @@
     {
       "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/205079.html",
       "note": "グラウンド・ゴルフ大会は「準備中」で、会場・要項・申込方法は未掲載"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/",
+      "note": "会場・主催・申込方法は本文にない"
     }
   ]
 }

@@ -42,6 +42,76 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4090softball/2015-0422-1446-553.html",
+      "title": "久留米市:北野筑後川グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/4010sclub/2020-0814-1554-282.html",
+      "title": "久留米市:笑群バイクラブ(宮ノ陣文化・スポーツクラブ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/",
+      "title": "久留米市:多目的グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/index.html",
+      "title": "久留米市:多目的グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1050kurashi/2060dourokasen/3030kouen/2008-0108-0959-436.html",
+      "title": "久留米市:久留米市の公園に関するQ&A 久留米市の公園に関する質問&回答",
+      "relevant": false,
+      "skip_reason": "公園でのグラウンドゴルフの可否を答える一般的なQ&A。特定の施設名・大会・団体の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2070nourin/3140taiken/2018-0208-1332-64.html",
+      "title": "久留米市:久留米市土づくり広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/4010sclub/2020-0817-1521-282.html",
+      "title": "久留米市:webスポーツクラブ21西国分",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/2023-0407-1035-282.html",
+      "title": "久留米市:障害の有無を問わず、また若者世代でも気軽に楽しめるスポーツ教室",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3120support/2025-0116-0903-282.html",
+      "title": "久留米市:令和6年度福岡県スポーツ功労表彰の表彰式が行われました",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年12月)の個人表彰の記事。施設・大会・団体の記載なし",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://ssk-miduma-gym.com/mizuma-sports-facilities/",
+      "title": "三潴地域体育施設 | 久留米市三潴・城島体育施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -99,6 +169,17 @@
       "gg_evidence": "芝生広場(グラウンドゴルフ)",
       "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/2015-0422-1557-553.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "三潴農村運動広場グラウンド",
+      "address": "福岡県久留米市三潴町玉満2725",
+      "phone": "",
+      "inquiry_dept": "みづま総合体育館",
+      "inquiry_phone": "0942-65-1115",
+      "usage_note": "広さ200m。全面使用 最初の2時間410円、半面使用 最初の2時間210円。受付時間 9:00~20:30。予約は調整会議",
+      "gg_evidence": "トラックを作ることが出来、軟式野球や、サッカー、グラウンドゴルフなどで活用されるグラウンドです。",
+      "pdf_url": "https://ssk-miduma-gym.com/mizuma-sports-facilities/",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -122,13 +203,54 @@
       "pdf_url": "https://www.city.kurume.fukuoka.jp/1500soshiki/9044fukushi/3010oshirase/hureai_sports.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "グランドゴルフ教室(笑群バイクラブ 各種スポーツ教室)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "笑群バイクラブ(宮ノ陣文化・スポーツクラブ)",
+      "target": "初めての方でも気軽に参加できる",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "笑群バイクラブ",
+      "contact_phone": "0942-35-6670",
+      "evidence": "卓球、ソフトバレーボール、バウンドテニス、グランドゴルフ、ニュースポーツ(だれでもが手軽にできる)などの教室、体験教室を行います。",
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/4010sclub/2020-0814-1554-282.html",
+      "confidence": "low"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "webスポーツクラブ21西国分 グラウンドゴルフ(成人クラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ママさんバレーボール、グラウンドゴルフ、社会人サッカー、卓球)",
+      "note": "webスポーツクラブ21西国分の成人クラブの一つとして列挙されているのみ",
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/4010sclub/2020-0817-1521-282.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2070nourin/3140taiken/files/tsuchidukurihiroba2.pdf",
       "note": "案内図のため、『交流広場』の文字とGGを含む用途列記の対応は地図上の配置から読み取った(語順が崩れている)"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/",
+      "note": "ページ見出しに『多目的グラウンド(少年野球、サッカー、ラグビー、グラウンドゴルフなど)』とあるが、表の各施設の行にはグラウンドゴルフの記載がなく、どの施設でできるか確定できない(ゲートボール場も同じ表に並ぶ)。表の行からは北野筑後川グラウンド・土づくり広場・三潴農村運動広場グラウンドのみ別ページの根拠で行にした。同内容のindex.htmlも同じ"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/2023-0407-1035-282.html",
+      "note": "笑群バイクラブ欄に『会場は宮ノ陣小学校体育館です。他にも、卓球やバウンドテニス、グラウンドゴルフ、ニュースポーツのような教室も不定期に行っています』とあるが、グラウンドゴルフ教室の会場が体育館かどうか確定できないため会場は空欄(同内容は笑群バイクラブのページの行に統合)"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "municipality_code": "43506",
+  "municipality_name": "湯前町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yunomae.lg.jp/kiji0033058/index.html",
+      "title": "B&G財団会長杯第59回秋季球技大会を開催します。 / 湯前町",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年9月3日開催)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

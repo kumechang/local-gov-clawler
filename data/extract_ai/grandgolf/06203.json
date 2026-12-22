@@ -120,6 +120,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/index.html",
+      "title": "体育施設 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/tsuruoka.html",
+      "title": "鶴岡市民健康スポーツクラブ(全市対象) 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sports01202111151324.html",
+      "title": "JA鶴岡だだちゃアリーナ(鶴岡市屋内多目的運動場) 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/seibi/koen-ryokuti/koen/03_tsuruokahigashi_1.html",
+      "title": "鶴岡東公園 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/seibi/koen-ryokuti/koen/04_tsuruokananbu_1.html",
+      "title": "鶴岡南部公園 鶴岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -222,6 +257,39 @@
       "gg_evidence": "フットサル、グラウンドゴルフ、ゲートボールなどが可能。",
       "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sportskusibikisupose.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "JA鶴岡だだちゃアリーナ(鶴岡市屋内多目的運動場)",
+      "address": "鶴岡市山田字油田74番地22",
+      "phone": "0235-33-9331",
+      "inquiry_dept": "指定管理者:NPO法人鶴岡市スポーツ協会",
+      "inquiry_phone": "0235-33-9331",
+      "usage_note": "開館時間 午前8時30分から午後9時30分まで。電話または窓口で事前予約を行い、使用許可申請書を提出。年末年始(12月29日から1月3日)は休館。",
+      "gg_evidence": "軟式野球、ソフトボール、グラウンドゴルフ、スポーツレクリエーションや運動会等の行事など",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sports01202111151324.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "鶴岡東公園",
+      "address": "鶴岡市朝暘町",
+      "phone": "",
+      "inquiry_dept": "鶴岡市建設部都市計画課公園緑地係",
+      "inquiry_phone": "0235-35-1332",
+      "usage_note": "自由広場。グラウンドゴルフなど団体等で占有して使用する場合は都市公園・公園施設使用許可申請書(様式第4号)が必要。駐車場なし。",
+      "gg_evidence": "グラウンドゴルフや防災訓練など団体等で占有して使用する場合は、「都市公園・公園施設使用許可申請書(様式第4号)」が必要になります。",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/seibi/koen-ryokuti/koen/03_tsuruokahigashi_1.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "鶴岡南部公園",
+      "address": "鶴岡市ほなみ町",
+      "phone": "",
+      "inquiry_dept": "鶴岡市建設部都市計画課公園緑地係",
+      "inquiry_phone": "0235-35-1332",
+      "usage_note": "多目的広場。グラウンドゴルフなど団体等で占有して使用する場合は都市公園・公園施設使用許可申請書(様式第4号)が必要。駐車場 普通・軽15台。",
+      "gg_evidence": "グラウンドゴルフや防災訓練など団体等で占有して使用する場合は、「都市公園・公園施設使用許可申請書(様式第4号)」が必要になります。",
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/seibi/koen-ryokuti/koen/04_tsuruokananbu_1.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -312,6 +380,10 @@
     {
       "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/haguro.html",
       "note": "総合型スポーツクラブで、グラウンドゴルフは主な活動種目の一つとして並ぶのみ。活動場所(羽黒体育館等)がグラウンドゴルフの場所か確定できないため空にした。更新日は2024年6月3日"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/tsuruoka.html",
+      "note": "複数種目の総合型クラブで、グラウンドゴルフは主な活動種目の一つ。活動場所が種目ごとに対応するか確定できない"
     }
   ]
 }

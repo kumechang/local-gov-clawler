@@ -15,6 +15,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "2011年頃の資料で過去。生涯スポーツ講座の例示として名前が出るだけ"
+    },
+    {
+      "pdf_url": "https://www.city.bando.lg.jp/page/page002771.html",
+      "title": "体育施設・公園 | 坂東市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -8,9 +8,28 @@
       "relevant": false,
       "skip_reason": "スポーツ推進委員の名簿(個人名)。推薦母体に協会名が1行あるだけ",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.zama.kanagawa.jp/bunkasports/sports/shisetsu/1003268.html",
+      "title": "軟式野球場、スポーツ広場、グラウンドなど|座間市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ニュースポーツ多目的広場",
+      "address": "座間市四ツ谷1044-1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用期間 3月1日~11月30日。利用時間 9時~17時(2時間単位。9時~11時、11時~13時、13時~15時、15時~17時)。利用料金 無料",
+      "gg_evidence": "ターゲットバードゴルフ、グラウンドゴルフ、ゲートボール、パークゴルフなど",
+      "pdf_url": "https://www.city.zama.kanagawa.jp/bunkasports/sports/shisetsu/1003268.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

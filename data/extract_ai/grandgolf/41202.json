@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.karatsu.lg.jp/page/51540.html",
+      "title": "【10月11日開催】第53回唐津地区市民体育祭 - 唐津市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.karatsu.lg.jp/page/3459.html",
+      "title": "唐津市鎮西スポーツセンター多目的広場 - 唐津市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +36,41 @@
       "pdf_url": "https://www.city.karatsu.lg.jp/page/3856.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "唐津市鎮西スポーツセンター多目的広場",
+      "address": "佐賀県唐津市鎮西町打上2571番地3",
+      "phone": "0955-82-6111",
+      "inquiry_dept": "鎮西スポーツセンター",
+      "inquiry_phone": "0955-82-6111",
+      "usage_note": "利用時間 8時30分~22時00分、利用料金 無料、定休日 12月29日~1月3日。利用申込先は鎮西スポーツセンター",
+      "gg_evidence": "グラウンドゴルフなど",
+      "pdf_url": "https://www.city.karatsu.lg.jp/page/3459.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第53回唐津地区市民体育祭 グラウンドゴルフリレー",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月11日(日曜日) 8時30分~13時00分",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "陸上競技場(唐津市和多田大土井1番1号)",
+      "organizer": "唐津市",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "唐津市 スポーツ振興課",
+      "contact_phone": "0955-72-9237",
+      "evidence": "4 | グラウンドゴルフリレー | 10時40分~",
+      "pdf_url": "https://www.city.karatsu.lg.jp/page/51540.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

@@ -50,6 +50,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/index.html",
+      "title": "施設案内|由利本荘市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "施設一覧の目次にグラウンドゴルフ場の項目名があるだけで個別の施設の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/index.html",
+      "title": "スポーツ施設|由利本荘市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "施設分類の目次のみで個別の施設の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002023/1006339.html",
+      "title": "鳥海トレーニングセンター|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002023/1006332.html",
+      "title": "由利B&G海洋センター|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002032/1006384.html",
+      "title": "由利B&G海洋センター|由利本荘市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "プール利用の案内でグラウンドゴルフの記述なし(周辺施設の説明は同内容の別URLの1006332に記録)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -108,6 +143,28 @@
       "gg_evidence": "敷地内南側にある多目的芝生広場と多目的グラウンドでは各種イベントやグラウンドゴルフなどを楽しむことができます。",
       "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1005614/1009271.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "鳥海トレーニングセンター",
+      "address": "由利本荘市鳥海町伏見折切38−3",
+      "phone": "0184-74-8038",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0184-74-8038",
+      "usage_note": "利用料金(1時間あたり)半面210円・全面420円。利用時間 午前9時00分から午後9時00分。休館日 12月29日から1月3日。予約開始日 予約したい月の3カ月前の1日午前8時30分から",
+      "gg_evidence": "バレー・バドミントン・バスケットボール・卓球・グラウンドゴルフ",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002023/1006339.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "サンライフスポーツプラザ",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "由利B&G海洋センターの周辺施設として徒歩3分以内",
+      "gg_evidence": "サッカー場、ソフトボール場、グラウンドゴルフ場、公園などがあるサンライフスポーツプラザ",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002023/1006332.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -120,6 +177,10 @@
     {
       "pdf_url": "https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/011/650/r7.pdf",
       "note": "「室内グラウンドゴルフ教室を開催しています」はどの地域(岩城地域など)の記述か段組みから確定できず、日時・会場もないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/index.html",
+      "note": "施設一覧の目次に『パークゴルフ場・グランドゴルフ場』の項目名のみ。個別施設の記述がないため行にしない"
     }
   ]
 }

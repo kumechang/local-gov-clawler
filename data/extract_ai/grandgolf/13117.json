@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010385/1010387/1010389.html",
+      "title": "北運動場|東京都北区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010385/1010387/1010391.html",
+      "title": "赤羽スポーツの森公園競技場|東京都北区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://akabane-sports.com/facilities",
+      "title": "施設紹介 – 赤羽スポーツの森公園競技場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -54,6 +75,28 @@
       "gg_evidence": "利用種目 | サッカー(大人1面、少年2面)、フットサル(3面)、グランドゴルフ(2面)等",
       "pdf_url": "https://akabane-sports.com/facilities/forest-park",
       "confidence": "high"
+    },
+    {
+      "facility_name": "北運動場",
+      "address": "〒115-0043 東京都北区神谷2-47-6",
+      "phone": "03-3902-5639",
+      "inquiry_dept": "北運動場",
+      "inquiry_phone": "03-3902-5639",
+      "usage_note": "利用可能種目は陸上競技・サッカー・ゲートボール・グラウンド・ゴルフ等。グランド使用料 午前8,800円・午後1 10,140円・午後2 10,840円・夜間12,180円・全日32,560円。休場日は毎月第3月曜日(祝日の場合は翌日)、年末年始(12月28日から1月4日)。使用前に「使用承認書」を事務所受付に提示",
+      "gg_evidence": "ゲートボール\nグラウンド・ゴルフ等",
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010385/1010387/1010389.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浮間子どもスポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "野球場、サッカー場が整備されている。一般の方でも利用できる",
+      "gg_evidence": "一般の方でも、フットサル、ゲートボール、グランドゴルフ場として利用できます。",
+      "pdf_url": "https://akabane-sports.com/facilities",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -76,6 +119,26 @@
       "evidence": "自主事業:グラウンドゴルフ、卓球、麻雀、カラオケサロン、テニスなど",
       "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010365/1010373.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "赤羽スポーツの森公園競技場スポーツ教室(グラウンド・ゴルフ等)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "赤羽スポーツの森公園競技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "03-5948-9281",
+      "evidence": "各種スポーツ教室(卓球、グラウンド・ゴルフ等)を実施しております。",
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010385/1010387/1010391.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -83,6 +146,10 @@
     {
       "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010365/1010373.html",
       "note": "グラウンドゴルフの自主事業の実施日・時間・場所の個別施設は本文に無い(3施設の見出しの下にまとめて記載)。日付不明"
+    },
+    {
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010385/1010387/1010391.html",
+      "note": "本文は冒頭が欠けており所在地は『西5-2-27』の断片のみ(町名が不明)のため address は空。教室の日程・内容は外部リンク(指定管理者サイト)にあり、本文には無い。"
     }
   ]
 }

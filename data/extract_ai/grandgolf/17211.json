@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nomi.lg.jp/docs/337.html",
+      "title": "能美市体育施設お問い合わせ先一覧 - 能美市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -59,6 +66,17 @@
       "gg_evidence": "グラウンドゴルフ大会で使用するため、以下の日程で運動(芝生)広場の利用が制限されます。",
       "pdf_url": "https://www.city.nomi.lg.jp/docs/2991.html",
       "confidence": "low"
+    },
+    {
+      "facility_name": "能美市物見山グラウンドゴルフ場",
+      "address": "能美市来丸町ワ22番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "能美市物見山グラウンドゴルフ場 | 能美市来丸町ワ22番地",
+      "pdf_url": "https://www.city.nomi.lg.jp/docs/337.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -71,6 +89,10 @@
     {
       "pdf_url": "https://www.city.nomi.lg.jp/docs/2991.html",
       "note": "グラウンドゴルフ大会の予定日は令和6年度(2024年度)のもので期間外のため events には出していない。現在もグラウンドゴルフに使えるかは本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.nomi.lg.jp/docs/337.html",
+      "note": "お問い合わせ先の列は地区の先頭の施設にだけ書かれており、グラウンドゴルフ場2か所との対応が確定できないため連絡先は空にした"
     }
   ]
 }

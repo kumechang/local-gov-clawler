@@ -43,6 +43,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kikukawakouen.html",
+      "title": "菊川市/菊川公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kikugawaundoukouen.html",
+      "title": "菊川市/菊川運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/wadakouen.html",
+      "title": "菊川市/和田公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shisetsu/kouen_sports/index.html",
+      "title": "菊川市/公園・スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/kenkouchouju/kenkou_suishiniin.html",
+      "title": "菊川市/健康づくり推進委員",
+      "relevant": false,
+      "skip_reason": "委員の自治会活動の例として一言触れているだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

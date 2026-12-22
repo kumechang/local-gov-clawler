@@ -1,0 +1,29 @@
+{
+  "municipality_code": "42214",
+  "municipality_name": "南島原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.minamishimabara.lg.jp/kiji0034195/index.html",
+      "title": "口之津運動広場 / 長崎県南島原市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "口之津運動広場",
+      "address": "南島原市口之津町丁5611番地1",
+      "phone": "",
+      "inquiry_dept": "南島原市口之津公民館",
+      "inquiry_phone": "0957-73-6776",
+      "usage_note": "利用料金 無料。申込期間は利用しようとする日の前月の1日から前日まで。申込受付時間 午前8時30分~午後5時15分(週休日、祝祭日を除く)。駐車場 最大20台",
+      "gg_evidence": "施設案内 | ソフトボールコート 1面 グランドゴルフコート 1面",
+      "pdf_url": "https://www.city.minamishimabara.lg.jp/kiji0034195/index.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

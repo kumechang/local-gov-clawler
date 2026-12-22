@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://seaarena.sakura.ne.jp/page_01.html",
+      "title": "体育協会について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -34,6 +41,23 @@
       "note": "開催後の報告記事(28人参加・32ホール)。年は書かれていない。6月7日が日曜日になる直近の年(2026年)とした"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "宮古市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "26 宮古市グラウンドゴルフ協会",
+      "pdf_url": "http://seaarena.sakura.ne.jp/page_01.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "http://seaarena.sakura.ne.jp/page_01.html",
+      "note": "宮古市スポーツ協会の加盟団体名簿に名前があるのみで、活動場所・連絡先は書かれていない"
+    }
+  ]
 }

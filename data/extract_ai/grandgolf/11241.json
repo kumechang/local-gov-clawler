@@ -1,0 +1,36 @@
+{
+  "municipality_code": "11241",
+  "municipality_name": "鶴ヶ島市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tsurugashima.lg.jp/kurashi-tetsuduki/kouen-ryokuchi/other/page000474.html",
+      "title": "鶴ヶ島市運動公園 | 鶴ヶ島市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsurugashima.lg.jp/kurashi-tetsuduki/kouen-ryokuchi/page011123.html",
+      "title": "都市公園の利用申請について | 鶴ヶ島市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "公園の団体利用の申請例にグラウンドゴルフが挙がるのみ(場所・大会・団体の記載なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "鶴ヶ島市運動公園 サブグラウンド",
+      "address": "埼玉県鶴ヶ島市太田ヶ谷201-8",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "サブグラウンド | ソフトボール、野球(少年)グラウンドゴルフなど球技を中心とした多目的利用",
+      "pdf_url": "https://www.city.tsurugashima.lg.jp/kurashi-tetsuduki/kouen-ryokuchi/other/page000474.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

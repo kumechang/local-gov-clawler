@@ -1,0 +1,29 @@
+{
+  "municipality_code": "40212",
+  "municipality_name": "大川市",
+  "documents": [
+    {
+      "pdf_url": "http://www.city.okawa.fukuoka.jp/s066/010/010/20160704154654.html",
+      "title": "大川市スポーツ協会 - 大川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ部(大川市スポーツ協会加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会 生涯学習課 スポーツ係(大川市スポーツ協会事務局)",
+      "contact_phone": "0944-85-5619",
+      "evidence": "グラウンドゴルフ部",
+      "pdf_url": "http://www.city.okawa.fukuoka.jp/s066/010/010/20160704154654.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

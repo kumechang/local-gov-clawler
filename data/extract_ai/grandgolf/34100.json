@@ -14,9 +14,35 @@
       "relevant": false,
       "doc_kind": "広報誌",
       "skip_reason": "区民スポーツ大会の結果表で、グラウンド・ゴルフは競技名として並ぶのみ(会場の対応が確定できない)"
+    },
+    {
+      "pdf_url": "https://www.city.hiroshima.lg.jp/akiku/machi/1027800/index.html",
+      "title": "安芸地区親善スポーツ大会|広島市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://suncherry.hatsukaichi-sports.net/facilities/",
+      "title": "施設について | サンチェリー(グローバルリゾート総合スポーツセンター)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "サンチェリー 多目的広場(峰高公園多目的広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積 約7,000m2、クレー舗装、施設照明(12灯☓6基)",
+      "gg_evidence": "6基の夜間照明設備を備え、サッカー、グランドゴルフ等、レクリエーションなど様々なイベントに幅広く利用できます。",
+      "pdf_url": "https://suncherry.hatsukaichi-sports.net/facilities/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第31回広島市スポーツ・レクリエーションフェスティバル スポーツ交歓競技大会 グラウンド・ゴルフ",
@@ -37,6 +63,46 @@
       "evidence": "グラウンド・ゴルフ 佐伯運動公園",
       "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/607/080513-4.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第32回安芸地区親善グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第32回安芸地区親善グラウンド・ゴルフ大会を開催しました!",
+      "pdf_url": "https://www.city.hiroshima.lg.jp/akiku/machi/1027800/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第31回安芸地区親善グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第31回安芸地区親善グラウンド・ゴルフ大会を開催しました!",
+      "pdf_url": "https://www.city.hiroshima.lg.jp/akiku/machi/1027800/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -48,6 +114,14 @@
     {
       "pdf_url": "https://www.city.hiroshima.lg.jp/_res/projects/default_project/_page_/001/020/607/070901.pdf",
       "note": "令和7年5月18日~6月1日に各区で区民スポーツ大会(グラウンド・ゴルフを含む)。区ごとの会場・日付は確定できず行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.hiroshima.lg.jp/akiku/machi/1027800/index.html",
+      "note": "一覧ページの見出しのみで、開催日・会場は本文にない"
+    },
+    {
+      "pdf_url": "https://suncherry.hatsukaichi-sports.net/facilities/",
+      "note": "サイトは廿日市市のスポーツ施設(hatsukaichi-sports.net)で、広島市の施設かどうか本文から確定できない"
     }
   ]
 }

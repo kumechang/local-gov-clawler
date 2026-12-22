@@ -22,9 +22,28 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "2024年の募集要項で、GGイベントの日付・会場なし"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000004687.html",
+      "title": "淀川河川敷グラウンド(磯島・牧野) | 枚方市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "淀川河川敷グラウンド(磯島・牧野)",
+      "address": "枚方市磯島北町15-1番地先(磯島グラウンド)",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 7:30~18:30(過ぎると施錠)。施設管理人なし、駐車場なし。磯島A・B・C・磯島小・牧野A・Bの各グラウンドでグラウンドゴルフが○(グラウンド別利用可能種目の表)",
+      "gg_evidence": "ソフトボール\nキックベースボール\nグラウンドゴルフ\nゲートボール",
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000004687.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

@@ -28,6 +28,20 @@
       "title": "令和8年度社会体育行事予定.pdf(108KB)",
       "relevant": true,
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/14883.htm",
+      "title": "令和8年度年間行事予定/伊万里市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/23841.htm",
+      "title": "体育施設使用料/伊万里市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -86,6 +100,46 @@
       "evidence": "9 6月6日 土 第29回伊万里市民グラウンド・ゴルフ大会 国見台陸上競技場ほか",
       "pdf_url": "https://www.city.imari.lg.jp/secure/34061/令和8年度社会体育行事予定.pdf",
       "confidence": "high"
+    },
+    {
+      "event_name": "子ども会グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月11日(日)",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "松浦コミュニティセンター",
+      "contact_phone": "0955-26-2001",
+      "evidence": "11日(日) 子ども会グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.imari.lg.jp/14883.htm",
+      "confidence": "high"
+    },
+    {
+      "event_name": "町民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月18日(日)",
+      "date_start": "2026-10-18",
+      "date_end": "2026-10-18",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "松浦コミュニティセンター",
+      "contact_phone": "0955-26-2001",
+      "evidence": "18日(日) 町民グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.imari.lg.jp/14883.htm",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -93,6 +147,14 @@
     {
       "pdf_url": "https://www.city.imari.lg.jp/5411.htm",
       "note": "『定期休日 火曜日』は国見台・東山代運動広場・伊万里湾大橋球技場・伊万里松浦球技場の記載でグラウンド・ゴルフ場は対象外。ゲートボール場・運動広場など他施設はGGの記載が無いため行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/23841.htm",
+      "note": "料金表は先頭が欠けており、伊万里松浦グラウンド・ゴルフ場の料金の見出し(2時間/1日)は直前の表見出しからの対応(medium)"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/14883.htm",
+      "note": "グラウンドゴルフ大会の会場は本文に無い。月日は令和8年度の行事予定で曜日が合うため2026年とした"
     }
   ]
 }

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000000573.html",
+      "title": "嵐山町B&G海洋センター・総合運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -20,6 +27,17 @@
       "usage_note": "令和8年5月10日のグラウンド・ゴルフ大会、5月14日の老人クラブ連合会春季スポーツ大会グラウンド・ゴルフの部の会場",
       "gg_evidence": "●グラウンド・ゴルフ大会 【会場】嵐山町総合運動公園グラウンド",
       "pdf_url": "https://www.town.ranzan.saitama.jp/0000007571.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "嵐山町B&G海洋センター・総合運動公園 多目的運動場",
+      "address": "",
+      "phone": "0493-62-5121",
+      "inquiry_dept": "嵐山町教育委員会事務局生涯学習課",
+      "inquiry_phone": "0493-62-0824",
+      "usage_note": "",
+      "gg_evidence": "他にサッカーやグランドゴルフなどさまざまなスポーツに使用できます。",
+      "pdf_url": "https://www.town.ranzan.saitama.jp/0000000573.html",
       "confidence": "high"
     }
   ],

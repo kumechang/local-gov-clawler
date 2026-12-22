@@ -36,6 +36,13 @@
       "relevant": false,
       "skip_reason": "実施競技の一覧に名前があるのみ。期日・会場の記述なし(日付は記録写真の資料から1行にした)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/sports/1014272/1007542.html",
+      "title": "須賀川市スポーツ協会加盟団体一覧/須賀川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -114,7 +121,19 @@
       "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "須賀川グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習スポーツ課",
+      "contact_phone": "",
+      "evidence": "須賀川グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/sports/1014272/1007542.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawa_groundgolf.pdf",

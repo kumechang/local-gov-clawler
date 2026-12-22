@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-2613",
+      "title": "美郷町屋内スポーツ館 | 秋田県美郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,9 +29,25 @@
       "pdf_url": "https://www.town.misato.akita.jp/archive/contents-1160",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "あったか山グリーンパーク",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "六郷温泉あったか山のすぐ奥にある山間部のグラウンドゴルフ場です。",
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-2613",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.misato.akita.jp/archive/contents-2613",
+      "note": "ページ本体の美郷町屋内スポーツ館の利用種目(フットサル・テニス・ゲートボール・野球など)にグラウンドゴルフはない。関連施設の紹介文のみから2施設を出した(所在地・料金は本文にない)"
+    }
+  ]
 }

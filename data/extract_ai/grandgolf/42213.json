@@ -42,6 +42,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "健康づくり計画。団体の取り組みの一言の言及のみ"
+    },
+    {
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/kiji0031399/index.html",
+      "title": "総合型地域スポーツクラブ / 雲仙市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -105,6 +112,23 @@
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "雲仙市がまだすスポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "みずほすこやかランド",
+      "activity_schedule": "グラウンド・ゴルフ: 毎週水曜日 午前9時から11時まで",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ | みずほすこやかランド | 毎週水曜日 | 午前9時から11時まで",
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/kiji0031399/index.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.unzen.nagasaki.jp/kiji0031399/index.html",
+      "note": "問合せ先は個人名・携帯電話のため連絡先を省略(個人の連絡先のため省略)"
+    }
+  ]
 }

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "08226",
+  "municipality_name": "那珂市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.naka.lg.jp/event-kankou/kankou-spot/page000275.html",
+      "title": "静峰ふるさと公園 | 那珂市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "静峰ふるさと公園 グラウンド・ゴルフ場",
+      "address": "茨城県那珂市静1720-1",
+      "phone": "029-296-1976",
+      "inquiry_dept": "しどりの里",
+      "inquiry_phone": "029-296-4770",
+      "usage_note": "利用時間 午前9時から午後4時30分(30分毎に区分、午後2時30分からのプレーが最終)。料金 200円/人(2時間)。貸クラブ 100円/1セット(クラブ1本、ボール1球)。しどりの里窓口にて当日受付(事前予約不可)。休園日:毎週月曜日(祝日の場合は翌平日)、年末年始(12月28日~1月4日)",
+      "gg_evidence": "日本グラウンド・ゴルフ協会公認コース(No.256)となっています。",
+      "pdf_url": "https://www.city.naka.lg.jp/event-kankou/kankou-spot/page000275.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

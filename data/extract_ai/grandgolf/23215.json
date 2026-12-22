@@ -64,6 +64,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/hinanjyo/1008517.html",
+      "title": "施設案内 青塚古墳史跡公園|犬山市",
+      "relevant": false,
+      "skip_reason": "禁止事項の中でゴルフクラブ使用の例外としてグランドゴルフに触れるだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001564.html",
+      "title": "施設案内 青塚古墳史跡公園|犬山市",
+      "relevant": false,
+      "skip_reason": "禁止事項の中でゴルフクラブ使用の例外としてグランドゴルフに触れるだけ(1008517.htmlと同内容)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/bunka/1001052/1003569/1001059.html",
+      "title": "青塚古墳史跡公園|犬山市",
+      "relevant": false,
+      "skip_reason": "禁止事項の中でゴルフクラブ使用の例外としてグランドゴルフに触れるだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1004678.html",
+      "title": "体育施設利用案内|犬山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -146,6 +174,10 @@
     {
       "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf",
       "note": "表が崩れており、グラウンドゴルフ場の料金額・単位と野外活動センターの見出しとの対応は確定できない。用具貸出(1式200)は数値の対応から推定のため行にしない。"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/bunka/1001052/1003569/1001059.html",
+      "note": "青塚古墳史跡公園の禁止事項に『硬球、金属バット、ゴルフクラブの使用(グランドゴルフを除く)』とあり、グランドゴルフは例外として使えると読めるが、専用の記述・利用種目の一覧は無いため施設の行にはしていない(同内容の施設案内2URLも同様)"
     }
   ]
 }

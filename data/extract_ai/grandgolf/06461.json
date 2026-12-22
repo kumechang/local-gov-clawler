@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-1288",
+      "title": "月光川河川公園 | 遊佐町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-225",
+      "title": "都市公園・河川公園についてのご案内 | 遊佐町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,6 +35,28 @@
       "gg_evidence": "利用者の利便性を考慮してグラウンドゴルフコースを設営している",
       "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-284",
       "confidence": "high"
+    },
+    {
+      "facility_name": "月光川河川公園",
+      "address": "遊佐町小原田字水上~遊佐字下タノ川",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "公園施設にグラウンド・ゴルフ場あり。文殊大橋から新朝日橋下流約280m先まで",
+      "gg_evidence": "グラウンド・ゴルフ場",
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-1288",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "遊ぽっと",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "町内最大の公園で、道の駅鳥海ふらっとにも隣接",
+      "gg_evidence": "【主な施設】複合遊具、グラウンド・ゴルフコース、展望台等",
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-225",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -29,6 +65,10 @@
     {
       "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-284",
       "note": "公園の問合せ先電話の記載なし。掲載更新日は2021年5月"
+    },
+    {
+      "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-225",
+      "note": "公園名と『【主な施設】』の対応は、名称→説明→主な施設の並びと読んだ(遊ぽっとは『道の駅鳥海ふらっとに隣接』の説明と同じ並び)。月光川河川公園も同ページに同じグラウンド・ゴルフコースの記載があるが、代表は個別ページ(contents-1288)の行にまとめた"
     }
   ]
 }

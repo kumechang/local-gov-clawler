@@ -1,0 +1,29 @@
+{
+  "municipality_code": "05207",
+  "municipality_name": "湯沢市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/85/479.html",
+      "title": "稲川野球場 - 湯沢市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "稲川野球場",
+      "address": "湯沢市三梨町字間明田140",
+      "phone": "0183-42-5060",
+      "inquiry_dept": "稲川交流スポーツエリア",
+      "inquiry_phone": "0183-42-5060",
+      "usage_note": "利用料金1時間につき1,030円、ナイター加算額1時間につき4,180円(障がいがある方が利用する場合は免除)。オンライン予約(施設予約システムSpacepad)",
+      "gg_evidence": "グラウンドゴルフやニュースポーツなど多目的に利用できます",
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/85/479.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

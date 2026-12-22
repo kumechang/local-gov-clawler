@@ -1,0 +1,29 @@
+{
+  "municipality_code": "17384",
+  "municipality_name": "志賀町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shika.lg.jp/page/2497.html",
+      "title": "志賀町スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ゲートボール協会、ゴルフ協会、グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.town.shika.lg.jp/page/2497.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

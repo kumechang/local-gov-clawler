@@ -22,6 +22,20 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "使用許可申請書の記入例(様式)"
+    },
+    {
+      "pdf_url": "https://www.hiezu.jp/%e8%8a%9d%e7%94%9f%e5%ba%83%e5%a0%b4%e3%80%80%e6%9c%89%e6%96%99/",
+      "title": "芝生広場 (有料) – 日吉津村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.hiezu.jp/category/%e5%90%84%e8%aa%b2%e4%b8%80%e8%a6%a7/%e7%b7%8f%e5%8b%99%e8%aa%b2%ef%bc%88%e7%b7%8f%e5%8b%99%e5%ae%a4%ef%bc%89/%e6%b5%b7%e6%b5%9c%e9%81%8b%e5%8b%95%e5%85%ac%e5%9c%92/",
+      "title": "海浜運動公園 – 日吉津村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -36,6 +50,17 @@
       "pdf_url": "https://www.hiezu.jp/wp-content/uploads/2026/06/日吉津村グラウンドゴルフ大会チラシ.pdf",
       "confidence": "medium",
       "note": "チラシ。所在地の記載は抜粋に無い"
+    },
+    {
+      "facility_name": "芝生広場(有料)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "総務課(総務室)",
+      "inquiry_phone": "0859-27-5950",
+      "usage_note": "使用料金 1団体4時間(半日)以内につき1,020円。施設面積約10,000m2、芝生。電話で予約し、利用前日の正午までに申請して使用料を支払う(土・日曜日、祝日の申込みはできません)。休日 12月29日~翌年1月3日",
+      "gg_evidence": "利用目的(例:ターゲット・バードゴルフ、グラウンドゴルフ、レクリエーションなど)",
+      "pdf_url": "https://www.hiezu.jp/%e8%8a%9d%e7%94%9f%e5%ba%83%e5%a0%b4%e3%80%80%e6%9c%89%e6%96%99/",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -87,6 +112,10 @@
     {
       "pdf_url": "https://www.hiezu.jp/wp-content/uploads/2026/03/he-chuan-fu-yun-dong-gong-yuan-shi-yong-xu-ke-shen-qing-shu-ji-ru-li.pdf",
       "note": "日野川河川敷運動公園の申請書記入例に『サッカー、野球、グラウンドゴルフなどの使用目的を記入』とあるのみ。GG利用可の確定には弱く行にせず"
+    },
+    {
+      "pdf_url": "https://www.hiezu.jp/category/%e5%90%84%e8%aa%b2%e4%b8%80%e8%a6%a7/%e7%b7%8f%e5%8b%99%e8%aa%b2%ef%bc%88%e7%b7%8f%e5%8b%99%e5%ae%a4%ef%bc%89/%e6%b5%b7%e6%b5%9c%e9%81%8b%e5%8b%95%e5%85%ac%e5%9c%92/",
+      "note": "お知らせ見出しの羅列に「海浜運動公園スポーツ広場オープンイベント「日吉津村グラウンドゴルフ大会」の開催について」があるが、直前の【中止】がどの項目にかかるか確定できず、日付・会場の記載もないため行にしない"
     }
   ]
 }

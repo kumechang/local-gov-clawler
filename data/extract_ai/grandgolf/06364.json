@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mamurogawa.yamagata.jp/kurashi_tetsuzuki/shogai/2176.html",
+      "title": "真室川町スポーツ協会加盟団体紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -54,6 +61,18 @@
       "note": "令和8年4月の行事予定カレンダー。表が崩れて会場は確定できない。日付は『昭和の日』の記載から"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "真室川町グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育課",
+      "contact_phone": "0233-62-2223",
+      "evidence": "真室川町グラウンドゴルフ協会",
+      "pdf_url": "https://www.town.mamurogawa.yamagata.jp/kurashi_tetsuzuki/shogai/2176.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

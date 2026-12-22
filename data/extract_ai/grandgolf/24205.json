@@ -50,6 +50,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuwana.lg.jp/sports/bunka/sports/24-82096-235-534.html",
+      "title": "多目的運動広場/桑名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kuwanashisportshisetsu.jp/facility/",
+      "title": "施設案内 | 桑名・長島スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kuwanashisportshisetsu.jp/",
+      "title": "桑名市スポーツ施設 桑名・長島スポーツ施設",
+      "relevant": false,
+      "skip_reason": "施設種別の見出し(グラウンドゴルフ場)だけで、個別の施設名・内容がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.kuwanashisportshisetsu.jp/facility/category/",
+      "title": "施設種別から探す | 桑名・長島スポーツ施設 施設案内",
+      "relevant": false,
+      "skip_reason": "施設種別の見出しだけで、個別の施設名・内容がない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -43,6 +43,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/supokyou/19288.html",
+      "title": "令和8年度第79回大分県民スポーツ大会に係る参加申込書の提出について/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/bunka_sports_shogai/sports/11649.html",
+      "title": "スポーツ施設/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/lifescene/4/12056.html",
+      "title": "スポーツ施設/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/2_1/index.html",
+      "title": "スポーツ施設/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/supokyou/2131.html",
+      "title": "スポーツをしよう!(団体紹介、ホームページ掲載案内)/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -70,7 +105,28 @@
       "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第79回大分県民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "宇佐市スポーツ協会加盟団体(大分県民スポーツ大会参加競技団体)",
+      "fee": "",
+      "entry": "参加申込書を下記メールアドレス宛に送信(スポーツ振興課スポーツ振興係)",
+      "deadline": "令和8年7月15日(水曜日)(厳守)",
+      "contact_dept": "文化・スポーツ振興課 スポーツ振興係",
+      "contact_phone": "0978-27-8175",
+      "evidence": "参加申込書(グラウンド・ゴルフ) (Excelファイル: 23.5KB)",
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/supokyou/19288.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "宇佐市グラウンド・ゴルフ協会",
@@ -96,6 +152,10 @@
     {
       "pdf_url": "http://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/24399/13798.html",
       "note": "PR動画の団体名の一覧に名前があるのみで、活動場所・日時・連絡先は書かれていない(ページ更新は2021年)"
+    },
+    {
+      "pdf_url": "https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/supokyou/19288.html",
+      "note": "県民スポーツ大会のグラウンド・ゴルフの開催日・会場は本文にない(競技別要項は県教育委員会のページ)"
     }
   ]
 }

@@ -85,6 +85,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://ppp.seika-spc.co.jp/aira-undo/athletic/",
+      "title": "陸上競技場 | ビーラインスポーツパーク姶良(姶良市総合運動公園)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://ppp.seika-spc.co.jp/aira-undo/football/",
+      "title": "ビーラインフットボールセンター | ビーラインスポーツパーク姶良(姶良市総合運動公園)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -152,6 +166,17 @@
       "usage_note": "芝生利用 1時間料金(半面/全面) 児童生徒500円/1,000円・一般1,000円/2,000円・アマスポ以外3,000円/6,000円。使用月の2か月前の10日までに申請書を提出",
       "gg_evidence": "主な種目\n陸上競技\nサッカー\nグラウンドゴルフ",
       "pdf_url": "https://www.city.aira.lg.jp/sports/gyosei/sinosisetu/sports_sisetu/rikujo.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ビーラインフットボールセンター(ビーラインスポーツパーク姶良)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "入場料なし 1時間料金 一般 半面750円・全面1500円、小中高の生徒 半面375円・全面750円",
+      "gg_evidence": "可能種目\nサッカー\nグラウンドゴルフ",
+      "pdf_url": "https://ppp.seika-spc.co.jp/aira-undo/football/",
       "confidence": "high"
     }
   ],

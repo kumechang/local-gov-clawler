@@ -92,6 +92,76 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/128.html",
+      "title": "鹿児島県霧島市|住吉運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/112.html",
+      "title": "鹿児島県霧島市|湊地区コミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/113.html",
+      "title": "鹿児島県霧島市|東その山地区コミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/116.html",
+      "title": "鹿児島県霧島市|姫城地区コミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/117.html",
+      "title": "鹿児島県霧島市|清水地区コミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/114.html",
+      "title": "鹿児島県霧島市|こがのもりコミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/undojo.html",
+      "title": "鹿児島県霧島市|溝辺運動場",
+      "relevant": false,
+      "skip_reason": "本文にグラウンドゴルフの記述なし(ナビの別施設名のみ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/tekyujo.html",
+      "title": "鹿児島県霧島市|溝辺庭球場",
+      "relevant": false,
+      "skip_reason": "本文にグラウンドゴルフの記述なし(ナビの別施設名のみ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/taikukan.html",
+      "title": "鹿児島県霧島市|溝辺体育館",
+      "relevant": false,
+      "skip_reason": "本文にグラウンドゴルフの記述なし(ナビの別施設名のみ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/tamokuteki.html",
+      "title": "鹿児島県霧島市|溝辺多目的交流施設上床どーむ",
+      "relevant": false,
+      "skip_reason": "本文にグラウンドゴルフの記述なし(ナビの別施設名のみ。ゲートボールのみ)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -194,6 +264,72 @@
       "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
       "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/115.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "住吉運動公園",
+      "address": "霧島市隼人町住吉960-5",
+      "phone": "0995-42-8585",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "駐車場 有、便所 有。バックネット、東屋、水飲み場あり",
+      "gg_evidence": "北側にはソフトボールやグランドゴルフが行える運動公園としての機能を持ち",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/128.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "湊地区コミュニティ広場",
+      "address": "霧島市国分湊265-2",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積約10,619平方メートル、芝広場。駐車場 20台",
+      "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/112.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東その山地区コミュニティ広場",
+      "address": "霧島市国分重久241-1",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積約6,451平方メートル、芝広場。駐車場 29台",
+      "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/113.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "姫城地区コミュニティ広場",
+      "address": "霧島市国分府中167-5",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積5,350平方メートル、芝広場。駐車場 19台",
+      "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/116.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "清水地区コミュニティ広場",
+      "address": "霧島市国分新町1287",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積12,510平方メートル、芝広場。駐車場 20台",
+      "gg_evidence": "またゲートボール場やグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/117.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "こがのもりコミュニティ広場",
+      "address": "霧島市国分新町1-19-12",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積約8,667平方メートル、芝広場。駐車場 24台",
+      "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/114.html",
+      "confidence": "high"
     }
   ],
   "events": [

@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagakute.lg.jp/soshiki/kurashibunkabu/bunkazaisupo-tuka/2/4/13698.html",
+      "title": "スポーツ協会/長久手市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nagakute-sport.com/",
+      "title": "長久手市スポーツ協会 | 長久手市 | 愛知県長久手市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -33,5 +47,10 @@
       "note": "会員数41名。役員の氏名は個人名のため省略"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nagakute.lg.jp/soshiki/kurashibunkabu/bunkazaisupo-tuka/2/4/13698.html",
+      "note": "グラウンド・ゴルフ連盟の会長・事務局の連絡先は個人のため省略(個人の連絡先のため省略)"
+    }
+  ]
 }

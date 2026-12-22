@@ -1,0 +1,24 @@
+{
+  "municipality_code": "10201",
+  "municipality_name": "前橋市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.maebashi.gunma.jp/bunka_sports_kanko/2/3/11435.html",
+      "title": "スポーツ用具等の貸し出しについて/前橋市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に品目名があるだけ(場所・大会・団体の記述なし)。同内容の別URLあり",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.maebashi.gunma.jp/soshiki/bunkasupotsukanko/sports/gyomu/1/2/5221.html",
+      "title": "スポーツ用具等の貸し出しについて/前橋市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に品目名があるだけ(場所・大会・団体の記述なし)。同内容の別URLあり",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

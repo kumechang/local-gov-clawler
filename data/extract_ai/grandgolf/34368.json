@@ -1,0 +1,48 @@
+{
+  "municipality_code": "34368",
+  "municipality_name": "安芸太田町",
+  "documents": [
+    {
+      "pdf_url": "https://www.akiota.jp/site/kyoiku/1393.html",
+      "title": "安芸太田町体育協会情報 - 安芸太田町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.akiota.jp/site/kyoiku/1378.html",
+      "title": "筒賀児童センターの紹介 - 安芸太田町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "夢づくり交流館",
+      "address": "安芸太田町大字中筒賀400番地1",
+      "phone": "0826-32-7100",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館時間 8時00分~22時00分(但し、児童センター活動と重複しない範囲内)。使用料 施設使用料 1時間までごとに200円、夜間照明施設使用料 1時間までごとに150円。利用申請書の提出が必要。休館日 12月29日~翌年1月3日。",
+      "gg_evidence": "設備 | バドミントンゲートボールグラウンドゴルフ等",
+      "pdf_url": "https://www.akiota.jp/site/kyoiku/1378.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "安芸太田グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "水辺の楽校ほか",
+      "activity_schedule": "町内各地で毎日練習",
+      "contact_dept": "教育課生涯学習係(安芸太田町体育協会事務局)",
+      "contact_phone": "0826-22-1212",
+      "evidence": "8 | グラウンド・ゴルフ部 | 安芸太田グラウンド・ゴルフ協会 | 水辺の楽校ほか | 町内各地で毎日練習",
+      "pdf_url": "https://www.akiota.jp/site/kyoiku/1393.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

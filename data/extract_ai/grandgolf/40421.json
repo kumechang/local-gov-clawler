@@ -8,6 +8,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.keisen.fukuoka.jp/shisetsu/ichi.php",
+      "title": "桂川町主要施設マップ-施設案内-福岡県嘉穂郡桂川町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.keisen.fukuoka.jp/shisetsu/taiiku/t_ground.php",
+      "title": "第一町民グラウンド-体育施設-施設案内-福岡県嘉穂郡桂川町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "野球・ソフトボール用グラウンドの案内。グラウンド・ゴルフ場は駐車場共用の言及のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.keisen.fukuoka.jp/shisetsu/taiiku/gateball.php",
+      "title": "全天候型ゲートボール場-体育施設-施設案内-福岡県嘉穂郡桂川町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "ゲートボール場の案内。グラウンド・ゴルフ場は駐車場共用の言及のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.keisen.fukuoka.jp/shisetsu/index.php",
+      "title": "目次-施設案内-福岡県嘉穂郡桂川町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "目次のみ(体育施設一覧に名称があるだけ。施設の行は施設マップのページで記録)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.keisen.fukuoka.jp/shisetsu/",
+      "title": "目次-施設案内-福岡県嘉穂郡桂川町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "目次のみ(同内容の別URL)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -26,5 +61,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.keisen.fukuoka.jp/shisetsu/ichi.php",
+      "note": "施設マップの表の1セルに3施設が並ぶため、グラウンド・ゴルフ場の位置・住所は確定できない"
+    }
+  ]
 }

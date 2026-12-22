@@ -15,6 +15,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出用具の一覧のみ(場所・日時の確定なし)"
+    },
+    {
+      "pdf_url": "https://www.city.echizen.lg.jp/office/070/020/keikan/tosikeikaku.html",
+      "title": "公園に関する申請・届出について - 越前市",
+      "relevant": false,
+      "skip_reason": "公園利用の申請手続きの案内。グラウンドゴルフは届出が必要な利用例として一言あるのみで、場所・大会の記載なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

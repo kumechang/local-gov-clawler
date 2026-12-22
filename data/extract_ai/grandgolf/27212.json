@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.yao.osaka.jp/bunka_sports_event/sports/1011055/1010846.html",
+      "title": "八尾市体育連盟|大阪府八尾市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yao.osaka.jp/bunka_sports_event/sports/1011029/index.html",
+      "title": "スポーツ大会|大阪府八尾市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "競技名の見出しのみで、大会名・日付・場所の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -34,6 +48,24 @@
       "note": ""
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "八尾市体育連盟 グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "27 | グラウンド・ゴルフ協会 | グラウンド・ゴルフ大会ほか",
+      "pdf_url": "https://www.city.yao.osaka.jp/bunka_sports_event/sports/1011055/1010846.html",
+      "confidence": "medium",
+      "note": "八尾市体育連盟加盟の27協会の1つ。活動事業名は グラウンド・ゴルフ大会ほか。問い合わせ先は体育連盟ページ全体のもの(文化・スポーツ振興課)のため空"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yao.osaka.jp/bunka_sports_event/sports/1011029/index.html",
+      "note": "市民大会の一覧に『グラウンドゴルフ』の見出しはあるが、大会名・日付の本文が無く行にできない"
+    }
+  ]
 }

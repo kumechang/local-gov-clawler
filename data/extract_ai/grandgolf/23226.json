@@ -1,0 +1,43 @@
+{
+  "municipality_code": "23226",
+  "municipality_name": "尾張旭市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.owariasahi.lg.jp/page/11266.html",
+      "title": "第73回 市民スポーツ大会について - 尾張旭市公式ホームページ(健康都市・スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第73回尾張旭市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "申込フォームまたは申込用紙(窓口に直接提出)",
+      "deadline": "前期種目申込 4月6日(月曜日)~22日(水曜日)午前8時30分~午後5時",
+      "contact_dept": "健康都市・スポーツ課スポーツ振興係",
+      "contact_phone": "0561-76-8183",
+      "evidence": "グラウンド・ゴルフ [PDFファイル/50KB]",
+      "pdf_url": "https://www.city.owariasahi.lg.jp/page/11266.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.owariasahi.lg.jp/page/11266.html",
+      "note": "グラウンド・ゴルフの開催日・会場は種目別の実施要項(PDF)にあり、本文に無い。申込期間の年も本文に書かれていない(更新日は2025年6月12日)"
+    }
+  ]
+}

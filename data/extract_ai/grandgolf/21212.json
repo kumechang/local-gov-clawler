@@ -50,10 +50,132 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1003263.html",
+      "title": "市民スポーツ大会|土岐市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1005103/1003248.html",
+      "title": "土岐市・焼津市スポーツ姉妹都市交流本交流会|土岐市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1011575.html",
+      "title": "TOKIスポーツフェスティバル2026|土岐市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1006863.html",
+      "title": "TOKIスポーツフェスティバル2023|土岐市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1010599.html",
+      "title": "土岐市制70周年記念 TOKIスポーツフェスティバル2025|土岐市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kenko/korei/1004824/1009790.html",
+      "title": "通いの場づくり応援教室|土岐市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "フレイル予防の通いの場の活動の一つとしてグランドゴルフが並ぶ一言のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/sports/1006956.html",
+      "title": "ニュースポーツの紹介|土岐市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具の貸出一覧の一項目のみ(施設・行事・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "駄知公園運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "地域振興部 スポーツ振興課",
+      "inquiry_phone": "0572-54-1236",
+      "usage_note": "令和8年度 第72回土岐市民スポーツ大会のグラウンドゴルフの競技会場(5月10日、午前9時00分開始、少雨決行)",
+      "gg_evidence": "21 | 5月10日 | グラウンドゴルフ | 駄知公園運動広場 | 午前9時00分 | 少雨決行",
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1003263.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第72回土岐市民スポーツ大会 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "5月10日",
+      "date_start": "2026-05-10",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "駄知公園運動広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "地域振興部 スポーツ振興課",
+      "contact_phone": "0572-54-1236",
+      "evidence": "21 | 5月10日 | グラウンドゴルフ | 駄知公園運動広場 | 午前9時00分 | 少雨決行",
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1003263.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "TOKIスポーツフェスティバル2026 グラウンドゴルフ体験",
+      "event_kind": "体験会",
+      "date_text": "2026年10月18日(日曜日)",
+      "date_start": "2026-10-18",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "セラトピア土岐大ホールほか",
+      "organizer": "",
+      "target": "どなたでも",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "地域振興部 スポーツ振興課",
+      "contact_phone": "0572-54-1236",
+      "evidence": "グラウンドゴルフ体験",
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1011575.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "土岐市制70周年記念 TOKIスポーツフェスティバル2025 グラウンドゴルフ体験",
+      "event_kind": "体験会",
+      "date_text": "2025年11月16日(日曜日)",
+      "date_start": "2025-11-16",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "土岐市役所、庁舎前駐車場、文化プラザ",
+      "organizer": "",
+      "target": "どなたでも",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "地域振興部 スポーツ振興課",
+      "contact_phone": "0572-54-1236",
+      "evidence": "【体験ブース】\nストラックアウト\nアーチェリー\n剣道\nテニス\nウェイトリフティング\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1010599.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "土岐市グラウンドゴルフ協会",
@@ -71,6 +193,14 @@
     {
       "pdf_url": "https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/006/863/festinval-2023.pdf",
       "note": "ファイル名が2023で、日付・年が本文に無い。グラウンドゴルフ体験の会場はセラトピア土岐大ホールの区画だが、過去の行事のため行にしない。"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kenko/korei/1004824/1009790.html",
+      "note": "通いの場『元気サークル グーチョキパー』の活動にグランドゴルフが含まれるが、複数種目の一つで団体としては行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/koza/1004848/1010599.html",
+      "note": "グラウンドゴルフ体験ブースの具体的な会場(市役所・庁舎前駐車場・文化プラザのどれか)は本文から確定できない。venueは行事全体の開催場所"
     }
   ]
 }

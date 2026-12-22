@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/1678.html",
+      "title": "浄化センター広場の利用案内 - 三島市公式ホームページ(スポーツまちづくり課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/29157.html",
+      "title": "三島市長伏グラウンドAの利用料金変更及び利用用途の拡大について - 三島市公式ホームページ(スポーツまちづくり課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/1680.html",
+      "title": "南田町広場の利用案内 - 三島市公式ホームページ(スポーツまちづくり課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -48,6 +69,28 @@
       "pdf_url": "https://www.city.mishima.shizuoka.jp/page/2560.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "三島市長伏グラウンドA",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "こども・健幸まちづくり部スポーツまちづくり課",
+      "inquiry_phone": "055-987-7571",
+      "usage_note": "令和8年4月1日利用分からの料金: 早朝(6:30~9:00)3,000円、午前(9:00~12:00)9,000円、午後(12:00~17:00)15,000円、夜間(18:00~21:00)14,000円。市民以外は50%加算",
+      "gg_evidence": "フットサル、エアロビクス、ヨガ、グラウンドゴルフ、スナッグゴルフ など",
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/29157.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "南田町広場",
+      "address": "三島市南田町288-1",
+      "phone": "",
+      "inquiry_dept": "こども・健幸まちづくり部スポーツまちづくり課",
+      "inquiry_phone": "055-987-7571",
+      "usage_note": "利用時間 9時~13時・13時~17時、料金 無料。市民以外は利用不可。休場日 毎月第3月曜日・年末年始。利用日の前月1日から予約、団体登録が必要、三島市民体育館受付で予約(電話予約なし)",
+      "gg_evidence": "【種目】 グラウンドゴルフ、各種イベント等",
+      "pdf_url": "https://www.city.mishima.shizuoka.jp/page/1680.html",
+      "confidence": "high"
     }
   ],
   "events": [

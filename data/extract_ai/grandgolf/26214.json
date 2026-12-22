@@ -21,6 +21,13 @@
       "title": "利用案内",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kizugawa-sports-association.or.jp/",
+      "title": "一般社団法人 木津川市スポーツ協会:ホーム",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -61,7 +68,23 @@
       "pdf_url": "https://www.kizugawa-sports-association.or.jp/members/12_groundgolf/1.shtml",
       "confidence": "high",
       "note": "木津川市スポーツ協会の加盟団体。3支部・153名(男子88名・女子65名)。代表者の氏名は省略"
+    },
+    {
+      "org_name": "木津川市スポーツ協会 グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.kizugawa-sports-association.or.jp/",
+      "confidence": "medium"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.kizugawa-sports-association.or.jp/",
+      "note": "お知らせ欄に『グラウンドゴルフ協会 (2026年9月12日(土))』とあるが、見出しと日付だけで、日付が投稿日か開催日か、内容が大会かが本文から確定できない"
+    }
+  ]
 }

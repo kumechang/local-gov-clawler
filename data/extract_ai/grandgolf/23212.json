@@ -57,6 +57,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/anjo-multi-g.html",
+      "title": "安城市/安城市多目的グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/sportstop.html",
+      "title": "安城市/スポーツ施設について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/newsports/runking.html",
+      "title": "安城市/ニュースポーツ人気ランキング",
+      "relevant": false,
+      "skip_reason": "用具の貸出回数ランキングのみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

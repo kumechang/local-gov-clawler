@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kasuga.fukuoka.jp/kurashi/shisetsu/bunka/sports/1012991.html",
+      "title": "春日西多目的広場公園多目的広場|春日市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "春日西多目的広場公園多目的広場",
+      "address": "春日市白水ヶ丘6-122",
+      "phone": "092-571-3234",
+      "inquiry_dept": "春日市総合スポーツセンター",
+      "inquiry_phone": "092-571-3234",
+      "usage_note": "全面の占有利用は有料・要予約。利用料金(1面、1時間当たり)1,100円。独占的利用時間 午前8時~午後6時(冬季は午後5時まで)。公園整備工事に伴い令和9年3月末(予定)まで独占利用の受け付けを停止",
+      "gg_evidence": "また、少年ソフトボールやグラウンド・ゴルフなど、多目的広場全面の占有利用(有料、要予約)も可能です。",
+      "pdf_url": "https://www.city.kasuga.fukuoka.jp/kurashi/shisetsu/bunka/sports/1012991.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "スポーツ・パラスポーツフェスタ(体験教室)のグラウンドゴルフ体験",

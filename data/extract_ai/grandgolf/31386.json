@@ -21,6 +21,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.daisen.jp/10/8/e164/c163/",
+      "title": "体育施設利用料(商工観光課)|鳥取県大山町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "http://daisen-sportsland.com/training-center/facility/",
+      "title": "施設案内|トレーニングセンター | 大山スポーツランド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://daisen-sportsland.com/training-center/event/",
+      "title": "イベント|トレーニングセンター | 大山スポーツランド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -44,6 +65,28 @@
       "usage_note": "",
       "gg_evidence": "〃 グラウンド・ゴルフ場 大山町加茂2663番地",
       "pdf_url": "https://www.daisen.jp/user/filer_public/b6/2d/b62d6114-a63b-4601-b6f6-f32a4fec2a13/ooyamatyou-supootu-suisin-keikaku-20252034.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "中山農業者トレーニングセンター 運動場",
+      "address": "〒689-3112 鳥取県西伯郡大山町下甲1022-5",
+      "phone": "0858-58-3967",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "運動場/グラウンド・ゴルフ、ペタンク",
+      "pdf_url": "http://daisen-sportsland.com/training-center/facility/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "名和農業者トレーニングセンター 陸上競技場",
+      "address": "〒689-3112 鳥取県西伯郡大山町名和1247-1",
+      "phone": "0859-54-2035",
+      "inquiry_dept": "名和農業者トレーニングセンター",
+      "inquiry_phone": "0859-54-2035",
+      "usage_note": "11月29日現在、5月までの毎週火・木・土曜日13:00~16:00にグランドゴルフ利用(貸切)。12月から5月末まで芝生養生期間(グランドゴルフは制限付きで可能)",
+      "gg_evidence": "5月までの 毎週 火、木、土曜日 13:00~16:00 グランドゴルフ利用",
+      "pdf_url": "http://daisen-sportsland.com/training-center/event/",
       "confidence": "medium"
     }
   ],

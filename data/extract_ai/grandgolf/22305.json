@@ -8,10 +8,34 @@
       "relevant": false,
       "skip_reason": "健康づくりチャレンジシートの記入例にグランドゴルフの語があるだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016011900091/",
+      "title": "松崎町・西伊豆町公営施設相互利用について | 松崎町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "グランドゴルフ場(松崎町)",
+      "address": "",
+      "phone": "0558-42-3971",
+      "inquiry_dept": "",
+      "inquiry_phone": "0558-42-3971",
+      "usage_note": "午前・午後:300円(相互利用の出来る施設、H19.4.1現の表)。松崎町・西伊豆町の相互利用券が必要",
+      "gg_evidence": "グランドゴルフ場 | 電話 0558-42-3971 午前・午後:300円",
+      "pdf_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016011900091/",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016011900091/",
+      "note": "料金表はH19.4.1現在の内容で、現在の料金・利用可否は確定できない"
+    }
+  ]
 }

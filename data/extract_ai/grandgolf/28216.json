@@ -57,6 +57,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takasago.lg.jp/gyoseisite/bunka_sports_kanko/sports/2/4133.html",
+      "title": "高砂市スポーツクラブ21/高砂市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -73,7 +80,28 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第21回高砂市スポーツクラブ21交流会(グランドゴルフを含む3種目)",
+      "event_kind": "交流会",
+      "date_text": "令和7年11月1日(土曜日)",
+      "date_start": "2025-11-01",
+      "date_end": "2025-11-01",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "高砂市総合体育館と陸上競技場",
+      "organizer": "",
+      "target": "各地区のスポーツクラブ21会員",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "協働部 スポーツ推進課",
+      "contact_phone": "079-443-9136",
+      "evidence": "スーパードライブ・ファミリーバドミントン・グランドゴルフの3種目を実施し",
+      "pdf_url": "https://www.city.takasago.lg.jp/gyoseisite/bunka_sports_kanko/sports/2/4133.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [
     {
       "org_name": "グラウンドゴルフ(高砂市スポーツ協会加盟団体)",

@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/bunka_sports_shakaikyoiku/shisetsu/6051.html",
+      "title": "スポーツ施設/ふじみ野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujimino.saitama.jp/shinojoho/shisetsuannai/sportsshisetsu/index.html",
+      "title": "スポーツ施設/ふじみ野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -67,6 +81,17 @@
       "pdf_url": "https://www.city.fujimino.saitama.jp/shinojoho/shisetsuannai/sportsshisetsu/5614.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "ゲートボール場、グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "スポーツ施設一覧ページのリンク項目名。2ページは同内容(1行にまとめた)",
+      "gg_evidence": "ゲートボール場、グラウンド・ゴルフ場",
+      "pdf_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/bunka_sports_shakaikyoiku/shisetsu/6051.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -106,5 +131,10 @@
       "note": "ふじみ野市スポーツ協会加盟団体。ページ更新日は2020年06月02日で古い"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/bunka_sports_shakaikyoiku/shisetsu/6051.html",
+      "note": "グラウンド・ゴルフ場の所在地・施設の正式名は一覧ページに無く確定できない"
+    }
+  ]
 }

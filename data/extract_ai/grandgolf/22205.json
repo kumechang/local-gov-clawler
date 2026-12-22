@@ -1,0 +1,43 @@
+{
+  "municipality_code": "22205",
+  "municipality_name": "熱海市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.atami.lg.jp/shisetsu/bunka/1002057/1002060.html",
+      "title": "施設案内 姫の沢公園|熱海市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atami.lg.jp/shisetsu/bunka/1002029/1002035.html",
+      "title": "施設案内 姫の沢公園スポーツ広場|熱海市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atami.lg.jp/kanko/kankoshisetsu/1001832/1001836.html",
+      "title": "姫の沢公園|熱海市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "姫の沢公園スポーツ広場",
+      "address": "静岡県熱海市熱海字笹尻1804-5 地内",
+      "phone": "0557-83-5301",
+      "inquiry_dept": "観光建設部 公園緑地課 維持管理室",
+      "inquiry_phone": "0557-86-6218",
+      "usage_note": "人工芝(通年利用可)。利用時間 3月~10月 午前9時~午後5時、11月~2月 午前9時~午後4時/休業日 12月29日~1月3日/予約・空き状況は姫の沢公園ホームページまたは姫の沢公園管理事務所(0557-83-5301)。姫の沢公園(伊豆山字姫の沢1164)内。他2ページ(姫の沢公園の案内)にも同じ『サッカー・グランドゴルフなどに利用』の記述あり",
+      "gg_evidence": "サッカー、フットサル、グランドゴルフなど多目的に利用できます",
+      "pdf_url": "https://www.city.atami.lg.jp/shisetsu/bunka/1002029/1002035.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

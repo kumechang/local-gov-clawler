@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.obu.aichi.jp/shisetsu/bunka_sports/ground/1005204.html",
+      "title": "施設案内 長草多目的広場|大府市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.obu.aichi.jp/shisetsu/bunka_sports/ground/1005203.html",
+      "title": "施設案内 桜木多目的広場|大府市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

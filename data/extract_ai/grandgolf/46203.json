@@ -78,6 +78,76 @@
       "relevant": false,
       "skip_reason": "サイクリングロードのページ。グラウンド・ゴルフ場はメニューの一覧に出るだけ",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/shisetsu/mountainbike.html",
+      "title": "霧島ヶ丘公園マウンテンバイクパーク/鹿屋市",
+      "relevant": false,
+      "skip_reason": "マウンテンバイクパークの案内。グラウンドゴルフはサイドメニューの施設名リンク(かのやグラウンド・ゴルフ場)のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/rugby.html",
+      "title": "市民いこいの森運動広場ラグビー等競技場/鹿屋市",
+      "relevant": false,
+      "skip_reason": "ラグビー場の案内。グラウンドゴルフはサイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/budokan.html",
+      "title": "武道館/鹿屋市",
+      "relevant": false,
+      "skip_reason": "武道館の案内。グラウンドゴルフはサイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/cyclingtaikai.html",
+      "title": "ツール・ド・おおすみサイクリング大会/鹿屋市",
+      "relevant": false,
+      "skip_reason": "サイクリング大会のページ。グラウンドゴルフは関連イベントのリンク題名のみ(日付・内容なし)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/yakyu.html",
+      "title": "野球場/鹿屋市",
+      "relevant": false,
+      "skip_reason": "野球場の案内。グラウンドゴルフはサイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/volleyball.html",
+      "title": "父親バレーボール大会・6人制ソフトバレーボール大会/鹿屋市",
+      "relevant": false,
+      "skip_reason": "バレーボール大会の結果。グラウンドゴルフは関連イベントのリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/volleyball3.html",
+      "title": "かごしま国体開催記念バレーボールフレンドリーマッチin鹿屋/鹿屋市",
+      "relevant": false,
+      "skip_reason": "バレーボールのイベント。グラウンドゴルフは関連イベントのリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/nozatoundoukouen.html",
+      "title": "野里運動公園/鹿屋市",
+      "relevant": false,
+      "skip_reason": "本文(抜粋)にグラウンドゴルフの記述なし。サイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/rikujo.html",
+      "title": "陸上競技場・運動場/鹿屋市",
+      "relevant": false,
+      "skip_reason": "本文(抜粋)にグラウンドゴルフの記述なし。サイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/ekidentaikai.html",
+      "title": "小学校区対抗「かのやローズヒル駅伝大会」/鹿屋市",
+      "relevant": false,
+      "skip_reason": "駅伝大会の結果。グラウンドゴルフは関連イベントのリンク題名のみ",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -209,6 +279,10 @@
     {
       "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/event.html",
       "note": "イベント2件は月のみで年の記載がなく(ページ更新日は2026年3月17日)、開催年・会場・主催が確定できないため日付不明とした"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/cyclingtaikai.html",
+      "note": "サイドメニューに「かのやグラウンド・ゴルフ場」(スポーツ施設一覧)、「かごしま国体開催記念(グラウンド・ゴルフ大会)」「南日本新聞社杯グラウンド・ゴルフ鹿屋大会」(主な主催等イベント)のリンク題名のみ。内容・日付は本文に無く、行にできない。リンク先ページの取得が必要"
     }
   ]
 }

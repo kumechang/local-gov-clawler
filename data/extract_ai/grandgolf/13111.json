@@ -36,6 +36,13 @@
       "relevant": false,
       "doc_kind": "団体紹介",
       "skip_reason": "総合型クラブのスポーツ教室の種目列挙の一つで、場所・日時が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ota.tokyo.jp/shisetsu/sports/oomorifurusatonohamab_tamokuteki.html",
+      "title": "大田区ホームページ:大森ふるさとの浜辺公園 多目的スポーツ場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -62,6 +69,17 @@
       "pdf_url": "https://www.city.ota.tokyo.jp/shisetsu/uguisunet_annai/shisetsushiyouryounokaitei.files/uguisunettaishoushisetsushiyouryoukaitei.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "facility_name": "大森ふるさとの浜辺公園 多目的スポーツ場",
+      "address": "大田区大森東一丁目37番1号",
+      "phone": "",
+      "inquiry_dept": "大森ふるさとの浜辺公園事務所",
+      "inquiry_phone": "03-3768-6204",
+      "usage_note": "予約制(大田区公共施設利用システム「うぐいすネット」)。利用時間 午前9時から午後8時。休場日 12月29日から1月3日。使用料(2時間)広場全面 平日8,000円(区内)、半面 平日4,000円(区内)(令和8年3月31日利用分まで)",
+      "gg_evidence": "フットサル、タグラグビー、アルティメット、グラウンドゴルフなどでご利用可能です。",
+      "pdf_url": "https://www.city.ota.tokyo.jp/shisetsu/sports/oomorifurusatonohamab_tamokuteki.html",
+      "confidence": "high"
     }
   ],
   "events": [],

@@ -43,6 +43,48 @@
       "relevant": false,
       "skip_reason": "2024年以前",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100024.html",
+      "title": "福原有信パーク館山(市営出野尾多目的広場)【地図】 | 館山市役所",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100492.html",
+      "title": "館山市スポーツ少年団 | 館山市役所",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://spowan.com/109-lesson-program-.html",
+      "title": "わかしおスポーツ教室プログラム一覧 館山ファミリースポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100077.html",
+      "title": "スポーツの振興に関わる事業 | 館山市役所",
+      "relevant": false,
+      "skip_reason": "ふるさと納税の使い道の一覧で、グラウンドゴルフ市長杯優勝カップ購入は平成21年(2024年以前)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/tosikeikaku/page100225.html",
+      "title": "指定管理者による城山公園などの管理について | 館山市役所",
+      "relevant": false,
+      "skip_reason": "公園使用届の例示として一言触れるだけで、グラウンドゴルフができる場所が特定できない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/tosikeikaku/page100152.html",
+      "title": "城山公園他6都市公園で指定管理がスタートしました! | 館山市役所",
+      "relevant": false,
+      "skip_reason": "公園使用届の例示として一言触れるだけで、グラウンドゴルフができる場所が特定できない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -55,6 +97,17 @@
       "usage_note": "多目的グラウンド(ティフトン芝)1面。サッカーの場合2面、少年サッカーの場合4面、グラウンドゴルフの場合6面",
       "gg_evidence": "−グラウンドゴルフの場合6面",
       "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100676.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "福原有信パーク館山(市営出野尾多目的広場)",
+      "address": "〒294-0026千葉県館山市出野尾536-1",
+      "phone": "0470-27-4220",
+      "inquiry_dept": "福原有信グラウンド館山(館山市営市民運動場)/教育委員会教育部スポーツ課スポーツ施設係",
+      "inquiry_phone": "0470-27-4220/0470-22-3696",
+      "usage_note": "コート2面。開所期間 年間、利用時間 午前9時~午後5時、休所日 12月29日~翌年1月3日。専用使用 コート1面(1時間) 一般 市内1,800円・市外3,600円、高校生以下 市内900円・市外1,800円。予約は使用月の3ヶ月前の初日から",
+      "gg_evidence": "グラウンドゴルフ/3面",
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100024.html",
       "confidence": "high"
     }
   ],
@@ -79,6 +132,46 @@
       "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100700.html",
       "confidence": "high",
       "note": "令和7年6月10日掲載の開催報告"
+    },
+    {
+      "event_name": "親子グラウンドゴルフ大会(館山市スポーツ少年団の行事)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "館山市スポーツ少年団",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会教育部スポーツ課スポーツ振興係",
+      "contact_phone": "0470-22-3696",
+      "evidence": "・親子グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100492.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グランドゴルフ(館山ファミリースポーツクラブわかしお 教室プログラム)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "館山ファミリースポーツクラブわかしお",
+      "target": "初心者でも気楽にできる",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "館山ファミリースポーツクラブわかしお事務局(館山市教育委員会 スポーツ課内)",
+      "contact_phone": "",
+      "evidence": "グランドゴルフ 高度な技術を必要とせず、ルールも簡単なので 初心者でも気楽にできます。",
+      "pdf_url": "http://spowan.com/109-lesson-program-.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -90,6 +183,14 @@
     {
       "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100517.html",
       "note": "令和4年(2022年)の結果報告に、主管として館山市グラウンドゴルフ協会の記述がある。現在も活動しているかは本文から確定できないため、団体の行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/tosikeikaku/page100152.html",
+      "note": "城山公園など都市公園(7公園)の公園使用届の例に『グラウンドゴルフの使用等』とあるが、どの公園でできるか特定できないため行にしない(page100225も同様)"
+    },
+    {
+      "pdf_url": "http://spowan.com/109-lesson-program-.html",
+      "note": "わかしお事務局の電話は080で始まる番号のため省略(個人の連絡先の可能性)。ページには2016年・2019年の追記があり、グランドゴルフ教室の現在の開催状況・日時は本文から確認できない"
     }
   ]
 }

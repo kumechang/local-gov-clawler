@@ -22,9 +22,46 @@
       "relevant": false,
       "skip_reason": "2024年以前(令和6年度のグラウンド・ゴルフ大会の結果記事の見出しのみ)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.izu.shizuoka.jp/bunka_sports/3/1/3708.html",
+      "title": "狩野川記念公園/伊豆市 公式ポータルサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izu.shizuoka.jp/bunka_sports/3/1/3704.html",
+      "title": "狩野グラウンド/伊豆市 公式ポータルサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "狩野川記念公園",
+      "address": "伊豆市熊坂512-1",
+      "phone": "0558-72-7379",
+      "inquiry_dept": "社会教育課 スポーツスタッフ",
+      "inquiry_phone": "0558-83-5477",
+      "usage_note": "グラウンド1面(ナイター照明)。利用可能時間 グラウンド5時~21時。予約は狩野川公園事務所(0558-72-7379)。スポーツ用具の貸出は行っておらず持参",
+      "gg_evidence": "用途:ソフトボール、軟式野球、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.izu.shizuoka.jp/bunka_sports/3/1/3708.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "狩野グラウンド",
+      "address": "静岡県伊豆市青羽根89",
+      "phone": "0558-99-9210",
+      "inquiry_dept": "伊豆市スポーツ施設予約センター",
+      "inquiry_phone": "0558-99-9210",
+      "usage_note": "クレーグラウンド、夜間照明完備。営業時間 9時~21時、休業日 年末年始(12月29日~1月3日)。使用5日前までに利用承認申請書を狩野ドーム事務所に提出",
+      "gg_evidence": "野球、サッカー、グラウンドゴルフなど多目的に使用可能。",
+      "pdf_url": "https://www.city.izu.shizuoka.jp/bunka_sports/3/1/3704.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "令和6年度伊豆市グラウンド・ゴルフ大会",

@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/38/36709.html",
+      "title": "令和8年度第2回北伊予小学校放課後子ども教室【みんなで歌おう】 - 松前町公式ホームページ|四国・愛媛 まさき",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/39/33885.html",
+      "title": "令和7年度 松前校区青少年育成会親子スポーツ大会 - 松前町公式ホームページ|四国・愛媛 まさき",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -32,6 +46,26 @@
       "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/38/37038.html",
       "confidence": "high",
       "note": "開催報告。8チームでゲーム"
+    },
+    {
+      "event_name": "松前校区青少年育成会親子スポーツ大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "11月15日土曜日",
+      "date_start": "2025-11-15",
+      "date_end": "2025-11-15",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "運動場",
+      "organizer": "松前校区青少年育成会",
+      "target": "自治公民館対抗",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "西公民館",
+      "contact_phone": "089-984-5313",
+      "evidence": "自治公民館対抗で、運動場ではグラウンド・ゴルフ、体育館ではボッチャが行われました。",
+      "pdf_url": "https://www.town.masaki.ehime.jp/soshiki/39/33885.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],

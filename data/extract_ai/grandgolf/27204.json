@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ikeda.osaka.jp/kanko_bunka/sports/shisetsu/21190.html",
+      "title": "空港緑地グラウンド/池田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ikeda.osaka.jp/shisei_info/kokyo/supoutsu_shisetsu/21264.html",
+      "title": "空港緑地グラウンド/池田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +36,17 @@
       "pdf_url": "https://www.city.ikeda.osaka.jp/material/files/group/96/guide_shisetsuriyou.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "空港緑地グラウンド",
+      "address": "池田市空港2丁目地内",
+      "phone": "072-761-5137",
+      "inquiry_dept": "総合スポーツセンター",
+      "inquiry_phone": "072-761-5137",
+      "usage_note": "少年球技場(縦80メートル横50メートル)1面。利用時間 午前9時から正午/午後1時から午後4時、ナイター設備なし。使用料(市民・市内通勤通学者) 平日2,000円、土日祝2,600円(各時間帯)、それ以外は倍額。休場日は第二火曜日、年末年始(12月28日から1月4日)。申請は総合スポーツセンターで、四半期ごとの抽選",
+      "gg_evidence": "・高齢者が行うグラウンドゴルフ、ゲートボール、その他スポーツ活動",
+      "pdf_url": "https://www.city.ikeda.osaka.jp/kanko_bunka/sports/shisetsu/21190.html",
+      "confidence": "high"
     }
   ],
   "events": [],

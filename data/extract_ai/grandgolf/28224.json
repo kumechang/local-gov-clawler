@@ -1,0 +1,101 @@
+{
+  "municipality_code": "28224",
+  "municipality_name": "南あわじ市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-037.html",
+      "title": "三原健康広場 - 南あわじ市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-045.html",
+      "title": "沼島グラウンド - 南あわじ市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-040.html",
+      "title": "阿万スポーツセンター - 南あわじ市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-044.html",
+      "title": "灘スポーツセンター (グラウンド) - 南あわじ市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-033.html",
+      "title": "西淡グラウンド - 南あわじ市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "三原健康広場(グラウンド)",
+      "address": "南あわじ市市青木198-5",
+      "phone": "0799-42-5630",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館 火曜日~日曜日、午前9時~午後10時。休館日 毎週月曜日、年末年始。グラウンド(夜間照明灯有)18,300平方メートル",
+      "gg_evidence": "サッカー、グラウンド・ゴルフ、ゲートボールなど可",
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-037.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "沼島グラウンド",
+      "address": "南あわじ市沼島770",
+      "phone": "0799-57-0001",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館 火曜日~日曜日、午前9時~午後10時。休館日 毎週月曜日、年末年始。グラウンド(夜間照明灯有)4,500平方メートル 60m×90m",
+      "gg_evidence": "ソフトボール | 1面\nグラウンド・ゴルフ",
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-045.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "阿万スポーツセンター(グラウンド)",
+      "address": "南あわじ市阿万塩屋町757-63",
+      "phone": "0799-55-0652",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館 火曜日~日曜日、午前9時~午後10時。休館日 毎週月曜日、年末年始。グラウンド(夜間照明灯有)10,334平方メートル 95m×93m",
+      "gg_evidence": "サッカー(ジュニア・一般用) | 1面\nグラウンド・ゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-040.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "灘スポーツセンター(グラウンド)",
+      "address": "南あわじ市灘土生字東浜1-10先",
+      "phone": "0799-56-0001(灘市民交流センター)",
+      "inquiry_dept": "灘市民交流センター",
+      "inquiry_phone": "0799-56-0001",
+      "usage_note": "開館 月曜日~日曜日、午前9時~午後10時。休館日 年末年始。灘市民交流センターで使用許可書を提出。グラウンド(夜間照明灯有)7,368平方メートル 102m×68m",
+      "gg_evidence": "サッカー | 1面\nグラウンド・ゴルフ",
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-044.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西淡グラウンド",
+      "address": "南あわじ市津井2281番地1",
+      "phone": "0799-36-2027(西淡社会教育センター)",
+      "inquiry_dept": "西淡社会教育センター",
+      "inquiry_phone": "0799-36-2027",
+      "usage_note": "開館 火曜日~日曜日、午前9時~午後10時。休館日 毎週月曜日、年末年始。グラウンド(夜間照明灯有)13,596.70平方メートル",
+      "gg_evidence": "●グラウンド・ゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-033.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -15,9 +15,42 @@
       "relevant": false,
       "doc_kind": "広報誌",
       "skip_reason": "過去(令和6年1月)。サロン団体の活動内容の一言の言及のみで場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.town.watari.miyagi.jp/detail.php?content=2102",
+      "title": "SAKANアスリートパーク鳥の海多目的広場(鳥の海公園多目的広場) | 亘理町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.watari.miyagi.jp/culture/detail.php?content=2102",
+      "title": "SAKANアスリートパーク鳥の海多目的広場(鳥の海公園多目的広場) | 文化・スポーツ | 亘理町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.watari.miyagi.jp/town/detail.php?content=2102",
+      "title": "SAKANアスリートパーク鳥の海多目的広場(鳥の海公園多目的広場) | 町政情報 | 亘理町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "SAKANアスリートパーク鳥の海多目的広場(鳥の海公園多目的広場)",
+      "address": "亘理町荒浜字築港通り9番地2",
+      "phone": "",
+      "inquiry_dept": "生涯学習課/スポーツ推進班",
+      "inquiry_phone": "0223-34-0511",
+      "usage_note": "全面天然芝(北広場・南広場)。通常は無料開放、団体等で占有する場合は有料(北広場全面1時間1,000円、半面500円、南広場500円)。4月1日から10月31日 午前5時から午後7時、11月1日から3月31日 午前7時から午後5時。電話申し込みは不可",
+      "gg_evidence": "グラウンドゴルフやレクリエーションなどに利用できます。",
+      "pdf_url": "https://www.town.watari.miyagi.jp/detail.php?content=2102",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [
     {

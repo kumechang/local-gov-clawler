@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.hasa.or.jp/viewer/genre.html?id=7",
+      "title": "スポーツ施設 | 公益財団法人 日立市スポーツ協会 ぷら・スポひたち",
+      "relevant": false,
+      "skip_reason": "種目別逆引きの見出しに「グラウンドゴルフ」があるだけで、対応する施設名が本文にない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -25,5 +32,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.hasa.or.jp/viewer/genre.html?id=7",
+      "note": "「種目別で逆引き」の末尾に「グラウンドゴルフ」の見出しがあるが、どの施設が対応するか本文から確定できない"
+    }
+  ]
 }

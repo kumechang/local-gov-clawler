@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyota.nagano.jp/category/shisetsuannai/index.html",
+      "title": "スポーツ施設一覧 | 御代田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyota.nagano.jp/category/taiiku/2121.html",
+      "title": "スポーツ協会・スポーツ少年団 | 御代田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -57,7 +71,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "御代田町スポーツ協会 グラウンドゴルフ部",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "各部の定期練習、各種大会への参加や御代田町民向けの体験会や大会開催が主なもの(体験は随時受付)",
+      "contact_dept": "教育委員会 社会体育係 御代田町B&G海洋センター",
+      "contact_phone": "0267-32-6114",
+      "evidence": "ゲートボール部、マレットゴルフ部、カーリング部、バトミントン部、グラウンドゴルフ部、野球部、陸上部が活動しています。",
+      "pdf_url": "https://www.town.miyota.nagano.jp/category/taiiku/2121.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.miyota.nagano.jp/category/shisetsuannai/2143.html",

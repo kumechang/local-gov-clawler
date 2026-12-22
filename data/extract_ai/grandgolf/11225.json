@@ -22,10 +22,45 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.iruma.saitama.jp/252/event/235/12230.html",
+      "title": "入間市スポーツ・レクリエーションフェア/入間市|香り豊かな緑の文化都市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.iruma.saitama.jp/soshiki/sportssuishinka/event/235/12229.html",
+      "title": "入間市スポーツ・レクリエーションフェア/入間市|香り豊かな緑の文化都市",
+      "relevant": true,
+      "skip_reason": "同じ内容の別URL(12230と同一)",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "入間市スポーツ・レクリエーションフェア(グラウンドゴルフ)",
+      "event_kind": "その他",
+      "date_text": "2026年11月15日(日曜日)10時30分 から14時30分 まで(開会式10時30分から)",
+      "date_start": "2026-11-15",
+      "date_end": "2026-11-15",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "運動公園グラウンド",
+      "organizer": "入間市",
+      "target": "どなたでも参加できます",
+      "fee": "不要",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "健康推進部 スポーツ推進課",
+      "contact_phone": "04-2964-1111",
+      "evidence": "グラウンドゴルフ:グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.iruma.saitama.jp/252/event/235/12230.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [
     {
       "org_name": "高倉グラウンドゴルフ愛好会",
@@ -61,6 +96,18 @@
       "pdf_url": "https://www.city.iruma.saitama.jp/material/files/group/39/toyooka01.pdf",
       "confidence": "medium",
       "note": "学校開放の予約枠の表。既存の行(11月30日時点の日程表)の更新分。施設の行は、GGができる施設としての記載が無いため出さない"
+    },
+    {
+      "org_name": "グラウンドゴルフ協会(入間市)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ:グラウンドゴルフ協会",
+      "note": "スポーツ・レクリエーションフェアの運動公園グラウンドのコーナーを担当する団体として書かれている",
+      "pdf_url": "https://www.city.iruma.saitama.jp/252/event/235/12230.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [

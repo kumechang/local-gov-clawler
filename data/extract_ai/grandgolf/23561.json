@@ -1,0 +1,29 @@
+{
+  "municipality_code": "23561",
+  "municipality_name": "設楽町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shitara.lg.jp/soshiki/13/1250.html",
+      "title": "津具スポーツ広場 - 設楽町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "津具スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会担当",
+      "inquiry_phone": "0536-62-0531",
+      "usage_note": "利用時間 午前8時から午後5時(夜間照明を使えば午後10時まで)。夜間照明料 1時間 3,150円。定休日なし(グランドコンディションにより閉鎖の場合あり)",
+      "gg_evidence": "野球やソフトボール・ゲートボール・グランドゴルフ等さまざまなスポーツにご利用いただけます。",
+      "pdf_url": "https://www.town.shitara.lg.jp/soshiki/13/1250.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

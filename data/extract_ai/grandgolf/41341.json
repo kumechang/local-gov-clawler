@@ -8,9 +8,28 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "軽スポーツ普及応援金の案内。対象種目にグラウンドゴルフが並ぶだけ(施設・大会・団体の場所/日時なし)"
+    },
+    {
+      "pdf_url": "https://www.town.kiyama.lg.jp/kiji003735/index.html",
+      "title": "北部公園 / 基山町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "北部公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "建設課",
+      "inquiry_phone": "0942-92-7963",
+      "usage_note": "平成2年開設 約20,000平方メートル",
+      "gg_evidence": "グランドゴルフなど多目的に使える広場、あずまや・アスレチック等の遊具の広場、休息のできる芝生広場を有しています。",
+      "pdf_url": "https://www.town.kiyama.lg.jp/kiji003735/index.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

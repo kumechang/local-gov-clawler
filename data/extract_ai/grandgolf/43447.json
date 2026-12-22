@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji0039817/index.html",
+      "title": "【山都町運動公園「サッカー場」及び「ちびっこ運動広場」の供用開始について(生涯学習課)】 / 山都町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -20,6 +27,17 @@
       "usage_note": "第81回熊本県民スポーツ大会グラウンドゴルフの会場(令和8年9月5日)",
       "gg_evidence": "24 グラウンドゴルフ 9/5(土) ― 計1日間 熊本県民総合運動公園 補助競技場 熊本市(県有)",
       "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "山都町運動公園 サッカー場(人工芝)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "",
+      "usage_note": "2025年5月1日供用開始。ナイター照明、放送設備あり。予約は施設予約サイト",
+      "gg_evidence": "グラウンドゴルフ その他ナイター照明、放送設備を設置しています。",
+      "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji0039817/index.html",
       "confidence": "medium"
     }
   ],
@@ -50,6 +68,10 @@
     {
       "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf",
       "note": "年は総則の『令和8年9月5日(土)~11月22日(日)』と(土)の曜日一致から2026年とした。申込方法・参加料は本文抜粋に無い。"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-yamato.lg.jp/kiji0039817/index.html",
+      "note": "「可能競技及びコートサイズ」の一覧にグラウンドゴルフが並ぶが、コートサイズの記載はない(本文が1行に潰れている)"
     }
   ]
 }

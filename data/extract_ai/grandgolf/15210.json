@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/sports_undo/sportsshisetsu_setsubi/2133.html",
+      "title": "吉田クロスカントリー競技場多目的広場(夏季利用)/十日町市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,6 +36,17 @@
       "pdf_url": "https://www.city.tokamachi.lg.jp/material/files/group/32/hirobachui.pdf",
       "confidence": "medium",
       "note": "広場の個別名は抜粋に無い"
+    },
+    {
+      "facility_name": "吉田クロスカントリー競技場 多目的広場(芝生広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会 教育文化部 スポーツ振興課 体育施設係",
+      "inquiry_phone": "025-756-5013",
+      "usage_note": "夏季利用。芝生広場12,000平米。イベント等で専用利用する場合は使用申請書が必要、専用使用料は多目的広場1,000円(1時間につき、スタジアム全体を独占的に利用する場合)。ご利用希望の場合は事前に問い合わせ",
+      "gg_evidence": "自然の中でのトレーニング、ゲートボールやグラウンドゴルフなどスポーツ目的だけでなく、",
+      "pdf_url": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/sports_undo/sportsshisetsu_setsubi/2133.html",
+      "confidence": "high"
     }
   ],
   "events": [

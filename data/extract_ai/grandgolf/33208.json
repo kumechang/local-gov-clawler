@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2699.html",
+      "title": "体育施設の使用料改定について - 総社市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2692.html",
+      "title": "市スポーツセンター - 総社市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -52,9 +66,25 @@
       "gg_evidence": "グラウンドゴルフ場、ミニゴルフ場、ペタンク広場、野外炊事場 | 午前9時から午後7時まで",
       "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2683.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "総社市スポーツセンター 多目的広場",
+      "address": "総社市三輪1300番地",
+      "phone": "0866-93-2100",
+      "inquiry_dept": "文化スポーツ部スポーツ振興課",
+      "inquiry_phone": "0866-92-8367",
+      "usage_note": "広さ10,000平方m。開館時間 午前9時から午後9時まで、休館日 年末年始。申し込みは総社市施設予約システム",
+      "gg_evidence": "野球、サッカー、グラウンドゴルフなど各種スポーツをすることができます",
+      "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2692.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/2699.html",
+      "note": "本文は途中からの抜粋で、改定の施行日が含まれない。グラウンドゴルフ場の料金は『新使用料』の表の行"
+    }
+  ]
 }

@@ -36,6 +36,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/shisetu/index.html",
+      "title": "施設 | 石川県かほく市公式サイト 施設一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/shisetu/080/index.html",
+      "title": "スポーツ・レジャー施設 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/408/index.html",
+      "title": "スポーツ関連施設 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/001/150/151/d010795.html",
+      "title": "令和5年度姉妹都市交流(青少年受入)を実施しました",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/shisetu/080/d000564.html",
+      "title": "スポーツ・レジャー施設 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

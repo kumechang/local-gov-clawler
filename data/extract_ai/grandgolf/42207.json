@@ -1,0 +1,29 @@
+{
+  "municipality_code": "42207",
+  "municipality_name": "平戸市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hirado.nagasaki.jp/kurashi/culture/sports/dantai/taiikukyoukai/2025-0501-1524-1.html",
+      "title": "平戸市体育協会|HIRADOじかん情報|文化・スポーツ|長崎県 平戸市(ひらどし)ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(平戸市スポーツ協会 競技部)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会 生涯学習課 スポーツ推進班",
+      "contact_phone": "0950-22-9214",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.hirado.nagasaki.jp/kurashi/culture/sports/dantai/taiikukyoukai/2025-0501-1524-1.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

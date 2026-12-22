@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.omachi.nagano.jp/00026000/00026100/00026110/00026121.html",
+      "title": "運動公園 多目的芝生広場 | 大町市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/jcwr5jv96omx3hur3zexpsns",
+      "title": "大町市民スポーツ祭(夏季) | 大町市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/shiminsanka/supportcenter/km5krp4np2tr8crhp1u7pilx",
+      "title": "市民活動サポートセンター 登録団体一覧 | 大町市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "名簿"
     }
   ],
   "facilities": [
@@ -50,13 +71,50 @@
       "evidence": "第8回さつき杯グラウンドゴルフ大会 | 6月9日(火) 9:00~11:30 | 第二屋内運動場他",
       "pdf_url": "https://omachi-sports.jp/event/",
       "confidence": "medium"
+    },
+    {
+      "event_name": "大町市民スポーツ祭(夏季) グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年7月5日(日)",
+      "date_start": "2026-07-05",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "大町市民のほか、市内に通勤・通学している人も出場できる(マレットゴルフ等の参加資格種目を除く)",
+      "fee": "",
+      "entry": "6月1日(月)~19日(金)にメールで申込むか、総合体育館または美麻公民館・八坂公民館で申込み",
+      "deadline": "6月19日(金)",
+      "contact_dept": "教育委員会スポーツ推進係",
+      "contact_phone": "0261-22-8855",
+      "evidence": "7月5日(日)ソフトボール、サッカー、ソフトバレーボール、ソフトテニス、バドミントン、弓道、柔道、グラウンド・ゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/jcwr5jv96omx3hur3zexpsns",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "大町グランドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "市民活動サポートセンター",
+      "contact_phone": "0261-85-0531",
+      "evidence": "・大町グランドゴルフ協会",
+      "note": "市民活動サポートセンター登録団体(スポーツ分野)。問い合わせ先が非公開の団体は市民活動サポートセンターへ、とページに記載",
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/shiminsanka/supportcenter/km5krp4np2tr8crhp1u7pilx",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://omachi-sports.jp/event/",
       "note": "『グラウンドゴルフ教室』の項目は日付が2023年4月10日(過去)で日程の記載なし。さつき杯の年は『2026年度スポーツ大会(予定)』の見出しと曜日(6/9=火)から2026年と補った"
+    },
+    {
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/jcwr5jv96omx3hur3zexpsns",
+      "note": "グラウンド・ゴルフの会場は本文から確定できない(開会式は総合体育館大アリーナだが競技会場の記載なし)ため空欄"
     }
   ]
 }

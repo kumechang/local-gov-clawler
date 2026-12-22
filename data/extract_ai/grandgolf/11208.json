@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/shisetu/sportskoen/koen/koen_event_shinsei.html",
+      "title": "所沢市ホームページ イベント等で公園を利用するには",
+      "relevant": false,
+      "skip_reason": "公園使用申請の手続き案内の例示に一言あるだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/bunkakyoyo/sports/sportsdantai/sports.html",
+      "title": "所沢市ホームページ 所沢市内のスポーツ団体",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227085731705.html",
+      "title": "所沢市ホームページ サークル一覧あづま荘(老人福祉センター)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -77,6 +98,28 @@
       "evidence": "その他 役員会・総会 所沢市グラウンド・ゴルフ連盟 不定期 17:30~19:30",
       "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi_bunkan/kotesashibunkan_top.files/sa-kuruannnaiR80717.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "あづまグラウンド・ゴルフ同好会",
+      "org_kind": "同好会",
+      "activity_place": "あづま荘(老人福祉センター)",
+      "activity_schedule": "",
+      "contact_dept": "あづま荘",
+      "contact_phone": "04-2928-1466",
+      "evidence": "グラウンド・ゴルフ | あづまグラウンド・ゴルフ同好会 | あらはたシルバー体力づくりクラブ",
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227085731705.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "あらはたシルバー体力づくりクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "あづま荘(老人福祉センター)",
+      "activity_schedule": "",
+      "contact_dept": "あづま荘",
+      "contact_phone": "04-2928-1466",
+      "evidence": "グラウンド・ゴルフ | あづまグラウンド・ゴルフ同好会 | あらはたシルバー体力づくりクラブ",
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227085731705.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [
@@ -91,6 +134,10 @@
     {
       "pdf_url": "https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi_bunkan/kotesashibunkan_top.files/sa-kuruannnaiR80717.pdf",
       "note": "所沢市グラウンド・ゴルフ連盟のセンターでの活動は役員会・総会で、プレーの場所ではない"
+    },
+    {
+      "pdf_url": "https://www.city.tokorozawa.saitama.jp/kenko/koureisyafukushi/ikigaisien/roujinhukusiikoi/kourei20171227085731705.html",
+      "note": "あらはたシルバー体力づくりクラブは内容欄が「グラウンド・ゴルフ」の行に並ぶが、クラブ名自体にはグラウンド・ゴルフの語が無く、活動がグラウンド・ゴルフと確定できないため confidence=medium"
     }
   ]
 }

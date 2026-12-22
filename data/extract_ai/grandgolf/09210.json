@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082774873/",
+      "title": "市内主要施設一覧 | 大田原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773197/",
+      "title": "野崎研修センター(野崎地区公民館) | 大田原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082778628/",
+      "title": "金田南地区公民館(金田南部地区コミュニティセンター・農業者健康管理センター) | 大田原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -53,6 +74,17 @@
       "gg_evidence": "☆市大会が9月26日(土)大田原グリーンパークで開催されます。",
       "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "水辺公園グラウンドゴルフ場",
+      "address": "大田原市若草2丁目",
+      "phone": "0287-23-8711",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "水辺公園グラウンドゴルフ場 | 大田原市若草2丁目 | 0287-23-8711",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082774873/",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -154,6 +186,26 @@
       "contact_phone": "",
       "evidence": "1 自治公民館対抗グラウンド・ゴルフ大会 9 月 26 日(土) グリーンパーク",
       "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_2026529517260_1.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "自治公民館対抗グラウンドゴルフ大会(野崎地区公民館)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "野崎地区公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "野崎地区公民館",
+      "contact_phone": "0287-29-2605",
+      "evidence": "自治公民館対抗グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.ohtawara.tochigi.jp/docs/2013082773197/",
       "confidence": "medium"
     }
   ],

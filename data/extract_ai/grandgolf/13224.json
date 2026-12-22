@@ -29,6 +29,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kurashi/kouen/riyou/1017559.html",
+      "title": "【唐木田エリア】「やりたい!」ができる公園づくり~みんなで考えよう~※本イベントは終了しました※",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/index.html",
+      "title": "スポーツ教室|多摩市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://tama-sports.com?s",
+      "title": "施設検索 - 多摩市立総合体育館・多摩市立体育施設及び多摩東公園",
+      "relevant": false,
+      "skip_reason": "施設検索の利用目的の選択肢に「グランドゴルフ」があるだけで、対応する施設名が本文にない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003882.html",
+      "title": "ニュースポーツ用具の無料貸出について|多摩市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内(グラウンド・ゴルフは貸出種目の1つ)。場所・大会・団体の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/suisin/1013804.html",
+      "title": "多摩市スポーツ推進委員募集について|多摩市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kurashi/kouen/riyou/1002526.html",
+      "title": "市立公園内行為許可申請について|多摩市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "公園の行為許可手続き。グラウンドゴルフは申請が必要な行為の例示のみ(特定の施設・大会・団体なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -404,6 +446,69 @@
       "evidence": "3月25日",
       "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グランドゴルフ(【唐木田エリア】「やりたい!」ができる公園づくり 社会実験)",
+      "event_kind": "体験会",
+      "date_text": "2025年11月23日(日曜日)",
+      "date_start": "2025-11-23",
+      "date_end": "2025-11-23",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "唐木田公園",
+      "organizer": "",
+      "target": "どなたでも参加可能",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グランドゴルフ(13時30分~15時00分)※どなたでも参加可能です",
+      "note": "雨天の場合は2025年11月24日(祝月曜日)に延期。13時30分~15時00分。表で唐木田公園の項目の並びにある行",
+      "pdf_url": "https://www.city.tama.lg.jp/kurashi/kouen/riyou/1017559.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ~誰でも簡単に楽しめる、歩いて健康づくりができるスポーツ~",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ~誰でも簡単に楽しめる、歩いて健康づくりができるスポーツ~",
+      "note": "スポーツ教室の一覧ページの題名のみ。日付・場所は本文になし",
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/index.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "グラウンドゴルフ体験教室",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "多摩市スポーツ推進委員",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課 スポーツ振興担当",
+      "contact_phone": "042-338-6954",
+      "evidence": "多摩市ボッチャフレンドカップ/ノルディックウォーキング体験教室/グラウンドゴルフ体験教室/ニュースポーツ体験教室 他",
+      "note": "スポーツ推進委員募集ページの「主催事業例」。開催日の記載なし",
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/suisin/1013804.html",
+      "confidence": "low"
     }
   ],
   "organizations": [
@@ -435,6 +540,10 @@
     {
       "pdf_url": "https://www.city.tama.lg.jp/kurashi/kouen/midori/1002543.html",
       "note": "表の『活動箇所』(諏訪第2公園)・『活動内容』(公園内美化清掃)はアダプト制度での公園清掃の場所と内容で、グラウンドゴルフの活動場所とは確定できないため activity_place は空にした。団体の連絡先も本文に無い"
+    },
+    {
+      "pdf_url": "https://tama-sports.com?s",
+      "note": "利用目的に「グランドゴルフ」があるが、どの施設でできるかは本文から確定できない"
     }
   ]
 }

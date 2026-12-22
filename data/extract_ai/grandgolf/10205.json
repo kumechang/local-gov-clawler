@@ -43,6 +43,55 @@
       "relevant": false,
       "skip_reason": "2024年度の報告書(過去)。スポレク祭・市民体育大会の実績で、令和6年(2024)のためスキップ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1131.html",
+      "title": "綿打コミュニティ運動公園 - Home town Ota - 太田市ホームページ(スポーツ施設管理課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1097.html",
+      "title": "生品コミュニティ運動公園 - Home town Ota - 太田市ホームページ(スポーツ施設管理課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1132.html",
+      "title": "木崎コミュニティ運動公園 - Home town Ota - 太田市ホームページ(スポーツ施設管理課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1081.html",
+      "title": "休泊スポーツ広場 - Home town Ota - 太田市ホームページ(スポーツ施設管理課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1098.html",
+      "title": "西新町中央公園 - Home town Ota - 太田市ホームページ(スポーツ施設管理課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/page/1050984.html",
+      "title": "公園の利用申請 - 太田市ホームページ(花と緑の課)",
+      "relevant": false,
+      "skip_reason": "公園利用の電子申請の案内で、申請内容の一つにグラウンドゴルフとあるのみ。特定の施設名なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1040808.html",
+      "title": "(2024スポレク)サッカー・ラグビー場イベント - Home town Ota - 太田市ホームページ(スポーツのまち推進課)",
+      "relevant": false,
+      "skip_reason": "2024年以前(2024年10月のイベント)",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -125,6 +174,61 @@
       "gg_evidence": "14 グラウンドゴルフ 令和7年 10 月 12 日 運動公園サッカー・ラグビー場",
       "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "綿打コミュニティ運動公園",
+      "address": "太田市新田上田中町695",
+      "phone": "",
+      "inquiry_dept": "太田市新田総合体育館",
+      "inquiry_phone": "0276-57-2222",
+      "usage_note": "利用時間 6時00分~18時00分。利用料金 無料",
+      "gg_evidence": "グラウンドゴルフ場(8ホール)ほか",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1131.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "生品コミュニティ運動公園",
+      "address": "太田市新田村田町1036",
+      "phone": "",
+      "inquiry_dept": "太田市新田総合体育館",
+      "inquiry_phone": "0276-57-2222",
+      "usage_note": "利用時間 6時00分~18時00分。利用料金 無料",
+      "gg_evidence": "グラウンドゴルフ場(8ホール)",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1097.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "木崎コミュニティ運動公園",
+      "address": "太田市新田中江田町1110",
+      "phone": "",
+      "inquiry_dept": "太田市新田総合体育館",
+      "inquiry_phone": "0276-57-2222",
+      "usage_note": "利用時間 6時00分~18時00分。利用料金 無料",
+      "gg_evidence": "グラウンドゴルフ場 グラウンドゴルフ8ホール",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1132.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "休泊スポーツ広場",
+      "address": "太田市龍舞町4047",
+      "phone": "",
+      "inquiry_dept": "太田市運動公園",
+      "inquiry_phone": "0276-45-8118",
+      "usage_note": "利用時間 6時00分~18時00分。利用料金 無料",
+      "gg_evidence": "1面またはグラウンドゴルフ",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1081.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西新町中央公園",
+      "address": "太田市西新町128番地",
+      "phone": "",
+      "inquiry_dept": "太田市運動公園(予約)、花と緑の課(管理)",
+      "inquiry_phone": "0276-45-8118",
+      "usage_note": "利用時間 6時00分~18時00分。利用料金 無料",
+      "gg_evidence": "軟式野球1面または、ソフトボール1面、グラウンドゴルフ8ホール",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1098.html",
+      "confidence": "high"
     }
   ],
   "events": [

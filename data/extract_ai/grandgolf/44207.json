@@ -8,6 +8,27 @@
       "relevant": false,
       "skip_reason": "2019年のマット贈呈の記事で、場所・日時の案内なし(過去)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/7/14203.html",
+      "title": "九州大会へ出場 津久見市身体障害者福祉協議会 - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2019年の九州大会出場の取材記事)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/7/8109.html",
+      "title": "「県民体育大会 閉幕」 - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2017年の県民体育大会の得点報告)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsukumi.oita.jp/soshiki/7/11365.html",
+      "title": "県南に夢と感動をありがとう 大分県民体育大会 閉幕 - 津久見市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2018年の県民体育大会の得点報告)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

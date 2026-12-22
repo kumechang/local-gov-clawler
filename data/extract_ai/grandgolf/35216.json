@@ -1,0 +1,47 @@
+{
+  "municipality_code": "35216",
+  "municipality_name": "山陽小野田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sanyo-onoda.lg.jp/site/sports/sougougata.html",
+      "title": "総合型地域スポーツクラブ - 山口県山陽小野田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sanyo-onoda.lg.jp/site/sports/sanyoonoda-sportassociation.html",
+      "title": "山陽小野田市スポーツ協会とは - 山口県山陽小野田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "スポカルクラブSGC",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "文化スポーツ推進課スポーツ振興係",
+      "contact_phone": "0836-82-1116",
+      "evidence": "スポカルクラブSGC | 高泊小学校区 および市内施設 | 英会話 健康体操 サンバ 卓球 水泳 バドミントン グラウンドゴルフ",
+      "pdf_url": "https://www.city.sanyo-onoda.lg.jp/site/sports/sougougata.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンド・ゴルフ協会(山陽小野田市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "文化スポーツ推進課スポーツ振興係",
+      "contact_phone": "0836-82-1116",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.sanyo-onoda.lg.jp/site/sports/sanyoonoda-sportassociation.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

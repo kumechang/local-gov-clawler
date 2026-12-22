@@ -1,0 +1,70 @@
+{
+  "municipality_code": "13116",
+  "municipality_name": "豊島区",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toshima.lg.jp/136/bunka/sports/sports/2004281514.html",
+      "title": "各種スポーツイベントについて|豊島区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?type=3&year=2027&month=1&day=9",
+      "title": "イベントカレンダー|豊島区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第106回区民グラウンド・ゴルフ新春大会",
+      "event_kind": "大会",
+      "date_text": "2027年1月9日(土曜日) 12時 ~ 2027年1月9日(土曜日) 14時",
+      "date_start": "2027-01-09",
+      "date_end": "2027-01-09",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第106回区民グラウンド・ゴルフ新春大会 2027年1月9日(土曜日) 12時 ~ 2027年1月9日(土曜日) 14時",
+      "pdf_url": "https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?type=3&year=2027&month=1&day=9",
+      "confidence": "high"
+    },
+    {
+      "event_name": "区民レクリエーション大会(グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "年間を通じて",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "年間を通じて、各種大会を行ないます。主な種目は、各種釣り大会、歩こう会、グラウンドゴルフ、バウンドテニス、ラジオ体操、カラオケ大会などです。",
+      "pdf_url": "https://www.city.toshima.lg.jp/136/bunka/sports/sports/2004281514.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toshima.lg.jp/136/bunka/sports/sports/2004281514.html",
+      "note": "第106回区民グラウンド・ゴルフ新春大会は一覧に名前のみで、日付はイベントカレンダーのページから補った。会場・主催は本文に書かれていない"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "municipality_code": "35212",
+  "municipality_name": "柳井市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city-yanai.jp/soshiki/27/sportsdantai.html",
+      "title": "スポーツ関係団体 - 柳井市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "柳井グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習・スポーツ推進課(柳井市スポーツ協会の事務局)",
+      "contact_phone": "0820-25-2424",
+      "evidence": "柳井グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city-yanai.jp/soshiki/27/sportsdantai.html",
+      "confidence": "medium",
+      "note": "柳井市スポーツ協会の構成団体一覧に記載"
+    },
+    {
+      "org_name": "柳井市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習・スポーツ推進課(柳井レクリエーション協会の事務局)",
+      "contact_phone": "0820-25-2424",
+      "evidence": "柳井市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city-yanai.jp/soshiki/27/sportsdantai.html",
+      "confidence": "medium",
+      "note": "柳井レクリエーション協会の構成団体一覧に記載。上の団体と同一かは本文から確定できない"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city-yanai.jp/soshiki/27/sportsdantai.html",
+      "note": "「柳井グラウンド・ゴルフ協会」と「柳井市グラウンド・ゴルフ協会」が別団体か同一団体か確定できない"
+    }
+  ]
+}

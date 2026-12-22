@@ -1,0 +1,17 @@
+{
+  "municipality_code": "47211",
+  "municipality_name": "沖縄市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.okinawa.okinawa.jp/k030/sportsbunka/sports/sportssuishin/164.html",
+      "title": "スポーツ推進委員を募集しています! | 沖縄市役所",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の募集で、グラウンドゴルフはニュースポーツの例として一言触れるだけ",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

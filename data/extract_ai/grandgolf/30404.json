@@ -1,0 +1,34 @@
+{
+  "municipality_code": "30404",
+  "municipality_name": "上富田町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.kamitonda.lg.jp/sportscenter/2198.html",
+      "title": "施設案内/上富田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "上富田スポーツセンター 屋内イベント広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "振興課 企画・商工観光班",
+      "inquiry_phone": "0739-34-2370",
+      "usage_note": "広さ40メートル×50メートル(2,000平方メートル)",
+      "gg_evidence": "屋内イベント広場は40メートル×50メートルで2,000平方メートルの広さがあり、各種イベントや、テニス、グランドゴルフ競技",
+      "pdf_url": "http://www.town.kamitonda.lg.jp/sportscenter/2198.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "http://www.town.kamitonda.lg.jp/sportscenter/2198.html",
+      "note": "本文末尾の住所(朝来763番地)は問い合わせ先(振興課)の住所で、施設の所在地と確定できないため address は空。ページの更新日は2017年12月01日"
+    }
+  ]
+}

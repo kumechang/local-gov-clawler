@@ -43,6 +43,13 @@
       "relevant": false,
       "skip_reason": "公園再整備の説明会概要(令和5年)。住民意見の一言の言及のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003457.html",
+      "title": "江南総合公園(愛称:小原運動公園)|熊谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -77,6 +84,17 @@
       "usage_note": "",
       "gg_evidence": "スポーツ施設:ゴルフ場、グラウンド・ゴルフ場、テニスコート",
       "pdf_url": "https://www.city.kumagaya.lg.jp/kumagaya/1005730.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "江南総合公園(愛称:小原運動公園) 多目的広場",
+      "address": "熊谷市板井377番地1",
+      "phone": "048-536-9000",
+      "inquiry_dept": "江南総合公園管理事務所(都市整備部 公園緑地課)",
+      "inquiry_phone": "048-536-9000",
+      "usage_note": "利用許可が必要。野球場・多目的広場の使用は8時30分から17時、申込みは利用する日の1か月前から。電話では空き状況の確認のみで予約はできない。公園課 0493-39-4806",
+      "gg_evidence": "多目的広場 サッカー、ソフトボール、グラウンドゴルフ等に使用できます。",
+      "pdf_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003457.html",
       "confidence": "high"
     }
   ],

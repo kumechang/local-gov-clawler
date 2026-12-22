@@ -1,0 +1,69 @@
+{
+  "municipality_code": "33205",
+  "municipality_name": "笠岡市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kasaoka.okayama.jp/soshiki/44/2561.html",
+      "title": "笠岡市スポーツ協会 - 笠岡市ホームページ",
+      "relevant": false,
+      "skip_reason": "複数競技のスポーツ協会の役員・専門部名の一覧にグラウンド・ゴルフの語があるだけ(令和4年度更新)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kasaoka.okayama.jp/soshiki/28/2061.html",
+      "title": "ゆめネット太陽の広場(かさおか太陽の広場) - 笠岡市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasaoka.okayama.jp/soshiki/44/69032.html",
+      "title": "第60回笠岡市民スポーツ大会 - 笠岡市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "ゆめネット太陽の広場(かさおか太陽の広場)",
+      "address": "笠岡市カブト東町13番地外",
+      "phone": "",
+      "inquiry_dept": "建設部都市計画課都市計画係",
+      "inquiry_phone": "0865-69-2138",
+      "usage_note": "スナッグゴルフ場・グラウンドゴルフ場(27,430平方メートル)、芝生広場(グラウンド・ゴルフ場)あり。無料駐車場7箇所",
+      "gg_evidence": "スナッグゴルフ場・グラウンドゴルフ場 | 27,430平方メートル",
+      "pdf_url": "https://www.city.kasaoka.okayama.jp/soshiki/28/2061.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第60回笠岡市民スポーツ大会 グラウンドゴルフ",
+      "event_kind": "大会",
+      "date_text": "10月27日(火)",
+      "date_start": "2026-10-27",
+      "date_end": "2026-10-27",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "笠岡総合スポーツ公園 多目的広場",
+      "organizer": "",
+      "target": "市内在住・在学・在勤の人",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課",
+      "contact_phone": "0865-69-6622",
+      "evidence": "グラウンドゴルフ | 一般 | 10月27日(火) | 笠岡総合スポーツ公園 多目的広場",
+      "pdf_url": "https://www.city.kasaoka.okayama.jp/soshiki/44/69032.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kasaoka.okayama.jp/soshiki/44/2561.html",
+      "note": "笠岡市スポーツ協会にグラウンド・ゴルフの専門部・理事の記載があるが、団体としての活動場所・連絡先の記述がなく、団体の行にはしなかった。大会の年は記事の更新日(2026年7月29日)と曜日(10月27日が火曜)から2026年とした"
+    }
+  ]
+}

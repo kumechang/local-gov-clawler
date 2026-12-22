@@ -14,6 +14,27 @@
       "title": "令和8年度主要行事計画",
       "relevant": true,
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/127/92709.html",
+      "title": "みんなのスポーツ体験会の参加者を募集します",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/127/125107.html",
+      "title": "阿品公園 案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/127/12230.html",
+      "title": "スポーツ・レクリエーション施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -39,14 +60,54 @@
       "gg_evidence": "宮浜温泉グランドゴルフ",
       "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/94208.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "阿品台野球場(阿品公園内)",
+      "address": "広島県廿日市市阿品台五丁目3111番地2",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "0829-30-9206",
+      "usage_note": "使用時間 7時~21時30分。社会体育施設のため団体登録申請書の提出が必要。使用申込先 グローバルリゾート総合スポーツセンターサンチェリー 0829-31-5980",
+      "gg_evidence": "また、平日の午前中は、地域のグラウンドゴルフクラブが活発に活動しています。",
+      "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/127/125107.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "みんなのスポーツ体験会(第1回~第5回の体験種目にグラウンドゴルフ)",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "障がいのある人",
+      "fee": "無料",
+      "entry": "申し込みフォーム、または申し込み書に記入の上、郵送、メール、ファクスにて。電話でも可",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課 スポーツ推進係",
+      "contact_phone": "0829-30-9206",
+      "evidence": "※体験種目「フライングディスク、玉入れ、カローリング、ビーンボウリング、グラウンドゴルフ」",
+      "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/127/92709.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/uploaded/attachment/94208.pdf",
       "note": "宮浜温泉まつりはグラウンドゴルフの大会ではなく、会場名にグランドゴルフ場があるのみ。日付(9月の日)も確定しない"
+    },
+    {
+      "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/127/92709.html",
+      "note": "グラウンドゴルフは第1回~第5回の体験種目。本文の開催日(第10回 1月20日)は第6回~第12回で、グラウンドゴルフは含まれない。第1~5回の日付・会場は本文に無い。年度は令和8年度の記載から2026とした(low)"
+    },
+    {
+      "pdf_url": "https://www.city.hatsukaichi.hiroshima.jp/soshiki/127/125107.html",
+      "note": "『地域のグラウンドゴルフクラブ』は団体名が書かれておらず団体の行にしない"
     }
   ]
 }

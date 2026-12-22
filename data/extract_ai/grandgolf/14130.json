@@ -1,0 +1,45 @@
+{
+  "municipality_code": "14130",
+  "municipality_name": "川崎市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kawasaki.jp/miryoku/category/73-7-4-8-0-0-0-0-0-0.html",
+      "title": "川崎市 : 総合型地域スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kawasaki.jp/tama/page/0000192168.html",
+      "title": "川崎市多摩区 : 稲城市・多摩区連携事業 ボッチャ大会を開催します!",
+      "relevant": false,
+      "skip_reason": "ボッチャ大会の告知。グラウンドゴルフは過去の連携事業への言及のみ",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ教室(特定非営利活動法人川中島総合型スポーツクラブ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "特定非営利活動法人川中島総合型スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "カローリング、ヨガ、卓球、グラウンドゴルフ、バドミントン教室を開催しています。",
+      "pdf_url": "https://www.city.kawasaki.jp/miryoku/category/73-7-4-8-0-0-0-0-0-0.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

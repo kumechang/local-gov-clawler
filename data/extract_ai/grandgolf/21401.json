@@ -1,0 +1,29 @@
+{
+  "municipality_code": "21401",
+  "municipality_name": "揖斐川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ibigawa.lg.jp/page/1047.html",
+      "title": "揖斐川町体育協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グランドゴルフ(揖斐川町体育協会の団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局社会教育課代表",
+      "contact_phone": "0585-23-0124",
+      "evidence": "グランドゴルフ",
+      "pdf_url": "https://www.town.ibigawa.lg.jp/page/1047.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

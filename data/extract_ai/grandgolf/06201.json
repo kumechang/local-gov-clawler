@@ -92,6 +92,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/bunkasports/sports/1006712/index.html",
+      "title": "スポーツイベント情報|山形市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007196/1002021.html",
+      "title": "山形市球技場|山形市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -164,6 +178,17 @@
       "gg_evidence": "南石関グラウンド・ゴルフ場",
       "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/index.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "山形市球技場",
+      "address": "山形市薬師町二丁目22番72号",
+      "phone": "023-674-7096",
+      "inquiry_dept": "文化スポーツ部スポーツ課スポーツ施設管理係",
+      "inquiry_phone": "023-641-1212(代表)内線632・636",
+      "usage_note": "全面人工芝の屋外運動広場。開館時間 午前9時~午後9時(3月1日から12月28日まで)。使用料はアマチュアスポーツで入場料を徴収しない場合1時間2,500円。使用日の前月初旬に抽選会、使用日の2週間前までに申請と支払い。",
+      "gg_evidence": "サッカー、ラグビーのほか、グラウンドゴルフ等のニュースポーツなど、多目的にご使用いただけます。",
+      "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007196/1002021.html",
+      "confidence": "high"
     }
   ],
   "events": [

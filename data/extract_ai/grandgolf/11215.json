@@ -29,6 +29,34 @@
       "relevant": false,
       "skip_reason": "令和4年2月の旧版。現行の令和8年10月版(R8.10.1.pdf)は読み済みで、そちらの行がある",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.parks.or.jp/",
+      "title": "さいたまの公園 | 公益財団法人埼玉県公園緑地協会",
+      "relevant": false,
+      "skip_reason": "目的別メニューの分類名『ゲートボール/グラウンドゴルフ』が並ぶだけで、具体的な施設・行事の記述が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.seibu-green.co.jp/sayamapark/parks/kamiokutomi.html",
+      "title": "上奥富運動公園|公園紹介|狭山市都市公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.seibu-green.co.jp/sayamapark/parks/",
+      "title": "堀兼・上赤坂公園|公園紹介|狭山市都市公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sayama.saitama.jp/shisei/shisetsu/sports/okugaiundoshisetsu/annai/00_manual.html",
+      "title": "屋外運動施設の利用の手引き 狭山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -43,9 +71,47 @@
       "pdf_url": "https://www.city.sayama.saitama.jp/shisei/shisetsu/sports/okugaiundoshisetsu/annai/00_manual.files/R8.10.1.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "facility_name": "上奥富運動公園 コンビネーショングラウンド",
+      "address": "〒350-1333 埼玉県狭山市上奥富999",
+      "phone": "04-2953-0356",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンド4面(ソフトボール用の設備)。休場日は年末年始(12月28日~1月4日)。利用料金は利用当日の施設使用前に現場管理事務所で納入。ご利用については「スポーツ施設の利用申込」を確認",
+      "gg_evidence": "ゲートボールや、グラウンドゴルフにもご利用いただけます。",
+      "pdf_url": "https://www.seibu-green.co.jp/sayamapark/parks/kamiokutomi.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "堀兼・上赤坂公園 多目的グラウンド(サッカー場)",
+      "address": "〒350-1312 埼玉県狭山市堀兼2484-3",
+      "phone": "04-2959-1200",
+      "inquiry_dept": "公園管理事務所",
+      "inquiry_phone": "04-2959-1200",
+      "usage_note": "半面、全面で利用できる天然芝のグラウンド。休場日は毎週月曜日(休日の場合は、直後の平日)と年末年始(12月28日~1月4日)。利用料金は利用当日の施設使用前にクラブハウスで納入",
+      "gg_evidence": "サッカーをはじめ、グラウンドゴルフにもご利用いただけます。",
+      "pdf_url": "https://www.seibu-green.co.jp/sayamapark/parks/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "柏原河川敷公園 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設数1面(表の行『柏原河川敷公園 | 多目的広場 | 1面』)。利用できる種目は注意事項の『多目的広場は…』の記述による",
+      "gg_evidence": "『グラウンドゴルフ』、『ゲートボール』、『ラクロス』の利用ができます。",
+      "pdf_url": "https://www.city.sayama.saitama.jp/shisei/shisetsu/sports/okugaiundoshisetsu/annai/00_manual.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sayama.saitama.jp/shisei/shisetsu/sports/okugaiundoshisetsu/annai/00_manual.html",
+      "note": "本文は抜粋(途中で切れている)。注意事項の『多目的広場』『多目的グラウンド』が、表の行『柏原河川敷公園 | 多目的広場』と施設名で対応すると見なしたが、抜粋に出ない他の公園の多目的広場もありうる。本文中の問い合わせ先(みどり公園課)は少年硬式野球の初回利用者向けの記載のため、この施設の問い合わせ先としては書かなかった。"
+    }
+  ]
 }

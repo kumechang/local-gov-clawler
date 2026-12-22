@@ -8,10 +8,38 @@
       "relevant": false,
       "skip_reason": "計画。アンケート集計と教室一覧のみ(日付なし)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.shirakawa.fukushima.jp/page/page009084.html",
+      "title": "しらかわスポーツ祭2026 開催 | 白河市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "しらかわスポーツ祭2026 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "6月2日(火曜日) 9時30分 ※予備日 6月3日(水曜日)",
+      "date_start": "2026-06-02",
+      "date_end": "2026-06-02",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "陸上競技場",
+      "organizer": "",
+      "target": "市内に住所登録をしている方、市内に通勤・通学している方",
+      "fee": "無料(保険加入有)",
+      "entry": "窓口申し込み(白河市スポーツ協会、スポーツ振興課、各庁舎地域振興課、各市民体育館)またはWEB申し込み",
+      "deadline": "5月20日(水曜日)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ | 6月2日(火曜日) 9時30分 ※予備日 6月3日(水曜日) | 陸上競技場 | 5月20日(水曜日)",
+      "pdf_url": "https://www.city.shirakawa.fukushima.jp/page/page009084.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

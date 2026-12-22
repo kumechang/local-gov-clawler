@@ -36,10 +36,136 @@
       "relevant": false,
       "doc_kind": "大会要項",
       "skip_reason": "GGは種目説明のみで、抜粋内に日付・会場なし"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/07suporeku.html",
+      "title": "第50回堺市障害者スポーツ‧レクリエーション大会を開催します 堺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/08suporeku.html",
+      "title": "第51回堺市障害者スポーツ・レクリエーション大会を開催します 堺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/oshirase/sakaisiminorinpikkutaikenkai.html",
+      "title": "【開催終了】堺市民オリンピック同時開催イベント!! 堺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://shisetsu.mizuno.jp/m-7311/guide",
+      "title": "施設利用案内|原池公園 | ミズノ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/play_sports/newsports/kashidashi.html",
+      "title": "ニュースポーツ用具を無料で貸し出しています 堺市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に種目名があるだけ(施設・大会・団体の記載なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/index.html",
+      "title": "主な公園・施設の紹介 堺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "原池公園 グラウンドゴルフフィールド",
+      "address": "中区八田寺町320",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "原池公園の施設として掲載。ミズノの施設利用案内ページに『グラウンドゴルフフィールド(利用案内)』『(ホールマップ)』のダウンロードあり(内容は本文に無い)",
+      "gg_evidence": "主な施設として、体育館、野球場、スケートボードパーク、グラウンドゴルフフィールド、バーベキュー施設及び遊具広場があります。",
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/koen/shokai/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大泉緑地 球技広場",
+      "address": "堺市北区金岡町",
+      "phone": "",
+      "inquiry_dept": "堺市健康福祉局 障害施策推進課",
+      "inquiry_phone": "072-228-7818",
+      "usage_note": "障害者スポーツ・レクリエーション大会(グラウンドゴルフを含む)の会場",
+      "gg_evidence": "大泉緑地 球技広場(堺市北区金岡町)",
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/08suporeku.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第50回堺市障害者スポーツ・レクリエーション大会(グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年11月3日(月曜・祝) 午前9時30分集合(開会:午前10時)",
+      "date_start": "2025-11-03",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "大泉緑地 球技広場(堺市北区金岡町)",
+      "organizer": "第50回堺市障害者スポーツ・レクリエーション大会実行委員会事務局",
+      "target": "堺市在住・在学・在勤の障害のある方(年齢制限はありません。)",
+      "fee": "",
+      "entry": "障害施策推進課、各区地域福祉課、各区保健センター、各区市政情報コーナー等にある申込書にご記入のうえ、障害施策推進課までご提出",
+      "deadline": "2025-09-19",
+      "contact_dept": "堺市健康福祉局 障害施策推進課",
+      "contact_phone": "072-228-7818",
+      "evidence": "【午後の部】\n★グラウンドゴルフ",
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/07suporeku.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第51回堺市障害者スポーツ・レクリエーション大会(グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年11月3日(火曜・祝) 午前9時30分集合",
+      "date_start": "2026-11-03",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "大泉緑地 球技広場(堺市北区金岡町)",
+      "organizer": "第51回堺市障害者スポーツ・レクリエーション大会実行委員会事務局",
+      "target": "堺市在住・在学・在勤の障害のある方(年齢制限はありません。)",
+      "fee": "",
+      "entry": "障害施策推進課、各区地域福祉課、各区保健センター、各区市政情報コーナー等にある申込書にご記入のうえ、障害施策推進課までご提出",
+      "deadline": "2026-09-18",
+      "contact_dept": "堺市健康福祉局 障害施策推進課",
+      "contact_phone": "072-228-7818",
+      "evidence": "【午後の部】\n★グラウンドゴルフ",
+      "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/08suporeku.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "堺市民オリンピック同時開催イベント ニュースポーツ体験会(原池公園体育館)",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "原池公園体育館 多目的室",
+      "organizer": "",
+      "target": "こどもから高齢者まで",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "・グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/oshirase/sakaisiminorinpikkutaikenkai.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "一般社団法人Escorde野田SC",
@@ -91,6 +217,10 @@
     {
       "pdf_url": "https://www.city.sakai.lg.jp/kenko/fukushikaigo/shogaifukushi/event_bosyu/bosyu/07suporeku.files/dai50kaisuporekumosikomi.pdf",
       "note": "第50回スポレクの案内。GGは種目の一つだが、開催日・会場が抜粋内で確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.sakai.lg.jp/kurashi/sports/oshirase/sakaisiminorinpikkutaikenkai.html",
+      "note": "本文が途中からの抜粋で開催日が書かれていない(日付不明)。時間帯は11時30分~15時、協力は堺市ボランティアスポーツ指導者会だが、主催は確定できない"
     }
   ]
 }

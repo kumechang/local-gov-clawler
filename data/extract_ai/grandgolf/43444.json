@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kosa.lg.jp/q/aview/108/13904.html",
+      "title": "甲佐町総合保健福祉センター施設の一部を管理運営する指定管理者を募集します|甲佐町",
+      "relevant": false,
+      "skip_reason": "指定管理者募集の記事。グラウンド・ゴルフ場名は関連記事リンクに出るだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.kosa.lg.jp/q/list/118.html",
+      "title": "観光・イベント|甲佐町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -26,5 +40,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kosa.lg.jp/q/list/118.html",
+      "note": "グリーンパル甲佐は一覧の見出しのみで、所在地・料金などの詳細は本文にない"
+    }
+  ]
 }

@@ -15,10 +15,59 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p003964.html",
+      "title": "さいこうふれあいスポーツクラブ(西小地区) | 足利市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000542.html",
+      "title": "三和やまびこスポーツクラブ(三和地区) | 足利市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000541.html",
+      "title": "みくりやスポーツクラブ(御厨地区) | 足利市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000540.html",
+      "title": "やまべスポーツクラブ(山辺地区) | 足利市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ 大会(やまべスポーツクラブ スポーツ交流大会)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "やまべスポーツクラブ(山辺地区)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局 スポーツ戦略課",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ 大会",
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000540.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [
     {
       "org_name": "きたごうスポーツクラブ(北郷地区)",

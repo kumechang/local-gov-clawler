@@ -1,0 +1,29 @@
+{
+  "municipality_code": "12212",
+  "municipality_name": "佐倉市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sakura.lg.jp/soshiki/shogaisportska/oshirase/21819.html",
+      "title": "西志津スポーツ等多目的施設用地について/佐倉市|佐倉で才能が開花する",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "西志津スポーツ等多目的施設用地",
+      "address": "佐倉市西志津3-30-1",
+      "phone": "",
+      "inquiry_dept": "[魅力推進部]生涯スポーツ課",
+      "inquiry_phone": "043-484-6742",
+      "usage_note": "暫定的に多目的に利用できる広場。面積約25,000平方メートル、駐車場約100台分(8時~21時)。今後の利活用は検討中で、方向性は決定していない",
+      "gg_evidence": "現在は、ラジオ体操やグラウンドゴルフ、河津桜まつりなどで利用されています。",
+      "pdf_url": "https://www.city.sakura.lg.jp/soshiki/shogaisportska/oshirase/21819.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

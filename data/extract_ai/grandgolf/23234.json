@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004096.html",
+      "title": "親水運動広場|北名古屋市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1005978.html",
+      "title": "ソフトボール球場|北名古屋市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -62,6 +76,28 @@
       "usage_note": "専用使用のみ。専用使用は総合体育館受付窓口へ申請(毎月1日に翌々月分まで)。市スポーツ協会加盟団体・市補助団体でGG・ゲートボール等を目的とする団体、または自治会の行事に限る。開場 9月~4月 午前9時~午後5時、5月~8月 午前8時30分~午後6時30分。冬季は水道の元栓が閉まり使用不可",
       "gg_evidence": "北名古屋市高田寺運動広場 (グラウンドゴルフ場)",
       "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004093.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "親水運動広場",
+      "address": "〒481-0041 北名古屋市九之坪五反地18番地1",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ課 体育施設管理担当",
+      "inquiry_phone": "0568-48-0254",
+      "usage_note": "グラウンド面積 89.4m×90m。全面2時間単位 市内520円・市外620円。施設利用登録申請が必要(10人以上の団体、責任者は成人)。毎月第2土曜日に総合体育館で翌月分の抽選。",
+      "gg_evidence": "ティーボール・サッカー(小学生以下)・ソフトボール(小学生以下)・グラウンドゴルフ",
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004096.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ソフトボール球場",
+      "address": "〒481-0006 北名古屋市熊之庄登り戸79番地",
+      "phone": "0568-24-0661",
+      "inquiry_dept": "教育部 スポーツ課 体育施設管理担当",
+      "inquiry_phone": "0568-48-0254",
+      "usage_note": "グラウンド面積2,972平方メートル。使用料 無料(2時間単位)。営利目的では利用できない。電話は総合体育館(午前9時から午後8時まで)。",
+      "gg_evidence": "ソフトボール、グラウンドゴルフ、ミニサッカー、軽運動、レクリエーション活動等、その他、地域イベントなどでの利用も可能です。",
+      "pdf_url": "https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1005978.html",
       "confidence": "high"
     }
   ],

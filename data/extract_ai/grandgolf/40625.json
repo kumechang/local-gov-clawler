@@ -15,6 +15,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.miyako.lg.jp/kyoutsuu/shisetsu.html",
+      "title": "施設案内 - みやこ町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyako.lg.jp/genre/0030/0051/0000-3.html",
+      "title": "体育施設 - みやこ町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyako.lg.jp/genre/0010/0021/0008-4.html",
+      "title": "スポーツ施設 - みやこ町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyako.lg.jp/syougaigakusyuu/sisetsu/taiikusisetu/taiiku_map.html",
+      "title": "体育施設 - みやこ町役場 体育施設一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyako.lg.jp/genre/0030/0051/0000.html",
+      "title": "施設情報 - みやこ町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

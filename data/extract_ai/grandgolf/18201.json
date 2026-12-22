@@ -49,6 +49,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sports/p070915.html",
+      "title": "各種スポーツ関連表彰の受賞者、受賞団体の紹介",
+      "relevant": false,
+      "skip_reason": "表彰の受賞者紹介の中の一言(令和元年度)。2024年以前",
+      "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.fukui.lg.jp/kyoiku/sports/sisetu/p004558.html",
+      "title": "スポーツ用具(ニュースポーツ、体力測定)の貸出・予約について",
+      "relevant": false,
+      "skip_reason": "用具の貸出の案内のみで、グラウンドゴルフができる場所・大会・団体の記述ではない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

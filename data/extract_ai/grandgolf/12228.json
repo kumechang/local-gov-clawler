@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yotsukaido.chiba.jp/miryoku/smile/matsuri/yotsukaido-taikyo.html",
+      "title": "四街道市スポーツ協会 四街道市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yotsukaido.chiba.jp/kurashi/shisetsu/sports/tamokutekiundouzyo.html",
+      "title": "四街道総合公園多目的運動場 四街道市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -28,9 +42,33 @@
       "gg_evidence": "ゲートボール、グラウンドゴルフ、子ども会でのレクリエーション活動など",
       "pdf_url": "https://www.city.yotsukaido.chiba.jp/kurashi/shisetsu/sports/roppoutamoku.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "四街道総合公園多目的運動場",
+      "address": "〒284-0035 四街道市和田161番地",
+      "phone": "",
+      "inquiry_dept": "教育部文化・スポーツ課",
+      "inquiry_phone": "043-424-8926",
+      "usage_note": "休場日: 毎週月曜日(月曜日が祝祭日にあたる場合はその翌日)、年末年始。団体使用料2時間 一般1,590円、個人使用料1日1回 高校生以上150円",
+      "gg_evidence": "陸上競技(400メートルトラック7コース)、サッカー1面、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.yotsukaido.chiba.jp/kurashi/shisetsu/sports/tamokutekiundouzyo.html",
+      "confidence": "high"
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ(四街道市スポーツ協会加盟競技団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.yotsukaido.chiba.jp/miryoku/smile/matsuri/yotsukaido-taikyo.html",
+      "confidence": "medium",
+      "note": "加盟競技団体の表に競技名として載る行。団体名の欄に競技名のみ"
+    }
+  ],
   "unsure": []
 }

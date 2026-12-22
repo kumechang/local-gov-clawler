@@ -43,6 +43,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/060/010/20250116172414.html",
+      "title": "城沼総合運動場の愛称が「ダノンスポーツパーク」になりました",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/140/20201106160506.html",
+      "title": "東山運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/060/20201105170809.html",
+      "title": "多目的広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/kosodate/060/050/20210310203341.html",
+      "title": "スポーツ施設の利用について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/li/kosodate/060/010/index.html",
+      "title": "スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -112,9 +147,25 @@
       "gg_evidence": "グラウンドゴルフ ゲートボール兼用",
       "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/130/20201106155612.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "東山運動広場 多目的広場",
+      "address": "館林市野辺町769-6",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ振興課 管理係",
+      "inquiry_phone": "0276-74-2611",
+      "usage_note": "利用料:無料、照明料は別途かかります。休館日:毎月25日(ただし、土曜日・日曜日の場合は翌平日)、年末年始(12月28日から翌年1月4日まで)。申込:館林市公共施設予約システム又はダノン城沼アリーナへ電話",
+      "gg_evidence": "施設内容 | 多目的広場:野球、グラウンドゴルフ",
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/140/20201106160506.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/060/20201105170809.html",
+      "note": "「グラウンドゴルフ・ゲートボール兼用」はAグラウンド・Bグラウンドの記述に続く注記で、どちらのグラウンドに係るか本文から確定できない(施設全体の記載として扱った)"
+    }
+  ]
 }

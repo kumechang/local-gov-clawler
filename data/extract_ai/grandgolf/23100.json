@@ -169,6 +169,48 @@
       "relevant": false,
       "skip_reason": "スポーツ推進企業認定の募集要項。主な事業の例にグラウンドゴルフ大会とあるだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1049708/index.html",
+      "title": "令和8年度 スポーツ行事の開催結果|名東区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/mizuho/kurashi/1036664/1021830/1021833.html",
+      "title": "瑞穂区地域ジュニアスポーツクラブ|瑞穂区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/atsuta/kurashi/1022138/1040540/1022142.html",
+      "title": "熱田区地域ジュニアスポーツクラブ|熱田区公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフのクラブは2件とも活動休止中",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/nishi/kurashi/1020437/1020444.html",
+      "title": "西区地域ジュニアスポーツクラブ|西区公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフのクラブは活動休止中",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/1024740.html",
+      "title": "緑区地域ジュニアスポーツクラブ|緑区公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフのクラブは活動休止中(抜粋部分)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/kita/kurashi/1019993/1040604/1019994.html",
+      "title": "北区地域ジュニアスポーツクラブ|北区公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフのクラブは2件とも活動休止中",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -431,6 +473,26 @@
       "evidence": "第33回学区対抗グラウンド・ゴルフ大会を開催し、熱戦を繰りひろげました。",
       "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036870/1036349.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "第34回学区対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第34回学区対抗グラウンド・ゴルフ大会を開催しました!",
+      "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1049708/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -554,6 +616,17 @@
       "evidence": "主管 名東区グラウンド・ゴルフ協会",
       "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1036870/1036349.html",
       "confidence": "medium"
+    },
+    {
+      "org_name": "汐路グラウンドゴルフ愛好会",
+      "org_kind": "同好会",
+      "activity_place": "汐路小学校",
+      "activity_schedule": "第2・4土曜日の午前",
+      "contact_dept": "瑞穂区役所 区政部 地域力推進課 生涯学習担当",
+      "contact_phone": "052-852-9308",
+      "evidence": "汐路グラウンドゴルフ愛好会【種目:グラウンドゴルフ】",
+      "pdf_url": "https://www.city.nagoya.jp/mizuho/kurashi/1036664/1021830/1021833.html",
+      "confidence": "high"
     }
   ],
   "unsure": [

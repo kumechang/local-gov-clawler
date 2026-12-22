@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yaita.tochigi.jp/soshiki/kokutai-sports/nisshin-taiikukan.html",
+      "title": "日新体育館・日新多目的グラウンド - 栃木県矢板市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://sports-spot-yaita.com/shisetu.php",
+      "title": "スポーツ施設情報|矢板スポーツコミッション",
+      "relevant": false,
+      "skip_reason": "種目の絞り込み欄に語があるだけで、施設との対応が本文から確定できない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

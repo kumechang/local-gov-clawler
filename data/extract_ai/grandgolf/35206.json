@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.hofu.yamaguchi.jp/soshiki/41/spofes2026.html",
+      "title": "ほうふスポーツフェスタ2026を開催しました(スポーツ振興くじ助成金活用事業) - 防府市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://hofu-spc.com/institution/",
+      "title": "施設紹介 | ダイキョーニシカワ スクエア ソルトアリーナ、トレーニング室、武道館、陸上競技場、野球場、人工芝多目的グラウンド、運動広場、市民プール、向島運動公園(テニスコート、多目的広場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [],
@@ -32,8 +46,33 @@
       "pdf_url": "https://www.city.hofu.yamaguchi.jp/uploaded/attachment/145746.pdf",
       "confidence": "medium",
       "note": "スポーツ行事主要予定表。月・年は確定できない"
+    },
+    {
+      "event_name": "ほうふスポーツフェスタ2026(グラウンド・ゴルフの出展ブース)",
+      "event_kind": "その他",
+      "date_text": "令和8年10月18日",
+      "date_start": "2026-10-18",
+      "date_end": "2026-10-18",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ダイキョーニシカワ スクエア(運動広場)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課 スポーツ交流係",
+      "contact_phone": "0835-25-2028",
+      "evidence": "運動広場:ペタンク、グラウンド・ゴルフ、モルック、陸上競技",
+      "pdf_url": "https://www.city.hofu.yamaguchi.jp/soshiki/41/spofes2026.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://hofu-spc.com/institution/",
+      "note": "「ソフトボールで4面、軟式野球で2面、サッカー1面がとれます。グラウンド・ゴルフやゲートボールなども利用しています。」の段落に施設の見出しがなく、どの施設(野球場・運動広場など)の説明か確定できないため施設の行にしていない"
+    }
+  ]
 }

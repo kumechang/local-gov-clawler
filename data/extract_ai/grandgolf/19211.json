@@ -1,0 +1,29 @@
+{
+  "municipality_code": "19211",
+  "municipality_name": "笛吹市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fuefuki.yamanashi.jp/shisetsu/sportsshisetsu/006.html",
+      "title": "笛吹市/笛吹市春日居スポーツ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "笛吹市春日居スポーツ広場",
+      "address": "笛吹市春日居町鎮目1323",
+      "phone": "0553-26-3773",
+      "inquiry_dept": "春日居スポーツ振興会",
+      "inquiry_phone": "0553-26-3773",
+      "usage_note": "開館時間 午前8時30分から午後10時(利用時間は午前8時30分から午後5時、午後7時から10時)。休館日 12月28日から翌年の1月4日、毎週月曜日(祝日の場合は翌日)。夜間照明6基",
+      "gg_evidence": "野球・ソフトボール・サッカー・グラウンドゴルフ・ゲートボール等各種のスポーツに利用できます。",
+      "pdf_url": "https://www.city.fuefuki.yamanashi.jp/shisetsu/sportsshisetsu/006.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

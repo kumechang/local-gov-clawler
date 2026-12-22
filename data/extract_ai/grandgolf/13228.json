@@ -29,9 +29,35 @@
       "relevant": false,
       "skip_reason": "審議会の会議録(2022年)の発言のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/0000019288.html",
+      "title": "小峰グラウンドソフトボール場(小峰運動公園) | あきる野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/0000000293.html",
+      "title": "公園利用(占用)・管理に関すること | あきる野市",
+      "relevant": false,
+      "skip_reason": "市立公園の申請手続きの案内で、団体利用の例として一言あるのみ(特定の施設なし)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "小峰グラウンドソフトボール場(小峰運動公園)",
+      "address": "あきる野市小峰台11",
+      "phone": "042-596-5611",
+      "inquiry_dept": "横川観光ファインプラザ(五日市ファインプラザ)",
+      "inquiry_phone": "042-596-5611",
+      "usage_note": "4月から10月 午前7時から午後5時まで、11月から3月 午前9時から午後5時まで(いずれも1回2時間以内)。使用料 2時間1,000円(令和8年3月31日まで)、令和8年4月1日から2時間1,100円(市内在住在勤者)・3,300円(上記以外の者)。サッカーは不可",
+      "gg_evidence": "ソフトボール、少年野球、グラウンドゴルフ等グラウンドコンディションに悪影響を及ぼさない範囲の運動で使用が可能です(サッカーは不可)",
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/0000019288.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

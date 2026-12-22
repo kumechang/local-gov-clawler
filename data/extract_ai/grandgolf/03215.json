@@ -92,6 +92,20 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "指導者派遣制度のチラシで指導可能種目の一覧にあるだけ"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/2/2/9268.html",
+      "title": "胆沢川桜づつみ広場/奥州市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/2/2/9276.html",
+      "title": "旧東水沢中学校運動場/奥州市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -106,6 +120,17 @@
       "pdf_url": "https://www.city.oshu.iwate.jp/material/files/group/14/28711.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "旧東水沢中学校運動場",
+      "address": "奥州市水沢東中通り1丁目5-52",
+      "phone": "0197-24-4276",
+      "inquiry_dept": "常盤地区センター",
+      "inquiry_phone": "0197-24-4276",
+      "usage_note": "利用時間 9時00分~21時00分。休館日 8月13日~16日、12月29日~翌年1月3日。駐車場 有(敷地内20台収容可能)。照明設備:有り",
+      "gg_evidence": "グラウンド内\n競技種目\nサッカー\nラグビー\n野球(練習用)\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.oshu.iwate.jp/kanko_bunka_sports/sports/2/2/9276.html",
+      "confidence": "high"
     }
   ],
   "events": [

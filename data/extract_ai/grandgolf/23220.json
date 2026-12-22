@@ -15,6 +15,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000542.html",
+      "title": "施設案内 西島運動広場 | 稲沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000530.html",
+      "title": "施設案内 1号遊水地運動広場 | 稲沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000540.html",
+      "title": "施設案内 浄化センター運動広場 | 稲沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000001127.html",
+      "title": "施設案内 サリオパーク祖父江 | 稲沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000001167.html",
+      "title": "施設案内 祖父江ワイルドネイチャー緑地 | 稲沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -72,6 +107,50 @@
       "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
       "inquiry_phone": "0587-34-6318",
       "phone": ""
+    },
+    {
+      "facility_name": "西島運動広場",
+      "address": "稲沢市西島三丁目134-1",
+      "phone": "0587-34-6318",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "usage_note": "利用時間 午前8時~午後6時。使用料 無料。利用には市内在住・在勤・在学のかた10人以上で団体登録が必要",
+      "gg_evidence": "サッカー1面 ソフトボール1面 グラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000542.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "1号遊水地運動広場",
+      "address": "稲沢市中之庄海道町88-1地先",
+      "phone": "0587-34-6318",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "usage_note": "利用時間 午前8時~午後6時。使用料 無料。利用には市内在住・在勤・在学のかた10人以上で団体登録が必要",
+      "gg_evidence": "硬式野球(高校生以上不可) 軟式野球 ソフトボール1面 グラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000530.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浄化センター運動広場",
+      "address": "稲沢市井堀野口町17",
+      "phone": "0587-34-6318",
+      "inquiry_dept": "稲沢市役所 教育委員会事務局 スポーツ課 スポーツグループ",
+      "inquiry_phone": "0587-34-6318",
+      "usage_note": "利用時間 午前8時~午後6時(ナイターは4月1日から10月31日まで 午後7時~午後9時)。使用料 昼間 無料・ナイター 4,320円。利用には市内在住・在勤・在学のかた10人以上で団体登録が必要",
+      "gg_evidence": "ソフトボール1面 グラウンド・ゴルフ等軽スポーツ",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000540.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "祖父江ワイルドネイチャー緑地",
+      "address": "稲沢市祖父江町拾町野地内",
+      "phone": "",
+      "inquiry_dept": "稲沢市役所 まちづくり部 都市整備課 公園緑地グループ",
+      "inquiry_phone": "0587-32-1372",
+      "usage_note": "駐車場 有。サリオパーク祖父江のページ(0000001127.html)にも、休日にグラウンドゴルフ等で多くの方に利用されているとの記載あり",
+      "gg_evidence": "主な施設=グラウンドゴルフ場 約6,530m2、芝生広場 約4,500m2",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000001167.html",
+      "confidence": "high"
     }
   ],
   "events": [],

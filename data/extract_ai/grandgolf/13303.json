@@ -1,0 +1,38 @@
+{
+  "municipality_code": "13303",
+  "municipality_name": "瑞穂町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/sports/001/p011730.html",
+      "title": "【終了しました】瑞穂町スポーツフェスティバル2026を開催します! | 瑞穂町教育委員会ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "瑞穂町スポーツフェスティバル2026(グラウンドゴルフ体験ブース)",
+      "event_kind": "体験会",
+      "date_text": "令和8年10月11日(日曜日) 午前10時から午後2時まで",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "ビューパーク競技場(屋外)",
+      "organizer": "主催:瑞穂町、教育委員会 / 主管:瑞穂町スポーツ推進委員協議会",
+      "target": "どなたでも参加可能",
+      "fee": "参加費無料",
+      "entry": "事前申込みはありません",
+      "deadline": "",
+      "contact_dept": "教育部 社会教育課 スポーツ推進係",
+      "contact_phone": "042-557-7071",
+      "evidence": "ラグビー、グラウンドゴルフ、バスケットボール",
+      "pdf_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/sports/001/p011730.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

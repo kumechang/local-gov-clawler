@@ -192,6 +192,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "新着情報の見出し一覧のみ"
+    },
+    {
+      "pdf_url": "https://www.yurihama.jp/soshiki/7/15927.html",
+      "title": "スポーツ庁「スポまち!長官表彰2021」受賞!",
+      "relevant": false,
+      "skip_reason": "2021年の表彰記事で、施設・大会・団体の具体的な記述が無い(2024年以前)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

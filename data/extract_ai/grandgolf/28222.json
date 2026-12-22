@@ -1,0 +1,29 @@
+{
+  "municipality_code": "28222",
+  "municipality_name": "養父市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yabu.hyogo.jp/kanko_ibento/asobu/9360.html",
+      "title": "養父市はさまじ里山の森公園/養父市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "養父市はさまじ里山の森公園(はさまじ里山の森公園)",
+      "address": "兵庫県養父市上野1713番地",
+      "phone": "079-664-0747",
+      "inquiry_dept": "養父地域局",
+      "inquiry_phone": "079-664-0281",
+      "usage_note": "受付時間 午前9時から午後5時。グラウンドゴルフと同じコースでスナッグゴルフやモルックも体験できる",
+      "gg_evidence": "グラウンド・ゴルフや大型遊具を備えた多目的広場",
+      "pdf_url": "https://www.city.yabu.hyogo.jp/kanko_ibento/asobu/9360.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

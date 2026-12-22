@@ -15,10 +15,29 @@
       "relevant": false,
       "doc_kind": "名簿",
       "skip_reason": "表彰者名簿に協会名が出るだけで活動場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.toba.mie.jp/soshiki/k_sports/gyomu/sports/2861.html",
+      "title": "鳥羽市体育協会/鳥羽市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "鳥羽市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会 生涯学習課 スポーツ推進係(鳥羽市体育協会の問い合わせ先)",
+      "contact_phone": "0599-25-1271",
+      "evidence": "鳥羽市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.toba.mie.jp/soshiki/k_sports/gyomu/sports/2861.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

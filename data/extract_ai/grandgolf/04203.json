@@ -1,0 +1,29 @@
+{
+  "municipality_code": "04203",
+  "municipality_name": "塩竈市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shiogama.miyagi.jp/soshiki/38/17350.html",
+      "title": "清水沢近隣公園スポーツ広場 - 「海と社のまち」塩竈市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "清水沢近隣公園スポーツ広場",
+      "address": "塩竈市清水沢1丁目37",
+      "phone": "",
+      "inquiry_dept": "塩釜市体育協会(塩釜ガス体育館)",
+      "inquiry_phone": "022-362-1010",
+      "usage_note": "施設用途は野球場。利用時間帯5時00分~19時00分。施設使用料は無料。利用対象は市内在住・在勤者で構成された団体に限る。閉鎖期間は毎週火曜日と12月28日~1月4日。利用したい日の前月1日から申込可",
+      "gg_evidence": "野球、ソフトボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.shiogama.miyagi.jp/soshiki/38/17350.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

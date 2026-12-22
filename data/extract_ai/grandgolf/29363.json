@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.tawaramoto.nara.jp/gyosei/shisetsu/sport/index.html",
+      "title": "スポーツ施設/田原本町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.tawaramoto.nara.jp/gyosei/shisetsu/index.html",
+      "title": "公共施設/田原本町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

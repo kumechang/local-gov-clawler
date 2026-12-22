@@ -8,9 +8,28 @@
       "relevant": false,
       "skip_reason": "整備構想(計画)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tsushima.lg.jp/shisetsu/sports/higashikouengrando.html",
+      "title": "東公園グラウンド 津島市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "東公園グラウンド",
+      "address": "",
+      "phone": "0567-24-8001",
+      "inquiry_dept": "錬成館指定管理者",
+      "inquiry_phone": "0567-24-8001",
+      "usage_note": "市主催行事・各種スポーツ大会などがないときに利用できる。休場日は月曜日(祝日・休日の場合は開場)。利用については錬成館指定管理者へ問い合わせ",
+      "gg_evidence": "サッカーやソフトボール、グラウンドゴルフなど多目的に利用されています。",
+      "pdf_url": "https://www.city.tsushima.lg.jp/shisetsu/sports/higashikouengrando.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

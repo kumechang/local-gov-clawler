@@ -43,6 +43,27 @@
       "relevant": false,
       "skip_reason": "計画。団体名の列挙のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/sports/sport-f/sport-f/p07390.html",
+      "title": "小田原市 | 鴨宮運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/sports/movement/sporting_goods/p084101.html",
+      "title": "小田原市 | ディスクゴルフ(屋内・屋外)",
+      "relevant": false,
+      "skip_reason": "ディスクゴルフの説明で、グラウンドゴルフは違う競技として触れるのみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/sports/movement/sporting_goods/",
+      "title": "小田原市 | ニュースポーツ用具",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名前が並ぶのみ(施設・行事・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -56,6 +77,17 @@
       "gg_evidence": "サッカー、ゲートボール、 グラウンドゴルフ等",
       "pdf_url": "https://www.city.odawara.kanagawa.jp/global-image/units/593240/1-20230810100835_b64d43893ace69.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "鴨宮運動広場",
+      "address": "神奈川県小田原市酒匂967",
+      "phone": "",
+      "inquiry_dept": "文化部:スポーツ課 管理係",
+      "inquiry_phone": "0465-38-1148",
+      "usage_note": "使用料無料(市内在住・在勤・在学者のみ)。利用時間 10月1日から翌年2月末日は日の出から午後5時、3月1日から9月30日は日の出から日没まで。休場日 12月28日から翌年1月3日。予約にはID登録が必要。電話なし",
+      "gg_evidence": "鴨宮運動広場(ソフトボール・軟式少年野球・サッカー・ゲートボール・グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.odawara.kanagawa.jp/field/lifelong/sports/sport-f/sport-f/p07390.html",
+      "confidence": "high"
     }
   ],
   "events": [],

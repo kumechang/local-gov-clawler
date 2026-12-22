@@ -21,9 +21,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town-ono.jp/0000000416.html",
+      "title": "大野町運動公園 | 大野町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "メイプルグラウンド(大野町運動公園)",
+      "address": "〒501-0504 岐阜県揖斐郡大野町大字野860番地",
+      "phone": "0585-35-0120",
+      "inquiry_dept": "大野町役場教育委員会生涯学習課",
+      "inquiry_phone": "0585-35-5379",
+      "usage_note": "開園期間 年間(運動公園休園日を除く)。開園時間 午前6時から日没まで。運動公園の休園日は12月29日から1月3日。",
+      "gg_evidence": "サッカー、ソフトボール、グラウンドゴルフなど多くのスポーツが楽しめる多目的運動場です。",
+      "pdf_url": "https://www.town-ono.jp/0000000416.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "大野ふれあいセンター グラウンドゴルフ大会(個人戦)",

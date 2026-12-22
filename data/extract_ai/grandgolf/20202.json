@@ -1,0 +1,29 @@
+{
+  "municipality_code": "20202",
+  "municipality_name": "松本市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.matsumoto.nagano.jp/soshiki/239/5660.html",
+      "title": "あがた運動公園 - 松本市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "あがた運動公園 多目的広場",
+      "address": "〒390-0812 松本市県1丁目3番29号",
+      "phone": "0263-34-5650",
+      "inquiry_dept": "スポーツ施設整備課",
+      "inquiry_phone": "0263-34-1700",
+      "usage_note": "使用期間 通年(休場日を除く)。使用時間 8時から17~19時(月により異なる)。予約は窓口または公共施設案内・予約システム(団体登録が必要)",
+      "gg_evidence": "ソフトボール1面\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.matsumoto.nagano.jp/soshiki/239/5660.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

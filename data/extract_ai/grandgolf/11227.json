@@ -8,10 +8,150 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/uenoarakawasoccer.html",
+      "title": "上野荒川運動公園サッカー場施設案内 - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/uenoarakawabaseball.html",
+      "title": "上野荒川運動公園野球場 施設案内 - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/aobadaisibafu.html",
+      "title": "青葉台公園芝生広場 施設案内 - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/uchimagibaseball.html",
+      "title": "内間木公園ソフトボール場 施設案内 - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/kitaasakabaseball.html",
+      "title": "北朝霞公園野球場 施設案内 - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/asaka-spofes.html",
+      "title": "あさかスポーツフェスティバルを開催しました - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/chuourikujou.html",
+      "title": "朝霞中央公園陸上競技場 施設案内 - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "上野荒川運動公園サッカー場",
+      "address": "朝霞市大字上内間木上野651-1",
+      "phone": "",
+      "inquiry_dept": "総合体育館",
+      "inquiry_phone": "048-465-9811",
+      "usage_note": "使用料 無料。初めて利用する場合は事前に総合体育館で団体登録が必要。使用時間枠は4月~11月 6時~16時30分(2時間枠)、1月~3月及び12月 8時~16時30分",
+      "gg_evidence": "サッカー、ラグビー、グラウンドゴルフ、レクリエーション",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/uenoarakawasoccer.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上野荒川運動公園野球場",
+      "address": "朝霞市大字上内間木上野651‐1",
+      "phone": "",
+      "inquiry_dept": "総合体育館",
+      "inquiry_phone": "048-465-9811",
+      "usage_note": "使用料 無料。初めて利用する場合は事前に総合体育館で団体登録が必要",
+      "gg_evidence": "軟式野球、硬式野球(少年)、少年野球、ソフトボール、グラウンドゴルフ、レクリエーション",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/uenoarakawabaseball.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "青葉台公園芝生広場",
+      "address": "朝霞市大字膝折2-30",
+      "phone": "048-463-1333",
+      "inquiry_dept": "",
+      "inquiry_phone": "048-463-1333",
+      "usage_note": "使用料 無料、照明設備は1時間あたり1,500円。朝霞市に在住・在学・在勤者以外は倍額。初めて利用する場合は事前に総合体育館で団体登録が必要",
+      "gg_evidence": "ソフトボール、少年野球、グラウンドゴルフ、レクリエーション",
+      "note": "携帯電話番号(070)は個人の連絡先のため省略",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/aobadaisibafu.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "内間木公園ソフトボール場",
+      "address": "朝霞市大字上内間木518-3",
+      "phone": "048-456-2282",
+      "inquiry_dept": "",
+      "inquiry_phone": "048-456-2282",
+      "usage_note": "使用料 一般1,500円(2時間当たり)、高校生1,000円、中学生以下750円、照明設備(1時間当たり)1,800円。朝霞市に在住・在学・在勤者以外は一般料金の倍額",
+      "gg_evidence": "ソフトボール、少年野球、グラウンドゴルフ、レクリエーション",
+      "note": "携帯電話番号(070)は個人の連絡先のため省略",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/uchimagibaseball.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北朝霞公園野球場",
+      "address": "朝霞市北原1-3",
+      "phone": "",
+      "inquiry_dept": "総合体育館",
+      "inquiry_phone": "048-465-9811",
+      "usage_note": "使用料 一般1,500円(2時間当たり)、高校生1,000円、中学生以下750円、照明設備(1時間当たり)5,000円。朝霞市に在住・在学・在勤者以外は一般料金の倍額",
+      "gg_evidence": "軟式野球、ソフトボール、少年野球、グラウンドゴルフ、レクリエーション",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/kitaasakabaseball.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "朝霞中央公園陸上競技場",
+      "address": "朝霞市青葉台1-9-1",
+      "phone": "048-465-7278",
+      "inquiry_dept": "",
+      "inquiry_phone": "048-465-7278",
+      "usage_note": "利用時間 8時30分~21時。団体の専用使用は一般5,000円(午前)など。個人は祝日を除く毎週火曜日の17時15分~21時と毎月第2、4土曜日の9時~16時45分に無料開放",
+      "gg_evidence": "陸上競技、サッカー、ゲートボール、グラウンドゴルフ、レクリエーション",
+      "note": "携帯電話番号(070)は個人の連絡先のため省略",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/chuourikujou.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "あさかスポーツフェスティバル(体験ブース出展: グラウンド・ゴルフ連合)",
+      "event_kind": "体験会",
+      "date_text": "令和8年10月11日(日)午前9時~午後3時",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "朝霞市・朝霞市教育委員会・朝霞市スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会・生涯学習部生涯学習・スポーツ課スポーツ係",
+      "contact_phone": "048-463-2403",
+      "evidence": "・グラウンド・ゴルフ連合",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/asaka-spofes.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [
     {
       "org_name": "朝霞市グラウンド・ゴルフ連合",
@@ -26,5 +166,10 @@
       "note": "朝霞市スポーツ協会の加盟団体。個人の連絡先のため省略"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/asaka-spofes.html",
+      "note": "グラウンド・ゴルフ連合は体験ブース出展団体の一覧にあるのみ。体験の内容と、どの会場(総合体育館・陸上競技場・野球場)のブースかは本文から確定できない"
+    }
+  ]
 }

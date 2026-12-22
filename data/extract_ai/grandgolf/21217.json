@@ -71,6 +71,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://hida-sunsportsland.jp/facility/",
+      "title": "施設案内 | 飛驒市サン・スポーツランドふるかわ及び飛驒市古川町森林公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s030.html",
+      "title": "サン・スポーツランドふるかわ - 飛騨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -106,6 +120,17 @@
       "gg_evidence": "隣にはグラウンドがあり、ゲートボールやグラウンドゴルフに使用されています。",
       "pdf_url": "https://www.city.hida.gifu.jp/map/s917.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "サン・スポーツランドふるかわ グラウンドゴルフ場",
+      "address": "飛騨市古川町下野1322-2",
+      "phone": "0577-75-2901",
+      "inquiry_dept": "飛騨市サン・スポーツランドふるかわ管理事務所",
+      "inquiry_phone": "0577-75-2901",
+      "usage_note": "グラウンドゴルフ場 6時00分~17時00分。休場日 12月1日~翌年3月31日。予約は予約システム(利用日の前々月10~20日 抽選申込(市内団体のみ)、前々月25日以降 抽選結果公表及び一般開放)",
+      "gg_evidence": "施設内容 | ・野球場 ・ミーティングルーム ・グラウンドゴルフ場",
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s030.html",
+      "confidence": "high"
     }
   ],
   "events": [],

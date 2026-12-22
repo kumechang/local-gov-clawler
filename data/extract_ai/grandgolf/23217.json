@@ -36,6 +36,34 @@
       "relevant": false,
       "skip_reason": "駅伝コース図で、コース沿いの地名に出るだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.konan.lg.jp/kurashi/kouen/1005733/1003471/index.html",
+      "title": "江南市スポーツ協会|江南市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.konan.lg.jp/shisetsu/sports/1003407/1003408.html",
+      "title": "施設案内 市営グランド|江南市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.konan.lg.jp/shisetsu/sports/1003496.html",
+      "title": "スポーツ施設等使用料金及び留意事項|江南市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.konan.lg.jp/shisetsu/index.html",
+      "title": "施設案内|江南市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -87,6 +115,23 @@
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.konan.lg.jp/kurashi/kouen/1005733/1003471/index.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.konan.lg.jp/shisetsu/sports/1003407/1003408.html",
+      "note": "緑地公園のグラウンドゴルフ場の所在地『草井町中』は、市営グランドのページの『他のグランド』一覧(緑地公園(芝生広場・サッカー場・グラウンドゴルフ場):草井町中)による。料金表の『緑地公園内施設』のグラウンド・ゴルフ場と同一と読んだ"
+    }
+  ]
 }

@@ -15,6 +15,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "都市公園の許可審査基準の中の催物例示のみ"
+    },
+    {
+      "pdf_url": "https://www.togane-bunspo.or.jp/arena/facility/sports_hiroba/",
+      "title": "東金市家徳スポーツ広場 – 東金アリーナ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,6 +36,17 @@
       "pdf_url": "https://www.city.togane.chiba.jp/cmsfiles/contents/0000005/5830/siryou.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "東金市家徳スポーツ広場",
+      "address": "千葉県東金市家徳260-1",
+      "phone": "0475-55-6235",
+      "inquiry_dept": "東金アリーナ",
+      "inquiry_phone": "",
+      "usage_note": "開場時間9:00~21:00、休場日は月曜日(月曜日が祝祭日の場合は水曜日)/年末年始。多目的グラウンドは2時間単位、一般 市内550円・市外1,320円",
+      "gg_evidence": "サッカー(制限あり)・グラウンドゴルフ・ゲートボール等",
+      "pdf_url": "https://www.togane-bunspo.or.jp/arena/facility/sports_hiroba/",
+      "confidence": "high"
     }
   ],
   "events": [],
