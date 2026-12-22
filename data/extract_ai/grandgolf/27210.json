@@ -29,6 +29,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000004987.html",
+      "title": "誠信建設工業伊加賀スポーツセンター(市立伊加賀スポーツセンター) | 枚方市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000011543.html",
+      "title": "サプリ村野スポーツセンター | 枚方市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://shisetsu.mizuno.jp/mss-7292/guide",
+      "title": "施設利用|KTM河本工業総合体育館/たまゆら陸上競技場(枚方市立総合スポーツセンター)|ミズノ スポーツサービス",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000049238.html",
+      "title": "東部公園について | 枚方市ホームページ",
+      "relevant": false,
+      "skip_reason": "野球場の貸出備品にグラウンド・ゴルフ用ホールポストがあるのみで、グラウンドゴルフができる場所とは読み取れない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -42,6 +70,39 @@
       "gg_evidence": "ソフトボール\nキックベースボール\nグラウンドゴルフ\nゲートボール",
       "pdf_url": "https://www.city.hirakata.osaka.jp/0000004687.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "誠信建設工業伊加賀スポーツセンター(運動広場)",
+      "address": "枚方市伊加賀西町53番2号",
+      "phone": "072-841-8118",
+      "inquiry_dept": "枚方市役所 観光にぎわい部 スポーツ振興課 伊加賀スポーツセンター",
+      "inquiry_phone": "072-841-8118",
+      "usage_note": "運動広場 8:00~21:00のうち8:00~17:00(5月から8月は19:00まで)。団体登録のうえ施設予約システムから申し込み",
+      "gg_evidence": "運動広場(9,900平方メートル)軟式野球、サッカー、グラウンドゴルフ他",
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000004987.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "サプリ村野スポーツセンター(運動広場)",
+      "address": "大阪府枚方市村野西町5番1号",
+      "phone": "072-805-0105",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用には団体登録が必要。開館時間 午前9時~午後9時。休所日 毎月第4火曜日(祝日の場合は開所)、年末年始",
+      "gg_evidence": "運動広場 | ・面積 7,500平方メートル ・種目 少年軟式野球、ソフトボール、少年サッカー、グラウンドゴルフ他",
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000011543.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "たまゆら陸上競技場(枚方市立総合スポーツセンター)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "フィールド内での大会利用。枚方市の各協会・連盟及びそれに準ずる団体が主催する大会のみ許可。芝生の養生期間はフィールド内を利用できない",
+      "gg_evidence": "ゲートボール、グラウンド・ゴルフなど 枚方市の各協会・連盟及びそれに準ずる団体が主催する大会のみ許可しています。",
+      "pdf_url": "https://shisetsu.mizuno.jp/mss-7292/guide",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -58,6 +119,14 @@
     {
       "pdf_url": "https://www.city.hirakata.osaka.jp/cmsfiles/contents/0000045/45665/bosyuyoukou.pdf",
       "note": "ライフ親子グラウンド・ゴルフ大会の企画運営の記述のみで日付・会場が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hirakata.osaka.jp/0000049238.html",
+      "note": "東部スタジアム(野球場)の貸出備品に『ホールポスト(グラウンド・ゴルフ用)』があるが、グラウンドゴルフの実施場所かどうか本文から確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://shisetsu.mizuno.jp/mss-7292/guide",
+      "note": "本文が途中から始まる抜粋のため、グラウンド・ゴルフの大会利用の記述が陸上競技場フィールドのものかは見出し(たまゆら陸上競技場)からの推定"
     }
   ]
 }

@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.toin.lg.jp/bunka_sports/sports/2509.html",
+      "title": "体育施設の使用料/東員町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.town.toin.lg.jp/soshiki/1017/2/1/426.html",
+      "title": "体育施設の使用料/東員町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -20,6 +34,17 @@
       "usage_note": "トイレ有り。駐車場は公園の南西側",
       "gg_evidence": "滑り台、ブランコ、鉄棒などの遊具があり、グランドではサッカー、グランドゴルフなどが楽しめます。",
       "pdf_url": "https://www.town.toin.lg.jp/bunka_sports/koen/2481.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "陸上競技場多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "東員町 社会教育課 スポーツ振興係",
+      "inquiry_phone": "0594-86-2816",
+      "usage_note": "グラウンドゴルフ等静的競技で使用するとき: 町内1,000円/町外2,000円/町内(夜間)2,000円/町外(夜間)4,000円。使用料は1時間当たり、夜間は照明灯を利用する場合",
+      "gg_evidence": "グラウンドゴルフ等静的競技で使用するとき | 1,000円 | 2,000円 | 2,000円 | 4,000円",
+      "pdf_url": "https://www.town.toin.lg.jp/bunka_sports/sports/2509.html",
       "confidence": "high"
     }
   ],

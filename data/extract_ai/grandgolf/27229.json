@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shijonawate.lg.jp/page/17-19115.html",
+      "title": "北谷公園グラウンド利用案内 - 四條畷市ホームページ(建設管理課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "北谷公園グラウンド",
+      "address": "大阪府四條畷市田原台八丁目1",
+      "phone": "",
+      "inquiry_dept": "建設管理課",
+      "inquiry_phone": "",
+      "usage_note": "使用料2時間2,000円(市外在住・在勤・在学者は2倍、60歳以上などは2分の1)。使用時間 4月、5月、9月から3月は午前9時から午後5時、6月から8月は午前7時から午後7時。12月28日から1月4日を除く毎日。予約調整会・四條畷市公共施設予約システム・窓口で受付。",
+      "gg_evidence": "少年の軟式野球、サッカー、グラウンドゴルフ等のスポーツを含め、多目的にご利用いただけます。",
+      "pdf_url": "https://www.city.shijonawate.lg.jp/page/17-19115.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "なわてスポーツフェスティバル2026(グラウンド・ゴルフ体験)",

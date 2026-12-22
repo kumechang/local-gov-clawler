@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.soja.okayama.jp/soshiki/17/",
+      "title": "スポーツ振興課 - 総社市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.soja.okayama.jp/life/4/24/108/",
+      "title": "スポーツ - 総社市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

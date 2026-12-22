@@ -35,6 +35,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takayama.lg.jp/kurashi/1006064/1019327/1019342.html",
+      "title": "高山市健康ポイント事業|高山市",
+      "relevant": false,
+      "skip_reason": "健康ポイント対象イベントの例(グランドゴルフ大会など)として一言触れているだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

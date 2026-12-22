@@ -35,6 +35,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000000912.html",
+      "title": "総合型地域スポーツクラブ | 長岡京市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "他の種目と並ぶ活動例の一言のみ(グラウンドゴルフの団体・場所の記載なし)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000001175.html",
+      "title": "長岡公園の紹介 | 長岡京市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000000796.html",
+      "title": "ニュースポーツ用具のレンタルについて | 長岡京市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧の一語のみ(場所・大会・団体の記載なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000006306.html",
+      "title": "平成28年度長岡京市スポーツ賞 | 長岡京市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前の表彰者一覧(個人名の分野のみ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000007199.html",
+      "title": "平成29年度長岡京市スポーツ賞 | 長岡京市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前の表彰者一覧(個人名の分野のみ)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -48,6 +83,17 @@
       "gg_evidence": "グラウンドは、保育園運動会、グラウンドゴルフ、ペタンクをしている。土がいいよ!",
       "pdf_url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000016/16003/NEWS.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "長岡公園 多目的グラウンド",
+      "address": "長岡京市天神二丁目",
+      "phone": "",
+      "inquiry_dept": "長岡公園管理事務所",
+      "inquiry_phone": "075-955-1121",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフや運動会などたくさんの人が遊んでいます。",
+      "pdf_url": "https://www.city.nagaokakyo.lg.jp/0000001175.html",
+      "confidence": "high"
     }
   ],
   "events": [],

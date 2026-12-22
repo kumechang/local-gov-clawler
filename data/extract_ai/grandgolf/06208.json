@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.murayama.lg.jp/kurashi/hoken_eisei/kenko/kenkouzousin.html",
+      "title": "健康増進事業のご案内 村山市",
+      "relevant": false,
+      "skip_reason": "温泉を使った健康づくり事業の運動メニューの一語として出るだけ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

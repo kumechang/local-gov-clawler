@@ -70,6 +70,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/culture/sports/1005100/1005119.html",
+      "title": "スポーツ振興くじ(toto)助成事業|倉敷市公式ホームページ(文化観光部 スポーツ振興課)",
+      "relevant": false,
+      "skip_reason": "助成事業の記載で、グラウンド・ゴルフ場は整備に助成を受けたという一言のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/culture/sports/1005085/1013637.html",
+      "title": "公益財団法人笹川スポーツ財団の渡邉理事長と市長の対談動画について|倉敷市公式ホームページ(文化観光部 スポーツ振興課)",
+      "relevant": false,
+      "skip_reason": "動画内容の目次に施設名が出るのみ",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -167,6 +181,10 @@
     {
       "pdf_url": "https://k-sports.or.jp/school_page/uncategorized/shimin-sportsfes/",
       "note": "グラウンド・ゴルフ競技会の会場が本文に書かれていない(年は、ページ日付2026.9.1と曜日の一致から2026年と判断)"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/culture/sports/1005100/1005119.html",
+      "note": "倉敷市グラウンド・ゴルフ場の名称のみ。所在地・利用方法は本文に無い"
     }
   ]
 }

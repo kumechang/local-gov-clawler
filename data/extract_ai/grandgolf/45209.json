@@ -71,6 +71,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://ebinosportstourism.wixsite.com/estpc/facility",
+      "title": "各種施設 | えびの市スポーツ観光推進協議会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -116,6 +123,17 @@
       "usage_note": "運動公園にグラウンドゴルフ4ホール。その他の球場施設の使用については使用料を徴収しない。運動公園使用許可願を使用前2日までに提出。受付 月曜日~金曜日 午前8時30分~午後5時15分",
       "gg_evidence": "運動公園 | ソフトボール 2面 グラウンドゴルフ 4ホール",
       "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1875.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "白鳥温泉下湯多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "えびの市総合型地域スポーツクラブ連絡協議会(指定管理)",
+      "inquiry_phone": "0984-48-9677",
+      "usage_note": "利用希望日の2か月前より予約受付を開始(グラウンド)。使用予定日の6日前までに使用許可申請書を提出",
+      "gg_evidence": "グラウンドゴルフやトレーニングに最適",
+      "pdf_url": "https://ebinosportstourism.wixsite.com/estpc/facility",
       "confidence": "high"
     }
   ],

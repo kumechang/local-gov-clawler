@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.iide.yamagata.jp/002/poinntojigyou.html",
+      "title": "山形県飯豊町/健康・元気いいでまちポイント事業",
+      "relevant": false,
+      "skip_reason": "ポイント事業の対象事業一覧の一項目(個別のグラウンドゴルフ大会の日付・場所の記載なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

@@ -78,6 +78,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.kazo.lg.jp/kanko_sports/sports/2/index.html",
+      "title": "スポーツ施設/加須市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.kazo.lg.jp/iryo_hukushi/sports/2/index.html",
+      "title": "スポーツ施設/加須市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

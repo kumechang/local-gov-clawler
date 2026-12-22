@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yuza.yamagata.jp/ou/chiiki/kanri/pf0414175654/kasen_gakkougawa.html",
+      "title": "月光川河川公園 | 遊佐町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://nishiyuza.web.fc2.com/event/grdgolf/2026/2026seiseki.html",
+      "title": "",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.chokai-flat.com/",
+      "title": "道の駅 鳥海 ふらっと",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -59,7 +80,48 @@
       "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "令和8年度西遊佐地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "西遊佐地区まちづくりの会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ大会の結果",
+      "pdf_url": "https://nishiyuza.web.fc2.com/event/grdgolf/2026/2026seiseki.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "ふらっと杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ふらっと杯グラウンドゴルフ大会",
+      "pdf_url": "http://www.chokai-flat.com/",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
@@ -69,6 +131,10 @@
     {
       "pdf_url": "https://www.town.yuza.yamagata.jp/archive/contents-225",
       "note": "公園名と『【主な施設】』の対応は、名称→説明→主な施設の並びと読んだ(遊ぽっとは『道の駅鳥海ふらっとに隣接』の説明と同じ並び)。月光川河川公園も同ページに同じグラウンド・ゴルフコースの記載があるが、代表は個別ページ(contents-1288)の行にまとめた"
+    },
+    {
+      "pdf_url": "http://www.chokai-flat.com/",
+      "note": "ふらっと杯グラウンドゴルフ大会は、年が書かれていない行事名の一覧に出るだけで、開催日・会場が確定できない"
     }
   ]
 }

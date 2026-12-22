@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kami.lg.jp/map/stadium-02.html",
+      "title": "秦山公園野球場(土佐山田スタジアム) - 香美市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -38,6 +45,17 @@
       "usage_note": "設備はグラウンドゴルフ18ホール、ペタンク9面、ソフトボール1面、少年野球1面、照明設備。利用時間8時30分から22時00分まで。休日は12月28日から1月4日まで。利用料金はグラウンド880円、照明施設880円(1時間当たり)。駐車場約150台(無料)",
       "gg_evidence": "グラウンドゴルフ 18ホール",
       "pdf_url": "https://www.city.kami.lg.jp/map/kahokugura.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "秦山公園野球場(土佐山田スタジアム)",
+      "address": "高知県香美市土佐山田町植1252-2",
+      "phone": "0887-57-0586",
+      "inquiry_dept": "土佐山田スタジアム管理室",
+      "inquiry_phone": "0887-57-0586",
+      "usage_note": "利用時間 4月から9月 8時30分から18時00分、10月から3月 8時30分から17時00分。毎月第3水曜日と12月28日から1月4日は休園日。雨天の場合はグラウンドの使用ができません。予約はお電話で。",
+      "gg_evidence": "○軟式野球 ○ホッケー ○グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kami.lg.jp/map/stadium-02.html",
       "confidence": "high"
     }
   ],

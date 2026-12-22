@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shiga-hino.lg.jp/0000008145.html",
+      "title": "地域スポーツ活動補助金(大字スポーツ)申請書類について | 日野町役場",
+      "relevant": false,
+      "skip_reason": "補助金の説明(対象イベントの例として一言触れているだけ)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

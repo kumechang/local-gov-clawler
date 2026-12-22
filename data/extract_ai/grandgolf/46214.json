@@ -169,6 +169,111 @@
       "relevant": false,
       "skip_reason": "ナビの項目名に施設名があるだけで本文にグラウンドゴルフの記述なし(申請書ダウンロード)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/moshikomi.html",
+      "title": "鹿児島県垂水市/中央運動公園の申込",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名に「中央地区多目的広場兼グラウンドゴルフ場」が出るだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/moshikomi.html",
+      "title": "鹿児島県垂水市/中央運動公園の申込",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名に「中央地区多目的広場兼グラウンドゴルフ場」が出るだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/kirara.html",
+      "title": "鹿児島県垂水市/中央運動公園キララドーム",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(ドームの設備はゲートボールコート等でグラウンドゴルフの記述なし)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/kirara.html",
+      "title": "鹿児島県垂水市/中央運動公園キララドーム",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(ドームの設備はゲートボールコート等でグラウンドゴルフの記述なし)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/osirase.html",
+      "title": "鹿児島県垂水市/令和7年度社会体育施設に関するお知らせ",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(本文はスポーツランドの芝生養生のお知らせ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/osirase.html",
+      "title": "鹿児島県垂水市/令和7年度社会体育施設に関するお知らせ",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(本文はスポーツランドの芝生養生のお知らせ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/taikukan.html",
+      "title": "鹿児島県垂水市/水之上・大野体育館の使用料",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(体育館の使用料表)",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/taikukan.html",
+      "title": "鹿児島県垂水市/水之上・大野体育館の使用料",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(体育館の使用料表)",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/shiyoryo.html",
+      "title": "鹿児島県垂水市/中央運動公園使用料",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(抜粋の本文は道場・トレーニング室の料金)",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/shiyoryo.html",
+      "title": "鹿児島県垂水市/中央運動公園使用料",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(抜粋の本文は道場・トレーニング室の料金)",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/hisho/shise/gaiyo/soshiki/nenmatsunenshi.html",
+      "title": "鹿児島県垂水市/年末年始の市営施設などの休業・休館日について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/sannsui.html",
+      "title": "鹿児島県垂水市/たるみずスポーツランド散水作業",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(本文は散水作業の案内)。2024年更新",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/sannsui.html",
+      "title": "鹿児島県垂水市/たるみずスポーツランド散水作業",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(本文は散水作業の案内)。2024年更新",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/suportsland.html",
+      "title": "鹿児島県垂水市/たるみずスポーツランドにおける芝生養生等に伴う利用制限",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(本文はスパイク競技の利用制限)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/suportsland.html",
+      "title": "鹿児島県垂水市/たるみずスポーツランドにおける芝生養生等に伴う利用制限",
+      "relevant": false,
+      "skip_reason": "ナビのリンク題名にだけ出る(本文はスパイク競技の利用制限)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -246,6 +351,10 @@
     {
       "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/guraunndogoruhujyou.html",
       "note": "施設自体の所在地の記載なし(記載の住所は文化会館・体育館のもの)のため address は空。オープニングセレモニー(令和8年9月18日)はグラウンドゴルフの行事かどうか本文から確定できず、イベント行にしていない。"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/hisho/shise/gaiyo/soshiki/nenmatsunenshi.html",
+      "note": "年末年始の休業日表の1行のみ。所在地・連絡先の列は本文にない(連絡先の列が空)。休業日表の年は本文の抜粋からは確定できない"
     }
   ]
 }

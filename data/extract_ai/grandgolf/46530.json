@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.tokunoshima-town.org/shakaikyoikuka/mylife.html",
+      "title": "徳之島町/マイライフ・マイスポーツ運動",
+      "relevant": false,
+      "skip_reason": "スポーツ器具の無償貸与の一覧にグラウンドゴルフセットがあるのみ(できる場所・大会の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

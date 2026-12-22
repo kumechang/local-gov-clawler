@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takahashi.lg.jp/site/kyouikuiinkai/list141-524.html",
+      "title": "体育施設に関すること - 高梁市教育委員会 - 高梁市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takahashi.lg.jp/map/list/list207.html",
+      "title": "施設でさがす - 高梁市公式ホームページ 地図でさがす",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takahashi.lg.jp/soshiki/39/",
+      "title": "スポーツ振興課 - 高梁市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

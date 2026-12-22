@@ -50,6 +50,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003456.html",
+      "title": "利根川総合運動公園|熊谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -96,6 +103,17 @@
       "gg_evidence": "多目的広場 サッカー、ソフトボール、グラウンドゴルフ等に使用できます。",
       "pdf_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003457.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "多目的ゴルフひろば(利根川総合運動公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "妻沼運動公園体育館内事務所",
+      "inquiry_phone": "048-588-3100",
+      "usage_note": "有料。使用料(1面)一般 午前1,260円・午後1,360円・全日2,620円、児童生徒等 630円・680円・1,310円。予約が必要で、1か月前の利用する日と同じ日から予約可(受付8時30分から17時)。熊谷市公共施設予約システムでも予約可。休みは12月29日から1月3日。通常のゴルフは利用不可",
+      "gg_evidence": "グラウンドゴルフ、ターゲットバードゴルフ、パークゴルフ等ご利用いただけます。",
+      "pdf_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003456.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -121,5 +139,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003456.html",
+      "note": "所在地は葛和田サッカー場・大野サッカー・ラグビー場のみ記載があり、多目的ゴルフひろばの所在地は本文にない"
+    }
+  ]
 }

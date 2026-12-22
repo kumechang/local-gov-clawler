@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/4/1/556.html",
+      "title": "佐賀市健康運動センターサッカー・ラグビー場/佐賀市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -59,6 +66,17 @@
       "usage_note": "",
       "gg_evidence": "ゲートボール_1面、グラウンドゴルフ_各1面",
       "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/4/4275.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "佐賀市健康運動センターサッカー・ラグビー場",
+      "address": "佐賀市高木瀬町大字長瀬2553番地",
+      "phone": "0952-36-9309",
+      "inquiry_dept": "地域共創部 スポーツ振興課 管理係",
+      "inquiry_phone": "0952-40-7361",
+      "usage_note": "人工芝グラウンド 9時~21時、天然芝グラウンドは曜日・時間が限定、定休日は毎週月曜日と12月29日から1月3日、施設予約システムまたは健康運動センター管理室で受付、利用料金は別紙の使用料ファイル",
+      "gg_evidence": "サッカー、ラグビーだけでなく、グラウンドゴルフや子どもたちの運動、レクリエーションなどにも幅広くご利用いただける施設となっています。",
+      "pdf_url": "https://www.city.saga.lg.jp/bunka-sports/sports/4/1/556.html",
       "confidence": "high"
     }
   ],

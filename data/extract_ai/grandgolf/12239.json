@@ -15,10 +15,29 @@
       "relevant": false,
       "skip_reason": "2024年以前",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.oamishirasato-taikyo.net/reservation/",
+      "title": "施設の空き状況 - 大網白里市社会体育施設空き状況",
+      "relevant": false,
+      "skip_reason": "予約の競技選択肢の一つで、どの施設でできるかの対応が本文にない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.oamishirasato-taikyo.net/reservation",
+      "title": "施設の空き状況 - 大網白里市社会体育施設空き状況",
+      "relevant": false,
+      "skip_reason": "予約の競技選択肢の一つで、どの施設でできるかの対応が本文にない (同じ本文の別URL)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "http://www.oamishirasato-taikyo.net/reservation/",
+      "note": "空き状況の検索の競技選択肢に「グラウンドゴルフ」があるが、入力の本文では施設との対応が確定できない。"
+    }
+  ]
 }

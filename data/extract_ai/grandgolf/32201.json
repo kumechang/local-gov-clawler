@@ -183,6 +183,13 @@
       "relevant": false,
       "skip_reason": "公園の利用許可の案内で、特定の施設ではない(同内容の別URL)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/park/riyou/9893.html",
+      "title": "公園の紹介/松江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -300,6 +307,17 @@
       "usage_note": "多目的広場(105メートル×80メートル、天然芝グラウンド)。ナイター設備4基。供用時間1月4日から12月28日の9時から21時。利用予約・お問い合わせはバンダイナムコアリーナ松江(松江市総合体育館)0852-25-1700",
       "gg_evidence": "多目的広場(105メートル×80メートル、天然芝グラウンド)\nサッカー\nグラウンドゴルフ",
       "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/sports/3/8346.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "城床ふるさと公園",
+      "address": "松江市玉湯町大谷626",
+      "phone": "",
+      "inquiry_dept": "都市整備部 公園緑地課",
+      "inquiry_phone": "0852-55-5377",
+      "usage_note": "",
+      "gg_evidence": "人工芝のそり用ゲレンデや、大型遊具、グランドゴルフ場、バーベキュー場があります。",
+      "pdf_url": "https://www.city.matsue.lg.jp/kanko_bunka_sports/park/riyou/9893.html",
       "confidence": "high"
     }
   ],

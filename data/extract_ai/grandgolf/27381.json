@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.town.taishi.osaka.jp/shisetsuguide/index.html",
+      "title": "施設案内/大阪府太子町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -57,6 +57,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chiba.jp/shimin/seikatsubunka/sports/sportsshinkoukai.html",
+      "title": "千葉市:千葉市スポーツ振興会",
+      "relevant": false,
+      "skip_reason": "各地区でグラウンドゴルフ等の行事を行うという一般的な一文のみ(個別の大会・日付・団体名の記載なし)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.chiba.jp/ichioshi/bunka/sport/suru/tiikisupo-tunosinnkou.html",
+      "title": "千葉市:地域スポーツの振興",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -115,6 +129,26 @@
       "evidence": "7日(土) テニス・モルック・ソフトバレーボール・グラウンドゴルフ",
       "pdf_url": "https://www.city.chiba.jp/shimin/seikatsubunka/sports/suporekusai.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "千葉市ジュニアスポーツ大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "各ブロックのスポーツ振興会・スポーツ推進委員で構成されたブロック運営委員会",
+      "target": "市内小中学生",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "種目は、各ブロック内で決定され、ドッジボール、ディスクドッジ、キックベースボール、グラウンドゴルフなどが行われています。",
+      "pdf_url": "https://www.city.chiba.jp/ichioshi/bunka/sport/suru/tiikisupo-tunosinnkou.html",
+      "confidence": "low"
     }
   ],
   "organizations": [
@@ -182,6 +216,10 @@
     {
       "pdf_url": "https://www.city.chiba.jp/shimin/seikatsubunka/sports/suporekusai.html",
       "note": "スポレク祭のグラウンドゴルフの会場・参加料・申込先は、種目ごとの対応が本文から確定できないため空にした(11月7日は複数種目が同じ日に並ぶ)"
+    },
+    {
+      "pdf_url": "https://www.city.chiba.jp/ichioshi/bunka/sport/suru/tiikisupo-tunosinnkou.html",
+      "note": "ジュニアスポーツ大会で行われる種目の一つとしてグラウンドゴルフが挙がるのみ。開催日・会場・どのブロックで実施かは本文に無い(令和7年度第65回の結果はリンクのみ)"
     }
   ]
 }

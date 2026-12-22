@@ -78,6 +78,27 @@
       "relevant": true,
       "skip_reason": "同内容の別URL(代表URLの行にまとめた)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/index.html",
+      "title": "スポーツ施設/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/index.html",
+      "title": "スポーツ/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/index.html",
+      "title": "スポーツ/藤枝市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

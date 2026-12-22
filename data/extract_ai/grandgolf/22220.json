@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kenko/3/1/21637.html",
+      "title": "すその健康マイレージ事業/裾野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kenko/3/3/21812.html",
+      "title": "すその健康マイレージ事業/裾野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kenko/4/21636.html",
+      "title": "すその健康マイレージ事業/裾野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -32,6 +53,26 @@
       "pdf_url": "https://www.city.susono.shizuoka.jp/kanko/1/1/2537.html",
       "confidence": "medium",
       "note": "ニュースポーツの例としてグラウンドゴルフが挙がる。日程は別PDF(スポーツ教室一覧)で本文になし"
+    },
+    {
+      "event_name": "市グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "裾野市老人クラブ連合会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "市グラウンドゴルフ大会(裾野市老人クラブ連合会) | 1マイル",
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kenko/3/1/21637.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -39,6 +80,10 @@
     {
       "pdf_url": "https://www.city.susono.shizuoka.jp/kanko/1/1/2537.html",
       "note": "各地区の教室の日程・会場・内容(グラウンドゴルフを実施する地区か)は別PDFで、本文からは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kenko/3/1/21637.html",
+      "note": "健康マイレージの対象事業一覧の1行で、開催日・会場・年度は本文の抜粋にない。同内容の別URL2件(kenko/3/3/21812.html、kenko/4/21636.html)は1行にまとめた"
     }
   ]
 }

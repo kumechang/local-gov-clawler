@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/54015.html",
+      "title": "第59回加西市民スポーツ大会 - 加西市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/1406.html",
+      "title": "アクアスかさい(グリーンスポーツ広場)について - 加西市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/1403.html",
+      "title": "加西市民グラウンドについて - 加西市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,9 +42,57 @@
       "gg_evidence": "グラウンドゴルフ2コース(16ホール)とフットサルコート4面があります",
       "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/1408.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "アクアスかさい(グリーンスポーツ広場)",
+      "address": "〒675-2362 加西市西上野町17",
+      "phone": "0790-42-3465(午前中)",
+      "inquiry_dept": "文化スポーツ課",
+      "inquiry_phone": "0790-42-8773",
+      "usage_note": "天然芝のグラウンド(8,380平方メートル、照明4基 ナイター可)。利用時間 午前9時から午後10時。休日 水曜日、年末年始(12月28日から1月4日)。申込は使用希望日の2ヵ月前の月の1日から。",
+      "gg_evidence": "全面に天然芝を張ったグラウンドで、サッカー場、グラウンド・ゴルフ場など、多目的な用途で利用できます。",
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/1406.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "加西市民グラウンド",
+      "address": "〒675-2322 加西市北条町西高室592-1",
+      "phone": "0790-47-1420(勤労者体育センター)",
+      "inquiry_dept": "文化スポーツ課",
+      "inquiry_phone": "0790-42-8773",
+      "usage_note": "丸山総合公園の一角(照明無、ナイター不可)。利用時間 午前9時から日没まで。休日 水曜日、年末年始(12月28日から1月4日)。申込は使用希望日の2ヵ月前の月の1日から勤労者体育センターで受付。",
+      "gg_evidence": "軟式野球の他ジュニアサッカー、グラウンドゴルフ、ゲートボールなど、多目的に利用されています。",
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/1403.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第59回加西市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "競技団体別申込書(PDF)",
+      "deadline": "",
+      "contact_dept": "文化スポーツ課",
+      "contact_phone": "0790-42-8773",
+      "evidence": "グラウンド・ゴルフ [PDFファイル/325KB]",
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/54015.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/54015.html",
+      "note": "グラウンド・ゴルフの実施日・会場は要項PDFにあり本文にはない。本文にある令和8年10月4日(日曜日)午前8時30分からは総合開会式(加西市民会館 文化ホール)で、競技ごとに日程が異なると書かれているため、GGの日付にはしない"
+    }
+  ]
 }

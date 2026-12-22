@@ -71,9 +71,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html",
+      "title": "グラウンド(高平ふるさと交流センター)/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/1742.html",
+      "title": "高平ふるさと交流センター/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "高平ふるさと交流センター グラウンド",
+      "address": "兵庫県三田市布木298番地",
+      "phone": "079-569-1811",
+      "inquiry_dept": "市民生活部 地域づくり推進課 高平ふるさと交流センター",
+      "inquiry_phone": "079-569-1811",
+      "usage_note": "広さ3100平方メートル、施設使用料450円(1時間)。備品にグランドゴルフ用品(ボール、クラブ、ホールポスト)あり。三田市公共施設予約システムから予約可。",
+      "gg_evidence": "ミニサッカー、ラグビーの練習やキャッチボール、グラウンドゴルフなどにご使用いただけます。",
+      "pdf_url": "http://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "市民スポーツ教室「グラウンド・ゴルフ」",

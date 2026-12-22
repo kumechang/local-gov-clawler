@@ -1,0 +1,41 @@
+{
+  "municipality_code": "40604",
+  "municipality_name": "糸田町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.itoda.lg.jp/residents/cultural_exchange/lifetime_education/sports.html",
+      "title": "スポーツ|フリーページ- 糸田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "町民グランド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "社会教育係",
+      "inquiry_phone": "26-0038",
+      "usage_note": "総合型地域スポーツクラブの開催日: 毎月第1・3土曜日 13:00~16:00(11月~4月)、9:00~12:00(5月~10月)",
+      "gg_evidence": "町民グランドにおいてグラウンドゴルフを中心とした、総合型地域スポーツクラブを行っています。",
+      "pdf_url": "http://www.town.itoda.lg.jp/residents/cultural_exchange/lifetime_education/sports.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "糸田町総合型地域スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "町民グランド",
+      "activity_schedule": "毎月第1・3土曜日 【13:00~16:00】(11月~4月)【9:00~12:00】 ( 5月~10月)",
+      "contact_dept": "社会教育係",
+      "contact_phone": "26-0038",
+      "evidence": "グラウンドゴルフを中心に5~6種目の競技が出来るように企画しています。",
+      "pdf_url": "http://www.town.itoda.lg.jp/residents/cultural_exchange/lifetime_education/sports.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

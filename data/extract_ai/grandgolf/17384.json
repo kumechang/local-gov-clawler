@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.shika.lg.jp/page/2486.html",
+      "title": "志賀町多目的スポーツセンター - 志賀町ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "志賀町多目的スポーツセンター",
+      "address": "",
+      "phone": "0767-32-3777",
+      "inquiry_dept": "志賀町総合体育館",
+      "inquiry_phone": "0767-32-3777",
+      "usage_note": "休業日: 月曜日(月曜が祝日の場合、翌平日)及び12月27日~1月4日。利用時間: 午前9時~午後9時。個人利用は体育館受付窓口で申込、団体利用は体育館受付で空き状況を確認の上、専用の申請用紙で申込",
+      "gg_evidence": "競技可能種目 : テニス、ソフトテニス、ゲートボール、グラウンドゴルフ、トレーニング",
+      "pdf_url": "https://www.town.shika.lg.jp/page/2486.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [
     {

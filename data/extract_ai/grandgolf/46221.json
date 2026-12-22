@@ -50,6 +50,55 @@
       "relevant": false,
       "skip_reason": "2024年以前(グラウンド・ゴルフ大会は2021年の記事の見出しのみ)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list5-2.html",
+      "title": "イベント・募集 - 志布志市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2024年10月の高齢者学級等合同グラウンド・ゴルフ大会の題名のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list5-1.html",
+      "title": "イベント・募集 - 志布志市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list1-12.html",
+      "title": "新着更新情報 - 志布志市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list1-16.html",
+      "title": "新着更新情報 - 志布志市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2024年10月の高齢者学級等合同グラウンド・ゴルフ大会の題名のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list1-17.html",
+      "title": "新着更新情報 - 志布志市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2024年9月のグラウンド・ゴルフ大会の題名のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list1-2.html",
+      "title": "新着更新情報 - 志布志市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/sdgs/list/goal03/",
+      "title": "SDGsでさがす - 志布志市公式ホームページ 3 すべての人に健康と福祉を",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -154,6 +203,48 @@
       "evidence": "令和6年8月25日(日曜日)志布志運動公園ふれあい広場で開催し",
       "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/35/26769.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "高齢者学級合同グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年11月10日更新 高齢者学級合同グラウンド・ゴルフ大会が開催されました!",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年11月10日更新高齢者学級合同グラウンド・ゴルフ大会が開催されました!",
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list5-1.html",
+      "confidence": "medium",
+      "note": "一覧の題名のみ。開催日は不明(開催報告の更新日が2026年11月10日)。同じ記事が list1-2 と SDGs ページにも載る"
+    },
+    {
+      "event_name": "令和7年度志布志市地域コミュニティ連絡協議会グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2025年9月1日更新 令和7年度志布志市地域コミュニティ連絡協議会グラウンド・ゴルフ大会",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2025年9月1日更新令和7年度志布志市地域コミュニティ連絡協議会グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.shibushi.lg.jp/soshiki/list1-12.html",
+      "confidence": "medium",
+      "note": "一覧の題名のみ。開催日は不明(記事の更新日が2025年9月1日)。同じ記事が SDGs ページにも載る"
     }
   ],
   "organizations": [],

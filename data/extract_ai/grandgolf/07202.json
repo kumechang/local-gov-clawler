@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.aizuwakamatsu.fukushima.jp/docs/2007080701825/",
+      "title": "ニュースポーツ用具の貸出と出前講座について | 会津若松市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ用具の貸出・競技紹介の一覧。グラウンドゴルフは競技の説明のみで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

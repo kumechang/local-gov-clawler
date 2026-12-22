@@ -36,6 +36,90 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://shibukawa-foundation.or.jp/2020/06/facility007/.html",
+      "title": "愛宕山ふるさと公園 – 渋川市まちづくり財団",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述は他施設(坂東橋緑地公園)の料金備考のみ。この公園での利用は書かれていない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kankou/000391/000394/p000229.html",
+      "title": "坂東橋緑地公園 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/machidukuri/000197/000198/p000229.html",
+      "title": "坂東橋緑地公園 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p000229.html",
+      "title": "坂東橋緑地公園 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001523.html",
+      "title": "渋川市有馬野球場 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001549.html",
+      "title": "スポーツ施設一覧 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001547.html",
+      "title": "スポーツ施設の使用料一覧 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "http://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001549.html",
+      "title": "スポーツ施設一覧 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001547.html",
+      "title": "スポーツ施設の使用料一覧 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/index2.html",
+      "title": "スポーツ施設 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.shibukawa.lg.jp/kyouiku/000144/index.html",
+      "title": "スポーツ | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/index.html",
+      "title": "スポーツ | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -61,9 +145,36 @@
       "gg_evidence": "照明設備と観覧席を備えた野球場と、平成16年に新設されたグラウンドゴルフ場があります。",
       "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001531.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "渋川市有馬野球場",
+      "address": "群馬県渋川市有馬167番地",
+      "phone": "0279-24-7878",
+      "inquiry_dept": "宮田商会武道館渋川(渋川市武道館)",
+      "inquiry_phone": "0279-24-7878",
+      "usage_note": "休日 12月29日から翌年1月3日まで。利用時間 午前8時30分から午後7時まで。野球場の専用利用 1時間 市内400円・市外800円。駐車場が少ないので乗りあわせやバス等で来場",
+      "gg_evidence": "観覧席もあり、多くの野球大会で使われているほか、グラウンドゴルフ等でも利用することができます。",
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001523.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "伊香保屋外運動場グラウンドゴルフ場",
+      "address": "群馬県渋川市伊香保町伊香保528番地4",
+      "phone": "0279-72-4285",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフ場 専用利用 1時間 市内200円・市外400円、照明 市内200円・市外400円(使用料一覧のページ)。平成16年に新設(スポーツ施設ページ)",
+      "gg_evidence": "伊香保屋外運動場グラウンドゴルフ場 | 群馬県渋川市伊香保町伊香保528番地4 | 0279-72-4285",
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001549.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001549.html",
+      "note": "見出し『グラウンドゴルフ/ゲートボール』の下に並ぶ他の施設(ゲートボール場、赤城敷島マレットゴルフ場、北橘総合グラウンド軽スポーツ広場)は、グラウンドゴルフができるかが本文から確定できないため行にしていない"
+    }
+  ]
 }

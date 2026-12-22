@@ -98,6 +98,34 @@
       "relevant": false,
       "skip_reason": "分類名の目次のみで具体的な施設なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/kamihongou.html",
+      "title": "上本郷・千駄堀「健康松戸21応援団」 医療都市まつど|松戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/tokiwadaira.html",
+      "title": "常盤平・八柱「健康松戸21応援団」 医療都市まつど|松戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/suposuihp.html",
+      "title": "松戸市スポーツ推進委員連絡協議会|松戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/hyousyou2021.html",
+      "title": "健康松戸21応援団を表彰しました! 医療都市まつど|松戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -204,7 +232,68 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "JA組合員向けグランドゴルフ(とうかつ中央農業協同組合)",
+      "event_kind": "その他",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "とうかつ中央農業協同組合",
+      "target": "JA組合員",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "とうかつ中央農業協同組合",
+      "contact_phone": "047-361-2201",
+      "evidence": "JA組合員向けグランドゴルフの実施",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/kamihongou.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会(明第2東地区社会福祉協議会)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "明第2東地区社会福祉協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "明第2東地区社会福祉協議会",
+      "contact_phone": "047-360-2201",
+      "evidence": "市民運動会、グラウンドゴルフ大会 地域や福祉情報の発信",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/kamihongou.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ教室(スポーツ推進委員主催)",
+      "event_kind": "教室",
+      "date_text": "年間を通して",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "主に小学校の校庭や体育館など",
+      "organizer": "松戸市スポーツ推進委員連絡協議会",
+      "target": "初めての方でも参加可",
+      "fee": "",
+      "entry": "広報まつどのスポーツ欄で案内(毎月1日と15日発行)",
+      "deadline": "",
+      "contact_dept": "文化スポーツ部 スポーツ振興課",
+      "contact_phone": "047-703-0601",
+      "evidence": "年間を通してグラウンド・ゴルフやカローリングといった様々な種目のスポーツ教室を開催しております。",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/suposuihp.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "グランドゴルフ友の会(松戸市矢切・東部)",
@@ -217,6 +306,17 @@
       "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/yagiri.html",
       "confidence": "high",
       "note": "健康松戸21応援団。連絡先は個人のため省略"
+    },
+    {
+      "org_name": "常盤会",
+      "org_kind": "クラブ",
+      "activity_place": "金ヶ作公園",
+      "activity_schedule": "定期的",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "団体紹介 | グラウンドゴルフを定期的に行っています",
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/tokiwadaira.html",
+      "confidence": "high"
     }
   ],
   "unsure": [
@@ -227,6 +327,14 @@
     {
       "pdf_url": "https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/sougousportclub.html",
       "note": "総合型クラブ(すぽ・かる小金原、矢切スポーツクラブ)の種目にグラウンド・ゴルフがあるが、GGの活動場所・日時が確定できず、更新が2020年のため行にしない。連絡先は個人名のため省略。"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/hyousyou2021.html",
+      "note": "本文に発行年の記載がなく、URLに2021とあるため古い資料の可能性(馬橋西のグラウンドゴルフ大会は年が確定できないので日付不明の低信頼度とした)"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/hyousyou2021.html",
+      "note": "松戸市はつらつクラブ連合会の『グラウンド・ゴルフや健康体操などの健康づくり活動』はGG専門の団体ではないため行にしていない"
     }
   ]
 }

@@ -15,6 +15,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kashima.ibaraki.jp/soshiki/74/3399.html",
+      "title": "高松緑地有料スポーツ施設を利用するには - 鹿嶋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kashima.ibaraki.jp/soshiki/74/",
+      "title": "スポーツ推進課 - 鹿嶋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://city.kashima.ibaraki.jp/life/17/",
+      "title": "スポーツ - 鹿嶋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kashima.ibaraki.jp/life/17/57/134/",
+      "title": "スポーツ情報 - 鹿嶋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kashima.ibaraki.jp/life/17/",
+      "title": "スポーツ - 鹿嶋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -28,6 +63,17 @@
       "gg_evidence": "年間を通じ、サッカーやソフトボール、グラウンドゴルフなどの利用ができます。",
       "pdf_url": "https://www.city.kashima.ibaraki.jp/soshiki/74/9723.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "高松緑地有料スポーツ施設(グラウンドゴルフ場)",
+      "address": "茨城県鹿嶋市大字光1番地",
+      "phone": "0299-82-9042",
+      "inquiry_dept": "高松緑地管理事務所",
+      "inquiry_phone": "0299-82-9042",
+      "usage_note": "業務時間 9時~21時(日曜日・祝日の月曜日は17時まで) / 休業日 月曜日(祝日の場合は17時まで開館)",
+      "gg_evidence": "【その他】:ジョギングコース・グラウンドゴルフ場が整備されている。",
+      "pdf_url": "https://www.city.kashima.ibaraki.jp/soshiki/74/3399.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -51,8 +97,45 @@
       "pdf_url": "https://www.city.kashima.ibaraki.jp/site/kouminkan/91589.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "【はまなす公民館】健康増進部 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "はまなす公民館 健康増進部",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年5月23日更新【はまなす公民館】健康増進部 グラウンドゴルフ大会を開催します",
+      "pdf_url": "https://city.kashima.ibaraki.jp/life/17/",
+      "confidence": "low"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会より車いすをご寄附いただきました",
+      "pdf_url": "https://www.city.kashima.ibaraki.jp/soshiki/74/",
+      "confidence": "low"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://city.kashima.ibaraki.jp/life/17/",
+      "note": "グラウンドゴルフ大会は新着情報の題名のみで、開催日・会場が本文に無い(更新日2026年5月23日は掲載日で開催日ではない)"
+    }
+  ]
 }

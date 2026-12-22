@@ -106,6 +106,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2023062000014/",
+      "title": "はにゅうスポ・レクフェスタ | 羽生市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2015020700531/",
+      "title": "フロアカーリング | 羽生市",
+      "relevant": false,
+      "skip_reason": "フロアカーリングの紹介。グラウンドゴルフは過去に普及した競技として一言触れるだけで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -174,6 +188,26 @@
       "pdf_url": "http://www.hanyu-gym.com/",
       "confidence": "low",
       "note": "年間行事(Event)の3月の予定。同じ月の14日マラソン大会が令和9年3月14日(日)と本文にあるため2027年と補った。会場の記載なし"
+    },
+    {
+      "event_name": "はにゅうスポ・レクフェスタ(グラウンド・ゴルフ体験ブース)",
+      "event_kind": "体験会",
+      "date_text": "令和8年10月18日(日) 9:00 ~ 13:00",
+      "date_start": "2026-10-18",
+      "date_end": "2026-10-18",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "羽生市体育館 羽生中央公園",
+      "organizer": "羽生市 羽生市教育委員会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "・陸上競技場:サッカー、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2023062000014/",
+      "confidence": "medium"
     }
   ],
   "organizations": [

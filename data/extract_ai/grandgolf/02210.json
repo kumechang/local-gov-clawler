@@ -28,6 +28,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/index.html",
+      "title": "青の煌めきあおもり国スポ 平川市実行委員会|平川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -128,6 +135,10 @@
     {
       "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/taikaigaiyou.html",
       "note": "記載の会期(令和8年10月10日〜20日)は国スポ全体のもので、グラウンド・ゴルフ自体の日程と会場は本文に無いため date_start と venue は空にした"
+    },
+    {
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/index.html",
+      "note": "2026年10月19日は新着情報の掲載日で、競技の開催日・会場は本文に無い"
     }
   ]
 }

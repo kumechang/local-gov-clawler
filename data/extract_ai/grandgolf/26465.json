@@ -64,6 +64,13 @@
       "relevant": false,
       "skip_reason": "サイドメニューの別施設のリンク名に出るのみ(この施設自体の記述なし)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/index.html",
+      "title": "レジャー施設|レジャー・観光・宿泊施設|施設案内・予約|与謝野町 レジャー施設の記事一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -134,6 +141,10 @@
     {
       "pdf_url": "https://yosano-kankou.net/event",
       "note": "三輪車レースは別競技の行事で、グラウンドゴルフの行事ではない。「滝グラウンドゴルフ場」の名称のみ施設として記録した"
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/index.html",
+      "note": "記事一覧のため、グラウンド・ゴルフ場の所在地・料金・現在も使えるかは本文から確定できない"
     }
   ]
 }

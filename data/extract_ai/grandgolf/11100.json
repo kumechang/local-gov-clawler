@@ -141,6 +141,69 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038265.html",
+      "title": "さいたま市/大谷口公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033547.html",
+      "title": "さいたま市/土呂公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033549.html",
+      "title": "さいたま市/岩槻城址公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033548.html",
+      "title": "さいたま市/秋葉の森総合公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/006/007/014/019/018/006/index.html",
+      "title": "さいたま市/管理を行っている施設・選定結果",
+      "relevant": false,
+      "skip_reason": "指定管理者の選定結果のリンク一覧で、グラウンド・ゴルフ場は題名に出るだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033552.html",
+      "title": "さいたま市/岩槻文化公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/002/001/014/002/index.html",
+      "title": "さいたま市/健康づくりに関する情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.oomiyataiikukan-shinkosports.com/複製-キッズスポーツパーク",
+      "title": "屋外施設 | さいたま市大宮体育館 Google Translate",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/002/001/014/index.html",
+      "title": "さいたま市/健康に関すること",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -298,6 +361,83 @@
       "usage_note": "多目的グラウンド 0円(市内一般)、午前1 7:00~9:00 から午後2 15:00~18:00。Gゴルフ (1)面可。専用の駐車場なし",
       "gg_evidence": "・軟式野球(少年)・ソフトボール(一般、少年)・サッカー(少年)・グラウンドゴルフ",
       "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033560.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大谷口公園 多目的広場",
+      "address": "さいたま市南区大字大谷口5736-1",
+      "phone": "",
+      "inquiry_dept": "別所沼公園",
+      "inquiry_phone": "048-711-2290",
+      "usage_note": "多目的広場の料金0円。グラウンドゴルフは1/2面可。午後1時以降は一般開放で、予約での団体利用はできない",
+      "gg_evidence": "グラウンドゴルフ(1/2)",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038265.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "土呂公園 多目的グラウンド",
+      "address": "さいたま市北区土呂町1-42",
+      "phone": "",
+      "inquiry_dept": "大和田公園",
+      "inquiry_phone": "048-642-0478",
+      "usage_note": "多目的グラウンドの料金0円(市内一般)。照明は別料金(1時間1,690円)。駐車場なし。Gゴルフは全面可",
+      "gg_evidence": "・サッカー(少年) ・グラウンドゴルフ",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033547.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "岩槻城址公園 多目的広場",
+      "address": "さいたま市岩槻区太田3-4",
+      "phone": "048-757-9122",
+      "inquiry_dept": "岩槻城址公園",
+      "inquiry_phone": "048-757-9122",
+      "usage_note": "多目的広場(無料)にグランドゴルフ2面。料金0円",
+      "gg_evidence": "○多目的広場(無料):ソフトボール2面・グランドゴルフ2面・ゲートボール2面",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033549.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "秋葉の森総合公園 多目的広場",
+      "address": "さいたま市西区大字中釘1241番地1先",
+      "phone": "048-620-7186",
+      "inquiry_dept": "秋葉の森総合公園",
+      "inquiry_phone": "048-620-7186",
+      "usage_note": "開園時間 8時半~17時15分。多目的広場の料金0円。Gゴルフは1面",
+      "gg_evidence": "〈多目的広場〉ソフトボール、グランドゴルフ等",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033548.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "岩槻文化公園 元荒川緑地多目的広場",
+      "address": "さいたま市岩槻区大字村国229番地",
+      "phone": "048-798-8411",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "無料。住所・電話は岩槻文化公園(公園全体)のもの",
+      "gg_evidence": "○元荒川緑地多目的広場(無料):グランドゴルフ1面・ゲートボール1面・少年サッカー2面",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033552.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "シビック広場(さいたま市大宮体育館 屋外施設)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用料:無料。午前9:00~13:00、午後13:00~17:00、17:00~日没(3月~9月のみ)。1日1区分。オンライン予約(土日祝日は抽選と先着順、平日は先着順)",
+      "gg_evidence": "・少年サッカー・グラウンドゴルフ",
+      "pdf_url": "https://www.oomiyataiikukan-shinkosports.com/複製-キッズスポーツパーク",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ゲートボール場(さいたま市大宮体育館 屋外施設)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用料:無料。川側(3面)と山側(2面)がある。時間区分はシビック広場と同じ。オンライン予約",
+      "gg_evidence": "利用可能種目:ゲートボール、ペタンク、グラウンドゴルフ",
+      "pdf_url": "https://www.oomiyataiikukan-shinkosports.com/複製-キッズスポーツパーク",
       "confidence": "high"
     }
   ],

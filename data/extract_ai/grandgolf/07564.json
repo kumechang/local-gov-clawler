@@ -1,0 +1,29 @@
+{
+  "municipality_code": "07564",
+  "municipality_name": "飯舘村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.iitate.fukushima.jp/site/sportspark/3435.html",
+      "title": "施設紹介 - 飯舘村ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "屋内・屋内コート",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "使用料金 1時間あたり。屋内コート(1面につき・昼夜間照明含む)村内居住者1,100円・村外居住者1,320円。屋外コート(1面につき)村内居住者550円・村外居住者660円。夜間照明代(1面につき)村内居住者550円・村外居住者660円。バッティング練習は禁止",
+      "gg_evidence": "ゲートボール、グラウンドゴルフ、キャッチボールなど、様々な球技やランニングも可能。",
+      "pdf_url": "https://www.vill.iitate.fukushima.jp/site/sportspark/3435.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

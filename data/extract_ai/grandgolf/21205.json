@@ -15,6 +15,27 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画の実績表(H29〜R3年度)に自治会対抗GG大会の参加チーム数があるのみで、会場・開催日の記載なし。過去資料"
+    },
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/0000009585.html",
+      "title": "津保川台第1公園 | 関市役所公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/0000004410.html",
+      "title": "中池かわせみスタジアム(陸上競技場) | 関市役所公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.seki.lg.jp/0000005993.html",
+      "title": "関市スポーツ推進事業補助金 | 関市役所公式ホームページ",
+      "relevant": false,
+      "skip_reason": "補助金制度の説明の中の一言",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -72,6 +93,17 @@
       "gg_evidence": "グラウンド・ゴルフ 4月28日(火) 中池公園多目的広場 予備日 4/29(水)",
       "pdf_url": "https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "津保川台第1公園",
+      "address": "関市山田字久寿志224番地10",
+      "phone": "",
+      "inquiry_dept": "関市役所基盤整備部都市計画課(北庁舎4階)",
+      "inquiry_phone": "0575-23-7957",
+      "usage_note": "現在は、岐阜県 百年公園に公園用地を貸しています。詳しくは百年公園へお問い合わせください。",
+      "gg_evidence": "ドッグランやグランドゴルフが楽しめます。",
+      "pdf_url": "https://www.city.seki.lg.jp/0000009585.html",
+      "confidence": "high"
     }
   ],
   "events": [

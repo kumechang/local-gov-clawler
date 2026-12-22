@@ -8,6 +8,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "活動内容の例示での一言の言及(場所・日時の確定なし)"
+    },
+    {
+      "pdf_url": "https://www.city.hokuto.yamanashi.jp/docs/1300.html",
+      "title": "北杜市障害者総合支援センター(かざぐるま) - 山梨県北杜市公式サイト",
+      "relevant": false,
+      "skip_reason": "障害者デイケアの活動内容に競技名が並ぶ中の一言のみで、グラウンドゴルフの施設・大会・団体の記載ではない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

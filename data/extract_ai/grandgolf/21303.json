@@ -92,6 +92,76 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/",
+      "title": "イベント | 笠松町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/2026082800022/",
+      "title": "笠松町レクリエーションフェスティバル 開催 | 笠松町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/sports_gyouji/",
+      "title": "スポーツ行事 | 笠松町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/index.p41.html",
+      "title": "記事一覧 | 笠松町 (2013年分)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/index.p39.html",
+      "title": "記事一覧 | 笠松町 (2014年分)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/index.p2.html",
+      "title": "記事一覧 | 笠松町 (2026年分)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/index.p43.html",
+      "title": "記事一覧 | 笠松町 (2011-2013年分)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/index.p40.html",
+      "title": "記事一覧 | 笠松町 (2013-2014年分)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/index.p36.html",
+      "title": "記事一覧 | 笠松町 (2015年分)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/index.p35.html",
+      "title": "記事一覧 | 笠松町 (2015-2016年分)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -208,6 +278,10 @@
     {
       "pdf_url": "http://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/sports_gyouji/",
       "note": "第44回町民・交流グラウンド・ゴルフ大会は一覧の題名だけで、開催日・会場は本文に無い(詳細ページは入力に無い)"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/sports_gyouji/",
+      "note": "第44回 町民・交流グラウンド・ゴルフ大会は一覧の見出しのみで、開催日・会場の記載が本文に無い(告知の掲載日は2026年08月26日)。fiscal_yearは掲載年からの推定でconfidence=medium"
     }
   ]
 }

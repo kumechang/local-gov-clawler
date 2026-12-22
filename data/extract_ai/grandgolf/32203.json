@@ -78,6 +78,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1683704065506/index.html",
+      "title": "健康づくり・介護予防活動 ~社会参加活動に取り組みませんか【高齢者向け】~ | 出雲市",
+      "relevant": false,
+      "skip_reason": "高齢者クラブの活動の一つとして一言触れているだけ(GGの団体・場所・大会の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1508201136184/index.html",
+      "title": "出雲市のスポーツ情報 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.naka.lg.jp/bunka-sports-shimin/kokusaikouryu/page010890.html",
+      "title": "台南市(台湾)と友好交流協定を締結 | 那珂市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "友好交流協定の経緯でグラウンドゴルフ交流に一言触れるだけ(2024年)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

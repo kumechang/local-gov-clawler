@@ -43,6 +43,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/28291.html",
+      "title": "鳥栖市ホームページ - 鳥栖市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1123.html",
+      "title": "鳥栖市ホームページ - スポーツ用具の貸し出しをしています",
+      "relevant": false,
+      "skip_reason": "用具の貸し出し案内のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/list1-18.html",
+      "title": "新着情報 - 鳥栖市ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2021年のこくさいカフェ(グラウンド・ゴルフ)の見出しのみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/list1-16.html",
+      "title": "新着情報 - 鳥栖市ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(2022年のこくさいカフェ(グラウンド・ゴルフ)の見出しのみ)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -81,7 +109,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "鳥栖市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "鳥栖市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/28291.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.tosu.lg.jp/soshiki/13/52728.html",

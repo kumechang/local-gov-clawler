@@ -22,6 +22,13 @@
       "relevant": false,
       "skip_reason": "施設の種別リンクの見出し「パークゴルフ・グラウンドゴルフ」のみで、具体的な施設名・内容なし",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/6/9764.html",
+      "title": "スポーツ振興くじ助成金の活用について/高岡市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "助成金の実績一覧(平成26年度の整備の一言のみ)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -69,6 +76,10 @@
     {
       "pdf_url": "https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/5/index.html",
       "note": "「パークゴルフ・グラウンドゴルフ」は種別リンクの見出しだけで、施設名が本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/6/9764.html",
+      "note": "高岡市グラウンド・ゴルフ場の整備(平成26年度助成)の記載のみ。所在地・利用方法は本文に無い"
     }
   ]
 }

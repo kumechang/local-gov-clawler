@@ -85,6 +85,20 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画案内の一言の言及"
+    },
+    {
+      "pdf_url": "https://yasu-bs.jp/bg-center/",
+      "title": "中主B&G海洋センター – 野洲市 │ 文化・スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://yasu-bs.jp/site/bg-center/",
+      "title": "中主B&G海洋センター – 野洲市 │ 文化・スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -110,6 +124,17 @@
       "gg_evidence": "ク.グラウンドゴルフ場(個人使用)",
       "pdf_url": "https://www.city.yasu.lg.jp/soshiki/kouhouhisho/yasu_shisetsu/1450924208494.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "市民グラウンド(中主B&G海洋センター)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンド南コートは8:00~21:00の間で中主中学校の利用時間以外。野洲市公共施設予約システムで予約",
+      "gg_evidence": "サッカー、ソフトボール、グラウンドゴルフなど、様々な屋外スポーツにご利用いただけます。",
+      "pdf_url": "https://yasu-bs.jp/bg-center/",
+      "confidence": "medium"
     }
   ],
   "events": [

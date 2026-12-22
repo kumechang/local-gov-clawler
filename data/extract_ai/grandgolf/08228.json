@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.bando.lg.jp/page/page000279.html",
+      "title": "岩井福祉センター | 坂東市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.bando-shakyo.jp/facility",
+      "title": "施設案内 | 社会福祉法人 坂東市社会福祉協議会(同じ施設の別ページ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.bando.lg.jp/section.php?code=41",
+      "title": "各課のページ | 坂東市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "課のページ一覧にネーミングライツ募集要領の題名として施設名が出るのみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -36,9 +57,25 @@
       "pdf_url": "https://www.city.bando.lg.jp/page/page009745.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "岩井福祉センター「夢積館」 ふれあい広場",
+      "address": "茨城県坂東市辺田48番地",
+      "phone": "0297-36-1901",
+      "inquiry_dept": "岩井福祉センター「夢積館」",
+      "inquiry_phone": "0297-36-1901",
+      "usage_note": "16ホールあるグラウンド・ゴルフ(別ページでは全面芝生のグラウンドゴルフ場が2コース)。利用時間 午前9時~午後5時。使用料 市内在住者1人無料、その他の方350円。休館日 月曜日(祝日の場合は翌日)、年末年始(12月28日~翌年1月4日)",
+      "gg_evidence": "2,001m2のふれあい広場では、16ホールあるグラウンド・ゴルフが誰でも利用することができます。",
+      "pdf_url": "https://www.city.bando.lg.jp/page/page000279.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.bando.lg.jp/section.php?code=41",
+      "note": "「坂東市グラウンドゴルフ場ネーミングライツ事業募集要領」の題名のみで、所在地・利用方法は本文に無い"
+    }
+  ]
 }

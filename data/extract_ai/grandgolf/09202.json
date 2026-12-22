@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000544.html",
+      "title": "スポーツコミュニティとうこう(東校地区) | 足利市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -155,6 +162,10 @@
     {
       "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html",
       "note": "一覧ページでは各クラブの名称行と事業説明が別行に並ぶ(名称→課名→事業の順)。団体行の対応はこの並びと北郷ページの一致から読んだ。活動場所・日は記載なし。"
+    },
+    {
+      "pdf_url": "https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000544.html",
+      "note": "総合型地域スポーツクラブ(足利市)で、定期事業の種目の一つにグラウンドゴルフがある。掲載日は令和5年で、GG専門の団体ではない。"
     }
   ]
 }

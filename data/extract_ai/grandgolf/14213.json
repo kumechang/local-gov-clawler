@@ -113,6 +113,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/bunka_sports/sports/17502.html",
+      "title": "スポーツ×ライフ課 各種申請書等ダウンロードページ/大和市",
+      "relevant": false,
+      "skip_reason": "用具貸出の品目の一つとして名前が出るだけ(施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/4823.html",
+      "title": "スポーツ×ライフ課 各種申請書等ダウンロードページ/大和市",
+      "relevant": false,
+      "skip_reason": "用具貸出の品目の一つとして名前が出るだけ(施設・大会・団体の記述なし)。17502.htmlと同内容",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/",
+      "title": "ニュースポーツ等 | 高根沢町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/index.html",
+      "title": "ニュースポーツ等 | 高根沢町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

@@ -22,6 +22,20 @@
       "relevant": false,
       "skip_reason": "競技名の一覧(検索条件)にグラウンドゴルフが並ぶだけで、具体的な施設・イベント・団体の記述がない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://city-komatsushima.sports-town.jp",
+      "title": "スポーツタウンこまつしま お知らせ",
+      "relevant": false,
+      "skip_reason": "検索の種目選択肢(「ゴルフ、グラウンドゴルフ、ゲートボール」)のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://city-komatsushima.sports-town.jp/",
+      "title": "スポーツタウンこまつしま お知らせ",
+      "relevant": false,
+      "skip_reason": "検索の種目選択肢(「ゴルフ、グラウンドゴルフ、ゲートボール」)のみ (同じ本文の別URL)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

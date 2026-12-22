@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kiyama.lg.jp/kiji0035253/index.html",
+      "title": "基山町軽スポーツ普及応援金の申請を受け付けます!(令和7年度) / 基山町",
+      "relevant": false,
+      "skip_reason": "補助金(応援金)の案内で、交付対象種目の一覧に並ぶだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.kiyama.lg.jp/kiji0036381/index.html",
+      "title": "基山町軽スポーツ普及応援金の申請受付を開始します。 / 基山町",
+      "relevant": false,
+      "skip_reason": "補助金(応援金)の案内で、交付対象種目の一覧に並ぶだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

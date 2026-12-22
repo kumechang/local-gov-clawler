@@ -223,6 +223,27 @@
       "relevant": false,
       "skip_reason": "宿泊施設のページで、宴会特典の中で大森グラウンドゴルフ場の名前が出るだけ(同内容の別URL)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1009665.html",
+      "title": "令和5年度大雄地区交流センターの事業実績|横手市公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年8月23日の大雄地域グラウンドゴルフ大会の実績)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1010789.html",
+      "title": "令和6年度大雄地区交流センターの事業実績|横手市公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年8月21日の大雄地域グラウンドゴルフ大会の実績)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1013193.html",
+      "title": "令和8年度大雄地区交流センターの事業計画|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -479,6 +500,26 @@
       "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1012984.html",
       "confidence": "medium",
       "note": "事業実績のため会場の記載なし。参加者数67人"
+    },
+    {
+      "event_name": "第28回大雄地域グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年8月下旬",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "大雄地域",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第28回大雄地域グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1013193.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],

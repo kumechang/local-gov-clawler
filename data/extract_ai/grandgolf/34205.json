@@ -71,6 +71,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3135.html",
+      "title": "立花市民スポーツ広場 - 教育委員会 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/map/list.php?ctg01_id=177",
+      "title": "地図でさがす - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/life/sub/10/6/32/",
+      "title": "スポーツ - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/life/1/6/32/",
+      "title": "スポーツ - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -150,6 +178,17 @@
       "usage_note": "使用料無料。市内の団体のみ、事前に団体登録が必要。開場時間は午前7時から午後5時まで(4月1日から9月30日までは午後6時まで)。照明施設なし。予約・申込は御調支所まちおこし課(電話 0848-76-2111)",
       "gg_evidence": "※軟式野球(硬式不可)、ソフトボール、グラウンド・ゴルフなどでの使用が可能です。",
       "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3080.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "立花市民スポーツ広場",
+      "address": "広島県尾道市向島町立花2324番地2",
+      "phone": "0848-38-1243",
+      "inquiry_dept": "生涯学習課スポーツ振興係",
+      "inquiry_phone": "(0848)20-7499",
+      "usage_note": "予約受付は向島支所内。料金無料(ただし、夜間照明施設を使用する場合は、1時間につき630円が必要です。)※現在夜間照明施設は使用できません。",
+      "gg_evidence": "地区のゲートボール・グランドゴルフ等のコミュニティ活動基地として活用しています。",
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3135.html",
       "confidence": "high"
     }
   ],

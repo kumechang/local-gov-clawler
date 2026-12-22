@@ -57,6 +57,20 @@
       "relevant": false,
       "skip_reason": "大会参加申込書(様式)。2024年度(第55回)の過去資料で、日付・会場が無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://mie-sansan.jp/",
+      "title": "NPO法人総合型地域スポーツクラブさんさん",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://mie-sansan.jp/",
+      "title": "NPO法人総合型地域スポーツクラブさんさん",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -100,13 +114,49 @@
       "evidence": "1.会場 四日市市中央陸上競技場",
       "pdf_url": "https://www.city.yokkaichi.lg.jp/www/contents/1782285993253/index.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "さんさん杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "さんさん杯グラウンドゴルフ大会(参加者募集)",
+      "pdf_url": "http://mie-sansan.jp/",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "NPO法人総合型地域スポーツクラブさんさん",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "事務局",
+      "contact_phone": "059-331-8323",
+      "evidence": "・GG会員 257名",
+      "pdf_url": "http://mie-sansan.jp/",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.yokkaichi.lg.jp/www/contents/1720053850192/index.html",
       "note": "第55回(令和6年10月13日)・第54回(令和5年10月8日)は2024年以前のため行にしていない"
+    },
+    {
+      "pdf_url": "http://mie-sansan.jp/",
+      "note": "さんさん杯グラウンドゴルフ大会の日時・会場・主催は本文にない。http/httpsの2URLは同一内容のため1行にまとめた"
     }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "municipality_code": "12211",
+  "municipality_name": "成田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.narita-parkgolf.jp/about/",
+      "title": "パークゴルフの楽しみ方 | 成田エアポート東雲パークゴルフ場",
+      "relevant": false,
+      "skip_reason": "パークゴルフ場の案内。グラウンドゴルフは起源の説明で触れるのみ",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

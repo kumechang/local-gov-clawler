@@ -127,6 +127,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000014896.html",
+      "title": "神崎山公園競技場受付 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041455.html",
+      "title": "藤田都スポーツ広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-2-0-0-0-0-0-0.html",
+      "title": "サッカー場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000011752.html",
+      "title": "山上エコ交流館 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041489.html",
+      "title": "百間川緑地 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000032387.html",
+      "title": "児童館・児童センターについて | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -332,14 +374,63 @@
       "gg_evidence": "軟式野球、ソフトボール(2面)、サッカー(1面可)、グラウンドゴルフ、夜間照明あり、のびのび広場",
       "pdf_url": "https://www.city.okayama.jp/life/0000041418.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "神崎山公園競技場",
+      "address": "岡山市東区神崎町744",
+      "phone": "086-946-2010",
+      "inquiry_dept": "神崎山公園 競技場受付",
+      "inquiry_phone": "086-946-2010",
+      "usage_note": "大会などの全面専用使用: 午前(7時~12時)5,238円、午後(12時~19時)7,857円、全日(7時~19時)10,476円。芝を傷める競技は利用不可。窓口で直接受付(電話受付なし)",
+      "gg_evidence": "グランドゴルフ、ゲートボールなどの大会が可能。ただし、芝を傷める競技は利用不可。",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000014896.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "藤田都スポーツ広場 多目的グラウンド",
+      "address": "岡山市南区藤田230-110",
+      "phone": "",
+      "inquiry_dept": "藤田公民館",
+      "inquiry_phone": "086-296-2185",
+      "usage_note": "利用料 無料。施設の予約は各施設に連絡。電話は藤田公民館(開館時間に限る)",
+      "gg_evidence": "軟式野球(2面)、ソフトボール(4面)、サッカー(1面)、グランドゴルフ",
+      "pdf_url": "https://www.city.okayama.jp/life/0000041455.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "山上エコ交流館 多目的広場",
+      "address": "岡山市北区山上199番地",
+      "phone": "086-295-0801",
+      "inquiry_dept": "管理事務所",
+      "inquiry_phone": "086-295-0801",
+      "usage_note": "多目的広場は使用料無料。広場面積 約5,000平方メートル。開場時間は午前8時から午後4時まで(休場日は月曜日(祝日の場合は翌日)、年末年始)。事前に管理事務所へ空き状況を確認し、当日に受付",
+      "gg_evidence": "同敷地内にある多目的広場ではグラウンドゴルフ等が利用可能で、人々が集い楽しめる場となっています。",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000011752.html",
+      "confidence": "high"
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフクラブ(児童センターの学童クラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "毎月1回 土曜日",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "卓球クラブ けん玉クラブ グラウンドゴルフクラブ 毎月1回 土曜日",
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000032387.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-8-0-0-0-0-0-0.html",
       "note": "一覧ページでは施設名・住所・種別が別行に並ぶため、健康みつ21公園のGG利用は『多目的広場』の項目として読み取り medium。承芳ふれあい広場・御津グラウンドゴルフ場の『専用グランドゴルフコース』は表の行(その他の施設ページ)を根拠にした"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000032387.html",
+      "note": "本文の抜粋が途中から始まっており、グラウンドゴルフクラブがどの児童館・児童センターの活動か確定できない(直前の幼児の活動の記述は財田児童センター)。activity_placeは空にした"
     }
   ]
 }

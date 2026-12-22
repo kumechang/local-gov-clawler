@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.karatsu.lg.jp/page/52659.html",
+      "title": "【令和9年4月1日】一部公共施設の使用料が変わります - 唐津市ホームページ(行政マネジメント課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.karatsu.lg.jp/life/8/58/316/",
+      "title": "スポーツ施設(施設案内) - 唐津市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.karatsu.lg.jp/soshiki/72/",
+      "title": "スポーツ振興課 - 唐津市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

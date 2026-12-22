@@ -71,6 +71,13 @@
       "relevant": false,
       "skip_reason": "公園の行為許可手続き。グラウンドゴルフは申請が必要な行為の例示のみ(特定の施設・大会・団体なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/suisin/1018228.html",
+      "title": "多摩市スポーツ推進委員協議会とは|多摩市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -509,6 +516,26 @@
       "note": "スポーツ推進委員募集ページの「主催事業例」。開催日の記載なし",
       "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/suisin/1013804.html",
       "confidence": "low"
+    },
+    {
+      "event_name": "Let’s goスポーツ イン ナントヨ グラウンド・ゴルフ",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "多摩市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課 スポーツ振興担当",
+      "contact_phone": "042-338-6954",
+      "evidence": "Let’s goスポーツ イン ナントヨ グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/suisin/1018228.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -544,6 +571,10 @@
     {
       "pdf_url": "https://tama-sports.com?s",
       "note": "利用目的に「グランドゴルフ」があるが、どの施設でできるかは本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/suisin/1018228.html",
+      "note": "グラウンド・ゴルフ体験教室の開催日・会場は本文に書かれていない(詳細はリンク先)"
     }
   ]
 }

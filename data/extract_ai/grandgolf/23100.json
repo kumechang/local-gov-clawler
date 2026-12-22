@@ -211,6 +211,27 @@
       "relevant": false,
       "skip_reason": "グラウンドゴルフのクラブは2件とも活動休止中",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/higashi/kurashi/1019668/index.html",
+      "title": "スポーツ[東区]|東区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/nishi/kurashi/1020437/index.html",
+      "title": "スポーツ[西区]|西区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/index.html",
+      "title": "スポーツ[緑区]|緑区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -493,6 +514,66 @@
       "evidence": "第34回学区対抗グラウンド・ゴルフ大会を開催しました!",
       "pdf_url": "https://www.city.nagoya.jp/meito/kurashi/1025192/1025197/1049708/index.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "東区学区対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "東区学区対抗グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.nagoya.jp/higashi/kurashi/1019668/index.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "令和7年度西区民グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和7年度",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和7年度西区民グラウンド・ゴルフ大会 結果報告",
+      "pdf_url": "https://www.city.nagoya.jp/nishi/kurashi/1020437/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ大会[緑区]",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ大会[緑区]",
+      "pdf_url": "https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/index.html",
+      "confidence": "low"
     }
   ],
   "organizations": [

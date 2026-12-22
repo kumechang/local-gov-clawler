@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kishiwada.lg.jp/life/3/22/",
+      "title": "生涯学習・スポーツ - 岸和田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kishiwada.lg.jp/soshiki/68/",
+      "title": "生涯学習部スポーツ振興課 - 岸和田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -92,6 +106,10 @@
     {
       "pdf_url": "https://www.city.kishiwada.lg.jp/soshiki/list10-3.html",
       "note": "スポーツ体験会(グラウンドゴルフ・モルック)は掲載日のみで、開催日・会場が本文にない(同じ行が life/3/22/99/ にもある)"
+    },
+    {
+      "pdf_url": "https://www.city.kishiwada.lg.jp/life/3/22/",
+      "note": "新着一覧の題名のみ(掲載日2026年6月21日)。開催日・会場は本文に無い"
     }
   ]
 }

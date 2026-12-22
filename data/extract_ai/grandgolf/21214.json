@@ -8,9 +8,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kani.lg.jp/25400.htm",
+      "title": "姫治地区センターだより 令和7年4月1日号/可児市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kani.lg.jp/27101.htm",
+      "title": "市原産業スポーツフィールド/可児市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "市原産業スポーツフィールド",
+      "address": "岐阜県可児市坂戸987番地4(可児市運動公園内)",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ課",
+      "inquiry_phone": "0574-62-1111",
+      "usage_note": "使用期間 1月5日から12月27日、使用時間 午前6時から午後9時(準備や片付け・整備時間を含む)。市内の使用者とそれ以外で料金が異なる。令和8年3月末に完成",
+      "gg_evidence": "軟式野球やソフトボール、サッカー、グラウンド・ゴルフ、ホッケーなどのスポーツやレクリエーション",
+      "pdf_url": "https://www.city.kani.lg.jp/27101.htm",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "帷子グラウンドゴルフ大会",
@@ -31,6 +57,27 @@
       "evidence": "■帷子グラウンドゴルフ大会\n日にち:10月4日(日曜日)",
       "pdf_url": "https://www.city.kani.lg.jp/23931.htm",
       "confidence": "high"
+    },
+    {
+      "event_name": "姫治地区親善グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月18日(日曜日)受付13時から 開始時間13時30分",
+      "date_start": "2025-05-18",
+      "date_end": "2025-05-18",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "姫治市民グラウンド",
+      "organizer": "姫治地区体育振興会",
+      "target": "姫治地区在住の方で小学生以上(小学2年生以下は保護者同伴)",
+      "fee": "無料",
+      "entry": "回覧の申込書でお申込み(事前申し込み制)",
+      "deadline": "4月25日(金曜日)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和7年度姫治地区親善グラウンドゴルフ大会の参加者を募集します。",
+      "pdf_url": "https://www.city.kani.lg.jp/25400.htm",
+      "confidence": "high",
+      "note": "雨天の場合は5月25日(日曜日)に延期"
     }
   ],
   "organizations": [],

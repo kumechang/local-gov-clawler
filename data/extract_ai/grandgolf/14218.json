@@ -43,6 +43,20 @@
       "relevant": false,
       "skip_reason": "リンク題名のみで、施設名・場所の記述なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/soshiki/kodomokatesenta/iryo_kenko/2/143.html",
+      "title": "あやせ健康カルタ/綾瀬市",
+      "relevant": false,
+      "skip_reason": "健康カルタの読み札の一句にグラウンドゴルフが出るだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/kanko_bunka_sports/sports/sportssuishiniin/15836.html",
+      "title": "綾瀬市スポーツ推進委員協議会 活動内容/綾瀬市",
+      "relevant": false,
+      "skip_reason": "貸出用ニュースポーツ用具の一覧に名前があるだけ(施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

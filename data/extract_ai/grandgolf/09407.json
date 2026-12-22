@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nasu.lg.jp/0151/info-0000001953-1.html",
+      "title": "那須町スポーツ推進委員会 | 那須町行政ページ",
+      "relevant": false,
+      "skip_reason": "派遣可能なニュースポーツ種目の一覧の中の一言(GGの団体・大会・場所の記述なし)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

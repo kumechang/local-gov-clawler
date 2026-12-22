@@ -22,6 +22,20 @@
       "relevant": false,
       "skip_reason": "2022年の大会結果(期間外)で、個人名の成績のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.motomiya.lg.jp/life/3/13/55/",
+      "title": "行事・イベント・講座等 - 本宮市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前(市民グラウンドゴルフ大会は2022年の結果報告)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.motomiya.lg.jp/soshiki/list1-11.html",
+      "title": "新着更新情報 - 本宮市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

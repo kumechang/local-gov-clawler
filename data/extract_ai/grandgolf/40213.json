@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/life/4/17/",
+      "title": "文化・スポーツ - 行橋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/list1-4.html",
+      "title": "新着情報 - 行橋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/life/4/17/85/",
+      "title": "スポーツ - 行橋市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -78,6 +99,26 @@
       "evidence": "10月8日開催 第86回行橋市グラウンドゴルフ秋季大会結果 [PDFファイル/56KB]",
       "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/soshiki/41/44519.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第36回いきいき健康づくりグラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第36回いきいき健康づくりグラウンド・ゴルフ大会成績",
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/life/4/17/",
+      "confidence": "low"
     }
   ],
   "organizations": [
@@ -93,5 +134,10 @@
       "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yukuhashi.fukuoka.jp/life/4/17/",
+      "note": "第36回いきいき健康づくりグラウンド・ゴルフ大会は成績の掲載(2026年10月27日更新)のみで、開催日・会場は本文に無い"
+    }
+  ]
 }

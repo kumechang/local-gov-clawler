@@ -1,0 +1,60 @@
+{
+  "municipality_code": "43403",
+  "municipality_name": "大津町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ozu.kumamoto.jp/page/1368.html",
+      "title": "公園の紹介 - 大津町ホームページ(都市計画課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.ozu.kumamoto.jp/page/1327.html",
+      "title": "スポーツのQ&A - 大津町ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.ozu.kumamoto.jp/page/8107.html",
+      "title": "大津町スポーツ関連組織の紹介 - 大津町ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大津町運動公園(スポーツの森・大津)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部都市計画課代表",
+      "inquiry_phone": "096-293-4011",
+      "usage_note": "",
+      "gg_evidence": "サッカー・グラウンドゴルフ・バスケットボール・バレーボール・バドミントン・弓道など多種多様なスポーツ",
+      "pdf_url": "https://www.town.ozu.kumamoto.jp/page/1368.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ(大津町体育協会の種目協会)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "走ろう会、グラウンドゴルフ、野外活動研究会があります。",
+      "pdf_url": "https://www.town.ozu.kumamoto.jp/page/8107.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.ozu.kumamoto.jp/page/1327.html",
+      "note": "グラウンドゴルフの種目協会の問い合わせ先は書かれていない(事務局は体育協会のもの)。8107.htmlと同内容のため団体の行は1行にまとめた"
+    }
+  ]
+}

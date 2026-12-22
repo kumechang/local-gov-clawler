@@ -92,6 +92,20 @@
       "relevant": false,
       "skip_reason": "2024年以前(2023年10月)の活動写真の見出しに出るのみ",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.inaginagamine-sportsfield.jp/facilities/",
+      "title": "施設概要 | 稲城長峰ヴェルディフィールド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.inaginagamine-sportsfield.jp/",
+      "title": "稲城長峰ヴェルディフィールド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

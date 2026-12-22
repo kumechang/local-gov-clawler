@@ -92,6 +92,20 @@
       "relevant": false,
       "skip_reason": "2024年以前(2024年10月のイベント)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1050227.html",
+      "title": "2025チャレンジ・ザ・スポーツ - Home town Ota - 太田市ホームページ(スポーツのまち推進課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1064304.html",
+      "title": "2026チャレンジ・ザ・スポーツ - Home town Ota - 太田市ホームページ(スポーツのまち推進課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -270,6 +284,46 @@
       "contact_phone": "",
       "evidence": "■実施種目 オリエンテーリング、グラウンドゴルフ",
       "pdf_url": "https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "チャレンジ☆ザ☆スポーツ(2025)",
+      "event_kind": "体験会",
+      "date_text": "10月25日(土曜日)10時00分〜15時00分",
+      "date_start": "2025-10-25",
+      "date_end": "2025-10-25",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "誰でも",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化スポーツ部スポーツのまち推進課スポーツ係",
+      "contact_phone": "0276-60-4123",
+      "evidence": "対象種目\n・グラウンドゴルフ",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1050227.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "チャレンジ☆ザ☆スポーツ(2026)",
+      "event_kind": "体験会",
+      "date_text": "10月24日(土曜日)10時00分〜15時00分",
+      "date_start": "2026-10-24",
+      "date_end": "2026-10-24",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "誰でも",
+      "fee": "",
+      "entry": "受付テントでスタンプカードを受け取り、3種目を体験してください。",
+      "deadline": "",
+      "contact_dept": "文化スポーツ部スポーツのまち推進課国民スポーツ大会準備係",
+      "contact_phone": "0276-61-3671",
+      "evidence": "対象種目\n・グラウンドゴルフ",
+      "pdf_url": "https://www.city.ota.gunma.jp/site/home-town-ota/1064304.html",
       "confidence": "medium"
     }
   ],

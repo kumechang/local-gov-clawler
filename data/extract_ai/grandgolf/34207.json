@@ -85,6 +85,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/318920.html",
+      "title": "ニュースポーツ紹介",
+      "relevant": false,
+      "skip_reason": "競技の紹介のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/fureailand/16.html",
+      "title": "施設写真(ふくやまふれ愛ランド)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/soshiki/nanbuchiikishinkou/3651.html",
+      "title": "泉交流館山手コミュニティセンター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -191,6 +212,17 @@
       "gg_evidence": "福山グラウンド・ゴルフ場",
       "pdf_url": "https://fukuyama.payhub.jp/",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "ふくやまふれ愛ランド 第1グランド",
+      "address": "福山市赤坂町大字赤坂甲7545番地",
+      "phone": "084-952-1177",
+      "inquiry_dept": "ふくやまふれ愛ランド(公益財団法人福山市スポーツ協会 青少年育成課)",
+      "inquiry_phone": "084-952-1177",
+      "usage_note": "10,900平方メートル。野球・ソフトボール用バックネット1、少年用サッカーゴール1セットあり",
+      "gg_evidence": "ソフトボール,フットベースボール・サッカー・グラウンドゴルフなど各種スポーツ・レクリエーションなどに利用できます。",
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/fureailand/16.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -255,6 +287,26 @@
       "evidence": "グラウンド・ゴルフ大会\n申込書",
       "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/400127.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "健康ひろば グラウンドゴルフ",
+      "event_kind": "体験会",
+      "date_text": "7月24日",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "健康ひろば グラウンドゴルフ(7月24日) [PDFファイル/280KB]",
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/soshiki/nanbuchiikishinkou/3651.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -266,6 +318,10 @@
     {
       "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/400127.html",
       "note": "グラウンド・ゴルフ大会の開催日・会場が本文に書かれていない(他競技の日付のみ)"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/soshiki/nanbuchiikishinkou/3651.html",
+      "note": "健康ひろば グラウンドゴルフ(7月24日)は年・会場・主催が本文から確定できない(同じ一覧のピースメッセージ2026は2026年7月25日だが、この行に年の記載なし)。内容はPDFにあり本文にない"
     }
   ]
 }

@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kumenan.lg.jp/news/index.html",
+      "title": "久米南町/お知らせ一覧 たくさんの 笑顔と元気 久米南町 岡山県久米郡 久米南町ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -128,6 +135,10 @@
     {
       "pdf_url": "https://www.town.kumenan.lg.jp/news/sightseeing_event/index.html",
       "note": "第11回グラウンドゴルフ大会は一覧に題名のみで、開催日・会場・申込方法は本文にない(詳細ページは入力に無い)。2026年10月23日は掲載日として記載された日付のため開催日にはしていない"
+    },
+    {
+      "pdf_url": "https://www.town.kumenan.lg.jp/news/index.html",
+      "note": "お知らせ一覧の見出しのみ。2026年10月23日は掲載日で、大会の開催日・会場は本文に無い"
     }
   ]
 }

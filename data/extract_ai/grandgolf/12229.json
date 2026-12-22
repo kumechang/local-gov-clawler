@@ -22,6 +22,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/hiraoka-koryusenta/bunkasports20231104.html",
+      "title": "第16回平岡公民館文化・スポーツまつりを開催しました",
+      "relevant": false,
+      "skip_reason": "2024年以前(2023年11月の開催報告)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/syowa-koryusenta/r7shouwahureaikatsudouhoukoku.html",
+      "title": "令和7年度昭和ふれあい教室の様子(市民会館)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/toshi/doumekikouen.html",
+      "title": "百目木(どうめき)公園 芝生の広場でスポーツを",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/shogaigakushu/fureai.html",
+      "title": "第31回ふれあいフェスティバル",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -34,6 +62,17 @@
       "usage_note": "団体 150円、個人 100円(1時間あたり)。市民以外は50%増額",
       "gg_evidence": "小多目的広場 | ペタンク、グランドゴルフに利用 | 団体 150円 個人 100円",
       "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/sports/nagauraunndouhiroba.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "百目木公園 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "百目木公園管理事務所",
+      "inquiry_phone": "0438-75-7277",
+      "usage_note": "ご利用時間は9時から17時。ゲートボール場・多目的広場(野球場、ソフトボール場)を一定時間占用する場合は、予約(ちば施設予約システム)・管理事務所への使用許可申請・使用料の納付が必要。グラウンド・ゴルフ自体の料金は本文に記載なし。",
+      "gg_evidence": "ほぼ平坦な敷地に、野球やグランドゴルフなど各種のスポーツが楽しめる多目的広場",
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/toshi/doumekikouen.html",
       "confidence": "high"
     }
   ],
@@ -57,6 +96,48 @@
       "evidence": "さらに、3日目に開催した「グラウンドゴルフ大会」では、秋晴れのもと、ボールを打つ爽やかな音と参加者の皆さんの歓声が響きました。",
       "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/hiraoka-koryusenta/bunkasports20251101.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "昭和ふれあい教室 第6回(グラウンドゴルフ体験)",
+      "event_kind": "体験会",
+      "date_text": "10月14日(火曜日)",
+      "date_start": "2025-10-14",
+      "date_end": "2025-10-14",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "袖ケ浦市陸上競技場",
+      "organizer": "市民会館(昭和ふれあい教室)",
+      "target": "昭和地区の60歳以上の方",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民生活部昭和交流センター担当",
+      "contact_phone": "0438-62-3135",
+      "evidence": "10月14日(火曜日)に、袖ケ浦市陸上競技場でグラウンドゴルフを体験しました。",
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/syowa-koryusenta/r7shouwahureaikatsudouhoukoku.html",
+      "confidence": "high",
+      "note": "令和7年度の実施結果。10月14日が火曜日になるのは2025年。参加54人。2ラウンド(8ホール×2)"
+    },
+    {
+      "event_name": "第31回ふれあいフェスティバル(ウォーク&トライ トライポイント「グラウンドゴルフ」)",
+      "event_kind": "その他",
+      "date_text": "令和9年1月31日(日曜日) 午前9時30分~午後3時00分まで",
+      "date_start": "2027-01-31",
+      "date_end": "2027-01-31",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "袖ケ浦公園(受付・開閉会式:根形交流センター)",
+      "organizer": "袖ケ浦市青少年相談員連絡協議会",
+      "target": "袖ケ浦市内の小学生及びその家族(2~4人のチーム)",
+      "fee": "1人100円",
+      "entry": "インターネット申込フォーム、または生涯学習課へ電話・メール",
+      "deadline": "2027-01-22",
+      "contact_dept": "袖ケ浦市青少年相談員連絡協議会事務局(生涯学習課)",
+      "contact_phone": "0438-62-3743",
+      "evidence": "運命のサイコロ、グラウンドゴルフ、10秒ストップウォッチ止め",
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/shogaigakushu/fureai.html",
+      "confidence": "medium",
+      "note": "9つのトライポイント種目の1つ。雨天中止。申込期間は令和8年12月23日~令和9年1月22日"
     }
   ],
   "organizations": [],

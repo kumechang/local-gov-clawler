@@ -15,6 +15,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4486.html",
+      "title": "青少年運動広場・青少年運動広場夜間照明 - 高槻市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/life/6/59/307/",
+      "title": "コミュニティセンター - 高槻市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4500.html",
+      "title": "スポーツ推進委員にお任せください! - 高槻市ホームページ(スポーツ振興課)",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の紹介で、グラウンドゴルフは主な種目の一覧の一言のみ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4472.html",
+      "title": "リンク(スポーツ関連)のページ - 高槻市ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/131524.html",
+      "title": "キラリスポーツ - 高槻市ホームページ(スポーツ振興課)",
+      "relevant": false,
+      "skip_reason": "広報の記事目次(令和4年度)で2024年以前",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -50,6 +85,17 @@
       "gg_evidence": "小学生軟式野球、ソフトボール、少年サッカー、ペタンク、ゲートボール、グラウンドゴルフ、レクリエーション等",
       "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4487.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "青少年運動広場(総合スポーツセンター内)",
+      "address": "芝生町4丁目1-1",
+      "phone": "072-677-8200",
+      "inquiry_dept": "総合スポーツセンター",
+      "inquiry_phone": "072-677-8200",
+      "usage_note": "休館日: 毎月第2火曜日(祝日の場合は翌日)、12月28日から1月4日まで。ライン材(石灰)は使用できません。",
+      "gg_evidence": "サッカー、フットサル、ラグビー(練習)、グラウンド・ゴルフ、ゲートボールなどレクリエーションスポーツ",
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4486.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -75,6 +121,18 @@
       "note": "令和8年度受講生募集。開始日は抜粋に無い"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "高槻市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "高槻市グラウンド・ゴルフ協会<外部リンク>",
+      "pdf_url": "https://www.city.takatsuki.osaka.jp/soshiki/61/4472.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

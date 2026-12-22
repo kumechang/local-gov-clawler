@@ -15,6 +15,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/e028/sports/sports/dantaishokai/shidoiinkai/index.html",
+      "title": "江戸川区スポーツ推進委員会 江戸川区ホームページ",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の活動紹介で、地域スポーツ講座の種目にグラウンドゴルフが並ぶだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=27&siteid=5",
+      "title": "スポーツ情報検索サイト 江戸川区ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=6&siteid=5",
+      "title": "スポーツ情報検索サイト 江戸川区ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=20&siteid=5",
+      "title": "スポーツ情報検索サイト 江戸川区ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=13&siteid=5",
+      "title": "スポーツ情報検索サイト 江戸川区ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=4&siteid=5",
+      "title": "スポーツ情報検索サイト 江戸川区ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=4&year=2027&month=1&siteid=5",
+      "title": "スポーツ情報検索サイト 江戸川区ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -58,6 +107,10 @@
     {
       "pdf_url": "https://www.city.edogawa.tokyo.jp/e028/sports/sports/jigyoshokai/kyoushitsu/koza/index.html",
       "note": "開催日・会場が本文にない。見出しは「ボッチャ」で、グラウンドゴルフが実際に行われる回かは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=4&siteid=5",
+      "note": "鹿骨1丁目リバーズの具体的な活動場所(施設名)・連絡先は本文の抜粋に無い"
     }
   ]
 }

@@ -69,6 +69,13 @@
       "relevant": false,
       "skip_reason": "2013年(平成25年)の地区広報。スポーツ教室の種目に並ぶ一言の言及(2024年以前)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/kasumigaurasogokoen/page001068.html",
+      "title": "施設案内 | 霞ヶ浦総合公園 | 土浦市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -94,6 +101,17 @@
       "gg_evidence": "◎軟式野球(学童を除く。)、サッカー、グランドゴルフ",
       "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1792980868_doc_47_0.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "霞ヶ浦総合公園 多目的広場(ソフトボール場)・お祭り広場(サッカー場)",
+      "address": "茨城県土浦市大岩田580",
+      "phone": "029-824-0880",
+      "inquiry_dept": "霞ヶ浦文化体育会館(会場の予約)",
+      "inquiry_phone": "029-823-4811",
+      "usage_note": "会場のご予約は、霞ヶ浦文化体育会館まで",
+      "gg_evidence": "ソフトボールやサッカーの他、グランドゴルフなどの大会にもご利用いただけます。",
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/kasumigaurasogokoen/page001068.html",
+      "confidence": "high"
     }
   ],
   "events": [],

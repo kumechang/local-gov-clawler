@@ -1,0 +1,36 @@
+{
+  "municipality_code": "23227",
+  "municipality_name": "高浜市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.takahama.lg.jp/soshiki/bunka/766.html",
+      "title": "高浜芳川緑地多目的広場 - 高浜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takahama.lg.jp/soshiki/bunka/18786.html",
+      "title": "スポーツ施設情報ページ - 高浜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "高浜芳川緑地多目的広場",
+      "address": "高浜市芳川町一丁目164番地",
+      "phone": "0566-52-3415",
+      "inquiry_dept": "地域交流施設たかぴあ",
+      "inquiry_phone": "0566-52-3415",
+      "usage_note": "利用時間 4月~9月 午前6時00分~午後6時00分、10月~3月 午前6時00分~午後5時00分。使用料(1時間) 多目的広場1 1,010円、多目的広場2 260円。利用申請 地域交流施設たかぴあ",
+      "gg_evidence": "少年野球や少年サッカー、グランドゴルフ、地域の活動等 多目的に利用できる広場です。",
+      "pdf_url": "https://www.city.takahama.lg.jp/soshiki/bunka/766.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -64,6 +64,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/index.html",
+      "title": "スポーツ/兵庫県小野市行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

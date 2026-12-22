@@ -43,6 +43,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/gyousei-community/komisenmatome/1001445/1008899/index.html",
+      "title": "大東行政センター・コミュニティセンターの事業案内/須賀川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -118,6 +125,46 @@
       "contact_phone": "",
       "evidence": "グラウンドゴルフ競技 2026.10.16",
       "pdf_url": "https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sports_picture.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "球技大会(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "令和8年6月17日(水曜日)",
+      "date_start": "2026-06-17",
+      "date_end": "2026-06-17",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "大東行政センター・大東コミュニティセンター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "大東行政センター・大東コミュニティセンター",
+      "contact_phone": "0248-79-2176",
+      "evidence": "球技大会(グラウンド・ゴルフ) | 令和8年6月17日(水曜日)",
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/gyousei-community/komisenmatome/1001445/1008899/index.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "地区スポーツフェスティバル グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年11月15日(日曜日)",
+      "date_start": "2026-11-15",
+      "date_end": "2026-11-15",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "大東行政センター・大東コミュニティセンター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "大東行政センター・大東コミュニティセンター",
+      "contact_phone": "0248-79-2176",
+      "evidence": "地区スポーツフェスティバル グラウンド・ゴルフ大会 | 令和8年11月15日(日曜日)",
+      "pdf_url": "https://www.city.sukagawa.fukushima.jp/bunka_sports/gyousei-community/komisenmatome/1001445/1008899/index.html",
       "confidence": "high"
     }
   ],

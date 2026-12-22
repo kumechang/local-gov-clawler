@@ -1,0 +1,17 @@
+{
+  "municipality_code": "40343",
+  "municipality_name": "志免町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shime.lg.jp/soshiki/12/newsports.html",
+      "title": "軽スポーツを貸出しています - 志免町ホームページ",
+      "relevant": false,
+      "skip_reason": "軽スポーツ用具の貸出一覧の1種目(用具貸出で、場所・大会・団体の記述ではない)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

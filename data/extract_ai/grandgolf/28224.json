@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-038.html",
+      "title": "南淡B&G海洋センター - 南あわじ市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -93,9 +100,25 @@
       "gg_evidence": "●グラウンド・ゴルフ、ゲートボール",
       "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-033.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "南淡B&G海洋センター グラウンド",
+      "address": "南あわじ市福良甲1515-2",
+      "phone": "0799-52-2404",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館 火曜日~日曜日 午前9時~午後10時、休館日 毎週月曜日と年末年始、グラウンドは夜間照明灯有",
+      "gg_evidence": "グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-038.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.minamiawaji.hyogo.jp/map/shisetsu-038.html",
+      "note": "ページの更新日は2012年2月13日。グラウンドの競技種目の並びに『グラウンド・ゴルフ』のみ(面数なし)"
+    }
+  ]
 }

@@ -78,6 +78,13 @@
       "relevant": false,
       "skip_reason": "よさこい祭りの写真コンテスト結果。グラウンドゴルフは前後記事へのリンク題名のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/index.html",
+      "title": "スポーツ/薩摩川内市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

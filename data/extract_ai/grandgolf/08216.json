@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://kasamakanri.net/facility.php",
+      "title": "笠間市運動施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasama.lg.jp/page/page013369.html",
+      "title": "笠間市公式ホームページ 笠間市観光情報ホームページ",
+      "relevant": false,
+      "skip_reason": "笠間中央公園の利用申請の例示にグラウンドゴルフが一言出るだけ",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +36,28 @@
       "pdf_url": "https://www.city.kasama.lg.jp/data/doc/1720058188_doc_70_0.pdf",
       "confidence": "low",
       "note": "OCR文字化けあり。住所・電話は確定できないため省略"
+    },
+    {
+      "facility_name": "笠間市総合公園 グラウンドゴルフ場",
+      "address": "〒309-1631 茨城県笠間市箱田867-1",
+      "phone": "0296-72-9330",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開園時間: 8:30~22:00 休園日: 毎週月曜日(月曜が祝日の場合は翌平日),年末年始(12/28~1/4)(総合公園全体の案内)",
+      "gg_evidence": "グラウンドゴルフ場\n施設構成\n規模:\n総面積 3,100m2",
+      "pdf_url": "http://kasamakanri.net/facility.php",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "笠間市岩間海洋センター 総合運動公園グラウンド",
+      "address": "〒319-0205 茨城県笠間市押辺2259-1",
+      "phone": "0299-45-7085",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開園時間: 8:30~22:00 休館日: 毎週月曜日(月曜が祝日の場合は翌平日) 年末年始(12/28~1/4)(岩間海洋センター全体の案内)",
+      "gg_evidence": "野球・サッカー・ソフトボール・ゲートボール・グラウンドゴルフ",
+      "pdf_url": "http://kasamakanri.net/facility.php",
+      "confidence": "high"
     }
   ],
   "events": [],

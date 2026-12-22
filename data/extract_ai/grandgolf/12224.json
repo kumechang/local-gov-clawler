@@ -43,6 +43,20 @@
       "relevant": false,
       "skip_reason": "利用終了(令和8年11月末まで。12月から撤去工事)。同内容の別URL",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamagaya.chiba.jp/kanko-bunka-sports/sports/sports-suishiniin.html",
+      "title": "鎌ケ谷市スポーツ推進委員連絡協議会|鎌ケ谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://www.city.kamagaya.chiba.jp/kanko-bunka-sports/sports/sports-suishiniin.html",
+      "title": "鎌ケ谷市スポーツ推進委員連絡協議会|鎌ケ谷市ホームページ(同内容のhttp版)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -69,7 +83,28 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "みんなのスポーツDay",
+      "event_kind": "体験会",
+      "date_text": "年3回程度",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "福太郎アリーナ・福太郎スタジアム",
+      "organizer": "鎌ケ谷市スポーツ推進委員連絡協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習部 文化・スポーツ課 スポーツ係",
+      "contact_phone": "047-445-1531",
+      "evidence": "屋外では、グラウンド・ゴルフ、モルック、ウォーキングサッカー等の体験ができるイベントです。",
+      "pdf_url": "https://www.city.kamagaya.chiba.jp/kanko-bunka-sports/sports/sports-suishiniin.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

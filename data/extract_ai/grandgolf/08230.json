@@ -1,0 +1,29 @@
+{
+  "municipality_code": "08230",
+  "municipality_name": "かすみがうら市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kasumigaura.lg.jp/page/page000588.html",
+      "title": "第1常陸野公園・千代田B&G海洋センター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "第1常陸野公園・千代田B&G海洋センター 多目的広場",
+      "address": "かすみがうら市中佐谷1250",
+      "phone": "0299-59-4829",
+      "inquiry_dept": "生涯学習課 スポーツ振興担当",
+      "inquiry_phone": "",
+      "usage_note": "開館時間 9:00~17:00(夜間使用は22:00まで)。休館日 毎週月曜日(祝日の場合は、その翌日)及び年末年始など。予約はかすみがうら公共施設予約システムまたは施設窓口(電話予約なし)",
+      "gg_evidence": "〇多目的広場(軟式野球2面・グラウンドゴルフなど)",
+      "pdf_url": "https://www.city.kasumigaura.lg.jp/page/page000588.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

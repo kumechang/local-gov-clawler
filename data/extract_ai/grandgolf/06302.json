@@ -64,6 +64,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/shizen/index.html",
+      "title": "自然・公園・生物/中山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/supotsushisetsu/index.html",
+      "title": "スポーツ施設/中山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/sightseeing/miru_taiken/index.html",
+      "title": "観る・体験する/中山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/syogaigakusyu_sports/index.html",
+      "title": "生涯学習・スポーツ/中山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/index.html",
+      "title": "スポーツ/中山町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

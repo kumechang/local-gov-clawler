@@ -8,9 +8,46 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/about/007/002/p010906.html",
+      "title": "ビューパーク競技場 | 瑞穂町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/about/007/002/p010902.html",
+      "title": "町営少年サッカー場 | 瑞穂町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ビューパーク競技場(多目的競技場)",
+      "address": "〒190-1221 瑞穂町大字箱根ケ崎2475番地",
+      "phone": "",
+      "inquiry_dept": "教育部 社会教育課 スポーツ推進係",
+      "inquiry_phone": "042-557-7071",
+      "usage_note": "利用時間 午前9時から午後9時30分まで。料金 1時間あたり無料(町内在住・在勤・在学)、1,500円(その他)、2,500円(入場料の類を徴収する場合)、ナイター料金別途。休場日 毎月16日(土日祝の場合は直近の平日)ほか。ボール等の備品は貸出なし",
+      "gg_evidence": "多目的競技場:サッカー、少年サッカー、グランドゴルフ、陸上競技",
+      "pdf_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/about/007/002/p010906.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "町営少年サッカー場",
+      "address": "〒190-1202 瑞穂町大字駒形富士山320",
+      "phone": "",
+      "inquiry_dept": "教育部 社会教育課 スポーツ推進係",
+      "inquiry_phone": "042-557-7071",
+      "usage_note": "利用時間 4月から9月まで 午前6時30分から午後7時まで、10月から3月まで 午前6時30分から午後4時30分まで。休場日 1月1日から1月4日、12月28日から12月31日まで。ボール等の備品は貸出なし",
+      "gg_evidence": "使用可能競技:少年サッカー、グランドゴルフ",
+      "pdf_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/about/007/002/p010902.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "瑞穂町スポーツフェスティバル2026(グラウンドゴルフ体験ブース)",
@@ -34,5 +71,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mizuho.tokyo.jp/kyoikuiinkai/about/007/002/p010902.html",
+      "note": "料金欄が【ゲートボール場】の料金になっており、サッカー場(グランドゴルフ)の料金とは確定できないため料金は書いていない"
+    }
+  ]
 }

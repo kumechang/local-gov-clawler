@@ -43,6 +43,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/61573.html",
+      "title": "ニュースポーツ用具貸出しのご案内 - 栃木市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/83086.html",
+      "title": "ニュースポーツ用具貸出しのご案内 - 栃木市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/86710.html",
+      "title": "令和7年度大宮公民館講座実施報告 - 栃木市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://agekke-sp.co.jp/oohirasportspark/",
+      "title": "指定管理事業/大平運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/soshiki/103/14727.html",
+      "title": "はつらつセンター事業のご案内 - 栃木市ホームページ",
+      "relevant": false,
+      "skip_reason": "高齢者事業の活動例としてグラウンドゴルフの語が出るだけ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tochigi.lg.jp/soshiki/29/15207.html",
+      "title": "令和8年度 健康マイレージにご参加ください - 栃木市ホームページ",
+      "relevant": false,
+      "skip_reason": "健康づくりの取り組み例の一語のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -91,12 +133,37 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "大宮公民館サマーフェス(グランドゴルフのブース)",
+      "event_kind": "その他",
+      "date_text": "令和7年8月8日(金曜日)",
+      "date_start": "2025-08-08",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "大宮公民館",
+      "organizer": "大宮地区子ども会育成会・大宮地区社会福祉協議会・大宮地区まちづくり協議会・栃木市社会福祉協議会",
+      "target": "子ども",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "子どもが楽しめるブース(グランドゴルフ、割りばしてっぽう作り、射的、16ミリフィルム映画館など)",
+      "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/86710.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.tochigi.lg.jp/site/culture/68649.html",
       "note": "岩舟町グラウンドゴルフ協会が岩舟公民館いきいき教室のGG講師(2022・2023年度)。団体の活動場所・日の記載がなく、資料も過去のため団体行にしなかった。"
+    },
+    {
+      "pdf_url": "https://agekke-sp.co.jp/oohirasportspark/",
+      "note": "入力は抜粋で、グラウンドゴルフ場の所在・料金・時間は本文から確定できない(利用料金の表はグラウンドゴルフ場の行が確認できない)"
     }
   ]
 }

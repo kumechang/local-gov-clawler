@@ -141,6 +141,237 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1031241.html",
+      "title": "スポーツかつしか令和4年度2月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(春季グラウンド・ゴルフ大会の名称のみ・日付なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1031563.html",
+      "title": "スポーツかつしか令和4年度3月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(いきいき健康グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1034669.html",
+      "title": "スポーツかつしか令和5年度3月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(健康いきいきグラウンド・ゴルフ教室の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1032705.html",
+      "title": "スポーツかつしか令和5年度7月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(連合葛飾グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1028234.html",
+      "title": "スポーツかつしか令和3年度3月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(春季グラウンド・ゴルフ大会・教室の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1028983.html",
+      "title": "スポーツかつしか令和4年度6月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(大会結果の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1030784.html",
+      "title": "スポーツかつしか令和4年度1月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(大会結果の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030214/1003207.html",
+      "title": "ニュースポーツ用具の貸し出しサービス!!|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "グラウンド・ゴルフ用具の無料貸出のみで、場所・大会・団体の記述がない(会場の確保はしないと明記)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1032442.html",
+      "title": "スポーツかつしか令和5年度6月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(大会結果の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1034668.html",
+      "title": "スポーツかつしか令和5年度2月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(春季グラウンド・ゴルフ大会の名称のみ・日付なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1029266.html",
+      "title": "スポーツかつしか令和4年度7月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(葛飾連合グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025924.html",
+      "title": "スポーツかつしか令和3年度4月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(2021年のエンジョイスポーツ内のグラウンド・ゴルフ教室)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025520.html",
+      "title": "スポーツかつしか令和2年度2月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(春季グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1033420.html",
+      "title": "スポーツかつしか令和5年度10月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(連合葛飾第69回体育大会グラウンド・ゴルフ大会の結果)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1034090.html",
+      "title": "スポーツかつしか令和5年度1月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(区民秋季グラウンド・ゴルフ大会の結果)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1035348.html",
+      "title": "第43回葛飾区スポーツ指導員養成講習会(共通科目)|葛飾区公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1028019.html",
+      "title": "スポーツかつしか令和3年度2月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(春季グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025124.html",
+      "title": "スポーツかつしか令和2年度12月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(2020年のグラウンド・ゴルフ体験・大会結果)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1026354.html",
+      "title": "スポーツかつしか令和3年度6月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(大会結果の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1024867.html",
+      "title": "スポーツかつしか令和2年度11月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(2020年のグラウンド・ゴルフ教室)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1024462.html",
+      "title": "スポーツかつしか令和2年度9月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(秋季グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025275.html",
+      "title": "スポーツかつしか令和2年度1月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(大会結果の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025691.html",
+      "title": "スポーツかつしか令和2年度3月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(グラウンドゴルフ教室の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1027584.html",
+      "title": "スポーツかつしか令和3年度12月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(2022年のグラウンド・ゴルフ体験)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1026542.html",
+      "title": "スポーツかつしか令和3年度7月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1027773.html",
+      "title": "スポーツかつしか令和3年度1月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(大会結果の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1027039.html",
+      "title": "スポーツかつしか令和3年度9月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(秋季グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1024157.html",
+      "title": "スポーツかつしか令和2年度8月号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(グラウンド・ゴルフ大会の名称のみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1039783.html",
+      "title": "広報かつしかスポーツ面 令和7年度9月15日号|葛飾区公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1036459.html",
+      "title": "広報かつしかスポーツ面 令和6年度9月15日号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(2024年9月のグラウンド・ゴルフ体験コーナー)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035356/1035914.html",
+      "title": "広報かつしかスポーツ面 令和6年度6月25日号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(春季グランド・ゴルフ大会の結果)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035356/1036955.html",
+      "title": "広報かつしかスポーツ面 令和6年度11月25日号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前の号(連合葛飾第70回体育大会グランド・ゴルフ大会の結果)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035356/1037374.html",
+      "title": "広報かつしかスポーツ面 令和6年度1月25日号|葛飾区公式サイト",
+      "relevant": false,
+      "skip_reason": "2025年3月以前の号(令和6年度の区民秋季グランド・ゴルフ大会、日付なし)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -344,6 +575,46 @@
       "evidence": "(1)グラウンド・ゴルフ体験教室",
       "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030212/1038952.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ体験コーナー",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【11面】グラウンド・ゴルフ体験コーナー、各種大会参加者募集",
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1039783.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "葛飾区スポーツ指導員養成講習会 専門科目 グラウンド・ゴルフ",
+      "event_kind": "教室",
+      "date_text": "令和8年度 11月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "葛飾区",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局生涯スポーツ課事業係",
+      "contact_phone": "03-3691-7111",
+      "evidence": "【令和8年度】\n(1)体力テスト(5月)\n(2)グラウンド・ゴルフ(11月)",
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1035348.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -375,6 +646,14 @@
     {
       "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1038810.html",
       "note": "区民春季/秋季グラウンド・ゴルフ大会結果PDFへのリンクのみ。日付・会場が分からないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1039783.html",
+      "note": "グラウンド・ゴルフ体験コーナーの開催日・会場・対象は本文になく(詳細は紙面PDF)、確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1035348.html",
+      "note": "専門科目グラウンド・ゴルフ(令和8年度11月)の日にち・会場は本文になく、ページの会場は共通科目のものなので使っていない"
     }
   ]
 }

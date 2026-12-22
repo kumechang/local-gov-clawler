@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1453.html",
+      "title": "紀泉台自治会館 - 岩出市(保険介護課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1450.html",
+      "title": "活動一覧 - 岩出市(保険介護課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -71,6 +85,17 @@
       "gg_evidence": "グラウンドゴルフ\nおしゃべりによる交流 など",
       "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1436.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "紀泉台グラウンド",
+      "address": "紀泉台96-3",
+      "phone": "",
+      "inquiry_dept": "保険介護課介護保険係(高齢者福祉担当)",
+      "inquiry_phone": "0736-62-2141",
+      "usage_note": "紀泉台自治会館の南側。紀泉台楽生会グラウンドゴルフが毎週月曜日 午前9時~10時30分(祝日の場合や雨天時は火曜日に変更)、毎週木、金曜日の午前9時~練習(参加自由)",
+      "gg_evidence": "紀泉台楽生会グラウンドゴルフ(老人クラブ)\n場所\n紀泉台グラウンド",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1453.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -139,6 +164,18 @@
       "evidence": "グラウンドゴルフ\nおしゃべりによる交流 など",
       "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1436.html",
       "confidence": "medium"
+    },
+    {
+      "org_name": "紀泉台楽生会グラウンドゴルフ(老人クラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "紀泉台グラウンド(紀泉台96-3、紀泉台自治会館の南側)",
+      "activity_schedule": "毎週月曜日 午前9時~10時30分(祝日の場合や雨天時は火曜日に変更)。毎週木、金曜日の午前9時~練習(参加自由)。大会は年5回程度",
+      "contact_dept": "紀泉台楽生会",
+      "contact_phone": "",
+      "evidence": "紀泉台楽生会グラウンドゴルフ(老人クラブ)\n場所\n紀泉台グラウンド",
+      "note": "個人の連絡先のため省略",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1453.html",
+      "confidence": "high"
     }
   ],
   "unsure": [
@@ -149,6 +186,14 @@
     {
       "pdf_url": "https://www.city.iwade.lg.jp/soshiki/20/2447.html",
       "note": "本文の抜粋では開催年が書かれていない(曜日が2026年と合うため2026年とした)。抜粋は途中から始まるため、冒頭の開催概要・年は確認できない"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1450.html",
+      "note": "「GG上岩出会 | 水栖大池公園 | 水栖534」はグラウンドゴルフの略か本文から確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1453.html",
+      "note": "紀泉台楽生会グラウンドゴルフの「対象」が「山崎楽生会老人クラブ会員の方」となっており、本文に不整合がある"
     }
   ]
 }

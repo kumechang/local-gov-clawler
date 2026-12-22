@@ -43,6 +43,13 @@
       "relevant": false,
       "skip_reason": "市立公園の申請手続きの案内で、団体利用の例として一言あるのみ(特定の施設なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akiruno.tokyo.jp/0000012637.html",
+      "title": "あきる野市健康づくり市民推進委員会 | あきる野市",
+      "relevant": false,
+      "skip_reason": "健康づくり推進委員会の活動例(体操やグラウンドゴルフなど)として一言触れているだけ",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

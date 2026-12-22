@@ -1,0 +1,43 @@
+{
+  "municipality_code": "03210",
+  "municipality_name": "陸前高田市",
+  "documents": [
+    {
+      "pdf_url": "https://rtspo.jp/",
+      "title": "【公式】陸前高田市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第80回市民スポーツ大会「グラウンド・ゴルフ競技」",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第80回市民スポーツ大会「グラウンド・ゴルフ競技」開催のお知らせ",
+      "pdf_url": "https://rtspo.jp/",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://rtspo.jp/",
+      "note": "お知らせ一覧の見出しのみ(掲載日2026.10.29)で、大会の開催日・会場・申込方法は本文にない。fiscal_year は掲載日からの推定"
+    }
+  ]
+}

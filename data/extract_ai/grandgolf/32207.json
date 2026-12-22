@@ -1,0 +1,64 @@
+{
+  "municipality_code": "32207",
+  "municipality_name": "江津市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.gotsu.lg.jp/site/ikiikimaturi",
+      "title": "第39回桜江いきいき祭り - 江津市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gotsu.lg.jp/site/ikiikimaturi/",
+      "title": "第39回桜江いきいき祭り - 江津市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gotsu.lg.jp/soshiki/29/34385.html",
+      "title": "2024市民スポーツフェスタ - 江津市ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gotsu.lg.jp/soshiki/29/15587.html",
+      "title": "スポーツ用具の貸し出しについて - 江津市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具貸し出しの一覧で、グラウンドゴルフができる場所・大会・団体の記述ではない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "JA桜江支店主催グラウンドゴルフ大会(第39回桜江いきいき祭り)",
+      "event_kind": "大会",
+      "date_text": "11月7日(土曜日)",
+      "date_start": "2026-11-07",
+      "date_end": "2026-11-07",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "JA桜江支店",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "桜江支所 総務係",
+      "contact_phone": "0855-92-1211",
+      "evidence": "JA桜江支店主催グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.gotsu.lg.jp/site/ikiikimaturi",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.gotsu.lg.jp/site/ikiikimaturi",
+      "note": "グラウンドゴルフ大会の会場が確定できない(開催場所は祭り全体で『桜江総合センター周辺』)"
+    }
+  ]
+}

@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.kokubunji-sports.net/",
+      "title": "国分寺市体育施設 | 国分寺市体育施設スポNAVI",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフができる施設名が本文から確定できない(unsure参照)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011397/1016245/1025879/index.html",
+      "title": "やってみよう こくぶんじでスポーツ(個人開放種目の紹介)|国分寺市",
+      "relevant": false,
+      "skip_reason": "個人開放種目の一覧のみで、グラウンド・ゴルフの施設名・日時が書かれていない(unsure参照)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -113,6 +127,14 @@
     {
       "pdf_url": "https://kokubunji-taikyo.tokyo/category/event/",
       "note": "2026.11.13 はお知らせの掲載日で、大会の開催日かどうか確定できないため date_start は空にした。会場は大会名に山梨とあるのみ"
+    },
+    {
+      "pdf_url": "https://www.kokubunji-sports.net/",
+      "note": "「テニス・野球・ソフトボール・グラウンドゴルフ・空手・剣道・卓球等、グループから家族とスポーツを楽しむ事ができます。」の説明文があるが、見出し(どの施設の説明か)が本文から欠けていて施設名が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011397/1016245/1025879/index.html",
+      "note": "「第1回 グラウンド・ゴルフ」が体育施設の個人開放で楽しめる種目の連載として挙がっているが、施設名・日時・場所が本文に無い"
     }
   ]
 }

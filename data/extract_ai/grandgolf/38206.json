@@ -29,6 +29,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/toshi/koen10.html",
+      "title": "西条市が管理する都市公園(10) - 愛媛県西条市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/map/list/list183.html",
+      "title": "地図でさがす - 愛媛県西条市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/chiikifukushi/benri8-6.html",
+      "title": "交流を通じて生きがいづくりをする施設 - 愛媛県西条市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/seikatsufukushi/koukyosisetusiyouryougenmen01.html",
+      "title": "高齢者や障がいのある方などの社会参加を応援しています - 愛媛県西条市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -43,6 +71,17 @@
       "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/sportskenko/0032-00.html",
       "confidence": "high",
       "note": "ページの更新は2020年"
+    },
+    {
+      "facility_name": "屋内ゲートボール場すぱーく東予",
+      "address": "西条市三芳366-1(JR三芳駅前)",
+      "phone": "",
+      "inquiry_dept": "西条市東予北地域交流センター",
+      "inquiry_phone": "0898-66-4185",
+      "usage_note": "砂入り人工芝のコート。ご利用の前に、お電話でお問い合わせください。使用料などは、西条市社会福祉協議会ホームページに記載",
+      "gg_evidence": "人気のゲートボールやクロッケー、グランドゴルフ、テニスをはじめさまざまな活動が可能です。",
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/chiikifukushi/benri8-6.html",
+      "confidence": "high"
     }
   ],
   "events": [

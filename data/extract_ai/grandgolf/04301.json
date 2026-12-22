@@ -56,6 +56,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.zao.miyagi.jp/kurashi_guide/koukyoushisetsu/taiikushisetsu/index.html",
+      "title": "体育施設 蔵王町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.zao.miyagi.jp/section/sposhin/index.html",
+      "title": "スポーツ振興課 蔵王町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.zao.miyagi.jp/kurashi_guide/kyoiku_bunka/sports/index.html",
+      "title": "スポーツ 蔵王町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

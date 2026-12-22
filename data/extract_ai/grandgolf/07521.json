@@ -8,10 +8,43 @@
       "relevant": false,
       "skip_reason": "ルール解説のみ(施設・日時・団体なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.miharu.fukushima.jp/soshiki/12/taiikusisetubihinn.html",
+      "title": "体育施設備品について",
+      "relevant": false,
+      "skip_reason": "備品の貸出一覧にグラウンドゴルフセットがあるだけで、できる場所・大会・団体の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.miharu.fukushima.jp/soshiki/12/newsport.html",
+      "title": "ニュースポーツについて",
+      "relevant": false,
+      "skip_reason": "競技の紹介のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.miharu.fukushima.jp/soshiki/12/taiikukyoukai.html",
+      "title": "三春町体育協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "三春町グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習課 社会体育グループ",
+      "contact_phone": "0247-62-3837",
+      "evidence": "三春町グラウンドゴルフ協会 | 三春A八幡町、三春A新町、三春B八島台、三春B荒町",
+      "pdf_url": "https://www.town.miharu.fukushima.jp/soshiki/12/taiikukyoukai.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

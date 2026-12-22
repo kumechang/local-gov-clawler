@@ -29,6 +29,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.iizuka.lg.jp/soshiki/34/2957.html",
+      "title": "令和8年度あおぞらウォーキングのご案内 - 飯塚市(健幸保健課)",
+      "relevant": false,
+      "skip_reason": "ウォーキング行事の集合場所に「グラウンドゴルフ場」とあるのみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iizuka.lg.jp/life/4/20/",
+      "title": "スポーツ - 飯塚市",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ教室中止の見出しのみ(日付・詳細なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iizuka.lg.jp/life/4/20/73/",
+      "title": "スポーツ - 飯塚市",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ教室中止の見出しのみ(日付・詳細なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iizuka.lg.jp/soshiki/list1-3.html",
+      "title": "新着更新情報 - 飯塚市",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ教室中止の見出しのみ(日付・詳細なし)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -79,5 +107,14 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.iizuka.lg.jp/soshiki/34/2957.html",
+      "note": "あおぞらウォーキング4月20日の集合場所が「グラウンドゴルフ場」だが、施設の名称・所在地が本文にないため施設の行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.iizuka.lg.jp/life/4/20/",
+      "note": "「ニュースポーツ教室の開催について(グラウンドゴルフ教室中止)」は見出しのみで、教室の日付・会場が本文にない(中止とも書かれている)"
+    }
+  ]
 }

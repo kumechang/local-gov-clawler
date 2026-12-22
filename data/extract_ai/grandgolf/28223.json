@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://tamba-spokyo.jp/?page_id=161",
+      "title": "丹波市剣道連盟",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tamba.lg.jp/soshiki/bunkasupotsuka/oshirase/kanpo-sato.html",
+      "title": "漢方の里総合運動公園/丹波市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tamba.lg.jp/kanko_bunka/supotsu/10785.html",
+      "title": "漢方の里総合運動公園/丹波市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -99,5 +120,10 @@
       "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tamba.lg.jp/soshiki/bunkasupotsuka/oshirase/kanpo-sato.html",
+      "note": "「旧薬草薬樹公園施設(庭園、薬草風呂、農産物処理加工及び実習施設、グラウンドゴルフ場)については下記URLよりご覧ください。」とあるのみ。グラウンドゴルフ場の現在の利用可否・所在・料金が本文から確定できないため、施設の行にしなかった(同内容の別URL: https://www.city.tamba.lg.jp/kanko_bunka/supotsu/10785.html)。"
+    }
+  ]
 }

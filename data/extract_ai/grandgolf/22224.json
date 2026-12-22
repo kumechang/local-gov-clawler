@@ -78,6 +78,13 @@
       "relevant": false,
       "skip_reason": "委員の自治会活動の例として一言触れているだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/sportsbihin201612.html",
+      "title": "菊川市/スポーツ備品貸出",
+      "relevant": false,
+      "skip_reason": "備品貸出の一覧のみ(グラウンドゴルフができる場所・大会の記述なし、更新2024年9月)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

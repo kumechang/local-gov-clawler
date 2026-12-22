@@ -8,6 +8,62 @@
       "relevant": false,
       "skip_reason": "競技の説明のみ(場所・日時・団体なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/index.html",
+      "title": "ニュースポーツ | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ一覧の項目名のみで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000382.html",
+      "title": "ニュースポーツ | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ一覧の項目名のみで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000398.html",
+      "title": "ディスクゴルフ | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "他競技(ディスクゴルフ)の説明。グラウンドゴルフの記述は一覧の項目名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000392.html",
+      "title": "ソフトバレーボール | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "他競技の説明。グラウンドゴルフの記述は一覧の項目名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000400.html",
+      "title": "バウンドテニス | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "他競技の説明。グラウンドゴルフの記述は一覧の項目名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000399.html",
+      "title": "パドルテニス | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "他競技の説明。グラウンドゴルフの記述は一覧の項目名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000397.html",
+      "title": "ターゲットバードゴルフ | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "他競技(ターゲットバードゴルフ)の説明。グラウンドゴルフの記述は一覧の項目名のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.shinto.gunma.jp/office/000009/000908/index.html",
+      "title": "スポーツ振興係 | 榛東村公式ホームページ",
+      "relevant": false,
+      "skip_reason": "係のページ。ニュースポーツ一覧の項目名のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

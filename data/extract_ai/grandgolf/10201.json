@@ -15,9 +15,28 @@
       "relevant": false,
       "skip_reason": "用具貸出の一覧に品目名があるだけ(場所・大会・団体の記述なし)。同内容の別URLあり",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://shimintaiiku.maebashi-cc.or.jp/gaiyo",
+      "title": "ヤマト市民体育館前橋 主要施設|ヤマト市民体育館前橋",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "コーエィ前橋フットボールセンター(下増田運動場) グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "無料(占有利用がある時は使用できない場合がある)",
+      "gg_evidence": "グラウンドゴルフ場:無料(占有利用がある時は使用できない場合があります。)",
+      "pdf_url": "https://shimintaiiku.maebashi-cc.or.jp/gaiyo",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

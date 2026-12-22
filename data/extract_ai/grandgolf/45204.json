@@ -43,6 +43,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/7/5/3/814.html",
+      "title": "北郷多目的運動公園/日南市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/7/5/2/719.html",
+      "title": "多目的広場・芝生広場/日南市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -77,6 +91,17 @@
       "usage_note": "建設課管理の公園。グラウンドゴルフは基本的に1日1回2時間まで。定期利用は6ヶ月分ごとに申請(重複時は抽選)。利用希望日の10日前までに公園利用許可申請書を提出",
       "gg_evidence": "グラウンドゴルフの利用については、特に利用希望者の多いハマボウ公園は基本的に1日1回2時間までとし",
       "pdf_url": "https://www.city.nichinan.lg.jp/kurashi_tetsuzuki/shisetsujoho/4/2545.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北郷多目的運動公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 スポーツ振興係",
+      "inquiry_phone": "0987-31-1175",
+      "usage_note": "",
+      "gg_evidence": "野球、グラウンドゴルフ など",
+      "pdf_url": "https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/7/5/3/814.html",
       "confidence": "high"
     }
   ],

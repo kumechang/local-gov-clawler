@@ -106,6 +106,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/category/1-9-2-0-0-0-0-0-0-0.html",
+      "title": "スポーツ | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -213,6 +220,26 @@
       "evidence": "「モルック」「ペタンク」「グラウンドゴルフ」などのスポーツを通じて",
       "pdf_url": "https://www.city.futtsu.lg.jp/0000008431.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第39回富津市新春グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第39回富津市新春グラウンド・ゴルフ大会 [2026年11月24日]",
+      "pdf_url": "https://www.city.futtsu.lg.jp/category/1-9-2-0-0-0-0-0-0-0.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -252,6 +279,10 @@
     {
       "pdf_url": "https://www.city.futtsu.lg.jp/0000008431.html",
       "note": "健康スクールの開催会場(どの公民館か)は抜粋の範囲では確定できない。グラウンドゴルフは活動の一例として挙がるだけ"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/category/1-9-2-0-0-0-0-0-0-0.html",
+      "note": "一覧ページの題名のみ。[2026年11月24日]は記事の掲載日で、大会の開催日は本文に無い"
     }
   ]
 }

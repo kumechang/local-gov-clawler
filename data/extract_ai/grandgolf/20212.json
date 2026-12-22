@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/yhv2gp4ifcn52tkkxmua2rwt",
+      "title": "大北スポーツ競技会 | 大町市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -91,6 +98,26 @@
       "evidence": "7月5日(日)ソフトボール、サッカー、ソフトバレーボール、ソフトテニス、バドミントン、弓道、柔道、グラウンド・ゴルフ、ゲートボール",
       "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/jcwr5jv96omx3hur3zexpsns",
       "confidence": "high"
+    },
+    {
+      "event_name": "大北スポーツ競技会(グラウンド・ゴルフ種目)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月4日(日)",
+      "date_start": "2026-10-04",
+      "date_end": "2026-10-04",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "大北地域にお住まいの皆様",
+      "fee": "",
+      "entry": "所定の申込用紙(様式)によりお住まいの市町村の各窓口に申し込み",
+      "deadline": "その他競技 9月15日(火)",
+      "contact_dept": "教育委員会スポーツ推進係",
+      "contact_phone": "0261-22-8855",
+      "evidence": "陸上、ソフトバレーボール、ソフトテニス、マレットゴルフ、ゲートボール、卓球、グラウンド・ゴルフ、ソフトボール、ミニテニス、剣道",
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/yhv2gp4ifcn52tkkxmua2rwt",
+      "confidence": "high"
     }
   ],
   "organizations": [
@@ -115,6 +142,10 @@
     {
       "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/jcwr5jv96omx3hur3zexpsns",
       "note": "グラウンド・ゴルフの会場は本文から確定できない(開会式は総合体育館大アリーナだが競技会場の記載なし)ため空欄"
+    },
+    {
+      "pdf_url": "https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/yhv2gp4ifcn52tkkxmua2rwt",
+      "note": "グラウンド・ゴルフ競技の会場が本文に書かれていない(開会式会場のみ記載)ため venue は空"
     }
   ]
 }

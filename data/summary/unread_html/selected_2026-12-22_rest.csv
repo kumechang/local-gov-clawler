@@ -1,0 +1,936 @@
+﻿rank,municipality_code,municipality_name,prefecture,url,title,kind,role,text_len,gg_count,score,features,route,selected
+1,28203,明石市,兵庫県,https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q0002.html,公園に車で行きたいのですが、駐車場はありますか/明石市 よく尋ねられる質問Q&A,facility,facility,1640,1,8.0,"t_facility,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+2,28203,明石市,兵庫県,https://www.city.akashi.lg.jp/doboku/kaigan_ka/shisetsu/koen-sports/kaigan.html,大蔵海岸多目的広場/明石市,facility,facility,1682,2,8.0,"t_facility,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+3,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/,イベント | 笠松町 笠松町 KASAMATSU,event,event,1696,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_gifu,1
+4,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/r8pool.html,取手市/JSPI取手グリーンスポーツセンター遊水プールを開放します,facility,event,1711,2,8.0,"t_facility,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+5,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/2026softvolleyball.html,取手市/第34回取手市ソフトバレーボール大会を開催しました,event,event,1740,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+6,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/17minamisoumabaseball.html,取手市/災害協定市区交流少年野球大会に取手市選抜チームが出場しました,event,event,1776,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+7,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/bowling26.html,取手市/取手二中の生徒がボウリング全国大会で準優勝,event,event,1809,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+8,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/softball23.html,取手市/第23回取手市民親睦ソフトボール大会を開催しました,event,event,1878,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+9,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/kendou.html,取手市/取手一高女子剣道部が全国大会に出場します,event,event,1887,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+10,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/2025minamisouma.html,取手市/福島県南相馬市「第38回野馬追の里健康マラソン大会」に取手市の中学生が参加しました,event,event,1896,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+11,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/ketsudan.html,取手市/災害協定市区交流少年野球大会の結団式を行いました,event,event,1909,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+12,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/petanque2026.html,取手市/第21回取手市民ペタンク大会を開催しました,event,event,1968,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+13,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/mizutomidori/shisetsu/011.html,取手市/取手緑地運動公園,facility,facility,2001,1,8.0,"t_facility,u_any,kind_ok,role_ok,table_line,len_ok",weekly_ev_ibaraki,1
+14,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/wanpaku.html,取手市/市小学生が相撲の全国大会に出場します,event,event,2006,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+15,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/2026dodgeball.html,取手市/第31回取手市小学生ドッジボール大会を開催します,event,event,2105,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+16,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/26softball.html,取手市/第23回取手市民親睦ソフトボール大会を開催します,event,event,2408,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+17,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/life-long/bunkakatsudo/shogaigakushu/sportsoshirase/r7gakkokaiho.html,取手市/令和7年度空調設備設置工事に伴い取手市立小中学校体育施設開放を停止します(2月3日時点),facility,event,2496,2,8.0,"t_facility,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+18,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/petanque26.html,取手市/第21回取手市民ペタンク大会を開催します,event,event,2554,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+19,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/softvolleyball2026.html,取手市/第34回取手市ソフトバレーボール大会を開催します,event,event,2691,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+20,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/okunaiundojo.html,屋内運動場・ゲートボール場/鹿屋市,facility,event,3323,1,8.0,"t_facility,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+21,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/marathon2027.html,取手市/第55回取手市新春健康マラソン大会,event,event,3743,2,8.0,"t_event,u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+22,06461,遊佐町,山形県,https://www.town.yuza.yamagata.jp/ou/chiiki/kanri/pf0414175654/kasen_gakkougawa.html,月光川河川公園 | 遊佐町公式サイト,facility,event,516,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_yamagata,1
+23,26465,与謝野町,京都府,https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/index.html,レジャー施設|レジャー・観光・宿泊施設|施設案内・予約|与謝野町 レジャー施設の記事一覧,facility,event,657,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+24,27205,吹田市,大阪府,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040782.html,【東佐井寺小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,organization,event,663,1,7.0,"t_facility,t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_osaka,1
+25,27205,吹田市,大阪府,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040804.html,【北山田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,organization,event,664,1,7.0,"t_facility,t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_osaka,1
+26,27205,吹田市,大阪府,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1044889.html,【佐竹台小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,organization,event,681,1,7.0,"t_facility,t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_osaka,1
+27,27205,吹田市,大阪府,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040769.html,【千二小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,organization,event,688,1,7.0,"t_facility,t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_osaka,1
+28,27205,吹田市,大阪府,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040802.html,【東山田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,organization,event,692,1,7.0,"t_facility,t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_osaka,1
+29,27205,吹田市,大阪府,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040430.html,【吹二小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,organization,event,693,1,7.0,"t_facility,t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_osaka,1
+30,27205,吹田市,大阪府,https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040771.html,【千里新田小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト,organization,event,741,1,7.0,"t_facility,t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_osaka,1
+31,27221,柏原市,大阪府,https://www.city.kashiwara.lg.jp/docs/2023060900040/,片山青少年運動広場 | 大阪府柏原市,facility,facility,792,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+32,07203,郡山市,福島県,https://www.city.koriyama.lg.jp/soshiki/44/50255.html,三穂田スポーツ広場 - 郡山市公式ウェブサイト,facility,facility,882,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_pdf_fukushima,1
+33,07203,郡山市,福島県,https://www.city.koriyama.lg.jp/soshiki/44/50241.html,多田野運動広場 - 郡山市公式ウェブサイト,facility,facility,931,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_pdf_fukushima,1
+34,46218,霧島市,鹿児島県,https://www.city-kirishima.jp/mizobe-kyouiku/kurashi/koen/mizobe/uwatoko.html,鹿児島県霧島市|上床公園,facility,event,1013,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+35,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/004/006/003/003/p038265.html,さいたま市/大谷口公園,facility,facility,1173,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+36,33100,岡山市,岡山県,https://www.city.okayama.jp/shisei/0000014896.html,神崎山公園競技場受付 | 岡山市,facility,facility,1198,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+37,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/shisupo/titioyaballeyball-photo.html,父親バレーボール大会・6人制ソフトバレーボール大会記録写真/鹿屋市,event,event,1243,2,7.0,"t_event,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+38,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/004/006/003/003/p033547.html,さいたま市/土呂公園,facility,facility,1344,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+39,27221,柏原市,大阪府,https://www.city.kashiwara.lg.jp/docs/2014041100030/,円明運動広場(ナイター利用可能期間 7月1日~11月30日) | 大阪府柏原市,facility,event,1382,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+40,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/004/006/003/003/p033549.html,さいたま市/岩槻城址公園,facility,facility,1411,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+41,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/004/006/003/003/p033548.html,さいたま市/秋葉の森総合公園,facility,facility,1429,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+42,46214,垂水市,鹿児島県,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/moshikomi.html,鹿児島県垂水市/中央運動公園の申込,facility,event,1438,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+43,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/moshikomi.html,鹿児島県垂水市/中央運動公園の申込,facility,event,1438,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+44,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/414/6641.html,岱明中央公園グラウンド|玉名市,facility,facility,1474,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+45,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/325/6641.html,岱明中央公園グラウンド|玉名市,facility,event,1510,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+46,46214,垂水市,鹿児島県,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/kirara.html,鹿児島県垂水市/中央運動公園キララドーム,facility,event,1585,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+47,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/kirara.html,鹿児島県垂水市/中央運動公園キララドーム,facility,event,1585,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+48,46214,垂水市,鹿児島県,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/osirase.html,鹿児島県垂水市/令和7年度社会体育施設に関するお知らせ,facility,event,1592,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+49,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/osirase.html,鹿児島県垂水市/令和7年度社会体育施設に関するお知らせ,facility,event,1592,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+50,46218,霧島市,鹿児島県,https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/chikubetsu.html,鹿児島県霧島市|スポーツ施設のご案内(地区別),facility,listing,1611,1,7.0,"t_facility,u_any,kind_ok,short_line,len_ok",weekly_ev_kagoshima,1
+51,46214,垂水市,鹿児島県,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/taikukan.html,鹿児島県垂水市/水之上・大野体育館の使用料,facility,event,1617,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+52,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/taikukan.html,鹿児島県垂水市/水之上・大野体育館の使用料,facility,event,1617,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+53,28203,明石市,兵庫県,https://www.city.akashi.lg.jp/faq/machizukuri/koen/index.html,よくある質問:公園/明石市,facility,facility,1734,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+54,46218,霧島市,鹿児島県,https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/shisetsubetsu.html,鹿児島県霧島市|スポーツ施設のご案内(施設別),facility,listing,1819,1,7.0,"t_facility,u_any,kind_ok,short_line,len_ok",weekly_ev_kagoshima,1
+55,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/414/6619.html,金栗記念広場(多目的運動広場)|玉名市,facility,event,1938,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+56,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/429/6619.html,金栗記念広場(多目的運動広場)|玉名市,facility,facility,1946,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+57,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/325/6619.html,金栗記念広場(多目的運動広場)|玉名市,facility,facility,1975,2,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+58,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/006/007/014/019/018/006/index.html,さいたま市/管理を行っている施設・選定結果,event,event,2150,1,7.0,"t_event,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+59,07203,郡山市,福島県,https://www.city.koriyama.lg.jp/soshiki/44/57535.html,日和田スポーツ広場 - 郡山市公式ウェブサイト,facility,facility,2470,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_pdf_fukushima,1
+60,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/anzen-anshin/kurashi/anzen/oshirase/syouwamura.html,取手市/群馬県昭和村施設の優待が受けられます,facility,event,2609,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+61,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/004/006/003/003/p033552.html,さいたま市/岩槻文化公園,facility,facility,3157,1,7.0,"t_facility,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+62,31302,岩美町,鳥取県,https://www.iwami.gr.jp/item/12176.htm,第37回浦富海岸健康マラソン大会【結果】|岩美町公式サイト,event,event,3565,1,7.0,"t_event,kind_ok,role_ok,short_line,len_ok",weekly_ev_tottori,1
+63,31302,岩美町,鳥取県,https://www.iwami.gr.jp/item/12180.htm,第37回浦富海岸健康マラソン大会【Web完走証】|岩美町公式サイト,event,event,3594,1,7.0,"t_event,kind_ok,role_ok,short_line,len_ok",weekly_ev_tottori,1
+64,31302,岩美町,鳥取県,https://www.iwami.gr.jp/item/13713.htm,第40回浦富海岸健康マラソン大会【結果】|岩美町公式サイト,event,event,3658,1,7.0,"t_event,kind_ok,role_ok,short_line,len_ok",weekly_ev_tottori,1
+65,23216,常滑市,愛知県,https://kowaki-park.com/index.html,小脇公園|常滑市の体験型自然公園・海のみえるふるさと体験農園,facility,external,4057,1,7.0,"t_facility,t_event,u_any,kind_ok,external,short_line",weekly_pdf_aichi,1
+66,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/taikukan.html,体育館/鹿屋市,facility,event,4453,1,7.0,"t_facility,u_any,kind_ok,role_ok,short_line",weekly_ev_kagoshima,1
+67,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/mizutomidori/shisetsu/ichiran1.html,取手市/取手小学校、取手東小学校の学区内の公園,facility,facility,4613,1,7.0,"t_facility,u_any,kind_ok,role_ok,short_line",weekly_pdf_ibaraki,1
+68,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/kouhou/sonota/aki.html,かのや【冬】イベント情報/鹿屋市,event,event,9396,1,7.0,"t_event,kind_ok,role_ok,short_line,table_line",weekly_ev_kagoshima,1
+69,27381,太子町,大阪府,http://www.town.taishi.osaka.jp/shisetsuguide/index.html,施設案内/大阪府太子町,facility,listing,200,1,6.0,"t_facility,u_any,kind_ok,short_line",weekly_ev_osaka,1
+70,11210,加須市,埼玉県,http://www.city.kazo.lg.jp/kanko_sports/sports/2/index.html,スポーツ施設/加須市,facility,listing,227,1,6.0,"t_facility,u_any,kind_ok,short_line",weekly_ev_saitama,1
+71,11210,加須市,埼玉県,http://www.city.kazo.lg.jp/iryo_hukushi/sports/2/index.html,スポーツ施設/加須市,facility,listing,239,1,6.0,"t_facility,u_any,kind_ok,short_line",weekly_ev_saitama,1
+72,10204,伊勢崎市,群馬県,http://www.city.isesaki.lg.jp/kanko_bunka_sports/sports/sportsshisetsu_yagaikatsudoshisetsu/index.html,スポーツ施設・野外活動施設/伊勢崎市,facility,listing,254,1,6.0,"t_facility,u_any,kind_ok,short_line",weekly_ev_gunma,1
+73,33100,岡山市,岡山県,https://www.city.okayama.jp/life/0000041455.html,藤田都スポーツ広場 | 岡山市,facility,facility,269,2,6.0,"t_facility,kind_ok,role_ok,short_line",weekly_ev_okayama,1
+74,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/2026082800022/,笠松町レクリエーションフェスティバル 開催 | 笠松町 笠松町 KASAMATSU,event,event,450,1,6.0,"t_event,kind_ok,role_ok,len_ok",weekly_ev_gifu,1
+75,05434,美郷町,秋田県,https://www.town.misato.akita.jp/archive/contents-2613/,美郷町屋内スポーツ館 | 秋田県美郷町,other,event,606,2,6.0,"t_facility,role_ok,short_line,len_ok",weekly_ev_akita,1
+76,01205,室蘭市,北海道,https://www.city.muroran.lg.jp/life/?content=619,室蘭岳山麓総合公園(だんパラ公園)|公園一覧|室蘭市,facility,event,829,1,6.0,"t_facility,kind_ok,role_ok,len_ok",weekly_ev_hokkaido,1
+77,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/002/001/014/002/index.html,さいたま市/健康づくりに関する情報,other,event,1078,2,6.0,"t_event,role_ok,short_line,len_ok",weekly_ev_saitama,1
+78,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/414/5603.html,桃田運動公園|玉名市,facility,event,1535,1,6.0,"t_facility,kind_ok,role_ok,len_ok",weekly_ev_kumamoto,1
+79,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/429/5603.html,桃田運動公園|玉名市,facility,event,1552,1,6.0,"t_facility,kind_ok,role_ok,len_ok",weekly_ev_kumamoto,1
+80,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/aview/325/5603.html,桃田運動公園|玉名市,facility,event,1571,1,6.0,"t_facility,kind_ok,role_ok,len_ok",weekly_ev_kumamoto,1
+81,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hukazu.html,深津スポーツクラブ21|西宮市ホームページ,organization,event,1769,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+82,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kamikoshien.html,スポーツクラブ21上甲子園|西宮市ホームページ,organization,event,1815,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+83,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/komatsu.html,スポーツクラブ21こまつ|西宮市ホームページ,organization,event,1840,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+84,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hamawaki.html,スポーツクラブ21浜脇|西宮市ホームページ,organization,event,1842,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+85,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawaragi.html,瓦木スポーツクラブ21|西宮市ホームページ,organization,event,1859,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+86,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/danjonishi.html,スポーツクラブ21段上西|西宮市ホームページ,organization,event,1861,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+87,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/yasui.html,スポーツクラブ21安井|西宮市ホームページ,organization,event,1899,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+88,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/hinokuchi.html,樋ノ口スポーツクラブ21|西宮市ホームページ,organization,event,2006,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+89,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/koto.html,スポーツクラブ21甲東|西宮市ホームページ,organization,event,2020,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+90,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/taisha.html,スポーツクラブ21大社|西宮市ホームページ,organization,event,2246,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+91,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/naruokita.html,スポーツクラブ21鳴尾北|西宮市ホームページ,organization,event,2257,2,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+92,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/kawarabe.html,スポーツクラブ21瓦林|西宮市ホームページ,organization,event,2579,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+93,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/danjo.html,スポーツクラブ21段上|西宮市ホームページ,organization,event,2890,1,6.0,"t_org,u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+94,24215,志摩市,三重県,https://www.shima.mctv.ne.jp/~hsc/riyou.html,NPO法人浜島スポーツクラブ―浜島B&G海洋センターと浜島ふるさと公園のご利用について NPO法人浜島スポーツクラブは志摩市浜島町を拠点に活動する総合型地域スポーツクラブです。,organization,external,4064,1,6.0,"t_facility,t_org,kind_ok,external,short_line",weekly_pdf_mie,1
+95,46214,垂水市,鹿児島県,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/shiyoryo.html,鹿児島県垂水市/中央運動公園使用料,facility,event,4080,1,6.0,"t_facility,kind_ok,role_ok,short_line",weekly_ev_kagoshima,1
+96,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/shiyoryo.html,鹿児島県垂水市/中央運動公園使用料,facility,event,4080,1,6.0,"t_facility,kind_ok,role_ok,short_line",weekly_ev_kagoshima,1
+97,31302,岩美町,鳥取県,https://www.iwami.gr.jp/item/14031.htm,第41回浦富海岸健康マラソン大会【結果】|岩美町公式サイト,event,event,5473,1,6.0,"t_event,kind_ok,role_ok,short_line",weekly_ev_tottori,1
+98,11214,春日部市,埼玉県,https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3401.html,金崎グラウンド/春日部市公式ホームページ,facility,facility,450,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+99,11214,春日部市,埼玉県,https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9715.html,谷原中西側グラウンド/春日部市公式ホームページ,facility,facility,539,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+100,11214,春日部市,埼玉県,https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3418.html,谷原中西側グラウンド/春日部市公式ホームページ,facility,facility,539,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+101,11214,春日部市,埼玉県,https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9701.html,中野グラウンド/春日部市公式ホームページ,facility,facility,545,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+102,11214,春日部市,埼玉県,https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3404.html,中野グラウンド/春日部市公式ホームページ,facility,facility,545,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+103,11214,春日部市,埼玉県,https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9699.html,旧谷原中学校多目的グラウンド/春日部市公式ホームページ,facility,facility,576,2,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+104,11214,春日部市,埼玉県,https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3402.html,旧谷原中学校多目的グラウンド/春日部市公式ホームページ,facility,facility,576,2,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+105,11301,伊奈町,埼玉県,https://www.town.saitama-ina.lg.jp/0000001933.html,丸山スポーツ広場 | バラのまち埼玉県伊奈町公式ホームページ Ina Town Official Web site,facility,event,737,2,5.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_saitama,1
+106,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/tamokuteki/shiose.html,塩瀬中央公園多目的広場|西宮市ホームページ,facility,facility,831,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+107,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/tamokuteki/nishinomiyahama.html,西宮浜総合公園北多目的広場|西宮市ホームページ,facility,event,872,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+108,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/tamokuteki/hamakaihin.html,甲子園浜海浜公園多目的広場|西宮市ホームページ,facility,facility,878,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+109,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/sports_gyouji/,スポーツ行事 | 笠松町 笠松町 KASAMATSU,event,event,900,2,5.0,"u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_gifu,1
+110,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/baseball/bunkanunndouzyou.html,中央体育館分館・運動場|西宮市ホームページ,facility,facility,914,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+111,46218,霧島市,鹿児島県,https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/chikubetsu/mizobe/kyudojo.html,鹿児島県霧島市|溝辺弓道場,facility,facility,1218,1,5.0,"u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+112,11215,狭山市,埼玉県,https://www.seibu-green.co.jp/sayamapark/parks/horikane-kamiakasaka.html,堀兼・上赤坂公園|公園紹介|狭山市都市公園 堀兼・上赤坂公園/新狭山公園/狭山台中央公園/上奥富運動公園/鵜ノ木運動公園,facility,external,1263,1,5.0,"t_facility,u_any,kind_ok,external,short_line,len_ok",weekly_pdf_saitama,1
+113,25212,高島市,滋賀県,https://shiga-imazu.com/park,今津総合運動公園 | 高島市今津総合運動公園,facility,external,1285,2,5.0,"t_facility,u_any,kind_ok,external,short_line,len_ok",weekly_pdf_shiga,1
+114,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/baseball/centerground.html,中央多目的グラウンド|西宮市ホームページ,facility,facility,1362,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+115,13214,国分寺市,東京都,https://www.kokubunji-sports.net/,国分寺市体育施設 | 国分寺市体育施設スポNAVI,facility,external,1400,1,5.0,"t_facility,u_any,kind_ok,external,short_line,len_ok",weekly_pdf_tokyo,1
+116,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/baseball/yamagutityouhunasaka.html,山口町船坂多目的グラウンド|西宮市ホームページ,facility,facility,1457,2,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+117,27205,吹田市,大阪府,https://playground.suita-shisetsu.com,吹田市立総合運動場,facility,external,1545,2,5.0,"t_facility,u_any,kind_ok,external,short_line,len_ok",weekly_pdf_osaka,1
+118,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/kyogijo/rikujo.html,陸上競技場|西宮市ホームページ,facility,facility,1640,1,5.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+119,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/kyudo.html,弓道場/鹿屋市,facility,event,1646,1,5.0,"u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+120,11100,さいたま市,埼玉県,https://www.oomiyataiikukan-shinkosports.com/複製-キッズスポーツパーク,屋外施設 | さいたま市大宮体育館 Google Translate,facility,external,1668,2,5.0,"t_facility,u_any,kind_ok,external,short_line,len_ok",weekly_pdf_saitama,1
+121,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/monkahyosho.html,取手市/取手市のスポーツ推進委員が文部科学大臣表彰を受けました,organization,facility,1805,2,5.0,"u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+122,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/marin_festa.html,かのやマリンフェスタ/鹿屋市,event,event,1902,2,5.0,"u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+123,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/tennis.html,テニス場/鹿屋市,facility,event,2042,1,5.0,"u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+124,46203,鹿屋市,鹿児島県,https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/pool.html,プール/鹿屋市,facility,event,2790,1,5.0,"u_any,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+125,28204,西宮市,兵庫県,https://www.nishi.or.jp/bunka/sportkatsudo/sportsclub21/higashiyamadai.html,スポーツクラブ21東山台|西宮市ホームページ,organization,event,2958,1,5.0,"t_org,u_any,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_hyogo,1
+126,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/hisho/shise/gaiyo/soshiki/nenmatsunenshi.html,鹿児島県垂水市/年末年始の市営施設などの休業・休館日について,facility,event,3865,1,5.0,"kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_kagoshima,1
+127,10345,吉岡町,群馬県,https://www.yoshioka-taikyo.jp/,吉岡町スポーツ協会,organization,external,640,1,4.0,"t_org,kind_ok,external,short_line,len_ok",weekly_pdf_gunma,1
+128,14100,横浜市,神奈川県,https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/index.html,スポーツ 横浜市青葉区,other,event,718,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+129,33100,岡山市,岡山県,https://www.city.okayama.jp/life/category/18-2-2-2-0-0-0-0-0-0.html,サッカー場 | 岡山市,facility,facility,771,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+130,06210,天童市,山形県,https://www.city.tendo.yamagata.jp/lifeinfo/sports/index.html,山形県天童市/スポーツ・文化,other,facility,932,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_yamagata,1
+131,33100,岡山市,岡山県,https://www.city.okayama.jp/shisei/0000011752.html,山上エコ交流館 | 岡山市,event,event,973,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+132,02208,むつ市,青森県,https://mutsu-taikyo.jp/,トップページ - むつ市スポーツ協会,organization,external,1011,2,4.0,"t_org,kind_ok,external,short_line,len_ok",weekly_pdf_aomori,1
+133,31302,岩美町,鳥取県,https://www.iwami.gr.jp/3125.htm,施設|岩美町公式サイト,facility,event,1033,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_tottori,1
+134,28585,香美町,兵庫県,https://www.town.mikata-kami.lg.jp/soshiki/shogaigakushu/2/2/581.html,広井多目的山村広場/香美町ホームページ,facility,facility,1097,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+135,11342,嵐山町,埼玉県,https://www.town.ranzan.saitama.jp/0000003425.html,嵐山町スポーツ協会をご紹介します | 嵐山町(らんざんまち)ホームページ,organization,event,1099,1,4.0,"t_org,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+136,20212,大町市,長野県,https://www.city.omachi.nagano.jp/shiminkatsudo/sports/kyoshitsu/yhv2gp4ifcn52tkkxmua2rwt,大北スポーツ競技会 | 大町市公式サイト,other,facility,1107,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_nagano,1
+137,14213,大和市,神奈川県,https://www.city.yamato.lg.jp/gyosei/bunka_sports/sports/17502.html,スポーツ×ライフ課 各種申請書等ダウンロードページ/大和市,other,event,1115,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+138,14213,大和市,神奈川県,https://www.city.yamato.lg.jp/gyosei/soshik/10/sports/4823.html,スポーツ×ライフ課 各種申請書等ダウンロードページ/大和市,other,facility,1115,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+139,23228,岩倉市,愛知県,https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_21.html,秘書人事課 | 令和3年のイベント | 岩倉市,event,event,1126,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+140,13223,武蔵村山市,東京都,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1005584.html,地区ふれあいスポレク大会|武蔵村山市 公式ホームページ,event,event,1132,2,4.0,"t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_tokyo,1
+141,30203,橋本市,和歌山県,https://www.city.hashimoto.lg.jp/guide/kyoikuiinkai/syougaku/sports/hashimotoshisupotushou/1475808210350.html,平成27年スポーツ賞/橋本市,other,facility,1135,2,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_wakayama,1
+142,27216,河内長野市,大阪府,https://www.city.kawachinagano.lg.jp/map/taisisougouunndoujyou.html,大師総合運動場 - 河内長野市ホームページ,facility,facility,1145,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_pdf_osaka,1
+143,10208,渋川市,群馬県,https://shibukawa-foundation.or.jp/2020/06/facility007/.html,愛宕山ふるさと公園 – 渋川市まちづくり財団,facility,external,1149,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_gunma,1
+144,11464,杉戸町,埼玉県,https://www.town.sugito.lg.jp/site/kyouiku/22179.html,【中止】スポーツフェスティバル2025開催!(10月12日 日曜日)(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ,organization,event,1158,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+145,46221,志布志市,鹿児島県,https://www.city.shibushi.lg.jp/soshiki/list5-2.html,イベント・募集 - 志布志市公式ホームページ,event,event,1168,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+146,45202,都城市,宮崎県,https://www.city.miyakonojo.miyazaki.jp/soshiki/57/2751.html,霧島酒造スポーツランド都城(山之口運動公園)を紹介します - 宮崎県都城市ホームページ,facility,facility,1169,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_miyazaki,1
+147,23212,安城市,愛知県,https://www.city.anjo.aichi.jp/tanoshimu/sports/newsports/newsports.html,安城市/ニュースポーツの紹介,other,facility,1170,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_aichi,1
+148,34369,北広島町,広島県,https://www.town.kitahiroshima.lg.jp/soshiki/17/13913.html,大朝地域支部対抗球技大会2019 - 北広島町ホームページ,event,event,1189,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+149,46214,垂水市,鹿児島県,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/sannsui.html,鹿児島県垂水市/たるみずスポーツランド散水作業,facility,event,1202,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+150,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/sannsui.html,鹿児島県垂水市/たるみずスポーツランド散水作業,facility,event,1202,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+151,46221,志布志市,鹿児島県,https://www.city.shibushi.lg.jp/soshiki/list5-1.html,イベント・募集 - 志布志市公式ホームページ,event,event,1212,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+152,12229,袖ケ浦市,千葉県,https://www.city.sodegaura.lg.jp/soshiki/hiraoka-koryusenta/bunkasports20231104.html,第16回平岡公民館文化・スポーツまつりを開催しました - 袖ケ浦市公式ホームページ(平岡交流センター),event,event,1214,2,4.0,"t_event,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_chiba,1
+153,14100,横浜市,神奈川県,https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/20141030173058.html,青葉スポーツプラザ 横浜市青葉区,other,event,1218,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+154,29203,大和郡山市,奈良県,https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/5981.html,生涯スポーツのご案内/大和郡山市,other,facility,1228,2,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_nara,1
+155,43444,甲佐町,熊本県,https://www.town.kosa.lg.jp/q/aview/125/5482.html,「緑川流域アウトドア施設」パンフレット&動画について|甲佐町,facility,facility,1229,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+156,27207,高槻市,大阪府,https://www.city.takatsuki.osaka.jp/soshiki/61/4486.html,青少年運動広場・青少年運動広場夜間照明 - 高槻市ホームページ(スポーツ振興課),facility,event,1233,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+157,24202,四日市市,三重県,http://mie-sansan.jp/,NPO法人総合型地域スポーツクラブさんさん,organization,external,1239,1,4.0,"t_org,kind_ok,external,short_line,len_ok",weekly_pdf_mie,1
+158,24202,四日市市,三重県,https://mie-sansan.jp/,NPO法人総合型地域スポーツクラブさんさん,organization,external,1239,1,4.0,"t_org,kind_ok,external,short_line,len_ok",weekly_pdf_mie,1
+159,13206,府中市,東京都,https://www.city.fuchu.tokyo.jp/shisetu/supotu/sonota/kitatama.html,小柳町運動広場 東京都府中市ホームページ,facility,facility,1244,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+160,24207,鈴鹿市,三重県,https://www.city.suzuka.lg.jp/bunka/sports/1003321.html,ニュースポーツ用具の貸し出し|鈴鹿市公式ウェブサイト,other,event,1255,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_mie,1
+161,07214,本宮市,福島県,https://www.city.motomiya.lg.jp/life/3/13/55/,行事・イベント・講座等 - 本宮市公式ホームページ,event,event,1264,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukushima,1
+162,26210,八幡市,京都府,https://www.city.yawata.kyoto.jp/0000000432.html,スポーツの達人、八幡市スポーツ推進委員 | 八幡市役所,organization,event,1268,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+163,02412,おいらせ町,青森県,https://www.town.oirase.aomori.jp/soshiki/2220/supokyou.html,おいらせ町スポーツ協会加盟協会 - おいらせ町ホームページ,organization,event,1269,1,4.0,"t_org,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aomori,1
+164,33681,吉備中央町,岡山県,https://www.town.kibichuo.lg.jp/soshiki/list5-1.html,募集情報 - 吉備中央町ホームページ,event,event,1270,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+165,14100,横浜市,神奈川県,https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/sinisikawa.html,新石川スポーツ会館 横浜市青葉区,other,event,1273,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+166,12205,館山市,千葉県,https://www.city.tateyama.chiba.jp/sports/page100740.html,令和7年度 スポーツ年表 | 館山市役所,other,event,1277,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_chiba,1
+167,23214,蒲郡市,愛知県,https://www.city.gamagori.lg.jp/site/kaiyou/,海陽多目的広場 - 愛知県蒲郡市公式ホームページ,facility,event,1278,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+168,41203,鳥栖市,佐賀県,https://www.city.tosu.lg.jp/soshiki/12/28291.html,鳥栖市ホームページ - 鳥栖市スポーツ協会,organization,event,1283,1,4.0,"t_org,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saga,1
+169,40205,飯塚市,福岡県,https://www.city.iizuka.lg.jp/soshiki/34/2957.html,令和8年度あおぞらウォーキングのご案内 - 飯塚市(健幸保健課),other,event,1291,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_fukuoka,1
+170,43444,甲佐町,熊本県,https://www.town.kosa.lg.jp/q/aview/125/6336.html,古民家交流拠点施設(「宿屋kugurido」・「trattoria San Vito」)|甲佐町,facility,event,1294,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+171,13119,板橋区,東京都,https://www.city.itabashi.tokyo.jp/bunka/1066959/1067005/1067014/1067021.html,陸上競技場|板橋区公式ホームページ,facility,event,1295,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+172,14100,横浜市,神奈川県,https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/marinos30.html,青葉区制30周年記念横浜F・マリノスのサッカー試合観戦招待企画 横浜市青葉区,other,event,1298,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+173,11202,熊谷市,埼玉県,https://www.city.kumagaya.lg.jp/shisei/shisetsu/1003437/1008956/1003456.html,利根川総合運動公園|熊谷市ホームページ,facility,event,1299,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_saitama,1
+174,44211,宇佐市,大分県,https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/2_1/23975.html,宇佐市スポーツ施設の目的外使用に関する要綱を制定しました/宇佐市,facility,facility,1299,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_oita,1
+175,11239,坂戸市,埼玉県,https://www.city.sakado.lg.jp/soshiki/49/56617.html,坂戸市都市公園等運動施設利用案内 - 坂戸市ホームページ,facility,listing,1306,1,4.0,"t_facility,negative,kind_ok,short_line,table_line,len_ok",weekly_ev_saitama,1
+176,22226,牧之原市,静岡県,https://www.city.makinohara.shizuoka.jp/soshiki/26/2001.html,小堤山公園 - 牧之原市ホームページ,facility,event,1307,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+177,38401,松前町,愛媛県,https://www.town.masaki.ehime.jp/soshiki/list7-1.html,新着情報(イベント・募集) - 松前町公式ホームページ|四国・愛媛 まさき,event,event,1310,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ehime,1
+178,11464,杉戸町,埼玉県,https://www.town.sugito.lg.jp/site/kyouiku/14268.html,第51回スポーツ大会(体協祭)(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ,organization,event,1315,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+179,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/kyogijo/noto.html,能登運動場|西宮市ホームページ,facility,facility,1318,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_hyogo,1
+180,08236,小美玉市,茨城県,https://www.city.omitama.lg.jp/0144/info-0000001453-0.html,スポーツ協会 | 小美玉市公式ホームページ,organization,event,1325,1,4.0,"t_org,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+181,44209,豊後高田市,大分県,https://www.city.bungotakada.oita.jp/site/dekigoto/20493.html,豊後高田よっちょくれ祭りが今年も盛大に開催されました! - 今日の出来事 - 豊後高田市ホームページ,event,event,1335,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_oita,1
+182,08201,水戸市,茨城県,https://www.city.mito.lg.jp/site/spo-jyo/77776.html,水戸市スポーツ協会 - スポーツ情報サイト - 水戸市ホームページ,organization,event,1343,1,4.0,"t_org,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_ibaraki,1
+183,14382,箱根町,神奈川県,https://www.town.hakone.kanagawa.jp/www/contents/1776995674625/index.html,はこね健康ポイント対象事業 | 箱根町,other,event,1349,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_kanagawa,1
+184,28215,三木市,兵庫県,https://www.city.miki.lg.jp/soshiki/38/8445.html,三木市有料スポーツ施設について - 三木市ホームページ,facility,facility,1359,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_pdf_hyogo,1
+185,25210,野洲市,滋賀県,https://yasu-bs.jp/bg-center/,中主B&G海洋センター – 野洲市 │ 文化・スポーツ施設,facility,external,1368,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_shiga,1
+186,07521,三春町,福島県,https://www.town.miharu.fukushima.jp/soshiki/12/taiikusisetubihinn.html,体育施設備品について | 三春町公式ホームページ【福島県三春町】Miharu Town,facility,listing,1376,2,4.0,"t_facility,negative,kind_ok,short_line,table_line,len_ok",weekly_ev_fukushima,1
+187,23207,豊川市,愛知県,https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/4/227.html,ニュースポーツ/豊川市,other,facility,1377,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_aichi,1
+188,23207,豊川市,愛知県,https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/4/11579.html,ニュースポーツ/豊川市,other,facility,1379,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_aichi,1
+189,08230,かすみがうら市,茨城県,https://www.city.kasumigaura.lg.jp/page/page000588.html,第1常陸野公園・千代田B&G海洋センター | かすみがうら市公式ホームページ かすみがうら市ホームページ,facility,facility,1382,1,4.0,"t_facility,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_ibaraki,1
+190,14203,平塚市,神奈川県,https://www.city.hiratsuka.kanagawa.jp/sport/page-c_03337.html,スポーツ課貸し出し用具一覧 | 平塚市,other,facility,1387,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+191,34207,福山市,広島県,https://www.city.fukuyama.hiroshima.jp/site/sports/318920.html,ニュースポーツ紹介 - 福山市ホームページ,other,facility,1392,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_pdf_hiroshima,1
+192,28100,神戸市,兵庫県,https://www.katc98.com/common/activities,活動内容|神戸アスリートタウンクラブ,organization,external,1407,1,4.0,"t_org,kind_ok,external,short_line,len_ok",weekly_pdf_hyogo,1
+193,15216,糸魚川市,新潟県,https://www.city.itoigawa.lg.jp/page/2348.html,糸魚川市内体育施設の案内 - 糸魚川市ホームページ(スポーツ振興係),facility,listing,1409,2,4.0,"t_facility,negative,kind_ok,short_line,table_line,len_ok",weekly_ev_niigata,1
+194,08201,水戸市,茨城県,https://www.city.mito.lg.jp/page/3976.html,水戸市のスポーツ施設一覧(体育施設整備課) - 水戸市ホームページ,facility,facility,1409,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+195,10448,昭和村,群馬県,https://www.vill.showa.gunma.jp/kurashi/kyouiku/sports/2017-0228-1823-29.html,スポーツ施設の貸出|教育・文化・スポーツ |群馬県昭和村公式ホームページ,facility,listing,1412,1,4.0,"t_facility,u_any,negative,kind_ok,short_line,len_ok",weekly_ev_gunma,1
+196,04203,塩竈市,宮城県,https://www.city.shiogama.miyagi.jp/soshiki/38/32292.html,塩竈市総合体育大会(令和7年度) - 「海と社のまち」塩竈市公式ホームページ,event,event,1420,2,4.0,"t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_miyagi,1
+197,11464,杉戸町,埼玉県,https://www.town.sugito.lg.jp/site/kyouiku/1376.html,【中央地区】国体記念運動広場(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ,organization,event,1425,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+198,28220,加西市,兵庫県,https://www.city.kasai.hyogo.jp/soshiki/5/54015.html,第59回加西市民スポーツ大会 - 加西市ホームページ,event,event,1426,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+199,04203,塩竈市,宮城県,https://www.city.shiogama.miyagi.jp/soshiki/38/39108.html,塩竈市総合体育大会(令和8年度) - 「海と社のまち」塩竈市公式ホームページ,event,event,1431,2,4.0,"t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_miyagi,1
+200,40221,太宰府市,福岡県,https://www.city.dazaifu.lg.jp/soshiki/31/1932.html,太宰府少年スポーツ公園 - 福岡県太宰府市公式ホームページ,facility,facility,1433,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+201,40203,久留米市,福岡県,https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3070paraspo/2023-0113-1020-282.html,久留米市:パラスポーツ備品の紹介,other,event,1435,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+202,07521,三春町,福島県,https://www.town.miharu.fukushima.jp/soshiki/12/newsport.html,ニュースポーツについて | 三春町公式ホームページ【福島県三春町】Miharu Town,other,facility,1444,2,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_fukushima,1
+203,12205,館山市,千葉県,https://www.city.tateyama.chiba.jp/sports/page100630.html,令和5年度 館山市スポーツ年表 | 館山市役所,other,event,1449,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_chiba,1
+204,46218,霧島市,鹿児島県,https://www.city-kirishima.jp/hisyokouhou/shisetsu/sports/index.html,鹿児島県霧島市|スポーツ,facility,listing,1452,1,4.0,"u_any,kind_ok,short_line,len_ok",weekly_ev_kagoshima,1
+205,29209,生駒市,奈良県,https://www.city.ikoma.lg.jp/0000036815.html,いこまスポーツの日を開催します | 生駒市公式ホームページ,event,event,1453,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_nara,1
+206,27216,河内長野市,大阪府,https://www.city.kawachinagano.lg.jp/map/simozatosougouunndoujyou.html,下里総合運動場 - 河内長野市ホームページ,facility,event,1461,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+207,22225,伊豆の国市,静岡県,https://www.city.izunokuni.shizuoka.jp/syakyo/newsport2022.html,伊豆の国市/ニュースポーツ,other,facility,1467,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+208,14215,海老名市,神奈川県,https://www.city.ebina.kanagawa.jp/guide/bunka/taikai/1003682.html,スポーツ用具の貸出について|海老名市公式ウェブサイト,other,event,1473,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+209,34212,東広島市,広島県,https://www.rikuchi.co.jp/fukutomi/fukutomi.html,福富多目的グラウンド,facility,external,1474,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_hiroshima,1
+210,35206,防府市,山口県,http://hofu-spc.com/,ダイキョーニシカワ スクエア ソルトアリーナ、トレーニング室、武道館、陸上競技場、野球場、人工芝多目的グラウンド、運動広場、市民プール、向島運動公園(テニスコート、多目的広場),facility,external,1475,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_yamaguchi,1
+211,46204,枕崎市,鹿児島県,https://www.city.makurazaki.lg.jp/soshiki/bunka/26609.html,枕崎市スポーツ協会 - 枕崎市ホームページ,organization,event,1483,1,4.0,"t_org,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+212,45201,宮崎市,宮崎県,https://www.city.miyazaki.miyazaki.jp/culture/facilities/89165.html,このはなの湯 (宮崎市自然休養村センター) - 宮崎市 [Miyazaki City],facility,event,1486,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_miyazaki,1
+213,47211,沖縄市,沖縄県,https://www.city.okinawa.okinawa.jp/k030/sportsbunka/sports/sportssuishin/168.html,社会体育用品の貸出しについて | 沖縄市役所,other,event,1490,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_okinawa,1
+214,11383,神川町,埼玉県,https://www.town.kamikawa.saitama.jp/shisetsuannai/1439.html,文化・スポーツ施設/埼玉県神川町ホームページ,facility,listing,1492,1,4.0,"t_facility,u_any,negative,kind_ok,short_line,len_ok",weekly_ev_saitama,1
+215,22429,川根本町,静岡県,https://www.town.kawanehon.shizuoka.jp/kenko/3_1/2014.html,社会体育施設・健康増進施設/川根本町公式ホームページ,facility,event,1496,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+216,09210,大田原市,栃木県,https://www.city.ohtawara.tochigi.jp/docs/2013082773432/,須賀川地区公民館(黒羽農業構造改善センター) | 大田原市,facility,event,1499,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+217,41205,伊万里市,佐賀県,https://www.city.imari.lg.jp/6732.htm,年間行事案内/伊万里市,event,event,1501,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_saga,1
+218,11464,杉戸町,埼玉県,https://www.town.sugito.lg.jp/site/kyouiku/28370.html,スポーツフェスティバル2026!【10月11日 日曜日開催】(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ,organization,event,1510,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+219,28219,三田市,兵庫県,http://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/4985.html,グラウンド(高平ふるさと交流センター)/三田市ホームページ,facility,event,1519,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+220,28223,丹波市,兵庫県,https://tamba-spokyo.jp/?page_id=161,丹波市剣道連盟,organization,external,1524,1,4.0,"t_org,kind_ok,external,short_line,len_ok",weekly_pdf_hyogo,1
+221,22224,菊川市,静岡県,https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/sportsbihin201612.html,菊川市/スポーツ備品貸出,other,event,1526,2,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+222,46530,徳之島町,鹿児島県,http://www.tokunoshima-town.org/shakaikyoikuka/mylife.html,徳之島町/マイライフ・マイスポーツ運動,other,event,1536,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_kagoshima,1
+223,27229,四條畷市,大阪府,https://www.city.shijonawate.lg.jp/page/17-19115.html,北谷公園グラウンド利用案内 - 四條畷市ホームページ(建設管理課),facility,event,1541,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+224,27219,和泉市,大阪府,https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/hokuburegioncenter/1427347136272.html,和泉市北部リージョンセンター/和泉市,facility,facility,1549,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+225,06322,西川町,山形県,https://www.town.nishikawa.yamagata.jp/site/aibe/5230.html,スポーツ教室で頭と身体を動かそう! - 交流センターあいべ - 西川町ホームページ,event,event,1560,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_yamagata,1
+226,22206,三島市,静岡県,https://www.city.mishima.shizuoka.jp/page/2561.html,南二日町広場 - 三島市公式ホームページ(スポーツまちづくり課),facility,event,1569,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+227,39212,香美市,高知県,https://www.city.kami.lg.jp/map/stadium-02.html,秦山公園野球場(土佐山田スタジアム) - 香美市公式ホームページ,facility,facility,1589,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kochi,1
+228,11212,東松山市,埼玉県,https://www.city.higashimatsuyama.lg.jp/soshiki/56/43702.html,令和7年度スポーツイベント写真集 - 東松山市公式ホームページ,event,event,1591,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+229,07521,三春町,福島県,https://www.town.miharu.fukushima.jp/soshiki/12/taiikukyoukai.html,三春町体育協会 | 三春町公式ホームページ【福島県三春町】Miharu Town,organization,facility,1599,1,4.0,"t_org,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_fukushima,1
+230,08201,水戸市,茨城県,https://www.city.mito.lg.jp/site/spo-jyo/5957.html,体育祭市民競技大会 - スポーツ情報サイト - 水戸市ホームページ,event,event,1606,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+231,31302,岩美町,鳥取県,https://www.iwami.gr.jp/2704.htm,岩美町の主な教育関係施設|岩美町公式サイト,facility,event,1608,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_tottori,1
+232,26201,福知山市,京都府,https://www.city.fukuchiyama.lg.jp/soshiki/7/2025.html,三段池公園 - 福知山市オフィシャルホームページ,facility,event,1615,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+233,40230,糸島市,福岡県,https://www.city.itoshima.lg.jp/c006/index.html,加布里コミュニティセンター歌舞里,facility,facility,1626,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+234,46214,垂水市,鹿児島県,http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/suportsland.html,鹿児島県垂水市/たるみずスポーツランドにおける芝生養生等に伴う利用制限,facility,event,1634,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+235,46214,垂水市,鹿児島県,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/suportsland.html,鹿児島県垂水市/たるみずスポーツランドにおける芝生養生等に伴う利用制限,facility,event,1634,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+236,09301,上三川町,栃木県,https://www.town.kaminokawa.lg.jp/0344/info-0000000496-0.html,蓼沼親水公園 | 上三川町公式ホームページ|ORIGAMIのまち,facility,event,1643,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+237,12229,袖ケ浦市,千葉県,https://www.city.sodegaura.lg.jp/soshiki/syowa-koryusenta/r7shouwahureaikatsudouhoukoku.html,令和7年度昭和ふれあい教室の様子(市民会館) - 袖ケ浦市公式ホームページ(昭和交流センター),event,event,1658,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+238,26322,久御山町,京都府,https://www.town.kumiyama.lg.jp/0000000253.html,久御山まなび教室 | 久御山町ホームページ,event,event,1659,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+239,33210,新見市,岡山県,http://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/20.html,主な公共体育施設 | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ,facility,event,1664,1,4.0,"t_facility,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_okayama,1
+240,40221,太宰府市,福岡県,https://www.city.dazaifu.lg.jp/soshiki/31/2263.html,太宰府歴史スポーツ公園 - 福岡県太宰府市公式ホームページ,facility,facility,1678,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+241,28585,香美町,兵庫県,https://www.town.mikata-kami.lg.jp/soshiki/shogaigakushu/2/2/582.html,香美町小代健康公園/香美町ホームページ,facility,facility,1691,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+242,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/bunkakatsudo/shogaigakushu/sportsoshirase/index.html,取手市/「スポーツ」のお知らせ,other,event,1700,2,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+243,14218,綾瀬市,神奈川県,https://www.city.ayase.kanagawa.jp/soshiki/kodomokatesenta/iryo_kenko/2/143.html,あやせ健康カルタ/綾瀬市,other,event,1706,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_kanagawa,1
+244,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/shisetsu/koen/riyou-iji/bo-ruasobi.html,公園でのボール遊び 松山市公式ホームページ PCサイト,facility,facility,1711,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_ehime,1
+245,10202,高崎市,群馬県,https://www.city.takasaki.gunma.jp/page/2643.html,群馬地域のスポーツ大会 - 高崎市公式ホームページ(群馬支所),event,event,1719,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+246,13211,小平市,東京都,https://www.city.kodaira.tokyo.jp/kurashi/130/130979.html,全国健康福祉祭東京大会 ねんりんピックchoju東京2028|東京都小平市公式ホームページ,event,event,1770,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+247,09203,栃木市,栃木県,https://www.city.tochigi.lg.jp/site/culture/61573.html,ニュースポーツ用具貸出しのご案内 - 栃木市ホームページ,other,event,1773,2,4.0,"t_event,negative,role_ok,short_line,table_line,len_ok",weekly_ev_tochigi,1
+248,04362,山元町,宮城県,https://www.town.yamamoto.miyagi.jp/soshiki/20/29350.html,山元町町民グラウンドのご案内 - 山元町ホームページ,facility,event,1777,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_miyagi,1
+249,12221,八千代市,千葉県,https://www.city.yachiyo.lg.jp/soshiki/46/4051.html,八千代総合運動公園多目的広場 - 八千代市公式ホームページ,facility,facility,1792,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_pdf_chiba,1
+250,43100,熊本市,熊本県,https://www.city.kumamoto.jp/kiji00348308/index.html,令和8年度(2026年度)熊本市民スポーツフェスタについて / 熊本市公式サイト,event,event,1794,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+251,08220,つくば市,茨城県,https://tsukuba-wp.com/facility/,つくばウェルネスパーク » 施設 施設案内,facility,external,1795,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_ibaraki,1
+252,34309,坂町,広島県,https://www.town.saka.lg.jp/2023/09/26/%e3%83%ad%e3%82%b8%e3%82%b3%e3%83%a0%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%ef%bc%88%e5%8c%97%e6%96%b0%e5%9c%b0%e8%8a%9d%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%ef%bc%89/,ロジコムグラウンド(芝グラウンド) – 広島県 坂町役場 ホームページ,facility,event,1816,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+253,05210,由利本荘市,秋田県,https://www.city.yurihonjo.lg.jp/1001503/1002095/1002108/1003651.html,ナイスアリーナ(由利本荘アリーナ)の概要|由利本荘市公式ウェブサイト,facility,event,1836,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+254,09301,上三川町,栃木県,https://www.town.kaminokawa.lg.jp/0311/info-0000002989-0.html,スポーツ教室 | 上三川町公式ホームページ|ORIGAMIのまち,event,event,1838,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+255,22100,静岡市,静岡県,http://www.sanko-shizuoka.jp/,有度山総合公園運動施設 城北運動場 清水長崎新田スポーツ広場 -,facility,external,1851,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_shizuoka,1
+256,11349,ときがわ町,埼玉県,https://www.town.tokigawa.lg.jp/Info/2778,- 埼玉県ときがわ町 -ときがわスポーツフェスタ2026について - 埼玉県ときがわ町 -,event,event,1855,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+257,08233,行方市,茨城県,https://www.city.namegata.ibaraki.jp/sports/sports-asoundou/page008580.html,麻生運動場 | 行方市スポーツ推進室 | 行方市公式ホームページ 行方市生涯学習課 スポーツ推進室ホームページ,facility,listing,1865,1,4.0,"t_facility,u_any,negative,kind_ok,short_line,len_ok",weekly_ev_ibaraki,1
+258,22208,伊東市,静岡県,http://itokousya.sun.bindcloud.jp/class.html,教室|(公財)伊東市振興公社,event,external,1872,1,4.0,"t_event,kind_ok,external,short_line,len_ok",weekly_pdf_shizuoka,1
+259,12229,袖ケ浦市,千葉県,https://www.city.sodegaura.lg.jp/soshiki/toshi/doumekikouen.html,百目木(どうめき)公園 芝生の広場でスポーツを - 袖ケ浦市公式ホームページ(都市整備課),facility,event,1876,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_chiba,1
+260,13303,瑞穂町,東京都,https://www.town.mizuho.tokyo.jp/kyoikuiinkai/about/007/002/p010906.html,ビューパーク競技場 | 瑞穂町ホームページ,facility,facility,1896,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_pdf_tokyo,1
+261,08217,取手市,茨城県,http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/r8kendou.html,取手市/取手一高女子剣道部がインターハイに出場します,other,facility,1899,2,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+262,10202,高崎市,群馬県,https://www.city.takasaki.gunma.jp/page/2642.html,群馬地域のスポーツ教室 - 高崎市公式ホームページ(群馬支所),event,event,1903,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+263,34204,三原市,広島県,https://www.city.mihara.hiroshima.jp/site/kyouiku/162591.html,第18回三原市民体育大会を開催します! - 三原市ホームページ,event,event,1912,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+264,03211,釜石市,岩手県,https://www.city.kamaishi.iwate.jp/docs/2014070400040/,事業の紹介(鵜住居地区生活応援センター【鵜住居公民館】) | 釜石市,facility,event,1925,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_iwate,1
+265,09203,栃木市,栃木県,https://www.city.tochigi.lg.jp/site/culture/83086.html,ニュースポーツ用具貸出しのご案内 - 栃木市ホームページ,other,event,1930,2,4.0,"t_event,negative,role_ok,short_line,table_line,len_ok",weekly_ev_tochigi,1
+266,11228,志木市,埼玉県,https://www.city.shiki.lg.jp/soshiki/46/2570.html,学校施設開放事業について - ずっと住み続けたいまち 志木,facility,facility,1932,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+267,28381,稲美町,兵庫県,https://www.town.hyogo-inami.lg.jp/0000005984.html,稲美中央公園(多目的グラウンド、テニスコート、ゲートボール場、アーバンスポーツ施設) | 稲美町ホームページ,facility,event,1936,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+268,22205,熱海市,静岡県,https://www.city.atami.lg.jp/kenko/sports/1006644.html,ニュースポーツ|熱海市公式ウェブサイト,other,facility,1950,1,4.0,"t_event,u_any,negative,role_ok,table_line,len_ok",weekly_ev_shizuoka,1
+269,31302,岩美町,鳥取県,https://www.iwami.gr.jp/3191.htm,岩美町文化センター|岩美町公式サイト,facility,event,1950,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_tottori,1
+270,26209,長岡京市,京都府,https://www.city.nagaokakyo.lg.jp/0000000912.html,総合型地域スポーツクラブ | 長岡京市公式ホームページ,organization,facility,1953,1,4.0,"t_org,negative,kind_ok,role_ok,short_line,len_ok",weekly_pdf_kyoto,1
+271,12227,浦安市,千葉県,https://www.urayasu-zaidan.or.jp/undo/index.html,浦安市運動公園,facility,external,2006,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_chiba,1
+272,21503,川辺町,岐阜県,https://www.kawabe-gifu.jp/?page_id=51512,公園紹介サイト – 川辺町ホームページ,facility,event,2014,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gifu,1
+273,28204,西宮市,兵庫県,https://www.nishi.or.jp/access/sports/baseball/hamakoground.html,浜甲子園多目的グラウンド|西宮市ホームページ,facility,facility,2027,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_hyogo,1
+274,12403,九十九里町,千葉県,https://www.town.kujukuri.chiba.jp/0000000042.html,野球場 | 九十九里町ホームページ,facility,facility,2027,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+275,12231,印西市,千葉県,http://www.city.inzai.lg.jp/0000000606.html,印西市都市公園での手続き | 印西市ホームページ,facility,facility,2033,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+276,27140,堺市,大阪府,http://www.mizuno.co.jp/school/facility/shisetsu_06/,原池公園 | ミズノ,facility,external,2045,1,4.0,"t_facility,u_any,kind_ok,external,len_ok",weekly_pdf_osaka,1
+277,06403,飯豊町,山形県,https://www.town.iide.yamagata.jp/002/poinntojigyou.html,山形県飯豊町/健康・元気いいでまちポイント事業,other,facility,2064,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_yamagata,1
+278,18209,越前市,福井県,https://www.city.echizen.lg.jp/office/010/040/sinkou/newsport.html,ニュースポーツの紹介 - 越前市 スポーツ振興,other,event,2077,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_fukui,1
+279,07205,白河市,福島県,https://www.city.shirakawa.fukushima.jp/page/page009042.html,令和8年度スポーツ教室受講者募集 | 白河市公式ホームページ,event,event,2091,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukushima,1
+280,21213,各務原市,岐阜県,https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005094/1022400.html,スポーツげんき祭|各務原市公式ウェブサイト,other,event,2097,2,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_gifu,1
+281,15216,糸魚川市,新潟県,https://www.city.itoigawa.lg.jp/page/2326.html,ニュースポーツの紹介 - 糸魚川市ホームページ(スポーツ振興係),other,event,2099,1,4.0,"t_event,negative,role_ok,short_line,table_line,len_ok",weekly_ev_niigata,1
+282,12100,千葉市,千葉県,https://www.city.chiba.jp/shimin/seikatsubunka/sports/sportsshinkoukai.html,千葉市:千葉市スポーツ振興会,other,facility,2118,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_pdf_chiba,1
+283,09364,野木町,栃木県,https://www.town.nogi.lg.jp/kosodate_kyouiku/syougaigakusyu/page000466.html,スポーツ施設の紹介・使用申し込みについて | 野木町公式ホームページ 野木町ホームページ,facility,event,2128,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+284,12231,印西市,千葉県,https://www.city.inzai.lg.jp/0000020474.html,【開催中止】スポーツ健康フェス2026開催のお知らせ | 印西市ホームページ,event,event,2167,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+285,27140,堺市,大阪府,https://www.city.sakai.lg.jp/kurashi/sports/play_sports/newsports/new-shokai.html,ニュースポーツの紹介 堺市,other,facility,2181,2,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_osaka,1
+286,33212,瀬戸内市,岡山県,https://www.city.setouchi.lg.jp/soshiki/38/1542.html,ニュースポーツ出前講座について - 瀬戸内市公式ホームページ,event,event,2223,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+287,05434,美郷町,秋田県,https://www.town.misato.akita.jp/archive/contents-1350,スポーツ・文化・観光施設 | 秋田県美郷町,facility,event,2241,1,4.0,"kind_ok,role_ok,table_line,len_ok",weekly_ev_akita,1
+288,20218,千曲市,長野県,https://www.city.chikuma.lg.jp/kanko_bunka_sports/sports/8621.html,ニュースポーツ用具貸し出しします。/千曲市,other,facility,2242,1,4.0,"t_event,u_any,negative,role_ok,table_line,len_ok",weekly_ev_nagano,1
+289,14208,逗子市,神奈川県,https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1007948/1004513.html,スポーツの祭典2021 スポーツの力で元気になろう|逗子市公式サイト,other,event,2263,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+290,11241,鶴ヶ島市,埼玉県,https://www.city.tsurugashima.lg.jp/bunka-sports-kankou/sports/shisetu/page000508.html,よくある質問-スポーツ施設 | 鶴ヶ島市公式ホームページ,facility,facility,2264,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_pdf_saitama,1
+291,40203,久留米市,福岡県,https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3200yogu/,久留米市:スポーツ用具・備品,other,event,2308,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+292,40203,久留米市,福岡県,https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3200yogu/index.html,久留米市:スポーツ用具・備品,other,event,2308,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+293,33622,勝央町,岡山県,https://www.town.shoo.lg.jp/site/kyoiku/1185.html,勝央町緑地運動公園及び体育施設のご案内 - 勝央町教育委員会 - 勝央町ホームページ(教育振興部),organization,event,2322,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+294,27210,枚方市,大阪府,https://www.city.hirakata.osaka.jp/0000004987.html,誠信建設工業伊加賀スポーツセンター(市立伊加賀スポーツセンター) | 枚方市ホームページ,facility,facility,2327,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+295,08364,大子町,茨城県,https://www.town.daigo.ibaraki.jp/page/page004670.html,【4/4更新】公共施設や観光施設の利用について | 大子町公式ホームページ 大子町ホームページ くらし・行政,facility,event,2344,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+296,32201,松江市,島根県,https://www.city.matsue.lg.jp/kanko_bunka_sports/park/riyou/9893.html,公園の紹介/松江市ホームページ,facility,event,2358,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_shimane,1
+297,05207,湯沢市,秋田県,https://www.city-yuzawa.jp/soshiki/30/554.html,湯沢市ふるさとふれあいセンター - 湯沢市ホームページ,facility,event,2366,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+298,28381,稲美町,兵庫県,https://www.town.hyogo-inami.lg.jp/0000001611.html,稲美町都市公園施設の管理運営が指定管理者になります。 | 稲美町ホームページ,facility,event,2373,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+299,09214,さくら市,栃木県,https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000246/p005412.html,サトケン presents 第22回さくら市民体育祭を開催しました! | さくら市公式ホームページ,event,event,2383,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+300,12203,市川市,千葉県,https://www.city.ichikawa.lg.jp/page/6352.html,広尾防災公園 「健康の広場」 - 市川市公式Webサイト(スポーツ施設課),facility,facility,2385,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+301,40203,久留米市,福岡県,https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3060jouhou/2020-0721-1009-282.html,久留米市:ニュースポーツ,other,facility,2385,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_pdf_fukuoka,1
+302,29205,橿原市,奈良県,https://www.city.kashihara.nara.jp/kanko_bunka_sports/sports/5/10674.html,ニュースポーツ用具レンタル/橿原市公式ホームページ,other,facility,2395,2,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_nara,1
+303,25202,彦根市,滋賀県,https://www.city.hikone.lg.jp/kanko/4/1/20055.html,ニュースポーツ用具の貸出し/彦根市,other,event,2409,1,4.0,"t_event,negative,role_ok,short_line,table_line,len_ok",weekly_ev_shiga,1
+304,10201,前橋市,群馬県,https://shimintaiiku.maebashi-cc.or.jp/gaiyo,ヤマト市民体育館前橋 主要施設|ヤマト市民体育館前橋,facility,external,2415,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_gunma,1
+305,22212,焼津市,静岡県,https://www.city.yaizu.lg.jp/culture-sports/sports/content/new-sports.html,ニュースポーツ|焼津市,other,facility,2418,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+306,12221,八千代市,千葉県,https://www.city.yachiyo.lg.jp/soshiki/79/74133.html,令和8年度 旧阿蘇小学校・旧米本小学校・旧米本南小学校の体育施設を開放します - 八千代市公式ホームページ,facility,event,2452,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+307,33210,新見市,岡山県,http://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/1103.html,【各種様式】生涯学習課(体育施設関係) | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ,facility,facility,2476,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+308,09210,大田原市,栃木県,https://www.city.ohtawara.tochigi.jp/docs/2013082773043/,大田原市湯津上農村環境改善センター(湯津上地区公民館) | 大田原市,facility,event,2503,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+309,11239,坂戸市,埼玉県,https://www.city.sakado.lg.jp/soshiki/38/37208.html,公園利用のルールとマナー - 坂戸市ホームページ,facility,facility,2515,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+310,14208,逗子市,神奈川県,https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1004512.html,スポーツの祭典2022 みんな集まれ!スポーツの力で元気になろう≪終了≫|逗子市公式サイト,other,event,2534,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+311,19209,北杜市,山梨県,https://www.city.hokuto.yamanashi.jp/docs/1300.html,北杜市障害者総合支援センター(かざぐるま) - 山梨県北杜市公式サイト,facility,event,2624,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_yamanashi,1
+312,28205,洲本市,兵庫県,https://www.city.sumoto.lg.jp/soshiki/16/8982.html,城戸アグリ公園について - 洲本市ホームページ,facility,facility,2630,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+313,22220,裾野市,静岡県,https://www.city.susono.shizuoka.jp/kenko/3/1/21637.html,すその健康マイレージ事業/裾野市,other,event,2651,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_shizuoka,1
+314,22220,裾野市,静岡県,https://www.city.susono.shizuoka.jp/kenko/3/3/21812.html,すその健康マイレージ事業/裾野市,other,event,2651,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_shizuoka,1
+315,22220,裾野市,静岡県,https://www.city.susono.shizuoka.jp/kenko/4/21636.html,すその健康マイレージ事業/裾野市,other,event,2651,1,4.0,"role_ok,short_line,table_line,len_ok",weekly_ev_shizuoka,1
+316,12441,大多喜町,千葉県,https://www.town.otaki.chiba.jp/soshiki/shougaigakusyu/1/1/2/583.html,大多喜町のスポーツ施設/大多喜町公式ホームページ,facility,facility,2658,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+317,11216,羽生市,埼玉県,https://www.city.hanyu.lg.jp/docs/2023062000014/,はにゅうスポ・レクフェスタ | 羽生市,event,event,2666,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+318,11228,志木市,埼玉県,https://www.city.shiki.lg.jp/site/kyouikuiinkai/10715.html,令和8年度市民大会 - 教育委員会 - ずっと住み続けたいまち 志木,organization,event,2668,2,4.0,"t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_saitama,1
+319,27216,河内長野市,大阪府,https://www.city.kawachinagano.lg.jp/soshiki/47/3841.html,南河内3市2町1村のスポーツ施設は広域利用が可能です - 河内長野市ホームページ,facility,listing,2679,1,4.0,"t_facility,negative,kind_ok,short_line,table_line,len_ok",weekly_pdf_osaka,1
+320,05203,横手市,秋田県,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1009665.html,令和5年度大雄地区交流センターの事業実績|横手市公式サイト,facility,event,2681,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+321,03209,一関市,岩手県,https://www.city.ichinoseki.iwate.jp/archive/contents-101645,藤沢地域のスポーツ施設 | 一関市ホームページ,facility,facility,2708,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_iwate,1
+322,26209,長岡京市,京都府,https://www.city.nagaokakyo.lg.jp/0000001175.html,長岡公園の紹介 | 長岡京市公式ホームページ,facility,event,2708,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+323,23201,豊橋市,愛知県,https://www.city.toyohashi.lg.jp/5012.htm,老人福祉センター等/豊橋市,facility,event,2729,1,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+324,03201,盛岡市,岩手県,https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/shiwajou/1009509.html,園内案内 志波城跡・志波城古代公園|盛岡市公式ホームページ,facility,event,2765,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_iwate,1
+325,41205,伊万里市,佐賀県,https://www.city.imari.lg.jp/5437.htm,ニュースポーツ用具を貸し出しています/伊万里市,other,facility,2860,1,4.0,"t_event,negative,role_ok,short_line,table_line,len_ok",weekly_ev_saga,1
+326,11385,上里町,埼玉県,https://www.town.kamisato.saitama.jp/1329.htm,文化・スポ-ツ施設/上里町,facility,facility,2893,1,4.0,"kind_ok,role_ok,table_line,len_ok",weekly_ev_saitama,1
+327,01214,稚内市,北海道,https://www.city.wakkanai.hokkaido.jp/kyoiku/supotsushogaigakushu/sports/machizukuri/newsports_syokai.html,ニュースポーツ | 北海道稚内市,other,event,2930,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_hokkaido,1
+328,03210,陸前高田市,岩手県,https://rtspo.jp/,【公式】陸前高田市スポーツ協会,organization,external,2937,1,4.0,"t_org,kind_ok,external,short_line,len_ok",weekly_pdf_iwate,1
+329,28223,丹波市,兵庫県,https://www.city.tamba.lg.jp/soshiki/bunkasupotsuka/oshirase/kanpo-sato.html,漢方の里総合運動公園/丹波市ホームページ,facility,facility,2979,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+330,07202,会津若松市,福島県,https://www.city.aizuwakamatsu.fukushima.jp/docs/2007080701825/,ニュースポーツ用具の貸出と出前講座について | 会津若松市,event,event,3026,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukushima,1
+331,14212,厚木市,神奈川県,https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/index.html,産業文化スポーツ部 スポーツ魅力創造課/厚木市,other,facility,3026,2,4.0,"u_any,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+332,05203,横手市,秋田県,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1010789.html,令和6年度大雄地区交流センターの事業実績|横手市公式サイト,facility,event,3038,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+333,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/kankou/000391/000394/p000229.html,坂東橋緑地公園 | 渋川市公式ホームページ,facility,event,3159,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+334,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/machidukuri/000197/000198/p000229.html,坂東橋緑地公園 | 渋川市公式ホームページ,facility,event,3163,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+335,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p000229.html,坂東橋緑地公園 | 渋川市公式ホームページ,facility,event,3168,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+336,41202,唐津市,佐賀県,https://www.city.karatsu.lg.jp/page/52659.html,【令和9年4月1日】一部公共施設の使用料が変わります - 唐津市ホームページ(行政マネジメント課),facility,event,3186,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saga,1
+337,27212,八尾市,大阪府,https://www.city.yao.osaka.jp/bunka_sports_event/sports/1015360/1011050.html,ニュースポーツ用具の利用|大阪府八尾市公式ホームページ,other,event,3187,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_osaka,1
+338,23228,岩倉市,愛知県,https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_19.html,秘書人事課 | 令和5年のイベント | 岩倉市,event,event,3200,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+339,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001523.html,渋川市有馬野球場 | 渋川市公式ホームページ,facility,event,3208,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+340,13120,練馬区,東京都,https://www.city.nerima.tokyo.jp/shisetsu/koen/undo/nerima.html,練馬総合運動場公園:練馬区公式ホームページ,facility,facility,3252,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_tokyo,1
+341,13120,練馬区,東京都,https://www.city.nerima.tokyo.jp/kankomoyoshi/annai/omatsuri/chikusai/066280102023072110.html,令和5年度 地区祭開催日程:練馬区公式ホームページ,event,event,3335,1,4.0,"t_event,negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_tokyo,1
+342,12100,千葉市,千葉県,https://www.city.chiba.jp/ichioshi/bunka/sport/suru/tiikisupo-tunosinnkou.html,千葉市:地域スポーツの振興,other,facility,3358,1,4.0,"u_any,role_ok,short_line,len_ok",weekly_pdf_chiba,1
+343,13201,八王子市,東京都,https://www.city.hachioji.tokyo.jp/life/010/002/003/004/p012068.html,東京フットボールセンター八王子富士森競技場(富士森公園陸上競技場)|八王子市公式ホームページ,facility,event,3376,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+344,27211,茨木市,大阪府,https://www.city.ibaraki.osaka.jp/kikou/shimin/sports_suishin/menu/newsports/new_sports/newsports.html,ニュースポーツ紹介/茨木市,other,event,3418,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_osaka,1
+345,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/hodo/202606/r8sumousoutai.html,令和8年 松山市小学校総合体育大会(第38回すもうの部)を開催します 松山市公式ホームページ PCサイト,event,event,3463,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ehime,1
+346,13120,練馬区,東京都,https://www.city.nerima.tokyo.jp/kankomoyoshi/sports/riyou/20190220095519891.html,ニュースポーツ用具の貸出:練馬区公式ホームページ,other,event,3489,1,4.0,"t_event,u_any,negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+347,21214,可児市,岐阜県,https://www.city.kani.lg.jp/25400.htm,姫治地区センターだより 令和7年4月1日号/可児市,facility,event,3538,2,4.0,"kind_ok,role_ok,short_line,len_ok",weekly_ev_gifu,1
+348,23228,岩倉市,愛知県,https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_20.html,秘書人事課 | 令和4年のイベント | 岩倉市,event,event,3564,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+349,19210,甲斐市,山梨県,https://www.city.kai.yamanashi.jp/page/16260.html,公園の利用に関する手続きについて - 甲斐市公式ウェブサイト(都市計画課),facility,event,3661,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_yamanashi,1
+350,31202,米子市,鳥取県,https://www.city.yonago.lg.jp/28927.htm,令和3年度米子市スポーツ協会スポーツ表彰受賞者の紹介/米子市ホームページ,organization,event,3802,1,4.0,"t_org,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tottori,1
+351,12230,八街市,千葉県,https://www.city.yachimata.lg.jp/soshiki/41/61414.html,八街市 スポーツプラザ 施設案内 - 千葉県八街市ホームページ,facility,event,3820,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+352,12221,八千代市,千葉県,https://www.city.yachiyo.lg.jp/soshiki/79/74132.html,令和8年度 小学校・中学校・義務教育学校の体育施設を開放します - 八千代市公式ホームページ,facility,event,3860,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+353,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/hodo/202606/16308120260602111413.html,第74回松山港まつり・三津浜花火大会の募金箱を設置します 松山市公式ホームページ PCサイト,event,event,3874,2,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ehime,1
+354,23228,岩倉市,愛知県,https://www.city.iwakura.aichi.jp/soshiki/7-7-0-0-0_23.html,秘書人事課 | 平成31年(令和元年)のイベント | 岩倉市,event,event,3936,1,4.0,"t_event,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+355,36202,鳴門市,徳島県,https://narutosc.jp/facility/,スポーツ施設 | NARUTOスポーツコミッション,facility,external,3987,1,4.0,"t_facility,kind_ok,external,short_line,len_ok",weekly_pdf_tokushima,1
+356,17211,能美市,石川県,https://www.city.nomi.lg.jp/docs/206.html,市内施設バリアフリー情報 - 能美市,facility,event,4068,2,4.0,"kind_ok,role_ok,short_line,table_line",weekly_ev_ishikawa,1
+357,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/shisetsu/sports/6818.html,中津工業団地第1号公園/愛川町ホームページ,facility,event,4206,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+358,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/1422273320378.html,愛川町スポーツ協会・愛川町スポーツ少年団について/愛川町ホームページ,organization,event,4275,2,4.0,"t_org,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+359,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/6638.html,愛川町スポーツ協会・愛川町スポーツ少年団について/愛川町ホームページ,organization,event,4275,2,4.0,"t_org,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+360,45205,小林市,宮崎県,https://www.city.kobayashi.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/3435.html,大塚原運動広場/宮崎県小林市公式ホームページ -Kobayashi City-,facility,facility,4841,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_miyazaki,1
+361,26204,宇治市,京都府,https://www.city.uji.kyoto.jp/site/sportsjigyou/67812.html,第44回市民スポーツまつり - 宇治市公式ホームページ,other,event,4847,1,4.0,"t_event,u_any,negative,role_ok,short_line,table_line",weekly_ev_kyoto,1
+362,24324,東員町,三重県,https://www.town.toin.lg.jp/bunka_sports/sports/2509.html,体育施設の使用料/東員町ホームページ,facility,listing,4908,1,4.0,"t_facility,u_any,negative,kind_ok,short_line,table_line",weekly_ev_mie,1
+363,24324,東員町,三重県,https://www.town.toin.lg.jp/soshiki/1017/2/1/426.html,体育施設の使用料/東員町ホームページ,facility,facility,4908,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line",weekly_ev_mie,1
+364,12206,木更津市,千葉県,https://www.kisarazu-sports.jp/egawa_athletic/,オーエンススポーツフィールド(江川総合運動場) | 木更津市営体育施設 オーエンススポーツフィールド (江川総合運動場),facility,external,5334,1,4.0,"t_facility,u_any,kind_ok,external,short_line",weekly_pdf_chiba,1
+365,27210,枚方市,大阪府,https://www.city.hirakata.osaka.jp/0000011543.html,サプリ村野スポーツセンター | 枚方市ホームページ,facility,facility,5813,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line",weekly_ev_osaka,1
+366,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001549.html,スポーツ施設一覧 | 渋川市公式ホームページ,facility,event,5824,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line",weekly_ev_gunma,1
+367,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/shisetsu/koen/tyuuoukouen.html,松山中央公園 松山市公式ホームページ PCサイト,facility,facility,5842,2,4.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_ehime,1
+368,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/12122.html,9月25日、スポーツ・文化芸能全国大会等出場奨励金を交付しました/愛川町ホームページ,event,event,6035,2,4.0,"t_event,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+369,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/12394.html,9月25日、スポーツ・文化芸能全国大会等出場奨励金を交付しました/愛川町ホームページ,event,event,6035,2,4.0,"t_event,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+370,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/12122.html,9月25日、スポーツ・文化芸能全国大会等出場奨励金を交付しました/愛川町ホームページ,event,event,6035,2,4.0,"t_event,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+371,12208,野田市,千葉県,https://www.city.noda.chiba.jp/shisetsu/kouen/1001068.html,総合公園|野田市ホームページ,facility,facility,6036,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_chiba,1
+372,11383,神川町,埼玉県,https://www.town.kamikawa.saitama.jp/soshiki/sougouseisaku/5506.html,公共施設の相互利用/埼玉県神川町ホームページ,facility,event,6384,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line",weekly_ev_saitama,1
+373,34545,神石高原町,広島県,http://www.jinsekigun.jp/town/formation/mirai/g376/main-sisetu/,主な施設の使用申込・お問い合わせ先 | 広島県・神石郡 神石高原町(じんせきこうげんちょう)行政サイト,facility,facility,7237,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line",weekly_ev_hiroshima,1
+374,34545,神石高原町,広島県,https://www.jinsekigun.jp/town/formation/mirai/g376/main-sisetu/,主な施設の使用申込・お問い合わせ先 | 広島県・神石郡 神石高原町(じんせきこうげんちょう)行政サイト,facility,facility,7237,2,4.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line",weekly_ev_hiroshima,1
+375,13116,豊島区,東京都,https://www.city.toshima.lg.jp/cgi-bin/event_cal/calendar.cgi?type=2&year=2027&month=1,イベントカレンダー|豊島区公式ホームページ,event,event,7890,1,4.0,"t_event,u_any,negative,kind_ok,role_ok,table_line",weekly_ev_tokyo,1
+376,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/1422273321111.html,スポーツ施設の利用案内/愛川町ホームページ,facility,event,8935,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+377,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/6639.html,スポーツ施設の利用案内/愛川町ホームページ,facility,event,8935,1,4.0,"t_facility,u_any,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+378,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001547.html,スポーツ施設の使用料一覧 | 渋川市公式ホームページ,facility,event,10224,1,4.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line",weekly_ev_gunma,1
+379,27210,枚方市,大阪府,https://shisetsu.mizuno.jp/mss-7292/guide,施設利用|KTM河本工業総合体育館/たまゆら陸上競技場(枚方市立総合スポーツセンター)|ミズノ スポーツサービス,facility,external,11895,1,4.0,"t_facility,u_any,kind_ok,external,table_line",weekly_pdf_osaka,1
+380,06302,中山町,山形県,https://www.town.nakayama.yamagata.jp/kanko_bunka/shizen/index.html,自然・公園・生物/『いも煮会発祥のまち』山形県中山町ホームページ,facility,event,68,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_yamagata,1
+381,40421,桂川町,福岡県,https://www.town.keisen.fukuoka.jp/shisetsu/taiiku.php,体育施設-施設案内-福岡県嘉穂郡桂川町公式ホームページ,facility,listing,75,1,3.0,"t_facility,u_any,negative,kind_ok,short_line",weekly_ev_fukuoka,1
+382,25201,大津市,滋賀県,https://www.city.otsu.lg.jp/sc/s/sh/c/index.html,スポーツ関連施設/大津市,facility,facility,100,1,3.0,"kind_ok,role_ok,short_line",weekly_ev_shiga,1
+383,23207,豊川市,愛知県,https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/3/3/index.html,ゴルフ/豊川市,other,event,103,1,3.0,"u_any,role_ok,short_line",weekly_ev_aichi,1
+384,23302,東郷町,愛知県,https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/index.html,スポーツ事業/東郷町,other,facility,105,1,3.0,"u_any,role_ok,short_line",weekly_ev_aichi,1
+385,33423,早島町,岡山県,https://www.town.hayashima.lg.jp/kanko_bunka_sports/shisetsu/2/index.html,スポーツ施設/早島町ホームページ,facility,listing,106,1,3.0,"t_facility,u_any,negative,kind_ok,short_line",weekly_ev_okayama,1
+386,18442,美浜町,福井県,https://www.town.fukui-mihama.lg.jp/soshiki/44/,西郷健康ひろば - 福井県美浜町,facility,event,108,1,3.0,"kind_ok,role_ok,short_line",weekly_ev_fukui,1
+387,14212,厚木市,神奈川県,https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/5/index.html,ニュースポーツ紹介/厚木市,other,event,115,1,3.0,"t_event,u_any,negative,role_ok,short_line",weekly_ev_kanagawa,1
+388,14212,厚木市,神奈川県,https://www.city.atsugi.kanagawa.jp/soshiki/sportssuishinka/7/index.html,ニュースポーツ紹介/厚木市,other,facility,115,1,3.0,"t_event,u_any,negative,role_ok,short_line",weekly_ev_kanagawa,1
+389,23207,豊川市,愛知県,https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/3/3/index.html,ゴルフ/豊川市,other,event,116,1,3.0,"u_any,role_ok,short_line",weekly_ev_aichi,1
+390,34204,三原市,広島県,https://www.city.mihara.hiroshima.jp/life/sub/10/34/164/,スポーツ施設 - 三原市ホームページ,facility,facility,127,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_hiroshima,1
+391,06302,中山町,山形県,https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/supotsushisetsu/index.html,スポーツ施設/『いも煮会発祥のまち』山形県中山町ホームページ,facility,listing,140,2,3.0,"t_facility,u_any,negative,kind_ok,short_line",weekly_ev_yamagata,1
+392,06302,中山町,山形県,https://www.town.nakayama.yamagata.jp/sightseeing/miru_taiken/index.html,観る・体験する/『いも煮会発祥のまち』山形県中山町ホームページ,event,event,148,1,3.0,"t_event,negative,kind_ok,role_ok,short_line",weekly_ev_yamagata,1
+393,04301,蔵王町,宮城県,https://www.town.zao.miyagi.jp/kurashi_guide/koukyoushisetsu/taiikushisetsu/index.html,体育施設 蔵王町ホームページ,facility,listing,153,1,3.0,"t_facility,u_any,negative,kind_ok,short_line",weekly_ev_miyagi,1
+394,45204,日南市,宮崎県,https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/7/5/3/814.html,北郷多目的運動公園/日南市ホームページ,facility,facility,158,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_miyazaki,1
+395,23222,東海市,愛知県,https://www.city.tokai.aichi.jp/shisetsu/1005662/index.html,スポーツ|東海市公式ウェブサイト,facility,listing,165,1,3.0,"u_any,kind_ok,short_line",weekly_ev_aichi,1
+396,33213,赤磐市,岡山県,https://www.city.akaiwa.lg.jp/kosodate/sports/sports/index.html,スポーツ/赤磐市,other,event,170,1,3.0,"u_any,role_ok,short_line",weekly_ev_okayama,1
+397,29212,宇陀市,奈良県,https://www.city.uda.lg.jp/life/2/16/66/,公園・キャンプ場 - 宇陀市公式ホームページ,facility,facility,173,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_nara,1
+398,11245,ふじみ野市,埼玉県,https://fujimino-taikyo.org/02.html,ふじみ野市スポーツ協会/協会加盟団体の紹介,organization,external,176,1,3.0,"t_org,kind_ok,external,short_line",weekly_pdf_saitama,1
+399,11212,東松山市,埼玉県,https://www.city.higashimatsuyama.lg.jp/site/circle/list286-35.html,スポーツ・登山 - サークル紹介 - 東松山市公式ホームページ,organization,event,180,2,3.0,"t_org,negative,kind_ok,role_ok,short_line",weekly_ev_saitama,1
+400,13214,国分寺市,東京都,https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011397/1016245/1025879/index.html,やってみよう こくぶんじでスポーツ(個人開放種目の紹介)|国分寺市,other,event,180,1,3.0,"u_any,role_ok,short_line",weekly_ev_tokyo,1
+401,10204,伊勢崎市,群馬県,http://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/index.html,運動施設/伊勢崎市,facility,listing,199,1,3.0,"u_any,kind_ok,short_line",weekly_ev_gunma,1
+402,13119,板橋区,東京都,https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067119/index.html,大会|板橋区公式ホームページ,event,event,204,1,3.0,"t_event,negative,kind_ok,role_ok,short_line",weekly_ev_tokyo,1
+403,14402,清川村,神奈川県,http://www.town.kiyokawa.kanagawa.jp/Sightseeing/sports/index.html,スポーツ/清川村,other,event,208,1,3.0,"u_any,role_ok,short_line",weekly_ev_kanagawa,1
+404,33213,赤磐市,岡山県,https://www.city.akaiwa.lg.jp/annai/kyouikuiinkai/sportsshinkou/kosodate-sports/sports/sports/index.html,スポーツ/赤磐市,other,event,209,1,3.0,"u_any,role_ok,short_line",weekly_ev_okayama,1
+405,46452,湧水町,鹿児島県,https://www.town.yusui.kagoshima.jp/site/jyumin/376.html,多目的緑地広場 - 湧水町ホームページ,facility,event,210,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_kagoshima,1
+406,23217,江南市,愛知県,https://www.city.konan.lg.jp/shisetsu/sports/index.html,スポーツ施設|江南市公式ホームページ,facility,listing,211,1,3.0,"t_facility,u_any,negative,kind_ok,short_line",weekly_ev_aichi,1
+407,45204,日南市,宮崎県,https://www.city.nichinan.lg.jp/soshikikarasagasu/shogaigakushuka/7/5/2/719.html,多目的広場・芝生広場/日南市ホームページ,facility,facility,211,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_miyazaki,1
+408,09386,高根沢町,栃木県,https://www.town.takanezawa.tochigi.jp/learning/sports/newsports/,ニュースポーツ等 | 高根沢町,other,event,226,1,3.0,"t_event,u_any,negative,role_ok,short_line",weekly_ev_tochigi,1
+409,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/index.html,市内スポーツ施設 松山市公式ホームページ PCサイト,facility,listing,227,1,3.0,"t_facility,u_any,negative,kind_ok,short_line",weekly_ev_ehime,1
+410,12225,君津市,千葉県,https://www.city.kimitsu.lg.jp/life/3/10/119/,スポーツ施設 - 君津市公式ホームページ,facility,event,238,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_chiba,1
+411,28381,稲美町,兵庫県,https://www.town.hyogo-inami.lg.jp/soshiki/4-2-0-0-0_11.html,都市計画課 | 公園の整備・管理 | 稲美町ホームページ,facility,event,241,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_hyogo,1
+412,15205,柏崎市,新潟県,https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/index.html,ニュースポーツ/柏崎市公式ホームページ,other,event,250,1,3.0,"t_event,u_any,negative,role_ok,short_line",weekly_ev_niigata,1
+413,36202,鳴門市,徳島県,https://www.city.naruto.lg.jp/soshiki/sangyoshinkobu/sportssuishinka/,スポーツ推進課 | 鳴門市,other,facility,252,1,3.0,"u_any,role_ok,short_line",weekly_ev_tokushima,1
+414,10424,長野原町,群馬県,https://www.town.naganohara.gunma.jp/development/?category=52,公共施設|まちづくり・環境|群馬県長野原町,facility,event,253,1,3.0,"kind_ok,role_ok,short_line",weekly_ev_gunma,1
+415,27140,堺市,大阪府,https://shisetsu.mizuno.jp/m-7311/aboutus,施設について|原池公園 | ミズノ,facility,external,257,1,3.0,"t_facility,u_any,kind_ok,external",weekly_pdf_osaka,1
+416,13223,武蔵村山市,東京都,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/index.html,イベント|武蔵村山市 公式ホームページ,event,event,264,1,3.0,"t_event,negative,kind_ok,role_ok,short_line",weekly_ev_tokyo,1
+417,28381,稲美町,兵庫県,https://www.town.hyogo-inami.lg.jp/category/2-25-7-0-0-0-0-0-0-0.html,公園 | 稲美町ホームページ,facility,event,264,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_hyogo,1
+418,21205,関市,岐阜県,https://www.city.seki.lg.jp/0000009585.html,津保川台第1公園 | 関市役所公式ホームページ,facility,event,265,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_gifu,1
+419,04216,富谷市,宮城県,https://www.tomiya-city.miyagi.jp/souunn/facility/ground.html,富谷市総合運動公園グランド | 富谷市総合運動公園 | 富谷市ホームページ,facility,event,270,2,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_miyagi,1
+420,15205,柏崎市,新潟県,https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportstaikai_event/7/index.html,ニュースポーツ/柏崎市公式ホームページ,other,facility,271,1,3.0,"t_event,u_any,negative,role_ok,short_line",weekly_ev_niigata,1
+421,28381,稲美町,兵庫県,https://www.town.hyogo-inami.lg.jp/category/8-7-0-0-0-0-0-0-0-0.html,公園 | 稲美町ホームページ,facility,event,279,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_hyogo,1
+422,22214,藤枝市,静岡県,https://www.city.fujieda.shizuoka.jp/bunka/sports/BU002/index.html,スポーツ施設/藤枝市ホームページ,facility,listing,282,1,3.0,"t_facility,u_any,negative,kind_ok,short_line",weekly_ev_shizuoka,1
+423,28229,たつの市,兵庫県,https://www.city.tatsuno.lg.jp/soshiki/1026/gyomu/2/1/2377.html,龍野公園:グラウンド/たつの市ホームページ,facility,event,288,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_hyogo,1
+424,03381,金ケ崎町,岩手県,https://www.town.kanegasaki.iwate.jp/docs/2017111400023/,友好都市・姉妹都市交流 | 金ケ崎町役場,event,event,290,1,3.0,"kind_ok,role_ok,short_line",weekly_ev_iwate,1
+425,25201,大津市,滋賀県,https://www.city.otsu.lg.jp/sc/s/sh/index.html,スポーツ関連施設/大津市,facility,facility,295,1,3.0,"kind_ok,role_ok,short_line",weekly_ev_shiga,1
+426,34205,尾道市,広島県,https://www.city.onomichi.hiroshima.jp/site/kyoiku/3135.html,立花市民スポーツ広場 - 教育委員会 - 尾道市ホームページ,organization,facility,299,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_hiroshima,1
+427,33209,高梁市,岡山県,https://www.city.takahashi.lg.jp/site/kyouikuiinkai/list141-524.html,体育施設に関すること - 高梁市教育委員会 - 高梁市公式ホームページ,organization,listing,307,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_okayama,1
+428,04401,松島町,宮城県,https://www.town.miyagi-matsushima.lg.jp/page/1298.html,松島運動公園 - 松島町ホームページ(生涯学習班),facility,listing,321,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_miyagi,1
+429,40205,飯塚市,福岡県,https://www.city.iizuka.lg.jp/life/4/20/,スポーツ - 飯塚市,other,event,325,2,3.0,"role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+430,46531,天城町,鹿児島県,https://www.town.amagi.lg.jp/docs/2039.html,令和4年度第48回あまぎ祭について - 天城町,other,event,329,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+431,23227,高浜市,愛知県,https://www.city.takahama.lg.jp/soshiki/bunka/766.html,高浜芳川緑地多目的広場 - 高浜市ホームページ,facility,facility,330,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_aichi,1
+432,23501,幸田町,愛知県,https://www.town.kota.lg.jp/life/4/34/197/,公園・スポーツ施設 - 幸田町公式ホームページ,facility,listing,343,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_aichi,1
+433,30390,印南町,和歌山県,https://www.town.wakayama-inami.lg.jp/0000000178.html,スポーツ(社会体育) | 印南町,other,event,357,1,3.0,"role_ok,short_line,len_ok",weekly_ev_wakayama,1
+434,38488,鬼北町,愛媛県,https://www.town.kihoku.ehime.jp/map/sougou-koen.html,鬼北総合公園 - 鬼北町ホームページ | き(ほ)おくにのこるまち,facility,facility,358,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_ehime,1
+435,21381,神戸町,岐阜県,https://www.town.godo.gifu.jp/life/sho_supo/sho_supo12.html,神戸町スポーツ協会 | 岐阜県安八郡神戸町公式ホームページ,organization,facility,359,1,3.0,"t_org,negative,kind_ok,role_ok,len_ok",weekly_ev_gifu,1
+436,28586,新温泉町,兵庫県,https://www.town.shinonsen.hyogo.jp/p/list/C0708/,スポーツ | 教育・文化 | 新温泉町,other,facility,376,1,3.0,"role_ok,table_line,len_ok",weekly_ev_hyogo,1
+437,40205,飯塚市,福岡県,https://www.city.iizuka.lg.jp/life/4/20/73/,スポーツ - 飯塚市,other,event,390,1,3.0,"role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+438,35208,岩国市,山口県,https://www.city.iwakuni.lg.jp/life/4/27/188/,運動施設 - 岩国市,facility,listing,444,1,3.0,"kind_ok,short_line,len_ok",weekly_ev_yamaguchi,1
+439,44207,津久見市,大分県,https://www.city.tsukumi.oita.jp/soshiki/7/5478.html,県民体育大会 閉幕 - 津久見市公式ホームページ,event,event,460,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_oita,1
+440,40231,那珂川市,福岡県,https://www.city.nakagawa.lg.jp/soshiki/39/taikyou.html,那珂川市体育協会 - 那珂川市ホームページ(スポーツ課),organization,facility,462,1,3.0,"t_org,negative,kind_ok,role_ok,len_ok",weekly_ev_fukuoka,1
+441,39303,田野町,高知県,https://tanocho.jp/life/detail.php?hdnKey=143,田野町体育会|田野町 高知県田野町,other,sports_nav,468,1,3.0,"short_line,table_line,len_ok",weekly_pdf_kochi,1
+442,05434,美郷町,秋田県,https://www.town.misato.akita.jp/archive/contents-3623,健康増進ウォーキングコース | 秋田県美郷町,other,event,504,2,3.0,"role_ok,short_line,len_ok",weekly_ev_akita,1
+443,28220,加西市,兵庫県,https://www.city.kasai.hyogo.jp/soshiki/5/1406.html,アクアスかさい(グリーンスポーツ広場)について - 加西市ホームページ,facility,facility,523,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_hyogo,1
+444,22215,御殿場市,静岡県,https://www.city.gotemba.lg.jp/kyouiku/d-3/d-3-2/266.html,各種スポーツ用具貸出 – 教育・文化・スポーツ,other,event,533,2,3.0,"role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+445,04206,白石市,宮城県,https://www.city.shiroishi.miyagi.jp/soshiki/30/436.html,ニュースポーツ用具貸出事業 - 白石市ホームページ,other,facility,533,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_miyagi,1
+446,46215,薩摩川内市,鹿児島県,https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/index.html,スポーツ/薩摩川内市,other,listing,536,1,3.0,"u_any,short_line,len_ok",weekly_ev_kagoshima,1
+447,04206,白石市,宮城県,https://www.city.shiroishi.miyagi.jp/soshiki/30/433.html,スポーツ施設 - 白石市ホームページ,facility,listing,537,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_miyagi,1
+448,15211,見附市,新潟県,https://www.city.mitsuke.niigata.jp/soshiki/4/2516.html,見附市スポーツ協会 - 見附市ホームページ,organization,event,538,1,3.0,"t_org,negative,kind_ok,role_ok,len_ok",weekly_ev_niigata,1
+449,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/index.html,ニュースポーツ | 榛東村公式ホームページ,other,event,542,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+450,25213,東近江市,滋賀県,https://www.city.higashiomi.shiga.jp/kids/shigashiomittedonnamachi/1006833/1006840.html,五個荘中央公園(ごかしょうちゅうおうこうえん)|東近江市ホームページ,facility,facility,553,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_shiga,1
+451,28220,加西市,兵庫県,https://www.city.kasai.hyogo.jp/soshiki/5/1403.html,加西市民グラウンドについて - 加西市ホームページ,facility,facility,553,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_hyogo,1
+452,41341,基山町,佐賀県,https://www.town.kiyama.lg.jp/kiji0035253/index.html,基山町軽スポーツ普及応援金の申請を受け付けます!(令和7年度) / 基山町,other,event,633,1,3.0,"role_ok,table_line,len_ok",weekly_ev_saga,1
+453,41341,基山町,佐賀県,https://www.town.kiyama.lg.jp/kiji0036381/index.html,基山町軽スポーツ普及応援金の申請受付を開始します。 / 基山町,other,event,638,1,3.0,"role_ok,table_line,len_ok",weekly_ev_saga,1
+454,11464,杉戸町,埼玉県,https://www.town.sugito.lg.jp/site/kyouiku/11563.html,生田目靖雄様に感謝状授与(南グラウンド共用ベンチ修理)(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ,organization,event,641,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_saitama,1
+455,34210,庄原市,広島県,http://ueno.npo-polano.or.jp/index.php,庄原市上野総合公園,facility,external,666,1,3.0,"t_facility,kind_ok,external,len_ok",weekly_pdf_hiroshima,1
+456,14208,逗子市,神奈川県,https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1004528.html,スポーツの祭典2014《終了》|逗子市公式サイト,other,event,680,1,3.0,"u_any,role_ok,len_ok",weekly_ev_kanagawa,1
+457,26210,八幡市,京都府,https://www.city.yawata.kyoto.jp/soshiki/37-5-0-0-0_5.html,生涯学習課 | 生涯スポーツ | 八幡市役所,other,event,687,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kyoto,1
+458,28201,姫路市,兵庫県,https://www.city.himeji.lg.jp/sangyo/category/4-1-7-0-0-0-0-0-0-0.html,農業・農産の関連施設 | 姫路市,facility,event,693,1,3.0,"kind_ok,role_ok,len_ok",weekly_ev_hyogo,1
+459,40604,糸田町,福岡県,http://www.town.itoda.lg.jp/residents/cultural_exchange/lifetime_education/sports.html,スポーツ|フリーページ- 糸田町,other,sports_nav,695,2,3.0,"u_any,short_line,len_ok",weekly_ev_fukuoka,1
+460,37204,善通寺市,香川県,https://www.city.zentsuji.kagawa.jp/life/8/9/234/,スポーツ - 善通寺市,other,event,698,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kagawa,1
+461,23100,名古屋市,愛知県,https://www.city.nagoya.jp/higashi/kurashi/1019668/index.html,スポーツ[東区]|東区公式ウェブサイト,other,event,714,1,3.0,"role_ok,short_line,len_ok",weekly_ev_aichi,1
+462,33346,和気町,岡山県,https://www.town.wake.lg.jp/soshiki/machikeiei/gyomu/15/19.html,和気ドーム(屋根付き多目的グラウンド)/和気町ホームページ,facility,event,719,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_okayama,1
+463,33207,井原市,岡山県,https://www.city.ibara.okayama.jp/life/3/16/75/,スポーツ - 井原市役所,other,event,720,1,3.0,"role_ok,short_line,len_ok",weekly_ev_okayama,1
+464,44203,中津市,大分県,https://www.city-nakatsu.jp/soshiki/kyoikuiinkai_dept/taiikukyushoku_div/,体育・給食課 | 大分県中津市,other,facility,725,1,3.0,"role_ok,short_line,len_ok",weekly_ev_oita,1
+465,33100,岡山市,岡山県,https://www.city.okayama.jp/life/0000041489.html,百間川緑地 | 岡山市,other,facility,730,2,3.0,"role_ok,short_line,len_ok",weekly_ev_okayama,1
+466,28229,たつの市,兵庫県,https://www.city.tatsuno.lg.jp/soshiki/1026/gyomu/2/1/1675.html,龍野公園/たつの市ホームページ,facility,event,732,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_hyogo,1
+467,38206,西条市,愛媛県,https://www.city.saijo.ehime.jp/soshiki/toshi/koen10.html,西条市が管理する都市公園(10) - 愛媛県西条市ホームページ,facility,event,733,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_ehime,1
+468,43501,錦町,熊本県,https://www.town.kumamoto-nishiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=184,スポーツ / 錦町,other,event,733,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+469,12220,流山市,千葉県,https://www.city.nagareyama.chiba.jp/life/1001505/1001626/1030696.html,軽スポーツ(ユニバーサルスポーツ)用具の貸出し|流山市,other,facility,778,1,3.0,"role_ok,short_line,len_ok",weekly_ev_chiba,1
+470,12226,富津市,千葉県,https://www.city.futtsu.lg.jp/category/1-9-2-0-0-0-0-0-0-0.html,スポーツ | 富津市,other,event,795,1,3.0,"role_ok,short_line,len_ok",weekly_ev_chiba,1
+471,14207,茅ヶ崎市,神奈川県,http://c-taikyo.org/about_us/member_organization/soft-tennis/,ソフトテニス協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会,organization,external,802,1,3.0,"t_org,kind_ok,external,len_ok",weekly_pdf_kanagawa,1
+472,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000382.html,ニュースポーツ | 榛東村公式ホームページ,other,event,811,2,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+473,17384,志賀町,石川県,https://www.town.shika.lg.jp/page/2486.html,志賀町多目的スポーツセンター - 志賀町ホームページ(生涯学習課),facility,event,869,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_ishikawa,1
+474,14207,茅ヶ崎市,神奈川県,http://c-taikyo.org/about_us/member_organization/table-tennis/,卓球協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会,organization,external,878,1,3.0,"t_org,kind_ok,external,len_ok",weekly_pdf_kanagawa,1
+475,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/soshiki/sports/6/704.html,三和農村環境改善センター/古河市公式ホームページ,facility,event,890,1,3.0,"u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_ibaraki,1
+476,06321,河北町,山形県,https://www.town.kahoku.yamagata.jp/kankou_bunka_supo-tu/kouminkan_tyouminsisetu/2487.html,河北町交流館遊蔵(ゆっくら)/雛とべに花の里・河北町,facility,event,915,1,3.0,"kind_ok,role_ok,len_ok",weekly_ev_yamagata,1
+477,26209,長岡京市,京都府,https://www.city.nagaokakyo.lg.jp/0000000796.html,ニュースポーツ用具のレンタルについて | 長岡京市公式ホームページ,other,facility,930,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_pdf_kyoto,1
+478,26210,八幡市,京都府,https://www.city.yawata.kyoto.jp/category/2-6-0-0-0-0-0-0-0-0.html,スポーツ | 八幡市役所,other,event,931,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kyoto,1
+479,14206,小田原市,神奈川県,https://www.city.odawara.kanagawa.jp/msec/index.php?msection_id=3&p2=0&p3=0&disp=1&p1=2,小田原市 | 文化部:スポーツ課,other,event,944,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+480,42201,長崎市,長崎県,https://www.city.nagasaki.lg.jp/page/83819.html,ニュースポーツ用具の貸出について - 長崎市ウェブサイト(スポーツ振興課),other,facility,960,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_nagasaki,1
+481,31201,鳥取市,鳥取県,https://www.city.tottori.lg.jp/site/miyanoshitak/50286.html,宮ノ下校区体育会 - 宮下地区公民館 - 鳥取市公式ウェブサイト(宮下地区公民館),other,event,976,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tottori,1
+482,14206,小田原市,神奈川県,https://www.city.odawara.kanagawa.jp/qjp/KG538,小田原市 | ニュースポーツ用具,other,event,977,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+483,34210,庄原市,広島県,http://ueno.npo-polano.or.jp/guide.php,庄原市上野総合公園:施設ガイド,facility,external,989,1,3.0,"t_facility,kind_ok,external,len_ok",weekly_pdf_hiroshima,1
+484,06208,村山市,山形県,https://www.city.murayama.lg.jp/kurashi/hoken_eisei/kenko/kenkouzousin.html,健康増進事業のご案内 村山市,other,event,1003,1,3.0,"role_ok,short_line,len_ok",weekly_ev_yamagata,1
+485,07207,須賀川市,福島県,https://www.city.sukagawa.fukushima.jp/bunka_sports/gyousei-community/komisenmatome/1001445/1008899/index.html,大東行政センター・コミュニティセンターの事業案内/須賀川市公式ホームページ,facility,event,1016,2,3.0,"u_any,negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_fukushima,1
+486,23223,大府市,愛知県,https://www.city.obu.aichi.jp/bunka/sports/sports_dantai/1007110.html,共和西・共長地区とうちゃんソフトボール|大府市,other,event,1021,1,3.0,"u_any,role_ok,len_ok",weekly_ev_aichi,1
+487,41208,小城市,佐賀県,http://ssk-ushidu.com/footballcenter.html,フットボールセンター施設案内│小城市健康スポーツセンターアイル,facility,external,1025,1,3.0,"t_facility,kind_ok,external,len_ok",weekly_pdf_saga,1
+488,28214,宝塚市,兵庫県,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002659/1003538.html,ニュースポーツ貸出用具一覧と紹介|宝塚市公式ホームページ,other,event,1044,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+489,46502,南種子町,鹿児島県,http://www.town.minamitane.kagoshima.jp/education/sports.html,スポーツ活動 南種子町役場|鹿児島|種子島,other,listing,1050,1,3.0,"u_any,short_line,len_ok",weekly_ev_kagoshima,1
+490,12229,袖ケ浦市,千葉県,https://www.city.sodegaura.lg.jp/soshiki/shogaigakushu/fureai.html,第31回ふれあいフェスティバル - 袖ケ浦市公式ホームページ(生涯学習課),event,event,1100,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_chiba,1
+491,37406,まんのう町,香川県,https://www.town.manno.lg.jp/page/9277.html,琴南でスポーツ(令和8年度後期) - まんのう町(地域振興課),other,event,1110,2,3.0,"role_ok,short_line,len_ok",weekly_ev_kagawa,1
+492,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1031241.html,スポーツかつしか令和4年度2月号|葛飾区公式サイト,other,event,1119,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+493,42213,雲仙市,長崎県,https://www.city.unzen.nagasaki.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=121,スポーツ振興 / 雲仙市,other,event,1139,2,3.0,"role_ok,short_line,len_ok",weekly_ev_nagasaki,1
+494,08222,鹿嶋市,茨城県,https://www.city.kashima.ibaraki.jp/soshiki/74/3399.html,高松緑地有料スポーツ施設を利用するには - 鹿嶋市ホームページ,facility,listing,1140,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_ibaraki,1
+495,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1031563.html,スポーツかつしか令和4年度3月号|葛飾区公式サイト,other,event,1153,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+496,18442,美浜町,福井県,https://www.town.fukui-mihama.lg.jp/soshiki/list8-19.html,お知らせ - 福井県美浜町,other,event,1159,1,3.0,"role_ok,short_line,len_ok",weekly_ev_fukui,1
+497,09214,さくら市,栃木県,https://www.city.tochigi-sakura.lg.jp/sightseeing/000041/000247/p003258.html,スポーツ教室一覧(令和8年度) | さくら市公式ホームページ,event,event,1162,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_tochigi,1
+498,31384,日吉津村,鳥取県,https://www.hiezu.jp/水辺の楽校（がっこう）,水辺の楽校(がっこう) – 日吉津村,other,event,1174,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tottori,1
+499,05207,湯沢市,秋田県,https://www.city-yuzawa.jp/soshiki/85/481.html,湯沢市総合体育館 - 湯沢市ホームページ,facility,listing,1186,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_akita,1
+500,46490,錦江町,鹿児島県,http://www.town.kinko.lg.jp/syogai-h/sports_festa.html,錦江町/錦江町スポーツフェスタ,event,listing,1195,1,3.0,"u_any,kind_ok,len_ok",weekly_ev_kagoshima,1
+501,33204,玉野市,岡山県,https://www.city.tamano.lg.jp/soshiki/list1-5.html,お知らせ - 玉野市公式ウェブサイト,other,event,1203,1,3.0,"role_ok,short_line,len_ok",weekly_ev_okayama,1
+502,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1034669.html,スポーツかつしか令和5年度3月号|葛飾区公式サイト,other,event,1204,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+503,37207,東かがわ市,香川県,https://hksz.or.jp/pages/68/,白鳥スポーツセンター|一般財団法人 東かがわ市スポーツ財団,facility,external,1212,1,3.0,"t_facility,kind_ok,external,len_ok",weekly_pdf_kagawa,1
+504,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1032705.html,スポーツかつしか令和5年度7月号|葛飾区公式サイト,other,event,1212,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+505,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1028234.html,スポーツかつしか令和3年度3月号|葛飾区公式サイト,other,event,1220,2,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+506,40210,八女市,福岡県,https://www.city.yame.fukuoka.jp/kenko/apoort/7579.html,八女東部スポーツ公園「グリーンフィールド八女」/八女市ホームページ,facility,event,1229,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_fukuoka,1
+507,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1028983.html,スポーツかつしか令和4年度6月号|葛飾区公式サイト,other,event,1249,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+508,32207,江津市,島根県,https://www.city.gotsu.lg.jp/site/ikiikimaturi,第39回桜江いきいき祭り - 江津市ホームページ,other,event,1258,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_shimane,1
+509,32207,江津市,島根県,https://www.city.gotsu.lg.jp/site/ikiikimaturi/,第39回桜江いきいき祭り - 江津市ホームページ,other,event,1258,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_shimane,1
+510,11216,羽生市,埼玉県,https://www.city.hanyu.lg.jp/docs/2015020700531/,フロアカーリング | 羽生市,other,event,1265,1,3.0,"role_ok,short_line,len_ok",weekly_ev_saitama,1
+511,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1030784.html,スポーツかつしか令和4年度1月号|葛飾区公式サイト,other,event,1280,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+512,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030214/1003207.html,ニュースポーツ用具の貸し出しサービス!!|葛飾区公式サイト,other,event,1284,2,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+513,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1032442.html,スポーツかつしか令和5年度6月号|葛飾区公式サイト,other,event,1291,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+514,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1034668.html,スポーツかつしか令和5年度2月号|葛飾区公式サイト,other,event,1295,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+515,43210,菊池市,熊本県,https://www.city.kikuchi.lg.jp/category/list/1156.html,障がい者福祉|菊池市公式ウェブサイト,other,event,1301,2,3.0,"role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+516,13204,三鷹市,東京都,https://www.city.mitaka.lg.jp/c_faq/061/061647.html,三鷹市 |地域で手軽にスポーツを楽しむには よくある質問と回答:地域で手軽にスポーツを楽しむには,other,event,1323,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+517,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1029266.html,スポーツかつしか令和4年度7月号|葛飾区公式サイト,other,event,1333,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+518,19210,甲斐市,山梨県,https://www.city.kai.yamanashi.jp/page/4489.html,「甲斐市健康ポイント事業」について - 甲斐市公式ウェブサイト(健康増進課),other,event,1360,1,3.0,"role_ok,short_line,len_ok",weekly_ev_yamanashi,1
+519,29343,三郷町,奈良県,https://www.town.sango.nara.jp/soshiki/27/2110.html,三郷中央公園多目的広場 - 三郷町公式ホームページ,facility,event,1375,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_nara,1
+520,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025924.html,スポーツかつしか令和3年度4月号|葛飾区公式サイト,other,event,1377,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+521,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/list/325.html?pg=2,スポーツ|玉名市,other,event,1377,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+522,44203,中津市,大分県,https://www.city-nakatsu.jp/categories/infokubun/topics/more@docs_1_image.p2.html,トピックス | 大分県中津市,other,event,1396,1,3.0,"role_ok,short_line,len_ok",weekly_ev_oita,1
+523,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025520.html,スポーツかつしか令和2年度2月号|葛飾区公式サイト,other,event,1396,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+524,41202,唐津市,佐賀県,https://www.city.karatsu.lg.jp/life/8/58/316/,スポーツ施設(施設案内) - 唐津市ホームページ,facility,listing,1404,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_saga,1
+525,14207,茅ヶ崎市,神奈川県,http://c-taikyo.org/,茅ヶ崎市スポーツ協会,organization,external,1412,1,3.0,"t_org,kind_ok,external,len_ok",weekly_pdf_kanagawa,1
+526,43206,玉名市,熊本県,https://www.city.tamana.lg.jp/q/list/325.html?pg=3,スポーツ|玉名市,other,event,1422,1,3.0,"role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+527,44203,中津市,大分県,https://www.city-nakatsu.jp/categories/infokubun/topics/more@docs_1_image.p3.html,トピックス | 大分県中津市,other,event,1427,1,3.0,"role_ok,short_line,len_ok",weekly_ev_oita,1
+528,06201,山形市,山形県,https://www.city.yamagata-yamagata.lg.jp/kenkofukushi/iryou/1006672/index.html,健康づくり|山形市公式ホームページ,other,event,1438,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_yamagata,1
+529,27202,岸和田市,大阪府,https://www.city.kishiwada.lg.jp/life/3/22/,生涯学習・スポーツ - 岸和田市公式ウェブサイト,other,event,1465,1,3.0,"role_ok,short_line,len_ok",weekly_ev_osaka,1
+530,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1033420.html,スポーツかつしか令和5年度10月号|葛飾区公式サイト,other,event,1467,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+531,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1034090.html,スポーツかつしか令和5年度1月号|葛飾区公式サイト,other,event,1469,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+532,08203,土浦市,茨城県,https://www.city.tsuchiura.lg.jp/kasumigaurasogokoen/page001068.html,施設案内 | 霞ヶ浦総合公園 | 土浦市公式ホームページ,facility,facility,1475,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_ibaraki,1
+533,26204,宇治市,京都府,https://www.city.uji.kyoto.jp/soshiki/91/65353.html,地域のスポーツイベント(令和4年度) - 宇治市公式ホームページ,event,event,1479,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_kyoto,1
+534,36321,佐那河内村,徳島県,https://www.vill.sanagochi.lg.jp/category/kurashi/more@docs_1.p9.html,暮らしのガイド | 佐那河内村,other,event,1504,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokushima,1
+535,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030213/1035348.html,第43回葛飾区スポーツ指導員養成講習会(共通科目)|葛飾区公式サイト,other,event,1505,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+536,43100,熊本市,熊本県,https://www.city.kumamoto.jp/kiji003639/index.html,スポーツ用具無料貸出・ニュースポーツ紹介 / 熊本市公式サイト,other,event,1510,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+537,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1028019.html,スポーツかつしか令和3年度2月号|葛飾区公式サイト,other,event,1547,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+538,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025124.html,スポーツかつしか令和2年度12月号|葛飾区公式サイト,other,event,1559,2,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+539,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1026354.html,スポーツかつしか令和3年度6月号|葛飾区公式サイト,other,event,1582,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+540,38215,東温市,愛媛県,https://www.city.toon.ehime.jp/soshiki/23/26996.html,令和8年度教室(講座)のご案内 - 東温市公式ホームページ,event,event,1585,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_ehime,1
+541,14212,厚木市,神奈川県,https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/index.html,スポーツ/厚木市,other,listing,1587,1,3.0,"u_any,short_line,len_ok",weekly_ev_kanagawa,1
+542,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1024867.html,スポーツかつしか令和2年度11月号|葛飾区公式サイト,other,event,1602,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+543,08233,行方市,茨城県,https://www.city.namegata.ibaraki.jp/sports/sports-kitauraundou/page008582.html,北浦運動場 | 行方市スポーツ推進室 | 行方市公式ホームページ 行方市生涯学習課 スポーツ推進室ホームページ,facility,listing,1605,1,3.0,"t_facility,u_any,negative,kind_ok,len_ok",weekly_ev_ibaraki,1
+544,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1024462.html,スポーツかつしか令和2年度9月号|葛飾区公式サイト,other,event,1633,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+545,33210,新見市,岡山県,https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/20,主な公共体育施設 | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ,facility,listing,1664,1,3.0,"t_facility,negative,kind_ok,table_line,len_ok",weekly_ev_okayama,1
+546,31302,岩美町,鳥取県,https://www.iwami.gr.jp/2672.htm,岩美町体育会|岩美町公式サイト,other,event,1667,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tottori,1
+547,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025275.html,スポーツかつしか令和2年度1月号|葛飾区公式サイト,other,event,1668,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+548,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1025691.html,スポーツかつしか令和2年度3月号|葛飾区公式サイト,other,event,1673,2,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+549,40221,太宰府市,福岡県,https://www.city.dazaifu.lg.jp/soshiki/31/2262.html,太宰府梅林アスレチックスポーツ公園 - 福岡県太宰府市公式ホームページ,facility,facility,1687,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_fukuoka,1
+550,40203,久留米市,福岡県,https://www.city.kurume.fukuoka.jp/1050kurashi/2090suidougasu/3240gesuidou/center.html,久留米市:久留米市の下水処理場,other,facility,1693,1,3.0,"role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+551,22205,熱海市,静岡県,https://www.seibu-la.co.jp/himenosawa/facility/,公園全域|施設のご案内|熱海市 姫の沢公園,facility,external,1720,1,3.0,"t_facility,kind_ok,external,len_ok",weekly_pdf_shizuoka,1
+552,28501,佐用町,兵庫県,http://www.town.sayo.lg.jp/cms-sypher/www/section/detail.jsp?id=10144,南光スポーツ公園 (若あゆランド)|各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用,facility,facility,1732,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_pdf_hyogo,1
+553,23227,高浜市,愛知県,https://www.city.takahama.lg.jp/soshiki/bunka/18786.html,スポーツ施設情報ページ - 高浜市ホームページ,facility,listing,1736,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_aichi,1
+554,32203,出雲市,島根県,https://www.city.izumo.shimane.jp/www/contents/1683704065506/index.html,健康づくり・介護予防活動 ~社会参加活動に取り組みませんか【高齢者向け】~ | 出雲市,other,event,1737,2,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_shimane,1
+555,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1027584.html,スポーツかつしか令和3年度12月号|葛飾区公式サイト,other,event,1747,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+556,43403,大津町,熊本県,https://www.town.ozu.kumamoto.jp/page/1368.html,公園の紹介 - 大津町ホームページ(都市計画課),facility,facility,1751,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_kumamoto,1
+557,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1026542.html,スポーツかつしか令和3年度7月号|葛飾区公式サイト,other,event,1792,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+558,23100,名古屋市,愛知県,https://www.city.nagoya.jp/nishi/kurashi/1020437/index.html,スポーツ[西区]|西区公式ウェブサイト,other,event,1799,1,3.0,"role_ok,short_line,len_ok",weekly_ev_aichi,1
+559,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1027773.html,スポーツかつしか令和3年度1月号|葛飾区公式サイト,other,event,1808,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+560,15307,聖籠町,新潟県,https://www.town.seiro.niigata.jp/1/8/3/kenkou/kenkou21/4215.html,高齢者の健康/聖籠町,other,event,1830,1,3.0,"role_ok,short_line,len_ok",weekly_ev_niigata,1
+561,27140,堺市,大阪府,https://www.city.sakai.lg.jp/kurashi/sports/play_sports/sports2.html,スポーツをはじめよう! 堺市,other,facility,1936,1,3.0,"u_any,role_ok,len_ok",weekly_ev_osaka,1
+562,12205,館山市,千葉県,https://www.city.tateyama.chiba.jp/sports/page100352.html,令和元年 館山市スポーツ年表 | 館山市役所,other,event,1983,1,3.0,"u_any,role_ok,len_ok",weekly_ev_chiba,1
+563,28586,新温泉町,兵庫県,https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=7087c6033d338922355b38ca754769f4,新温泉町健康ちゃれんじ事業 | 国保 | 福祉・健康・医療 | 新温泉町,other,event,2066,1,3.0,"role_ok,table_line,len_ok",weekly_ev_hyogo,1
+564,06364,真室川町,山形県,https://www.town.mamurogawa.yamagata.jp/kurashi_tetsuzuki/shogai/1901.html,社会教育施設・社会体育施設/真室川町公式ホームページ,facility,listing,2149,2,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_yamagata,1
+565,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1027039.html,スポーツかつしか令和3年度9月号|葛飾区公式サイト,other,event,2174,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+566,33681,吉備中央町,岡山県,https://www.town.kibichuo.lg.jp/soshiki/27/17950.html,ニュースポーツ用品の貸出について - 吉備中央町ホームページ,other,event,2217,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_okayama,1
+567,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/index.p41.html,記事一覧 | 笠松町 笠松町 KASAMATSU,other,event,2220,2,3.0,"role_ok,short_line,len_ok",weekly_ev_gifu,1
+568,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/index.p39.html,記事一覧 | 笠松町 笠松町 KASAMATSU,other,event,2230,1,3.0,"role_ok,short_line,len_ok",weekly_ev_gifu,1
+569,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/index.p2.html,記事一覧 | 笠松町 笠松町 KASAMATSU,other,event,2271,1,3.0,"role_ok,short_line,len_ok",weekly_ev_gifu,1
+570,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1030216/1024157.html,スポーツかつしか令和2年度8月号|葛飾区公式サイト,other,event,2289,1,3.0,"role_ok,short_line,len_ok",weekly_ev_tokyo,1
+571,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/index.p43.html,記事一覧 | 笠松町 笠松町 KASAMATSU,other,event,2304,1,3.0,"role_ok,short_line,len_ok",weekly_ev_gifu,1
+572,13228,あきる野市,東京都,https://www.city.akiruno.tokyo.jp/0000012637.html,あきる野市健康づくり市民推進委員会 | あきる野市,organization,event,2317,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_tokyo,1
+573,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/index.p40.html,記事一覧 | 笠松町 笠松町 KASAMATSU,other,event,2334,1,3.0,"role_ok,short_line,len_ok",weekly_ev_gifu,1
+574,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/index.p36.html,記事一覧 | 笠松町 笠松町 KASAMATSU,other,event,2384,2,3.0,"role_ok,short_line,len_ok",weekly_ev_gifu,1
+575,11100,さいたま市,埼玉県,https://www.city.saitama.lg.jp/002/001/014/index.html,さいたま市/健康に関すること,other,event,2405,1,3.0,"role_ok,short_line,len_ok",weekly_ev_saitama,1
+576,13116,豊島区,東京都,https://www.city.toshima.lg.jp/136/2608060959.html,としまスポーツまつり2026|豊島区公式ホームページ,other,event,2419,1,3.0,"t_event,negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+577,33210,新見市,岡山県,https://www.city.niimi.okayama.jp/kurashi/kurashi_detail/index/1103,【各種様式】生涯学習課(体育施設関係) | くらしのガイド | 新見市 | 岡山県新見市 公式ホームページ,facility,listing,2476,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_okayama,1
+578,21203,高山市,岐阜県,https://www.city.takayama.lg.jp/kurashi/1006064/1019327/1019342.html,高山市健康ポイント事業|高山市,other,event,2495,1,3.0,"role_ok,table_line,len_ok",weekly_ev_gifu,1
+579,21303,笠松町,岐阜県,https://www.town.kasamatsu.gifu.jp/docs/index.p35.html,記事一覧 | 笠松町 笠松町 KASAMATSU,other,event,2509,1,3.0,"role_ok,short_line,len_ok",weekly_ev_gifu,1
+580,22100,静岡市,静岡県,https://www.city.shizuoka.lg.jp/s5423/s005313.html,スポーツ施設一覧(所在地別):静岡市公式ホームページ,facility,listing,2550,2,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_shizuoka,1
+581,31202,米子市,鳥取県,https://www.city.yonago.lg.jp/49608.htm,第725回「米子市体力づくり歩け歩け大会」(11月8日)を開催しました/米子市ホームページ,event,event,2559,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_tottori,1
+582,27210,枚方市,大阪府,https://www.city.hirakata.osaka.jp/0000049238.html,東部公園について | 枚方市ホームページ,facility,event,2571,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_osaka,1
+583,21216,瑞穂市,岐阜県,https://www.city.mizuho.lg.jp/2218.htm,スポーツ用具の借用申込み/瑞穂市,other,facility,2689,2,3.0,"role_ok,table_line,len_ok",weekly_ev_gifu,1
+584,32203,出雲市,島根県,https://www.city.izumo.shimane.jp/www/contents/1508201136184/index.html,出雲市のスポーツ情報 | 出雲市,other,facility,2709,1,3.0,"role_ok,short_line,len_ok",weekly_ev_shimane,1
+585,45203,延岡市,宮崎県,https://www.city.nobeoka.miyazaki.jp/site/miryoku/3212.html,西階公園のスポーツ施設 - 延岡市公式ホームページ,facility,listing,2929,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_pdf_miyazaki,1
+586,28223,丹波市,兵庫県,https://www.city.tamba.lg.jp/kanko_bunka/supotsu/10785.html,漢方の里総合運動公園/丹波市ホームページ,facility,listing,2979,1,3.0,"t_facility,negative,kind_ok,short_line,len_ok",weekly_ev_hyogo,1
+587,38402,砥部町,愛媛県,https://www.town.tobe.ehime.jp/bunka_supotsu/2/2448.html,社会体育施設・学校施設の使用方法/砥部町公式ホームページ,facility,event,3029,1,3.0,"t_facility,negative,kind_ok,role_ok,len_ok",weekly_ev_ehime,1
+588,27202,岸和田市,大阪府,https://www.city.kishiwada.lg.jp/soshiki/68/,生涯学習部スポーツ振興課 - 岸和田市公式ウェブサイト,other,event,3095,1,3.0,"role_ok,short_line,len_ok",weekly_ev_osaka,1
+589,44211,宇佐市,大分県,https://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/index.html,スポーツ振興係/宇佐市,other,facility,3231,1,3.0,"role_ok,short_line,len_ok",weekly_ev_oita,1
+590,09203,栃木市,栃木県,https://www.city.tochigi.lg.jp/site/culture/86710.html,令和7年度大宮公民館講座実施報告 - 栃木市ホームページ,event,event,3937,1,3.0,"t_event,negative,kind_ok,role_ok,len_ok",weekly_ev_tochigi,1
+591,07204,いわき市,福島県,https://www.city.iwaki.lg.jp/www/contents/1592441487803/index.html,ニュースポーツ用具の貸出しについて|いわき市役所,other,event,4068,2,3.0,"t_event,negative,role_ok,short_line,table_line",weekly_ev_fukushima,1
+592,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/1goukoen/1422273329811.html,中津工業団地第1号公園/愛川町ホームページ,facility,event,4206,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_kanagawa,1
+593,20214,茅野市,長野県,https://www.city.chino.lg.jp/soshiki/sportskenkou/newsports.html,ニュースポーツ紹介 - 茅野市ホームページ(スポーツ健康課),other,event,4430,1,3.0,"t_event,u_any,negative,role_ok,table_line",weekly_ev_nagano,1
+594,15222,上越市,新潟県,https://www.city.joetsu.niigata.jp/soshiki/sports/joetsu-newsports2019.html,ニュースポーツとは - 上越市ホームページ,other,event,4542,1,3.0,"t_event,u_any,negative,role_ok,short_line",weekly_ev_niigata,1
+595,46218,霧島市,鹿児島県,https://www.city-kirishima.jp/kirikan/kanko/leisure/camp.html,鹿児島県霧島市|キャンプ場施設,facility,event,4756,1,3.0,"kind_ok,role_ok,short_line",weekly_ev_kagoshima,1
+596,31201,鳥取市,鳥取県,https://www.city.tottori.lg.jp/page/6163.html,ニュースポーツ用具を貸し出します! - 鳥取市公式ウェブサイト(生涯学習・スポーツ課),other,event,4888,2,3.0,"t_event,negative,role_ok,short_line,table_line",weekly_ev_tottori,1
+597,40218,春日市,福岡県,https://www.city.kasuga.fukuoka.jp/bunka_sports/sports/1017983/1002662.html,ニュースポーツ|春日市,other,event,4941,2,3.0,"t_event,u_any,negative,role_ok,short_line",weekly_ev_fukuoka,1
+598,06210,天童市,山形県,https://www.city.tendo.yamagata.jp/lifeinfo/iryo/aed.html,山形県天童市/救命救急講習会・AED(自動体外式除細動器)について,other,facility,5146,1,3.0,"role_ok,short_line,table_line",weekly_ev_yamagata,1
+599,06201,山形市,山形県,https://www.city.yamagata-yamagata.lg.jp/kenkofukushi/iryou/1006672/1010026/1009720.html,SUKSK(スクスク)ポイント対象施設一覧|山形市公式ホームページ,facility,event,5457,2,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_yamagata,1
+600,18202,敦賀市,福井県,https://www.city.tsuruga.lg.jp/page/1499.html,施設のご案内(総合運動公園) - 敦賀市ホームページ(総合運動公園),facility,event,5530,1,3.0,"t_facility,negative,kind_ok,role_ok,short_line",weekly_ev_fukui,1
+601,10208,渋川市,群馬県,http://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001549.html,スポーツ施設一覧 | 渋川市公式ホームページ,facility,listing,5824,2,3.0,"t_facility,negative,kind_ok,short_line,table_line",weekly_pdf_gunma,1
+602,12207,松戸市,千葉県,https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/kamihongou.html,上本郷・千駄堀「健康松戸21応援団」 医療都市まつど|松戸市,other,event,8189,2,3.0,"role_ok,short_line,table_line",weekly_ev_chiba,1
+603,12207,松戸市,千葉県,https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/tokiwadaira.html,常盤平・八柱「健康松戸21応援団」 医療都市まつど|松戸市,other,event,8473,1,3.0,"role_ok,short_line,table_line",weekly_ev_chiba,1
+604,33100,岡山市,岡山県,https://www.city.okayama.jp/shisei/0000032387.html,児童館・児童センターについて | 岡山市,facility,facility,9778,1,3.0,"kind_ok,role_ok,short_line",weekly_ev_okayama,1
+605,10208,渋川市,群馬県,http://www.city.shibukawa.lg.jp/kyouiku/000144/000148/p001547.html,スポーツ施設の使用料一覧 | 渋川市公式ホームページ,facility,listing,10224,1,3.0,"t_facility,negative,kind_ok,short_line,table_line",weekly_pdf_gunma,1
+606,31201,鳥取市,鳥取県,https://www.city.tottori.lg.jp/site/miyanoshitak/50041.html,文化健康部会 - 宮下地区公民館 - 鳥取市公式ウェブサイト(宮下地区公民館),other,event,126,1,2.0,"role_ok,short_line",weekly_ev_tottori,1
+607,34204,三原市,広島県,https://www.city.mihara.hiroshima.jp/life/5/34/164/,スポーツ施設 - 三原市ホームページ,facility,listing,132,1,2.0,"t_facility,negative,kind_ok,short_line",weekly_ev_hiroshima,1
+608,46482,東串良町,鹿児島県,https://www.higashikushira.com/categories/event/sports/,スポーツ | 東串良町,other,listing,136,1,2.0,"u_any,short_line",weekly_ev_kagoshima,1
+609,28218,小野市,兵庫県,https://www.city.ono.hyogo.jp/kanko_sports/sports/index.html,スポーツ/兵庫県小野市行政サイト,other,listing,164,2,2.0,"u_any,short_line",weekly_ev_hyogo,1
+610,44207,津久見市,大分県,https://www.city.tsukumi.oita.jp/soshiki/7/5556.html,津久見身障協Aチーム 九州大会へ - 津久見市公式ホームページ,event,event,237,1,2.0,"t_event,negative,kind_ok,role_ok",weekly_ev_oita,1
+611,23100,名古屋市,愛知県,https://www.city.nagoya.jp/midori/kurashi/1043014/1036834/index.html,スポーツ[緑区]|緑区公式ウェブサイト,other,event,248,1,2.0,"role_ok,short_line",weekly_ev_aichi,1
+612,31370,湯梨浜町,鳥取県,https://www.yurihama.jp/life/12/,スポーツ・生涯学習 - 湯梨浜町,other,facility,257,1,2.0,"role_ok,short_line",weekly_ev_tottori,1
+613,44207,津久見市,大分県,https://www.city.tsukumi.oita.jp/soshiki/7/14514.html,九州大会 準優勝 津久見市身体障害者福祉協議会 - 津久見市公式ホームページ,event,event,277,2,2.0,"t_event,negative,kind_ok,role_ok",weekly_ev_oita,1
+614,35202,宇部市,山口県,https://www.city.ube.yamaguchi.jp/kenkou/kenkouzukuri/1020764/1017786/index.html,運動|宇部市公式ウェブサイト,other,event,292,1,2.0,"role_ok,short_line",weekly_ev_yamaguchi,1
+615,37406,まんのう町,香川県,https://www.town.manno.lg.jp/page/1234.html,スポーツ部会 - まんのう町(地域振興課),other,event,344,1,2.0,"role_ok,len_ok",weekly_ev_kagawa,1
+616,28586,新温泉町,兵庫県,https://www.town.shinonsen.hyogo.jp/page/index.php?mode=page_list&cate_id=C0708,スポーツ | 教育・文化 | 新温泉町,other,listing,376,1,2.0,"table_line,len_ok",weekly_ev_hyogo,1
+617,23302,東郷町,愛知県,https://www.togo-tis.co.jp/institution_cat/lending-togo-gym-outdoor/,屋外の貸出施設 | 東郷町施設サービス株式会社,facility,external,396,2,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_aichi,1
+618,28222,養父市,兵庫県,https://www.city.yabu.hyogo.jp/iryo_kenko_fukushi/kenko/kenkozukuri/5218.html,「養父市自然を活かした健康づくり推進条例」を制定/養父市,other,event,598,1,2.0,"t_event,negative,role_ok,len_ok",weekly_ev_hyogo,1
+619,11209,飯能市,埼玉県,https://www.hanno-sports.jp/,認定NPO法人 飯能市スポーツ協会,organization,external,606,1,2.0,"t_org,u_any,negative,kind_ok,external,short_line,len_ok",weekly_pdf_saitama,1
+620,09213,那須塩原市,栃木県,https://nh-sportsnomori.jp/mishima-sports-center,三島体育センター -,facility,external,618,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_tochigi,1
+621,08214,高萩市,茨城県,https://www.city.takahagi.ibaraki.jp/kurashi/bunka_sports/sports/shisetsu/page002517.html,サンスポーツランド高萩 | 高萩市公式ホームページ,facility,facility,706,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+622,05434,美郷町,秋田県,https://www.town.misato.akita.jp/archive/contents-3867,★スポーツ振興事業の紹介 | 秋田県美郷町,other,event,709,1,2.0,"role_ok,len_ok",weekly_ev_akita,1
+623,09213,那須塩原市,栃木県,https://nh-sportsnomori.jp/shiobara-bg/experience_search,塩原B&G海洋センター - 塩原B&G 海洋センター,facility,external,738,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_tochigi,1
+624,10204,伊勢崎市,群馬県,https://www.city.isesaki.lg.jp/kanko_bunka_sports/sports/sportsshisetsu_yagaikatsudoshisetsu/15147.html,スポーツ振興くじ助成金事業を実施しています/伊勢崎市,facility,facility,761,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+625,10204,伊勢崎市,群馬県,https://www.city.isesaki.lg.jp/soshiki/kensui/sport/sisetukanri/7644.html,スポーツ振興くじ助成金事業を実施しています/伊勢崎市,facility,facility,761,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+626,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/shisei/shiminkatsudo/sports/supo-tusuisinniinn.html,スポーツ推進委員 松山市公式ホームページ PCサイト,organization,event,776,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ehime,1
+627,21214,可児市,岐阜県,https://www.city.kani.lg.jp/27101.htm,市原産業スポーツフィールド/可児市,other,facility,811,1,2.0,"role_ok,len_ok",weekly_ev_gifu,1
+628,26214,木津川市,京都府,https://www.city.kizugawa.lg.jp/0000001522.html,ニュースポーツ用具の貸出について | 木津川市,other,event,822,1,2.0,"t_event,negative,role_ok,len_ok",weekly_ev_kyoto,1
+629,42321,東彼杵町,長崎県,https://www.kyoui.higashisonogi.jp/facility/facility-04/,スポーツ施設 - 東彼杵町教育委員会,organization,external,853,1,2.0,"t_facility,negative,kind_ok,external,short_line,table_line,len_ok",weekly_pdf_nagasaki,1
+630,13223,武蔵村山市,東京都,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1021889/index.html,スポーツ推進委員|武蔵村山市 公式ホームページ,organization,event,917,2,2.0,"negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_tokyo,1
+631,41201,佐賀市,佐賀県,https://www.city.saga.lg.jp/bunka-sports/sports/4/1/556.html,佐賀市健康運動センターサッカー・ラグビー場/佐賀市公式ホームページ,facility,facility,978,2,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saga,1
+632,05211,潟上市,秋田県,https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6109.html,昭和介護予防センター/潟上市,facility,facility,998,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+633,13206,府中市,東京都,https://www.city.fuchu.tokyo.jp/bunka/sport/osirase/s_sidousyahakenn.html,スポーツ指導者派遣 東京都府中市ホームページ,other,event,1026,1,2.0,"u_any,negative,role_ok,short_line,table_line,len_ok",weekly_ev_tokyo,1
+634,15205,柏崎市,新潟県,https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportssuishiniin/12897.html,スポーツ推進委員とは/柏崎市公式ホームページ,organization,facility,1049,2,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_niigata,1
+635,28224,南あわじ市,兵庫県,https://www.city.minamiawaji.hyogo.jp/map/shisetsu-038.html,南淡B&G海洋センター - 南あわじ市ホームページ,facility,facility,1050,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+636,05201,秋田市,秋田県,https://akitasports.com/athletic/,競技施設|合宿情報|秋田県スポーツステーション つながる、広がる、スポーツの輪。,facility,external,1072,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_akita,1
+637,13225,稲城市,東京都,https://www.inaginagamine-sportsfield.jp/facilities/,施設概要 | 稲城長峰ヴェルディフィールド,facility,external,1264,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_tokyo,1
+638,24201,津市,三重県,https://www.tsushiundoshisetsu.jp/,津市運動施設 津市運動施設(津地域),facility,external,1420,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_mie,1
+639,27203,豊中市,大阪府,https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/support_sports/sportcommunityleader.html,スポーツ推進委員協議会 豊中市,organization,event,1455,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+640,28301,猪名川町,兵庫県,https://inagawa-sports.jp/member/index.html,加盟団体 |猪名川町スポーツ協会ホームページです。,organization,external,1550,1,2.0,"t_org,u_any,negative,kind_ok,external,table_line,len_ok",weekly_pdf_hyogo,1
+641,28100,神戸市,兵庫県,https://faq.city.kobe.lg.jp/faq/show/1231?site_domain=default,神戸市生涯体育大学について教えてください。 | 神戸市FAQ,other,event,1591,1,2.0,"role_ok,len_ok",weekly_ev_hyogo,1
+642,08225,常陸大宮市,茨城県,https://www.city.hitachiomiya.lg.jp/kurashi_gyousei/kankou_bunka/sports/page008855.html,常陸大宮市スポーツ推進委員会 | 常陸大宮市公式ホームページ,organization,facility,1592,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+643,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/17686.html,スポーツフェスタ古河2023/古河市公式ホームページ,event,event,1601,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+644,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/17682.html,スポーツフェスタ古河2023/古河市公式ホームページ,event,event,1601,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+645,28100,神戸市,兵庫県,https://www.kobe-spokyo.jp/comista/shisetsu_guide/syougaitaiiku,神戸市生涯体育大学同窓会 | 各施設(案内&予約) | 神戸市生涯学習支援センター コミスタこうべ,facility,external,1630,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_hyogo,1
+646,28501,佐用町,兵庫県,https://www.town.sayo.lg.jp/cms-sypher/www/section/detail.jsp?id=10144,南光スポーツ公園 (若あゆランド)|各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用,facility,sports_nav,1732,1,2.0,"t_facility,negative,kind_ok,len_ok",weekly_ev_hyogo,1
+647,11232,久喜市,埼玉県,https://www.city.kuki.lg.jp/shisei/shisetsu/kaigo_korei/1012804.html,菖蒲老人福祉センター|久喜市ホームページ,facility,event,1758,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+648,13224,多摩市,東京都,https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/suisin/1018228.html,多摩市スポーツ推進委員協議会とは|多摩市公式ホームページ,organization,event,1787,2,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+649,08542,五霞町,茨城県,https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/kaiyou/page002594.html,五霞町B&G海洋センターについて | 五霞町公式ホームページ,facility,facility,1809,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+650,12208,野田市,千葉県,https://www.city.noda.chiba.jp/shisetsu/kouen/1050211.html,野田市営関宿スポーツパーク|野田市ホームページ,facility,facility,1865,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+651,13116,豊島区,東京都,https://www.city.toshima.lg.jp/136/bunka/sports/sportsclub/003503.html,豊島区スポーツ推進委員|豊島区公式ホームページ,organization,event,1982,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+652,26202,舞鶴市,京都府,https://www.city.maizuru.kyoto.jp/kyouiku/0000003943.html,伊佐津川運動公園(スポーツ施設)の施設概要 | 舞鶴市 公式ホームページ,facility,listing,2127,1,2.0,"t_facility,negative,kind_ok,len_ok",weekly_ev_kyoto,1
+653,08443,阿見町,茨城県,https://www.town.ami.lg.jp/0000017025.html,あみスポーツフェスタ2026 | 茨城県阿見町ホームページ,event,event,2160,1,2.0,"negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_ibaraki,1
+654,43501,錦町,熊本県,https://www.town.kumamoto-nishiki.lg.jp/default.html,錦町,other,broad,2181,1,2.0,"short_line,len_ok",weekly_ev_kumamoto,1
+655,10203,桐生市,群馬県,https://www.city.kiryu.lg.jp/shisetsu/index.html,施設|桐生市ホームページ,facility,event,2182,1,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+656,12211,成田市,千葉県,https://www.narita-parkgolf.jp/about/,パークゴルフの楽しみ方 | 成田エアポート東雲パークゴルフ場,facility,external,2271,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_chiba,1
+657,12208,野田市,千葉県,https://www.sekiyado-sogopark.com/,ピックルボールのご利用ご案内 - sekiyado-sogokouen ページ!,facility,external,2294,1,2.0,"u_any,kind_ok,external,short_line,len_ok",weekly_pdf_chiba,1
+658,12207,松戸市,千葉県,https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/suposuihp.html,松戸市スポーツ推進委員連絡協議会|松戸市,organization,event,2376,2,2.0,"u_any,negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+659,23224,知多市,愛知県,https://www.city.chita.lg.jp/docs/2026040700012/,知多市健康グランプリ2026 | 知多市,other,event,2399,2,2.0,"role_ok,len_ok",weekly_ev_aichi,1
+660,28219,三田市,兵庫県,https://www.city.sanda.lg.jp/soshiki/14/gyomu/jumin_katsudo/5/12/1742.html,高平ふるさと交流センター/三田市ホームページ,facility,event,2856,1,2.0,"negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_hyogo,1
+661,09203,栃木市,栃木県,https://agekke-sp.co.jp/oohirasportspark/,指定管理事業/大平運動公園,facility,external,3192,2,2.0,"t_facility,u_any,negative,kind_ok,external,short_line,len_ok",weekly_pdf_tochigi,1
+662,11239,坂戸市,埼玉県,https://www.city.sakado.lg.jp/soshiki/56/,浅羽野地域交流センター - 坂戸市ホームページ,facility,event,3472,1,2.0,"negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_saitama,1
+663,11242,日高市,埼玉県,https://www.city.hidaka.lg.jp/health_welfare/10/sougouhukusi/3512.html,総合福祉センター「高麗の郷」利用のご案内/日高市ホームページ,facility,event,3545,1,2.0,"negative,kind_ok,role_ok,short_line,table_line,len_ok",weekly_ev_saitama,1
+664,21205,関市,岐阜県,https://www.city.seki.lg.jp/0000004410.html,中池かわせみスタジアム(陸上競技場) | 関市役所公式ホームページ,facility,event,4087,1,2.0,"t_facility,negative,kind_ok,role_ok",weekly_ev_gifu,1
+665,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/kyouiku/000144/000148/index2.html,スポーツ施設 | 渋川市公式ホームページ,facility,event,4192,2,2.0,"t_facility,negative,kind_ok,role_ok",weekly_ev_gunma,1
+666,42411,新上五島町,長崎県,https://official.shinkamigoto.net/goto_kurashi.php?wcid=i00003,健康・福祉 | くらしの情報 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう,other,event,4340,1,2.0,"role_ok,short_line",weekly_ev_nagasaki,1
+667,34210,庄原市,広島県,https://www.city.shobara.hiroshima.jp/main/education/post_224.html,ニュースポーツ用具の利用について | 広島県庄原市のホームページへようこそ,other,event,4468,1,2.0,"t_event,negative,role_ok,table_line",weekly_ev_hiroshima,1
+668,20215,塩尻市,長野県,https://www.city.shiojiri.lg.jp/site/sprts/33421.html,ニュースポーツの紹介/塩尻市公式ホームページ,other,event,4804,1,2.0,"t_event,negative,role_ok,table_line",weekly_ev_nagano,1
+669,03321,紫波町,岩手県,https://www.morioka-sportspal.jp/facilities,ポイント対象施設(受付窓口) | 盛岡広域スポーツパル,facility,external,5227,1,2.0,"u_any,kind_ok,external,short_line,table_line",weekly_pdf_iwate,1
+670,03321,紫波町,岩手県,https://www.morioka-sportspal.jp/facilities-2,ポイント対象施設(受付窓口) | 盛岡広域スポーツパル,facility,external,5227,1,2.0,"u_any,kind_ok,external,short_line,table_line",weekly_pdf_iwate,1
+671,22210,富士市,静岡県,https://www.city.fuji.shizuoka.jp/1015400000/p003479.html,富士市民エンジョイスポーツデー | 静岡県富士市,other,event,6305,2,2.0,"role_ok,table_line",weekly_ev_shizuoka,1
+672,07203,郡山市,福島県,https://www.city.koriyama.lg.jp/sdgs/list/goal03/,3 すべての人に健康と福祉を - SDGsでさがす - 郡山市公式ウェブサイト,other,facility,11985,2,2.0,"role_ok,short_line",weekly_pdf_fukushima,1
+673,05201,秋田市,秋田県,https://www.city.akita.lg.jp/reiki_int/reiki_honbun/c302RG00000488.html,秋田市都市公園条例,facility,event,29646,2,2.0,"t_facility,negative,kind_ok,role_ok,short_line,table_line,len_huge",weekly_ev_akita,1
+674,11218,深谷市,埼玉県,https://www.city.fukaya.saitama.jp/kurashi/sports/sports/shisetsu/index.html,施設/深谷市ホームページ,facility,facility,155,1,1.0,"u_any,negative,kind_ok,role_ok,short_line",weekly_ev_saitama,1
+675,06428,庄内町,山形県,https://www.town.shonai.lg.jp/kurashi/shisetsu/undou/2021-0610-1556-132.html,指定管理施設:庄内町公式ホームページ,facility,event,164,1,1.0,"u_any,negative,kind_ok,role_ok,short_line",weekly_ev_yamagata,1
+676,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/index.html,各施設 松山市公式ホームページ PCサイト,facility,facility,204,1,1.0,"u_any,negative,kind_ok,role_ok,short_line",weekly_ev_ehime,1
+677,22214,藤枝市,静岡県,http://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/index.html,スポーツ/藤枝市ホームページ,facility,facility,213,1,1.0,"u_any,negative,kind_ok,role_ok,short_line",weekly_ev_shizuoka,1
+678,08542,五霞町,茨城県,https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/kaiyou/,B&G海洋センター | 五霞町公式ホームページ,facility,facility,250,1,1.0,"u_any,negative,kind_ok,role_ok,short_line",weekly_ev_ibaraki,1
+679,09213,那須塩原市,栃木県,https://nh-sportsnomori.jp/mishima-sports-center//facilities/,施設予約 - 三島体育センター,facility,external,299,1,1.0,"u_any,kind_ok,external,short_line",weekly_pdf_tochigi,1
+680,16202,高岡市,富山県,https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/6/9764.html,スポーツ振興くじ助成金の活用について/高岡市公式ホームページ,other,facility,329,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_toyama,1
+681,22209,島田市,静岡県,https://www.city.shimada.shizuoka.jp/kanko/leisure/kanko_sports/,スポーツ - 島田市公式ホームページ,other,event,359,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+682,13206,府中市,東京都,https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/chuo/index.html,中央文化センターの催し 東京都府中市ホームページ,facility,event,371,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+683,08310,城里町,茨城県,https://www.town.shirosato.lg.jp/page/page003368.html,七会町民センター「アツマーレ」 | 城里町公式ホームページ,facility,facility,372,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+684,12215,旭市,千葉県,https://www.city.asahi.lg.jp/soshiki/30/17352.html,しおさいスタジアム(旭市サッカー場) - 旭市公式ホームページ,facility,facility,545,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+685,23220,稲沢市,愛知県,http://www.sobuenomori-pool.jp/profile.html,祖父江の森温水プールのホームページ,facility,external,551,1,1.0,"t_facility,negative,kind_ok,external,short_line,len_ok",weekly_pdf_aichi,1
+686,19366,南部町,山梨県,https://www.town.nanbu.yamanashi.jp/kakuka/syougai/yogu.html,軽スポーツ用具一覧|各課|山梨県南部町ホームページ,other,event,557,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_yamanashi,1
+687,33202,倉敷市,岡山県,https://www.city.kurashiki.okayama.jp/culture/sports/1005100/1005119.html,スポーツ振興くじ(toto)助成事業|倉敷市公式ホームページ(文化観光部 スポーツ振興課),other,event,571,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_okayama,1
+688,26201,福知山市,京都府,https://www.city.fukuchiyama.lg.jp/soshiki/26/2002.html,大呂自然休養村センター - 福知山市オフィシャルホームページ,facility,event,579,2,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+689,34545,神石高原町,広島県,https://jkougen.jp/kankou/spot-info/sanwa-sogo-center/,さんわ総合センター - 神石高原町 観光ナビ,facility,external,615,1,1.0,"kind_ok,external,short_line,len_ok",weekly_pdf_hiroshima,1
+690,10202,高崎市,群馬県,https://www.city.takasaki.gunma.jp/site/jougesuidou/1993.html,阿久津水処理センター - 上下水道 - 高崎市公式ホームページ(施設課),facility,facility,635,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+691,23501,幸田町,愛知県,https://www.town.kota.lg.jp/soshiki/10/541.html,幸田町障害者地域活動支援センター「つどいの家」 - 幸田町公式ホームページ,facility,event,714,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+692,32207,江津市,島根県,https://www.city.gotsu.lg.jp/soshiki/29/34385.html,2024市民スポーツフェスタ - 江津市ホームページ,event,event,719,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_shimane,1
+693,10202,高崎市,群馬県,https://www.city.takasaki.gunma.jp/page/4962.html,倉渕サッカー場 - 高崎市公式ホームページ(倉渕支所),facility,facility,790,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_gunma,1
+694,45202,都城市,宮崎県,https://www.city.miyakonojo.miyazaki.jp/soshiki/22/78062.html,都城市山田元気な高齢者健康増進センターを紹介します - 宮崎県都城市ホームページ,facility,event,805,2,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_miyazaki,1
+695,04208,角田市,宮城県,https://www.city.kakuda.lg.jp/soshiki/12/17072.html,健康ポイント事業 - 角田市公式ホームページ,other,event,817,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_miyagi,1
+696,27207,高槻市,大阪府,https://www.city.takatsuki.osaka.jp/life/6/59/307/,コミュニティセンター - 高槻市ホームページ,facility,event,869,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+697,02210,平川市,青森県,https://www.city.hirakawa.lg.jp/kokuspohirakawa/index.html,青の煌めきあおもり国スポ 平川市実行委員会|平川市,organization,event,881,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aomori,1
+698,26201,福知山市,京都府,https://www.city.fukuchiyama.lg.jp/life/sub/4/27/103/,その他施設 - 福知山市オフィシャルホームページ,facility,event,909,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+699,26201,福知山市,京都府,https://www.city.fukuchiyama.lg.jp/life/4/27/103/,その他施設 - 福知山市オフィシャルホームページ,facility,event,921,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_kyoto,1
+700,42307,長与町,長崎県,https://webtown.nagayo.jp/dynamic/info/pub/detail.aspx?c_id=29&id=40,施設情報 / 長与町ホームページ,facility,event,934,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_nagasaki,1
+701,12221,八千代市,千葉県,https://www.city.yachiyo.lg.jp/soshiki/79/4827.html,軽スポーツ用具を貸出します - 八千代市公式ホームページ,other,event,940,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_chiba,1
+702,42307,長与町,長崎県,https://webtown.nagayo.jp/dynamic/info/pub/detail.aspx?c_id=29&id=42&scfm1=2,施設情報 / 長与町ホームページ,facility,event,967,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_nagasaki,1
+703,11222,越谷市,埼玉県,https://www.city.koshigaya.saitama.jp/kurashi_shisei/shisei/chiikishimin/13chikudantai/kawayanagi/chikudayori/kawadayori.html,川柳地区センターだより 越谷市公式ホームページ,facility,event,973,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+704,07564,飯舘村,福島県,https://www.vill.iitate.fukushima.jp/site/sportspark/3435.html,施設紹介 - 飯舘村ホームページ,facility,event,981,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_fukushima,1
+705,10202,高崎市,群馬県,https://www.city.takasaki.gunma.jp/page/2666.html,軽スポーツ用具の貸し出し - 高崎市公式ホームページ(スポーツ課),other,event,983,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_gunma,1
+706,05211,潟上市,秋田県,https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/6110.html,昭和介護予防センター/潟上市,facility,facility,998,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+707,45201,宮崎市,宮崎県,https://www.m-hsc.com/,ホーム&新着情報 - 東大宮スポーツクラブ NPO法人 東大宮スポーツクラブ,organization,external,1008,1,1.0,"t_org,negative,kind_ok,external,short_line,len_ok",weekly_pdf_miyazaki,1
+708,33202,倉敷市,岡山県,https://www.city.kurashiki.okayama.jp/culture/sports/1005085/1013637.html,公益財団法人笹川スポーツ財団の渡邉理事長と市長の対談動画について|倉敷市公式ホームページ(文化観光部 スポーツ振興課),other,event,1018,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_okayama,1
+709,18202,敦賀市,福井県,https://www.city.tsuruga.lg.jp/life/8/42/,観光施設・名所 - 敦賀市ホームページ,facility,event,1060,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukui,1
+710,14100,横浜市,神奈川県,https://www.hamaspo.com/search/event,スポーツ関連情報検索 / 横浜スポーツ情報サイト[ハマスポ],other,external,1072,1,1.0,"u_any,external,short_line,len_ok",weekly_pdf_kanagawa,1
+711,11212,東松山市,埼玉県,https://www.city.higashimatsuyama.lg.jp/soshiki/24/,地域支援課 野本市民活動センター - 東松山市公式ホームページ,facility,event,1084,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+712,11212,東松山市,埼玉県,https://www.city.higashimatsuyama.lg.jp/soshiki/26/,地域支援課 平野市民活動センター - 東松山市公式ホームページ,facility,event,1096,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+713,12208,野田市,千葉県,https://www.city.noda.chiba.jp/kurashi/oshirase/kyoikubunka/1050189.html,関宿スポーツパークが4月1日から供用開始|野田市ホームページ,facility,facility,1097,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+714,13225,稲城市,東京都,http://www.inaginagamine-sportsfield.jp/,稲城長峰ヴェルディフィールド,other,external,1098,1,1.0,"u_any,external,short_line,len_ok",weekly_pdf_tokyo,1
+715,12224,鎌ケ谷市,千葉県,http://www.city.kamagaya.chiba.jp/kanko-bunka-sports/sports/sports-suishiniin.html,鎌ケ谷市スポーツ推進委員連絡協議会|鎌ケ谷市ホームページ,organization,facility,1105,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_pdf_chiba,1
+716,12224,鎌ケ谷市,千葉県,https://www.city.kamagaya.chiba.jp/kanko-bunka-sports/sports/sports-suishiniin.html,鎌ケ谷市スポーツ推進委員連絡協議会|鎌ケ谷市ホームページ,organization,event,1105,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_chiba,1
+717,08228,坂東市,茨城県,https://www.city.bando.lg.jp/page/page000279.html,岩井福祉センター | 坂東市公式ホームページ,facility,event,1131,2,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+718,37364,直島町,香川県,https://www.town.naoshima.lg.jp/oshirase/kyoiku/taiiku.html,社会体育 | 町からのお知らせ | 直島町,other,listing,1131,1,1.0,len_ok,weekly_ev_kagawa,1
+719,24201,津市,三重県,https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004432/1014041.html,地区体育振興会振興事業補助金について|津市公式ウェブサイト-Official Website of Tsu City,other,event,1175,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_mie,1
+720,11241,鶴ヶ島市,埼玉県,https://www.city.tsurugashima.lg.jp/kenkou-iryou-fukushi/koureisha-kaigo/sakasagisou/page005889.html,老人福祉センター「逆木荘」をご利用ください | 鶴ヶ島市公式ホームページ,facility,facility,1220,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_pdf_saitama,1
+721,28381,稲美町,兵庫県,https://www.town.hyogo-inami.lg.jp/category/8-0-0-0-0-0-0-0-0-0.html,施設情報 | 稲美町ホームページ,facility,event,1257,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+722,41345,上峰町,佐賀県,https://www.town.kamimine.lg.jp/kiji00399/index.html,上峰町立学校施設(夜間照明施設) / 上峰町ホームページ,facility,event,1287,1,1.0,"negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_saga,1
+723,09203,栃木市,栃木県,https://www.city.tochigi.lg.jp/soshiki/103/14727.html,はつらつセンター事業のご案内 - 栃木市ホームページ,facility,event,1302,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+724,34204,三原市,広島県,https://www.city.mihara.hiroshima.jp/soshiki/22/hcenter-hcenter.html,三原市本郷人権文化センター - 三原市ホームページ,facility,event,1303,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+725,05210,由利本荘市,秋田県,https://www.city.yurihonjo.lg.jp/1001503/1002090/1011650.html,由利本荘市スポーツ推進委員会|由利本荘市公式ウェブサイト,organization,event,1329,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+726,14218,綾瀬市,神奈川県,https://www.city.ayase.kanagawa.jp/kanko_bunka_sports/sports/sportssuishiniin/15836.html,綾瀬市スポーツ推進委員協議会 活動内容/綾瀬市,organization,facility,1363,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_kanagawa,1
+727,23207,豊川市,愛知県,https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/2/3/316.html,豊川市スポーツ推進委員会(旧名称:豊川市体育指導委員会)/豊川市,organization,facility,1388,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_aichi,1
+728,23207,豊川市,愛知県,https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/2/3/11523.html,豊川市スポーツ推進委員会(旧名称:豊川市体育指導委員会)/豊川市,organization,facility,1390,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_aichi,1
+729,12225,君津市,千葉県,https://www.city.kimitsu.lg.jp/soshiki/2/71296.html,指定管理者制度導入施設に対する事業評価書の公表(令和7年度) - 君津市公式ホームページ,facility,event,1404,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_chiba,1
+730,08226,那珂市,茨城県,https://www.city.naka.lg.jp/bunka-sports-shimin/kokusaikouryu/page010890.html,台南市(台湾)と友好交流協定を締結 | 那珂市公式ホームページ,event,event,1422,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_ibaraki,1
+731,11207,秩父市,埼玉県,https://www.city.chichibu.lg.jp/dd.aspx?menuid=2259,秩父市スポーツ推進委員会/秩父市,organization,facility,1526,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+732,21201,岐阜市,岐阜県,https://www.city.gifu.lg.jp/kankoubunka/sports/1012734/1041626.html,岐阜市スポーツリーダーバンク(指導者を探したい)|岐阜市公式ホームページ-Gifu city,other,event,1550,1,1.0,"u_any,negative,role_ok,table_line,len_ok",weekly_ev_gifu,1
+733,08234,鉾田市,茨城県,https://www.hotpark.jp/shisetsu_parkgolf.htm,パークゴルフ/ほっとパーク鉾田 パークゴルフ ご家族、友達、誰とでもで楽しめるコミュニケーションスポーツ,facility,external,1575,1,1.0,"u_any,kind_ok,external,len_ok",weekly_pdf_ibaraki,1
+734,13123,江戸川区,東京都,https://www.city.edogawa.tokyo.jp/e028/sports/sports/dantaishokai/shidoiinkai/index.html,江戸川区スポーツ推進委員会 江戸川区ホームページ,organization,event,1582,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_tokyo,1
+735,34204,三原市,広島県,https://www.city.mihara.hiroshima.jp/site/kyouiku/list270-703.html,スポーツ - 三原市教育委員会 - 三原市ホームページ,organization,facility,1589,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+736,15205,柏崎市,新潟県,https://www.city.kashiwazaki.lg.jp/kanko_bunka_sports/sports/sportsshinkokakaranooshirase/21465.html,スポーツ用具を貸し出しています/柏崎市公式ホームページ,other,facility,1608,2,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_niigata,1
+737,18202,敦賀市,福井県,https://www.city.tsuruga.lg.jp/life/7/31/134/,行政運営・公共施設 - 敦賀市ホームページ,facility,event,1629,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukui,1
+738,04208,角田市,宮城県,https://www.city.kakuda.lg.jp/site/kokokakuda/1006.html,角田のスポーツ~運動施設などの情報 - 角田市公式ホームページ,facility,event,1653,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_miyagi,1
+739,08228,坂東市,茨城県,https://www.bando-shakyo.jp/facility,施設案内 | 社会福祉法人 坂東市社会福祉協議会,facility,external,1762,1,1.0,"t_facility,negative,kind_ok,external,short_line,len_ok",weekly_pdf_ibaraki,1
+740,27212,八尾市,大阪府,http://www.mk-bousai.sakura.ne.jp/,八尾市立南木の本防災公園・体育館,facility,external,1800,1,1.0,"t_facility,negative,kind_ok,external,short_line,len_ok",weekly_pdf_osaka,1
+741,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/20205.html,スポーツフェスタ古河2025/古河市公式ホームページ,event,event,1807,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_ibaraki,1
+742,13303,瑞穂町,東京都,https://www.town.mizuho.tokyo.jp/kyoikuiinkai/about/007/002/p010902.html,町営少年サッカー場 | 瑞穂町ホームページ,facility,facility,1875,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_pdf_tokyo,1
+743,05207,湯沢市,秋田県,https://www.city-yuzawa.jp/soshiki/30/506.html,三関地区センター - 湯沢市ホームページ,facility,event,1878,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+744,04100,仙台市,宮城県,https://www.city.sendai.jp/sports-kikaku/community-sports-leaders/sports-suishin.html,仙台市スポーツ推進委員協議会|仙台市,organization,facility,1903,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_miyagi,1
+745,21201,岐阜市,岐阜県,https://www.city.gifu.lg.jp/kankoubunka/sports/1012734/1040976.html,第12回岐阜市スポーツ指導員養成講習会(指導者になりたい)|岐阜市公式ホームページ-Gifu city,other,event,1928,1,1.0,"u_any,negative,role_ok,table_line,len_ok",weekly_ev_gifu,1
+746,13119,板橋区,東京都,https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067121/1051260.html,【終了】令和8年度 高齢者スポーツ大学|板橋区公式ホームページ,other,event,1971,2,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_tokyo,1
+747,38201,松山市,愛媛県,https://www.city.matsuyama.ehime.jp/kanko/event/bunka/index.html,文化・芸術・スポーツ・観光 松山市公式ホームページ PCサイト,other,event,1989,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_ehime,1
+748,26209,長岡京市,京都府,https://www.city.nagaokakyo.lg.jp/0000006306.html,平成28年度長岡京市スポーツ賞 | 長岡京市公式ホームページ,other,facility,2012,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_pdf_kyoto,1
+749,18202,敦賀市,福井県,https://www.city.tsuruga.lg.jp/page/3354.html,敦賀市公共施設マネジメントについて - 敦賀市ホームページ(契約管理課),facility,event,2095,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukui,1
+750,34207,福山市,広島県,https://www.city.fukuyama.hiroshima.jp/site/fureailand/16.html,施設写真 - 福山市ホームページ,facility,event,2193,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+751,08216,笠間市,茨城県,http://kasamakanri.net/facility.php,笠間市運動施設,facility,external,2203,2,1.0,"kind_ok,external,short_line,len_ok",weekly_pdf_ibaraki,1
+752,34309,坂町,広島県,https://www.town.saka.lg.jp/2023/09/01/%e5%9d%82%e7%94%ba%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e6%8e%a8%e9%80%b2%e5%a7%94%e5%93%a1%e5%8d%94%e8%ad%b0%e4%bc%9a/,坂町スポーツ推進委員協議会 – 広島県 坂町役場 ホームページ,organization,event,2236,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+753,33209,高梁市,岡山県,https://www.city.takahashi.lg.jp/map/list/list207.html,施設でさがす - 高梁市公式ホームページ 地図でさがす,facility,event,2290,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_okayama,1
+754,21201,岐阜市,岐阜県,https://www.city.gifu.lg.jp/kankoubunka/sports/1011948/1005246.html,岐阜市スポーツ推進委員と連絡協議会|岐阜市公式ホームページ-Gifu city,organization,event,2387,2,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_gifu,1
+755,22216,袋井市,静岡県,https://fukuroi-comicen.jp/comicen/asabawest/,浅羽西コミュニティセンター - 袋井市コミュニティセンター 浅羽西 コミュニティ センター COMMUNITY CENTER,facility,external,2399,1,1.0,"kind_ok,external,short_line,len_ok",weekly_pdf_shizuoka,1
+756,10203,桐生市,群馬県,https://www.city.kiryu.lg.jp/kurashi/sports/1011705.html,桐生市スポーツ推進委員会|桐生市ホームページ,organization,event,2399,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_gunma,1
+757,34207,福山市,広島県,https://www.city.fukuyama.hiroshima.jp/soshiki/nanbuchiikishinkou/3651.html,泉交流館山手コミュニティセンター - 福山市ホームページ,facility,event,2410,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+758,40343,志免町,福岡県,https://www.town.shime.lg.jp/soshiki/12/newsports.html,軽スポーツを貸出しています - 志免町ホームページ,other,facility,2455,1,1.0,"u_any,negative,role_ok,table_line,len_ok",weekly_ev_fukuoka,1
+759,15206,新発田市,新潟県,http://www.trymu.com/index.html,とらい夢-認定NPO法人新発田市総合型地域スポーツクラブ,organization,external,2499,1,1.0,"t_org,negative,kind_ok,external,table_line,len_ok",weekly_pdf_niigata,1
+760,13123,江戸川区,東京都,https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=27&siteid=5,スポーツ情報検索サイト 江戸川区ホームページ,other,event,2545,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+761,33663,久米南町,岡山県,https://www.town.kumenan.lg.jp/news/index.html,久米南町/お知らせ一覧 たくさんの 笑顔と元気 久米南町 岡山県久米郡 久米南町ウェブサイト,other,event,2602,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_okayama,1
+762,13123,江戸川区,東京都,https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=6&siteid=5,スポーツ情報検索サイト 江戸川区ホームページ,other,event,2611,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+763,26209,長岡京市,京都府,https://www.city.nagaokakyo.lg.jp/0000007199.html,平成29年度長岡京市スポーツ賞 | 長岡京市公式ホームページ,other,facility,2625,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_pdf_kyoto,1
+764,23226,尾張旭市,愛知県,https://www.city.owariasahi.lg.jp/page/1928.html,スポーツ推進委員について - 尾張旭市公式ホームページ(健康都市・スポーツ課),organization,facility,2733,1,1.0,"negative,kind_ok,role_ok,table_line,len_ok",weekly_ev_aichi,1
+765,13123,江戸川区,東京都,https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=20&siteid=5,スポーツ情報検索サイト 江戸川区ホームページ,other,event,2748,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+766,09205,鹿沼市,栃木県,https://www.city.kanuma.tochigi.jp/0288/info-0000000886-0.html,スポーツ用具貸出 | 鹿沼市 公式ホームページ,other,event,2795,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_tochigi,1
+767,27207,高槻市,大阪府,https://www.city.takatsuki.osaka.jp/soshiki/61/4500.html,スポーツ推進委員にお任せください! - 高槻市ホームページ(スポーツ振興課),organization,event,2824,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_osaka,1
+768,13123,江戸川区,東京都,https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=13&siteid=5,スポーツ情報検索サイト 江戸川区ホームページ,other,event,2847,1,1.0,"u_any,negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+769,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/soshiki/sports/17582.html,スポーツフェスタ古河(SFK)| ココロとカラダを動かす日/古河市公式ホームページ,event,event,2866,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_ibaraki,1
+770,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/index.html,スポーツフェスタ古河(SFK)| ココロとカラダを動かす日/古河市公式ホームページ,event,event,2866,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_ibaraki,1
+771,11239,坂戸市,埼玉県,https://www.city.sakado.lg.jp/soshiki/38/1273.html,野外活動施設 - 坂戸市ホームページ,facility,facility,2931,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_saitama,1
+772,05203,横手市,秋田県,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1013193.html,令和8年度大雄地区交流センターの事業計画|横手市公式サイト,facility,event,2987,2,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_akita,1
+773,09301,上三川町,栃木県,https://www.town.kaminokawa.lg.jp/0142/info-0000003127-0.html,第16回スポ・レク祭 | 上三川町公式ホームページ|ORIGAMIのまち,other,event,3048,2,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_tochigi,1
+774,09301,上三川町,栃木県,https://www.town.kaminokawa.lg.jp/0142/info-0000004139-0.html,第17回スポ・レク祭 | 上三川町公式ホームページ|ORIGAMIのまち,other,event,3131,2,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_tochigi,1
+775,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/soshiki/sports/2/sportsfesta/19045.html,スポーツフェスタ古河2024/古河市公式ホームページ,event,event,3232,1,1.0,"u_any,negative,kind_ok,role_ok,len_ok",weekly_ev_ibaraki,1
+776,08443,阿見町,茨城県,https://www.town.ami.lg.jp/0000010508.html,あみスポーツフェスタ | 茨城県阿見町ホームページ,event,event,3469,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+777,40217,筑紫野市,福岡県,https://www.city.chikushino.fukuoka.jp/soshiki/15/3523.html,カミーリヤ施設概要&トップメニュー - 筑紫野市ホームページ,facility,event,3658,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+778,23224,知多市,愛知県,https://www.city.chita.lg.jp/docs/2025042300015/,令和8年度スポーツ推進委員会 活動報告 | 知多市,organization,event,3661,1,1.0,"negative,kind_ok,role_ok,short_line,len_ok",weekly_ev_aichi,1
+779,12225,君津市,千葉県,https://www.city.kimitsu.lg.jp/soshiki/3/21623.html,広報きみつの入手方法(紙・電子版) - 君津市公式ホームページ,other,event,3982,1,1.0,"negative,role_ok,short_line,table_line,len_ok",weekly_ev_chiba,1
+780,28100,神戸市,兵庫県,https://faq.city.kobe.lg.jp/category/show/111?site_domain=default,スポーツ | 神戸市FAQ,other,event,4049,1,1.0,role_ok,weekly_ev_hyogo,1
+781,28217,川西市,兵庫県,https://www.city.kawanishi.hyogo.jp/kurashi/shimin/sports/1023197.html,川西市スポーツ振興事業補助金(文化・スポーツ課)|川西市,other,event,4815,1,1.0,"u_any,negative,role_ok,short_line,table_line",weekly_ev_hyogo,1
+782,13107,墨田区,東京都,https://www.city.sumida.lg.jp/sisetu_info/nenmatsunenshi/kaikan.html,年末年始の施設開館状況 墨田区公式ホームページ,facility,event,6952,1,1.0,"negative,kind_ok,role_ok,short_line,table_line",weekly_ev_tokyo,1
+783,26214,木津川市,京都府,https://kyoto-sa.com/w/aboutus/,公益財団法人 京都府スポーツ協会KYOTO SPORT ASSOCIATION 京都府スポーツ協会について,organization,external,14436,1,1.0,"t_org,kind_ok,external,short_line,len_huge",weekly_pdf_kyoto,1
+784,03216,滝沢市,岩手県,https://www.city.takizawa.iwate.jp/kurashi/manabu-atsumaru/sport-suishin,スポーツ推進 | 滝沢市,other,event,21686,1,1.0,"u_any,role_ok,short_line,len_huge",weekly_ev_iwate,1
+785,46452,湧水町,鹿児島県,https://www.town.yusui.kagoshima.jp/site/jyumin/list15.html,施設紹介 - いきいきセンターくりの郷 - 湧水町ホームページ,facility,event,192,1,0.0,"negative,kind_ok,role_ok,short_line",weekly_ev_kagoshima,1
+786,06461,遊佐町,山形県,https://nishiyuza.web.fc2.com/event/grdgolf/2026/2026seiseki.html,,other,external,202,2,0.0,"u_any,external,short_line",weekly_pdf_yamagata,1
+787,22214,藤枝市,静岡県,https://www.city.fujieda.shizuoka.jp/benri/shisetsu/BE001/BE003/index.html,スポーツ/藤枝市ホームページ,facility,listing,213,1,0.0,"u_any,negative,kind_ok,short_line",weekly_ev_shizuoka,1
+788,11383,神川町,埼玉県,https://www.town.kamikawa.saitama.jp/kanko_bunka_sports/sports/1080.html,スポーツ活動/埼玉県神川町ホームページ,other,event,240,1,0.0,"u_any,negative,role_ok,short_line",weekly_ev_saitama,1
+789,13206,府中市,東京都,https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/index.html,四谷文化センターの催し 東京都府中市ホームページ,facility,event,282,1,0.0,"negative,kind_ok,role_ok,short_line",weekly_ev_tokyo,1
+790,34205,尾道市,広島県,https://www.city.onomichi.hiroshima.jp/map/list.php?ctg01_id=177,地図でさがす - 尾道市ホームページ,other,event,311,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+791,19214,中央市,山梨県,https://www.city.chuo.yamanashi.jp/kankou_bunka/keisupotu/index.html,軽スポーツ/山梨県中央市公式ホームページ,other,event,334,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_yamanashi,1
+792,10205,太田市,群馬県,https://www.city.ota.gunma.jp/site/home-town-ota/1050227.html,2025チャレンジ・ザ・スポーツ - Home town Ota - 太田市ホームページ(スポーツのまち推進課),other,event,335,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+793,08542,五霞町,茨城県,https://www.town.goka.lg.jp/kurashi-machi-shigoto/gokanabi/sports/,スポーツ | 五霞町公式ホームページ,other,sports_nav,366,1,0.0,"u_any,negative,short_line,len_ok",weekly_ev_ibaraki,1
+794,23224,知多市,愛知県,https://www.city.chita.lg.jp/docs/2014012300117/,スポーツ運営委員会 | 知多市,organization,facility,378,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_aichi,1
+795,13206,府中市,東京都,https://www.city.fuchu.tokyo.jp/event/suport/index.html,スポーツ 東京都府中市ホームページ,other,listing,403,2,0.0,"u_any,negative,short_line,len_ok",weekly_ev_tokyo,1
+796,44213,由布市,大分県,https://www.city.yufu.oita.jp/newly/article_81779,大分県由布市|公式ホームページ 由布市は人とつながり、未来を創る 住みよさ日本一のまちをめざします!,other,event,409,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_oita,1
+797,10205,太田市,群馬県,https://www.city.ota.gunma.jp/site/home-town-ota/1064304.html,2026チャレンジ・ザ・スポーツ - Home town Ota - 太田市ホームページ(スポーツのまち推進課),other,event,410,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+798,43216,合志市,熊本県,https://www.city.koshi.lg.jp/kiji00322775/index.html,須屋浄化センター跡地が利用できます / 合志市ホームページ,facility,event,415,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_kumamoto,1
+799,41204,多久市,佐賀県,https://www.city.taku.lg.jp/life/sub/2/70/,生涯学習・スポーツ - 多久市ホームページ,other,event,433,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+800,06461,遊佐町,山形県,http://www.chokai-flat.com/,道の駅 鳥海 ふらっと,other,external,455,1,0.0,"external,short_line,len_ok",weekly_pdf_yamagata,1
+801,43208,山鹿市,熊本県,https://www.city.yamaga.kumamoto.jp/kiji0032525/index.html,スポーツ広報(山鹿市スポーツ推進委員協議会) / 山鹿市,organization,event,492,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_kumamoto,1
+802,14401,愛川町,神奈川県,https://www.town.aikawa.kanagawa.jp/saposen/member/4/index.html,04.文化・スポーツ/愛川町ホームページ,other,event,503,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_kanagawa,1
+803,34205,尾道市,広島県,https://www.city.onomichi.hiroshima.jp/life/sub/10/6/32/,スポーツ - 尾道市ホームページ,other,facility,509,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_hiroshima,1
+804,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1039783.html,広報かつしかスポーツ面 令和7年度9月15日号|葛飾区公式サイト,other,event,530,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+805,38206,西条市,愛媛県,https://www.city.saijo.ehime.jp/map/list/list183.html,地図でさがす - 愛媛県西条市ホームページ,other,event,547,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ehime,1
+806,25201,大津市,滋賀県,https://www.city.otsu.lg.jp/sc/s/p/s/sk/60909.html,スポーツ振興くじ助成事業一覧 スポーツ課/大津市,other,event,548,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_shiga,1
+807,15482,津南町,新潟県,https://www.town.tsunan.niigata.jp/site/kyoiku/sports-koshu.html,スポーツ出前講習 - 津南町ホームページ,other,facility,587,1,0.0,"u_any,negative,role_ok,len_ok",weekly_ev_niigata,1
+808,41204,多久市,佐賀県,https://www.city.taku.lg.jp/life/sub/4/70/,生涯学習・スポーツ - 多久市ホームページ,other,event,591,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+809,22209,島田市,静岡県,https://www.city.shimada.shizuoka.jp/kanko/leisure/,レジャー・スポーツ - 島田市公式ホームページ,other,event,593,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+810,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1035276/1036459.html,広報かつしかスポーツ面 令和6年度9月15日号|葛飾区公式サイト,other,event,607,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+811,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000398.html,ディスクゴルフ | 榛東村公式ホームページ,other,event,615,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+812,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000392.html,ソフトバレーボール | 榛東村公式ホームページ,other,event,625,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+813,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000400.html,バウンドテニス | 榛東村公式ホームページ,other,event,626,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+814,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000399.html,パドルテニス | 榛東村公式ホームページ,other,event,638,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+815,04301,蔵王町,宮城県,https://www.town.zao.miyagi.jp/section/sposhin/index.html,スポーツ振興課 蔵王町ホームページ,other,event,644,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_miyagi,1
+816,34210,庄原市,広島県,https://www.shobara-jichi-rengo.jp/index.php/about-us/self-govern-area/shobara,庄原自治振興区,other,external,649,2,0.0,"external,table_line,len_ok",weekly_pdf_hiroshima,1
+817,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1035356/1035914.html,広報かつしかスポーツ面 令和6年度6月25日号|葛飾区公式サイト,other,event,650,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+818,08228,坂東市,茨城県,https://www.city.bando.lg.jp/section.php?code=41,各課のページ | 坂東市公式ホームページ,other,event,659,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+819,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/sightseeing/000255/000264/p000397.html,ターゲットバードゴルフ | 榛東村公式ホームページ,other,event,663,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+820,28381,稲美町,兵庫県,https://www.town.hyogo-inami.lg.jp/0000002009.html,サン・スポーツランドいなみ | 稲美町ホームページ,other,event,670,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_hyogo,1
+821,10344,榛東村,群馬県,https://www.vill.shinto.gunma.jp/office/000009/000908/index.html,スポーツ振興係 | 榛東村公式ホームページ,other,event,673,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+822,33208,総社市,岡山県,https://www.city.soja.okayama.jp/soshiki/17/,スポーツ振興課 - 総社市ホームページ,other,facility,687,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_okayama,1
+823,41203,鳥栖市,佐賀県,https://www.city.tosu.lg.jp/soshiki/12/1123.html,鳥栖市ホームページ - スポーツ用具の貸し出しをしています,other,event,690,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+824,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1035356/1036955.html,広報かつしかスポーツ面 令和6年度11月25日号|葛飾区公式サイト,other,event,730,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+825,08222,鹿嶋市,茨城県,https://www.city.kashima.ibaraki.jp/soshiki/74/,スポーツ推進課 - 鹿嶋市ホームページ,other,facility,735,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+826,08546,境町,茨城県,https://www.town.ibaraki-sakai.lg.jp/page/dir000008.html,教育・文化・スポーツのお知らせ | 境町公式ホームページ,other,event,742,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+827,22206,三島市,静岡県,https://www.city.mishima.shizuoka.jp/page/34284.html,三島市体育振興会連絡協議会について - 三島市公式ホームページ(スポーツまちづくり課),other,event,745,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+828,05207,湯沢市,秋田県,https://www.city-yuzawa.jp/soshiki/85/488.html,湯沢市健康ドーム - 湯沢市ホームページ,other,event,747,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_akita,1
+829,34211,大竹市,広島県,https://www.city.otake.hiroshima.jp/soshiki/kyoikuiinkai/shogai/1/6477.html,スポーツ推進委員~スポーツでまちを盛り上げる!~/大竹市ホームページ,organization,event,755,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_hiroshima,1
+830,27207,高槻市,大阪府,https://www.city.takatsuki.osaka.jp/soshiki/61/4472.html,リンク(スポーツ関連)のページ - 高槻市ホームページ(スポーツ振興課),other,event,757,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_osaka,1
+831,13122,葛飾区,東京都,https://www.city.katsushika.lg.jp/tourism/1002753/1035356/1037374.html,広報かつしかスポーツ面 令和6年度1月25日号|葛飾区公式サイト,other,event,768,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tokyo,1
+832,11208,所沢市,埼玉県,https://www.city.tokorozawa.saitama.jp/shisetu/fukushikenko/koreishafukushi/azumaso.html,所沢市ホームページ あづま荘,other,event,813,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saitama,1
+833,11208,所沢市,埼玉県,https://www.city.tokorozawa.saitama.jp/shisetu/fukushikenko/koreishafukushi/ushinumaso.html,所沢市ホームページ うしぬま荘,other,event,842,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saitama,1
+834,10202,高崎市,群馬県,https://www.city.takasaki.gunma.jp/page/3294.html,高崎市群馬地域スポーツ振興会 - 高崎市公式ホームページ(群馬支所),other,facility,877,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gunma,1
+835,40213,行橋市,福岡県,https://www.city.yukuhashi.fukuoka.jp/life/4/17/,文化・スポーツ - 行橋市ホームページ,other,event,920,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+836,17212,野々市市,石川県,https://www.city.nonoichi.lg.jp/soshiki/list1-5.html,新着更新情報 - 野々市市ホームページ,other,event,949,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ishikawa,1
+837,41203,鳥栖市,佐賀県,https://www.city.tosu.lg.jp/soshiki/list1-18.html,新着情報 - 鳥栖市ホームページ,other,event,961,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+838,34545,神石高原町,広島県,https://www.arugi-village.com/jichi.html,有木自治振興会ofビレッジハウス仁吾川,other,external,996,2,0.0,"external,short_line,len_ok",weekly_pdf_hiroshima,1
+839,30209,岩出市,和歌山県,https://www.city.iwade.lg.jp/soshiki/8/1453.html,紀泉台自治会館 - 岩出市(保険介護課),other,event,1001,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_wakayama,1
+840,41204,多久市,佐賀県,https://www.city.taku.lg.jp/life/4/24/,広報・広聴 - 多久市ホームページ,other,event,1016,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+841,09202,足利市,栃木県,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/p000544.html,スポーツコミュニティとうこう(東校地区) | 足利市 公式ホームページ,other,event,1077,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+842,40205,飯塚市,福岡県,https://www.city.iizuka.lg.jp/soshiki/list1-3.html,新着更新情報 - 飯塚市,other,event,1080,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+843,15216,糸魚川市,新潟県,https://www.city.itoigawa.lg.jp/soshiki/list5-3.html,新着情報(お知らせ) - 糸魚川市ホームページ,other,event,1080,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_niigata,1
+844,17212,野々市市,石川県,https://www.city.nonoichi.lg.jp/soshiki/list1-10.html,新着更新情報 - 野々市市ホームページ,other,event,1084,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ishikawa,1
+845,04401,松島町,宮城県,https://www.town.miyagi-matsushima.lg.jp/page/1479.html,中央公民館施設 - 松島町ホームページ(中央公民館),facility,event,1085,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_miyagi,1
+846,33681,吉備中央町,岡山県,https://www.town.kibichuo.lg.jp/soshiki/list1-5.html,新着更新情報 - 吉備中央町ホームページ,other,event,1098,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_okayama,1
+847,40213,行橋市,福岡県,https://www.city.yukuhashi.fukuoka.jp/soshiki/list1-4.html,新着情報 - 行橋市ホームページ,other,event,1104,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+848,35216,山陽小野田市,山口県,https://www.city.sanyo-onoda.lg.jp/soshiki/22/kenkousuisinninn.html,健康推進員について - 山口県山陽小野田市公式ホームページ,other,event,1114,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_yamaguchi,1
+849,12223,鴨川市,千葉県,https://www.city.kamogawa.lg.jp/soshiki/list6-27.html,お知らせ - 鴨川市公式ホームページ,other,event,1128,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_chiba,1
+850,27207,高槻市,大阪府,https://www.city.takatsuki.osaka.jp/soshiki/61/131524.html,キラリスポーツ - 高槻市ホームページ(スポーツ振興課),other,event,1164,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_osaka,1
+851,47350,南風原町,沖縄県,https://www.town.haebaru.lg.jp/soshiki/list1-11.html,新着更新情報 - 南風原町ホームページ,other,event,1165,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_okinawa,1
+852,12223,鴨川市,千葉県,https://www.city.kamogawa.lg.jp/life/4/20/120/,市内のスポーツニュース等 - 鴨川市公式ホームページ,other,event,1174,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_chiba,1
+853,41204,多久市,佐賀県,https://www.city.taku.lg.jp/soshiki/list1-1.html,新着情報 - 多久市ホームページ,other,event,1190,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+854,46221,志布志市,鹿児島県,https://www.city.shibushi.lg.jp/soshiki/list1-12.html,新着更新情報 - 志布志市公式ホームページ,other,event,1198,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+855,46221,志布志市,鹿児島県,https://www.city.shibushi.lg.jp/soshiki/list1-16.html,新着更新情報 - 志布志市公式ホームページ,other,event,1204,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+856,11222,越谷市,埼玉県,https://www.city.koshigaya.saitama.jp/kurashi_shisei/kosodate/bunkasports/sportstorikumi/index.html,スポーツ 越谷市公式ホームページ,other,listing,1205,1,0.0,"u_any,negative,short_line,len_ok",weekly_ev_saitama,1
+857,46221,志布志市,鹿児島県,https://www.city.shibushi.lg.jp/soshiki/list1-17.html,新着更新情報 - 志布志市公式ホームページ,other,event,1210,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+858,38401,松前町,愛媛県,https://www.town.masaki.ehime.jp/soshiki/list8-2.html,新着情報(お知らせ) - 松前町公式ホームページ|四国・愛媛 まさき,other,event,1212,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ehime,1
+859,41203,鳥栖市,佐賀県,https://www.city.tosu.lg.jp/soshiki/list1-16.html,新着情報 - 鳥栖市ホームページ,other,event,1214,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+860,07214,本宮市,福島県,https://www.city.motomiya.lg.jp/soshiki/list1-11.html,新着更新情報 - 本宮市公式ホームページ,other,event,1249,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_fukushima,1
+861,21205,関市,岐阜県,https://www.city.seki.lg.jp/0000005993.html,関市スポーツ推進事業補助金 | 関市役所公式ホームページ,other,event,1254,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_gifu,1
+862,44207,津久見市,大分県,https://www.city.tsukumi.oita.jp/soshiki/list6-10.html,つくみフォトニュース - 津久見市公式ホームページ,other,event,1273,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_oita,1
+863,12225,君津市,千葉県,https://www.city.kimitsu.lg.jp/soshiki/list2-18.html,お知らせ - 君津市公式ホームページ,other,event,1274,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_chiba,1
+864,46221,志布志市,鹿児島県,https://www.city.shibushi.lg.jp/soshiki/list1-2.html,新着更新情報 - 志布志市公式ホームページ,other,event,1280,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_kagoshima,1
+865,12210,茂原市,千葉県,https://www.city.mobara.chiba.jp/0000009811.html,令和8年10月15日号(広報もばら No.1236) | 千葉県茂原市の公式サイトへようこそ!,other,event,1293,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_chiba,1
+866,33209,高梁市,岡山県,https://www.city.takahashi.lg.jp/soshiki/39/,スポーツ振興課 - 高梁市公式ホームページ,other,facility,1362,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_okayama,1
+867,02202,弘前市,青森県,https://www.hirosaki-shakyo.jp/,社会福祉法人 弘前市社会福祉協議会 社会福祉法人 弘前市社会福祉協議会 ふれあいネットワーク,other,external,1541,1,0.0,"t_event,negative,external,short_line,len_ok",weekly_pdf_aomori,1
+868,22206,三島市,静岡県,https://www.city.mishima.shizuoka.jp/life/1/5/,教育・文化・スポーツ - 三島市公式ホームページ,other,event,1636,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+869,08236,小美玉市,茨城県,https://www.city.omitama.lg.jp/office0285/charge-0.html,スポーツ推進係 | 小美玉市公式ホームページ,other,event,1759,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+870,32207,江津市,島根県,https://www.city.gotsu.lg.jp/soshiki/29/15587.html,スポーツ用具の貸し出しについて - 江津市ホームページ,other,facility,1774,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_shimane,1
+871,25384,竜王町,滋賀県,http://ryuoh.or.jp,HOME | 竜王町地域振興事業団,other,external,2013,1,0.0,"external,table_line,len_ok",weekly_pdf_shiga,1
+872,23501,幸田町,愛知県,https://www.town.kota.lg.jp/site/chocho/28670.html,町長フォトニュース2026.10月 - 幸田町公式ホームページ,other,event,2207,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_aichi,1
+873,22206,三島市,静岡県,https://www.city.mishima.shizuoka.jp/soshiki/16/,スポーツまちづくり課 - 三島市公式ホームページ,other,event,2254,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+874,41202,唐津市,佐賀県,https://www.city.karatsu.lg.jp/soshiki/72/,スポーツ振興課 - 唐津市ホームページ,other,event,2297,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_saga,1
+875,08216,笠間市,茨城県,https://www.city.kasama.lg.jp/page/page013369.html,笠間市公式ホームページ 笠間市観光情報ホームページ,other,event,2351,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+876,38206,西条市,愛媛県,https://www.city.saijo.ehime.jp/soshiki/chiikifukushi/benri8-6.html,交流を通じて生きがいづくりをする施設 - 愛媛県西条市ホームページ,facility,event,2388,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_ehime,1
+877,09407,那須町,栃木県,https://www.town.nasu.lg.jp/0151/info-0000001953-1.html,那須町スポーツ推進委員会 | 那須町行政ページ,organization,facility,2391,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_tochigi,1
+878,22206,三島市,静岡県,https://www.city.mishima.shizuoka.jp/life/1/5/32/,スポーツ - 三島市公式ホームページ,other,event,2405,2,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_shizuoka,1
+879,13209,町田市,東京都,https://www.machida-taikyo.com/pages/3/,町田市スポーツ協会概要|一般財団法人町田市スポーツ協会(公式ホームページ),organization,external,2514,1,0.0,"t_org,negative,kind_ok,external,len_ok",weekly_pdf_tokyo,1
+880,43403,大津町,熊本県,https://www.town.ozu.kumamoto.jp/page/1327.html,スポーツのQ&A - 大津町ホームページ(生涯学習課),other,facility,2553,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_kumamoto,1
+881,11464,杉戸町,埼玉県,https://www.town.sugito.lg.jp/site/kyouiku/1968.html,温故知新...杉戸町スポーツミュージアム開館中!(社会教育課) - 杉戸町教育委員会 - 杉戸町公式ホームページ,organization,event,2619,1,0.0,"negative,kind_ok,role_ok,len_ok",weekly_ev_saitama,1
+882,18208,あわら市,福井県,https://www.city.awara.lg.jp/mokuteki/education/education03/education0301/p015717.html,AWARAんぴっく~スポーツの祭典~たくさんのご来場、ありがとうございました! | あわら市ホームページ,other,event,2647,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_fukui,1
+883,08236,小美玉市,茨城県,https://www.city.omitama.lg.jp/office0364/section-0.html,スポーツ推進課 | 小美玉市公式ホームページ,other,event,2655,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_ibaraki,1
+884,09203,栃木市,栃木県,https://www.city.tochigi.lg.jp/soshiki/29/15207.html,令和8年度 健康マイレージにご参加ください - 栃木市ホームページ,other,event,2730,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+885,34369,北広島町,広島県,http://www.town.kitahiroshima.lg.jp/site/sports/1531.html,チャレンジデー2023 - 北広島町ホームページ,other,sports_nav,2831,2,0.0,"u_any,negative,short_line,len_ok",weekly_ev_hiroshima,1
+886,08204,古河市,茨城県,https://www.city.ibaraki-koga.lg.jp/bunrui/kenkofukushi/sports/17582.html,スポーツフェスタ古河(SFK)| ココロとカラダを動かす日/古河市公式ホームページ,event,listing,2866,1,0.0,"u_any,negative,kind_ok,len_ok",weekly_ev_ibaraki,1
+887,09301,上三川町,栃木県,https://www.town.kaminokawa.lg.jp/0142/info-0000001011-0.html,第11回スポ・レク祭 | 上三川町公式ホームページ|ORIGAMIのまち,other,event,3292,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_tochigi,1
+888,19442,小菅村,山梨県,http://www.vill.kosuge.yamanashi.jp/kouhou/index.html,小菅村ホームページ 広報こすげ,other,event,3358,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_yamanashi,1
+889,12225,君津市,千葉県,https://www.city.kimitsu.lg.jp/soshiki/23/,健康スポーツ課 - 君津市公式ホームページ,other,event,3548,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_chiba,1
+890,40383,岡垣町,福岡県,https://www.town.okagaki.lg.jp/news.html,新着情報一覧 - 岡垣町,other,event,3808,1,0.0,"negative,role_ok,short_line,len_ok",weekly_ev_fukuoka,1
+891,36203,小松島市,徳島県,https://city-komatsushima.sports-town.jp,スポーツタウンこまつしま お知らせ,other,external,4267,2,0.0,"u_any,external,short_line",weekly_pdf_tokushima,1
+892,38206,西条市,愛媛県,https://www.city.saijo.ehime.jp/soshiki/seikatsufukushi/koukyosisetusiyouryougenmen01.html,高齢者や障がいのある方などの社会参加を応援しています - 愛媛県西条市ホームページ,facility,event,4519,1,0.0,"negative,kind_ok,role_ok,table_line",weekly_ev_ehime,1
+893,30209,岩出市,和歌山県,https://www.city.iwade.lg.jp/soshiki/8/1450.html,活動一覧 - 岩出市(保険介護課),other,event,4554,2,0.0,"negative,role_ok,short_line,table_line",weekly_ev_wakayama,1
+894,12207,松戸市,千葉県,https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/hyousyou2021.html,健康松戸21応援団を表彰しました! 医療都市まつど|松戸市,organization,event,12496,2,0.0,"kind_ok,role_ok,len_huge",weekly_ev_chiba,1
+895,12239,大網白里市,千葉県,http://www.oamishirasato-taikyo.net/reservation/,施設の空き状況 - 大網白里市社会体育施設空き状況,facility,external,14604,1,0.0,"t_facility,kind_ok,external,len_huge",weekly_pdf_chiba,1
+896,06302,中山町,山形県,https://www.town.nakayama.yamagata.jp/kanko_bunka/syogaigakusyu_sports/index.html,生涯学習・スポーツ/『いも煮会発祥のまち』山形県中山町ホームページ,other,listing,100,1,-1.0,"u_any,negative,short_line",weekly_ev_yamagata,1
+897,06302,中山町,山形県,https://www.town.nakayama.yamagata.jp/kanko_bunka/sports/index.html,スポーツ/『いも煮会発祥のまち』山形県中山町ホームページ,other,listing,110,1,-1.0,"u_any,negative,short_line",weekly_ev_yamagata,1
+898,04301,蔵王町,宮城県,https://www.town.zao.miyagi.jp/kurashi_guide/kyoiku_bunka/sports/index.html,スポーツ 蔵王町ホームページ,other,listing,171,1,-1.0,"u_any,negative,short_line",weekly_ev_miyagi,1
+899,29205,橿原市,奈良県,http://kaguyamasportsclub.web.fc2.com/totojigyou.html,,other,external,245,1,-1.0,"u_any,external",weekly_pdf_nara,1
+900,08222,鹿嶋市,茨城県,https://city.kashima.ibaraki.jp/life/17/,スポーツ - 鹿嶋市ホームページ,other,event,252,1,-1.0,"negative,role_ok,short_line",weekly_ev_ibaraki,1
+901,08222,鹿嶋市,茨城県,https://www.city.kashima.ibaraki.jp/life/17/57/134/,スポーツ情報 - 鹿嶋市ホームページ,other,listing,379,2,-1.0,"negative,short_line,len_ok",weekly_ev_ibaraki,1
+902,04206,白石市,宮城県,https://www.city.shiroishi.miyagi.jp/life/1/9/59/,スポーツ - 白石市ホームページ,other,listing,510,1,-1.0,"negative,short_line,len_ok",weekly_ev_miyagi,1
+903,23501,幸田町,愛知県,https://www.town.kota.lg.jp/life/1/16/91/,スポーツ - 幸田町公式ホームページ,other,listing,669,1,-1.0,"negative,short_line,len_ok",weekly_ev_aichi,1
+904,33208,総社市,岡山県,https://www.city.soja.okayama.jp/life/4/24/108/,スポーツ - 総社市ホームページ,other,listing,718,1,-1.0,"negative,short_line,len_ok",weekly_ev_okayama,1
+905,13223,武蔵村山市,東京都,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1006278.html,地区スポーツ協力員連絡会|武蔵村山市 公式ホームページ,other,event,737,1,-1.0,"negative,role_ok,len_ok",weekly_ev_tokyo,1
+906,34205,尾道市,広島県,https://www.city.onomichi.hiroshima.jp/life/1/6/32/,スポーツ - 尾道市ホームページ,other,listing,748,2,-1.0,"negative,short_line,len_ok",weekly_ev_hiroshima,1
+907,40213,行橋市,福岡県,https://www.city.yukuhashi.fukuoka.jp/life/4/17/85/,スポーツ - 行橋市ホームページ,other,listing,782,1,-1.0,"negative,short_line,len_ok",weekly_ev_fukuoka,1
+908,47348,与那原町,沖縄県,https://www.town.yonabaru.okinawa.jp/soshiki/17/11222.html,令和8年度御万人すりてぃクリーン・グリーン・グレイシャス(CGG)運動 - 与那原町ホームページ,other,event,905,1,-1.0,"negative,role_ok,len_ok",weekly_ev_okinawa,1
+909,25383,日野町,滋賀県,https://www.town.shiga-hino.lg.jp/0000008145.html,地域スポーツ活動補助金(大字スポーツ)申請書類について | 日野町役場,other,event,972,1,-1.0,"negative,role_ok,len_ok",weekly_ev_shiga,1
+910,18481,高浜町,福井県,http://www.town.takahama.fukui.jp/page/tiikifukusisuishinnshitsu/p008328.html,ふくい健康長寿祭2026のご案内|高浜町公式ホームページ,other,event,1469,1,-1.0,"negative,role_ok,len_ok",weekly_ev_fukui,1
+911,43403,大津町,熊本県,https://www.town.ozu.kumamoto.jp/page/8107.html,大津町スポーツ関連組織の紹介 - 大津町ホームページ(生涯学習課),other,facility,1699,1,-1.0,"negative,role_ok,len_ok",weekly_ev_kumamoto,1
+912,13119,板橋区,東京都,https://www.city.itabashi.tokyo.jp/kenko/shien/1021911.html,大人の活動 インタビュー(学ぶ・スポーツを楽しむ)|板橋区公式ホームページ,other,event,1769,2,-1.0,"negative,role_ok,len_ok",weekly_ev_tokyo,1
+913,45209,えびの市,宮崎県,https://ebinosportstourism.wixsite.com/estpc/facility,各種施設 | えびの市スポーツ観光推進協議会,facility,external,2213,1,-1.0,"u_any,negative,kind_ok,external,short_line,len_ok",weekly_pdf_miyazaki,1
+914,21506,白川町,岐阜県,https://www.link-shirakawa.or.jp/activity/,スポーツ活動のご案内 | 一般社団法人スポーツリンク白川,other,external,2351,1,-1.0,"external,len_ok",weekly_pdf_gifu,1
+915,26100,京都市,京都府,https://www.city.kyoto.lg.jp/bunshi/page/0000003210.html,京都市:京都市市民スポーツ振興計画 用語解説,other,facility,2410,1,-1.0,"negative,role_ok,len_ok",weekly_ev_kyoto,1
+916,11212,東松山市,埼玉県,https://www.city.higashimatsuyama.lg.jp/site/koho/57153.html,令和8(2026)年広報ひがしまつやま10月号 - 広報ひがしまつやま - 東松山市公式ホームページ,other,event,2715,1,-1.0,"negative,role_ok,len_ok",weekly_ev_saitama,1
+917,37207,東かがわ市,香川県,https://hksz.or.jp/,一般財団法人 東かがわ市スポーツ財団 一般財団法人東かがわ市スポーツ財団|香川県東かがわ市 │ 一般財団法人 東かがわ市スポーツ財団,other,external,2850,1,-1.0,"external,len_ok",weekly_pdf_kagawa,1
+918,13119,板橋区,東京都,https://www.city.itabashi.tokyo.jp/kenko/shien/1019493/1019498.html,4 学ぶ・スポーツを楽しむ|板橋区公式ホームページ,other,event,3203,1,-1.0,"negative,role_ok,len_ok",weekly_ev_tokyo,1
+919,46221,志布志市,鹿児島県,https://www.city.shibushi.lg.jp/sdgs/list/goal03/,SDGsでさがす - 志布志市公式ホームページ 3 すべての人に健康と福祉を,other,event,4850,2,-1.0,"negative,role_ok,short_line",weekly_ev_kagoshima,1
+920,23224,知多市,愛知県,https://www.city.chita.lg.jp/docs/2019042100010/,令和元年度スポーツ推進委員会 活動報告 | 知多市,organization,facility,6072,1,-1.0,"negative,kind_ok,role_ok",weekly_ev_aichi,1
+921,23224,知多市,愛知県,https://www.city.chita.lg.jp/docs/2018042400021/,平成30年度スポーツ推進委員会 活動報告 | 知多市,organization,facility,6121,1,-1.0,"negative,kind_ok,role_ok",weekly_ev_aichi,1
+922,23224,知多市,愛知県,https://www.city.chita.lg.jp/docs/2022041900031/,令和4年度スポーツ推進委員会 活動報告 | 知多市,organization,event,6589,2,-1.0,"negative,kind_ok,role_ok",weekly_ev_aichi,1
+923,23224,知多市,愛知県,https://www.city.chita.lg.jp/docs/2023041200015/,令和5年度スポーツ推進委員会 活動報告 | 知多市,organization,event,7494,1,-1.0,"negative,kind_ok,role_ok",weekly_ev_aichi,1
+924,08217,取手市,茨城県,https://www.city.toride.ibaraki.jp/shinchaku/index.html,取手市/新着情報一覧,other,event,8925,1,-1.0,"negative,role_ok,short_line",weekly_ev_ibaraki,1
+925,23238,長久手市,愛知県,https://www.city.nagakute.lg.jp/soshiki/kurashibunkabu/bunkazaisupo-tuka/1/1/supoutusuisinniinnkai/2040.html,第2回長久手市スポーツ推進計画策定委員会/長久手市,organization,event,9997,1,-1.0,"negative,kind_ok,role_ok",weekly_ev_aichi,1
+926,27220,箕面市,大阪府,https://www.city.minoh.lg.jp/sports/sports_promotion/plan.html,箕面市スポーツ振興計画/箕面市,other,facility,11824,1,-1.0,"u_any,negative,role_ok",weekly_ev_osaka,1
+927,03215,奥州市,岩手県,https://www.city.oshu.iwate.jp/soshiki/4/1013/1/oshusportdays/19087.html,おうしゅうスポーツデイズ2026/奥州市公式ホームページ,other,event,12308,2,-1.0,"u_any,negative,role_ok,short_line,table_line,len_huge",weekly_ev_iwate,1
+928,35215,周南市,山口県,https://www.ssf.or.jp/thinktank/sports_life/datalist/2022/index.html,スポーツライフ・データ 2022 コロナ禍を経験した「スポーツライフ」の現状と今後 前回調査から運動・スポーツ実施率は横ばい、観戦スタイルなどに変化。 IT×スポーツの価値も。 - 調査・研究 - 笹川スポーツ財団,other,external,12562,1,-1.0,"u_any,external,short_line,table_line,len_huge",weekly_pdf_yamaguchi,1
+929,10208,渋川市,群馬県,http://www.city.shibukawa.lg.jp/kyouiku/000144/index.html,スポーツ | 渋川市公式ホームページ,other,event,9616,2,-2.0,"negative,role_ok",weekly_ev_gunma,1
+930,10208,渋川市,群馬県,https://www.city.shibukawa.lg.jp/kyouiku/000144/index.html,スポーツ | 渋川市公式ホームページ,other,event,9616,2,-2.0,"negative,role_ok",weekly_ev_gunma,1
+931,13123,江戸川区,東京都,https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=4&siteid=5,スポーツ情報検索サイト 江戸川区ホームページ,other,event,24085,2,-2.0,"u_any,negative,role_ok,short_line,len_huge",weekly_ev_tokyo,1
+932,13123,江戸川区,東京都,https://www.city.edogawa.tokyo.jp/cgi-bin/event_cal_multi/calendar.cgi?type=4&year=2027&month=1&siteid=5,スポーツ情報検索サイト 江戸川区ホームページ,other,event,24656,2,-2.0,"u_any,negative,role_ok,short_line,len_huge",weekly_ev_tokyo,1
+933,28501,佐用町,兵庫県,http://www.town.sayo.lg.jp/cms-sypher/www/section/index.jsp,各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用,facility,event,12723,1,-3.0,"negative,kind_ok,role_ok,len_huge",weekly_ev_hyogo,1
+934,11212,東松山市,埼玉県,https://www.city.higashimatsuyama.lg.jp/sdgs/list/goal03/,3 すべての人に健康と福祉を - SDGsでさがす - 東松山市公式ホームページ,other,event,16809,1,-3.0,"negative,role_ok,short_line,len_huge",weekly_ev_saitama,1
+935,28501,佐用町,兵庫県,https://www.town.sayo.lg.jp/cms-sypher/www/section/index.jsp,各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用,facility,broad,12723,1,-4.0,"negative,kind_ok,len_huge",weekly_ev_hyogo,1

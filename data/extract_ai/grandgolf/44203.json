@@ -36,6 +36,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/soshiki/kyoikuiinkai_dept/taiikukyushoku_div/",
+      "title": "体育・給食課 | 大分県中津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/categories/infokubun/topics/more@docs_1_image.p2.html",
+      "title": "トピックス | 大分県中津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/categories/infokubun/topics/more@docs_1_image.p3.html",
+      "title": "トピックス | 大分県中津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -100,6 +121,46 @@
       "contact_phone": "0979-62-9013",
       "evidence": "総合2位 | 卓球、ボウリング、グラウンド・ゴルフ",
       "pdf_url": "https://www.city-nakatsu.jp/doc/2026092800029/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第21回中津市長杯親善グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年11月20日(開催報告の掲載日)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "体育・給食課",
+      "contact_phone": "0979-62-9013",
+      "evidence": "第21回中津市長杯親善グラウンド・ゴルフ大会が開催されました。(2026年11月20日 体育・給食課)",
+      "pdf_url": "https://www.city-nakatsu.jp/soshiki/kyoikuiinkai_dept/taiikukyushoku_div/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第6回「いつも心に交通安全」グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年10月29日(開催報告の掲載日)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "耶馬溪総務・住民課",
+      "contact_phone": "",
+      "evidence": "第6回「いつも心に交通安全」グラウンド・ゴルフ大会が開催されました2026年10月29日耶馬溪総務・住民課",
+      "pdf_url": "https://www.city-nakatsu.jp/categories/infokubun/topics/more@docs_1_image.p3.html",
       "confidence": "medium"
     }
   ],

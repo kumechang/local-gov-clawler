@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takahagi.ibaraki.jp/kurashi/bunka_sports/sports/shisetsu/page002517.html",
+      "title": "サンスポーツランド高萩 | 高萩市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,6 +48,17 @@
       "usage_note": "グラウンドゴルフは、20名以上の団体でご利用いただく場合には申請をお願いします。",
       "gg_evidence": "1周800メートルのジョギングコースやグラウンドゴルフ、お散歩や花見などでご利用いただくことができます。",
       "pdf_url": "https://www.city.takahagi.ibaraki.jp/kankou/spot/shisetsu/page000110.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "サンスポーツランド高萩 多目的グラウンド(芝生)",
+      "address": "〒318-0003 高萩市下手綱2037-2",
+      "phone": "0293-24-3454",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0293-23-1132",
+      "usage_note": "使用料: 午前8時00分から正午 3,640円、正午から午後6時00分 5,460円、午前8時00分から午後6時00分 9,100円、時間外は1時間につき910円",
+      "gg_evidence": "サッカー、ラクビー、軟式野球、ソフトボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.takahagi.ibaraki.jp/kurashi/bunka_sports/sports/shisetsu/page002517.html",
       "confidence": "high"
     }
   ],

@@ -70,6 +70,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/p/list/C0708/",
+      "title": "スポーツ | 教育・文化 | 新温泉町",
+      "relevant": false,
+      "skip_reason": "ページ一覧の見出し1件のみで、場所・日時が書かれていない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=7087c6033d338922355b38ca754769f4",
+      "title": "新温泉町健康ちゃれんじ事業 | 国保 | 福祉・健康・医療 | 新温泉町",
+      "relevant": false,
+      "skip_reason": "健康ポイント事業の運動例として一言触れているだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=page_list&cate_id=C0708",
+      "title": "スポーツ | 教育・文化 | 新温泉町",
+      "relevant": false,
+      "skip_reason": "同じ内容の別URL(ページ一覧の見出し1件のみ)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -206,6 +227,10 @@
     {
       "pdf_url": "https://www.town.shinonsen.hyogo.jp/uppdf/1635402020.pdf",
       "note": "OCR資料。施設の名称(カッフイングラウンドゴルブ)は誤字を含み、住所も本文に無い。施設名は本文の見出し『多目的グラウンド』とOCR表記を併記した"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/p/list/C0708/",
+      "note": "「カップイングラウンドゴルフが出来るようになりました!」という見出しのみで、場所・施設名が本文から確定できない(同内容の別URL: https://www.town.shinonsen.hyogo.jp/page/index.php?mode=page_list&cate_id=C0708)"
     }
   ]
 }

@@ -175,6 +175,13 @@
       "relevant": false,
       "skip_reason": "用具貸出の案内のみ(場所・大会・団体の記述なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005094/1022400.html",
+      "title": "スポーツげんき祭|各務原市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -211,6 +218,26 @@
       "note": "年は本文にないが、更新日が令和8年3月30日で、5月13日(水曜日)が2026年の曜日と合う。date_endは予備日を含めず開催日のみ。",
       "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005060/1023907.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ大会(スポーツげんき祭)",
+      "event_kind": "大会",
+      "date_text": "令和8年10月6日(火曜日) 午前9時~午後0時45分(受付は午前8時~)",
+      "date_start": "2026-10-06",
+      "date_end": "2026-10-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "各務原市総合運動公園芝生広場",
+      "organizer": "",
+      "target": "市内在住・在勤の方",
+      "fee": "",
+      "entry": "申込書(グラウンド・ゴルフ大会開催要項・申込書)を各務原市教育委員会事務局スポーツ課へ提出。申込が定員(300人)を超えた場合は抽選",
+      "deadline": "",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "058-383-1231",
+      "evidence": "グラウンド・ゴルフ大会\n開催日\n令和8年10月6日(火曜日)",
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005094/1022400.html",
+      "confidence": "high"
     }
   ],
   "organizations": [
@@ -231,6 +258,10 @@
     {
       "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/023/907/zissiyoukou.pdf",
       "note": "第64回各務原市民スポーツ大会(令和8年5月24日ほか、会場プリニーの総合体育館ほか)の実施競技にグラウンド・ゴルフがあるが、GGの日程・会場が個別に確定できないため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005094/1022400.html",
+      "note": "ページ冒頭の申込期間(令和8年9月11日まで)・費用(不要)はスポーツげんき祭全体の記載で、グラウンド・ゴルフ大会個別のものか確定できないため空欄"
     }
   ]
 }

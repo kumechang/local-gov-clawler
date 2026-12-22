@@ -1,0 +1,29 @@
+{
+  "municipality_code": "33622",
+  "municipality_name": "勝央町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shoo.lg.jp/site/kyoiku/1185.html",
+      "title": "勝央町緑地運動公園及び体育施設のご案内 - 勝央町教育委員会 - 勝央町ホームページ(教育振興部)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "勝央町緑地運動公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "0868-38-1311",
+      "inquiry_dept": "教育振興部",
+      "inquiry_phone": "0868-38-1753",
+      "usage_note": "使用可能時間 午前8時30分~午後10時。予約は管理棟(0868-38-1311)に電話または来場。使用料 専用利用 町内 半日1,000円・全日2,000円、町外 半日1,500円・全日3,000円。個人利用 2コース利用で町内200円・町外300円。年間会員 町内2,000円 / 町外3,000円",
+      "gg_evidence": "グラウンドゴルフ場",
+      "pdf_url": "https://www.town.shoo.lg.jp/site/kyoiku/1185.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -22,10 +22,43 @@
       "relevant": false,
       "skip_reason": "2022年度の審議会資料。アンケートの選択肢の一覧にGGがあるだけ(2024年以前)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ikoma.lg.jp/0000036815.html",
+      "title": "いこまスポーツの日を開催します | 生駒市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "いこまスポーツの日 スポーツ体験コーナー(グラウンドゴルフ)",
+      "event_kind": "体験会",
+      "date_text": "3月20日(祝日)",
+      "date_start": "2026-03-20",
+      "date_end": "2026-03-20",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "野球場(生駒市体育協会高山S.C.)",
+      "organizer": "",
+      "target": "市内に住むか市内へ通勤・通学している人",
+      "fee": "",
+      "entry": "申込不要",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0743-74-1111(内線3761)",
+      "evidence": "場所:体育館・・・ボッチャ、卓球、バドミントン 野球場・・・グラウンドゴルフ、ストライクアウト、モルックなど",
+      "pdf_url": "https://www.city.ikoma.lg.jp/0000036815.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ikoma.lg.jp/0000036815.html",
+      "note": "開催年は本文に書かれていない。ページ更新日が2026年1月29日で、3月20日(祝日)は2026年の春分の日と曜日・祝日が合うため2026-03-20とした。体験コーナーの時間は10時00分~15時00分"
+    }
+  ]
 }

@@ -63,6 +63,13 @@
       "relevant": false,
       "doc_kind": "施設案内",
       "skip_reason": "過去(2023年10月現在の11月分予定表。大会名の日付も表から確定できない)"
+    },
+    {
+      "pdf_url": "https://www.tomiya-city.miyagi.jp/souunn/facility/ground.html",
+      "title": "富谷市総合運動公園グランド | 富谷市総合運動公園 | 富谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -57,6 +57,27 @@
       "relevant": false,
       "skip_reason": "ニュースポーツの一覧に競技名が並ぶのみで、場所・大会・団体の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/about_us/member_organization/soft-tennis/",
+      "title": "ソフトテニス協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "他競技(ソフトテニス)の団体ページ。加盟団体一覧のナビに競技名があるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/about_us/member_organization/table-tennis/",
+      "title": "卓球協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "他競技(卓球)の団体ページ。加盟団体一覧のナビに競技名があるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/",
+      "title": "茅ヶ崎市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -134,6 +155,10 @@
     {
       "pdf_url": "http://c-taikyo.org/about_us/member-organization/ground-golf/",
       "note": "会員数は平成29年6月時点の古い情報。連絡先は個人名・個人の電話のため省略。"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/",
+      "note": "加盟団体一覧のナビに『グラウンド/ゴルフ/Ground golf』とあるだけで、団体名・連絡先・活動内容は本文に無い"
     }
   ]
 }

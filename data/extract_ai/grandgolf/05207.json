@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/30/554.html",
+      "title": "湯沢市ふるさとふれあいセンター - 湯沢市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/85/481.html",
+      "title": "湯沢市総合体育館 - 湯沢市ホームページ",
+      "relevant": false,
+      "skip_reason": "所有用具の一覧にあるのみで、施設内で競技できる種目にグラウンドゴルフはない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/30/506.html",
+      "title": "三関地区センター - 湯沢市ホームページ",
+      "relevant": false,
+      "skip_reason": "スポーツ用具の貸出の一覧にあるのみで、グラウンドゴルフができる場所の記載がない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/85/488.html",
+      "title": "湯沢市健康ドーム - 湯沢市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -20,6 +48,28 @@
       "usage_note": "利用料金1時間につき1,030円、ナイター加算額1時間につき4,180円(障がいがある方が利用する場合は免除)。オンライン予約(施設予約システムSpacepad)",
       "gg_evidence": "グラウンドゴルフやニュースポーツなど多目的に利用できます",
       "pdf_url": "https://www.city-yuzawa.jp/soshiki/85/479.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "湯沢市ふるさとふれあいセンター グラウンド",
+      "address": "湯沢市岩崎字寝連沢9番地4",
+      "phone": "0183-73-2904",
+      "inquiry_dept": "まちづくり協働課 まちづくり班",
+      "inquiry_phone": "0183-55-8249",
+      "usage_note": "利用時間 午前8時30分から午後10時まで。グラウンド使用料 1,030円(開館から正午/正午から午後5時/午後5時から閉館)。窓口予約または施設予約システムSpacepad",
+      "gg_evidence": "全面芝生で、グラウンドゴルフなどの屋外スポーツにご利用いただけます。",
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/30/554.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "湯沢市健康ドーム",
+      "address": "湯沢市字沖鶴168",
+      "phone": "0183-72-6500",
+      "inquiry_dept": "湯沢市総合体育館 / 生涯学習課 スポーツ振興班",
+      "inquiry_phone": "0183-55-8286",
+      "usage_note": "土間広場 20m × 25m。使用時間 午前9時から午後9時まで(月曜日は午後5時まで)。利用料金 1時間につき200円、貸し切り以外の個人使用 1人1回につき100円(小中学生50円)",
+      "gg_evidence": "グラウンドゴルフ他",
+      "pdf_url": "https://www.city-yuzawa.jp/soshiki/85/488.html",
       "confidence": "high"
     }
   ],

@@ -42,6 +42,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/6732.htm",
+      "title": "年間行事案内/伊万里市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.imari.lg.jp/5437.htm",
+      "title": "ニュースポーツ用具を貸し出しています/伊万里市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧のみ(グラウンドゴルフができる場所・大会の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -139,6 +153,26 @@
       "contact_phone": "0955-26-2001",
       "evidence": "18日(日) 町民グラウンドゴルフ大会",
       "pdf_url": "https://www.city.imari.lg.jp/14883.htm",
+      "confidence": "high"
+    },
+    {
+      "event_name": "子ども会グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年 11月 ・8日(日)",
+      "date_start": "2026-11-08",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "南波多コミュニティセンター",
+      "contact_phone": "0955-24-2001",
+      "evidence": "・8日(日)子ども会グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.imari.lg.jp/6732.htm",
       "confidence": "high"
     }
   ],

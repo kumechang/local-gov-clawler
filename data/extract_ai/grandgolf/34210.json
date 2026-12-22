@@ -69,6 +69,34 @@
       "relevant": false,
       "skip_reason": "貸出用具のリスト(GG用具の数と貸出窓口)。施設・行事・団体の情報なし。同種の用具リスト(庄原地域1・2)は読み済みで relevant=false",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://ueno.npo-polano.or.jp/index.php",
+      "title": "庄原市上野総合公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://ueno.npo-polano.or.jp/guide.php",
+      "title": "庄原市上野総合公園:施設ガイド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/education/post_224.html",
+      "title": "ニュースポーツ用具の利用について | 広島県庄原市のホームページへようこそ",
+      "relevant": false,
+      "skip_reason": "用具の保管場所の一覧で、グラウンドゴルフができる場所の記述ではない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.shobara-jichi-rengo.jp/index.php/about-us/self-govern-area/shobara",
+      "title": "庄原自治振興区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -94,9 +122,61 @@
       "gg_evidence": "・グラウンドゴルフ場 (1時間当たり)",
       "pdf_url": "https://www.city.shobara.hiroshima.jp/main/2025/02/b6e705053a9906f387a69cf3770034fd.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "庄原市上野総合公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "陸上競技やサッカーを中心にグラウンドゴルフなどさまざまな競技が開催されてます。",
+      "pdf_url": "http://ueno.npo-polano.or.jp/index.php",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "区民グランド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "6月 区民グランド・ゴルフ大会",
+      "pdf_url": "https://www.shobara-jichi-rengo.jp/index.php/about-us/self-govern-area/shobara",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "高齢者グランド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "高齢者",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "11月 自治振興区活動報告・作品展 / のろし祭 / 高齢者グランド・ゴルフ大会",
+      "pdf_url": "https://www.shobara-jichi-rengo.jp/index.php/about-us/self-govern-area/shobara",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

@@ -29,6 +29,13 @@
       "relevant": false,
       "skip_reason": "公園利用ルールの項目リンクの見出しに「グランドゴルフやゲートボールをしたい」とあるのみで、場所・大会・団体の記述なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hachioji.tokyo.jp/life/010/002/003/004/p012068.html",
+      "title": "東京フットボールセンター八王子富士森競技場(富士森公園陸上競技場)|八王子市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

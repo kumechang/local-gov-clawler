@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://inagawa-sports.jp/member/index.html",
+      "title": "加盟団体 |猪名川町スポーツ協会ホームページです。",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -24,6 +31,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "○グラウンド・ゴルフ協会",
+      "pdf_url": "https://inagawa-sports.jp/member/index.html",
+      "confidence": "medium",
+      "note": "個人の連絡先のため省略。猪名川町レクリエーション協会の加盟団体として記載(令和8年6月1日現在)"
+    }
+  ],
   "unsure": []
 }

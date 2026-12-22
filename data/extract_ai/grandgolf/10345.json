@@ -29,6 +29,13 @@
       "relevant": false,
       "skip_reason": "2024年以前(第26回町民グラウンドゴルフ大会 2024/10/19 のみ)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.yoshioka-taikyo.jp/",
+      "title": "吉岡町スポーツ協会",
+      "relevant": false,
+      "skip_reason": "2024年以前(第26回町民グラウンドゴルフ大会は2024/10/19開催で期間外。団体の紹介もなし)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

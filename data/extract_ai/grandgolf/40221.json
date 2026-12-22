@@ -1,0 +1,65 @@
+{
+  "municipality_code": "40221",
+  "municipality_name": "太宰府市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.dazaifu.lg.jp/soshiki/31/1932.html",
+      "title": "太宰府少年スポーツ公園 - 福岡県太宰府市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.dazaifu.lg.jp/soshiki/31/2263.html",
+      "title": "太宰府歴史スポーツ公園 - 福岡県太宰府市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.dazaifu.lg.jp/soshiki/31/2262.html",
+      "title": "太宰府梅林アスレチックスポーツ公園 - 福岡県太宰府市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "太宰府少年スポーツ公園 多目的広場",
+      "address": "太宰府市水城五丁目295番地19外",
+      "phone": "",
+      "inquiry_dept": "スポーツ課スポーツ係",
+      "inquiry_phone": "092-918-5381",
+      "usage_note": "予約可能時間は1日1回3時間まで。利用時間 4月から9月 9時から19時、10月・2月から3月 9時から18時、11月から1月 9時から17時。料金(1時間・1面) 市内者 一般550円・小中学生110円、市外者 一般1,100円・小中学生550円。使用料金支払い窓口はいきいき情報センター。",
+      "gg_evidence": "利用可能競技:少年ソフトボール、グラウンドゴルフ、レクリエーション活動、その他体育活動(少年スポーツ使用可)",
+      "pdf_url": "https://www.city.dazaifu.lg.jp/soshiki/31/1932.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "太宰府歴史スポーツ公園 多目的広場",
+      "address": "太宰府市吉松四丁目305番地1",
+      "phone": "092-921-1132",
+      "inquiry_dept": "スポーツ課スポーツ係",
+      "inquiry_phone": "092-918-5381",
+      "usage_note": "利用可能時間は1日1回3時間まで。利用時間 4月から9月 9時から19時、10月・2月から3月 9時から18時、11月から1月 9時から17時。休園日 毎週月曜日(祝日の場合は翌日)、12月28日から1月4日。料金(1時間・全域) 市内者 一般220円・小中学生40円、市外者 一般220円・小中学生110円。多目的広場を占有するときは有料。",
+      "gg_evidence": "利用可能競技:少年ソフトボール、少年ラグビー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.dazaifu.lg.jp/soshiki/31/2263.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "太宰府梅林アスレチックスポーツ公園 多目的広場",
+      "address": "太宰府市大字太宰府743番地1外",
+      "phone": "092-921-5822",
+      "inquiry_dept": "スポーツ課スポーツ係",
+      "inquiry_phone": "092-918-5381",
+      "usage_note": "人工芝・陸上400mトラック。予約可能時間は1日1回3時間まで。多目的広場の開放時間 4月から9月 9時から19時、10月・2から3月 9時から18時、11月から1月 9時から17時。休館日 毎週月曜日(祝日の場合は翌日)、12月28日から1月4日。料金(1時間・全域) 市内者 一般2,200円・小中学生440円、市外者 一般4,400円・小中学生2,200円。占用するとき有料。多目的広場内での飲食は禁止。",
+      "gg_evidence": "利用可能競技:サッカー、ラグビー、レクリエーション、軽スポーツ、グラウンドゴルフ、各陸上競技(投てき競技は除く)",
+      "pdf_url": "https://www.city.dazaifu.lg.jp/soshiki/31/2262.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}
