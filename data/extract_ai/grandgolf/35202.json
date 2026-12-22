@@ -1,0 +1,93 @@
+{
+  "municipality_code": "35202",
+  "municipality_name": "宇部市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/kyouyou/sports/1016150/1024624.html",
+      "title": "【4月6日(日曜日)】まるごと!恩田スポーツパーク!【恩田運動公園リニューアルオープンイベント】開催!|宇部市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009951.html",
+      "title": "東岐波体育広場|宇部市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009953.html",
+      "title": "厚南体育広場|宇部市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009954.html",
+      "title": "黒石体育広場|宇部市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "東岐波体育広場",
+      "address": "宇部市大字東岐波字水落1450番25",
+      "phone": "",
+      "inquiry_dept": "利用申込先 ユーピーアールスタジアム",
+      "inquiry_phone": "0836-31-1507",
+      "usage_note": "利用時間 午前8時00分~午後9時00分、夜間照明あり、休館日12月29日から1月3日、公共施設予約(オンライン予約)",
+      "gg_evidence": "利用内容\nソフトボール 2面\nサッカー 1面\nクロッケー\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009951.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "厚南体育広場",
+      "address": "宇部市厚南中央五丁目696番",
+      "phone": "",
+      "inquiry_dept": "利用申込先 西部体育館",
+      "inquiry_phone": "0836-21-9246",
+      "usage_note": "利用時間 午前8時00分~午後9時00分、休館日12月29日から1月3日、駐車場116台、公共施設予約(オンライン予約)",
+      "gg_evidence": "利用内容\nソフトボール 2面\nサッカー 1面\nクロッケー\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009953.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "黒石体育広場",
+      "address": "宇部市大字東須恵字下平迫20443番地",
+      "phone": "",
+      "inquiry_dept": "利用申込先 西部体育館",
+      "inquiry_phone": "0836-21-9246",
+      "usage_note": "利用時間 午前8時00分~午後9時00分、夜間照明あり、休館日12月29日から1月3日、駐車場30台、公共施設予約(オンライン予約、テニスコートは不可)",
+      "gg_evidence": "テニス 3面\nグラウンドゴルフ\nクロッケー",
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/koukyouannai/bunkakyouiku/taiikushisetsu/1009954.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "まるごと!恩田スポーツパーク!(みんなでチャレンジ!ニュースポーツエリアのグラウンドゴルフ体験)",
+      "event_kind": "体験会",
+      "date_text": "4月6日(日曜日)",
+      "date_start": "2025-04-06",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "陸上競技場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "宇部市スポーツ協会(イベント・事前申込に関する問い合わせ)",
+      "contact_phone": "0836-31-1507",
+      "evidence": "グラウンドゴルフ:年齢を問わず誰でも楽しめます。",
+      "pdf_url": "https://www.city.ube.yamaguchi.jp/kyouyou/sports/1016150/1024624.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

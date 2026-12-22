@@ -8,9 +8,53 @@
       "relevant": false,
       "skip_reason": "「現在、お知らせはありません」。体育施設ページへの案内のみで大会・施設の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/hiroba.html",
+      "title": "ニノ切少年球技場(旧青少年運動広場) 豊中市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/yakyuuzyou.html",
+      "title": "マリンフード豊中少年野球場(ふれあい緑地少年野球場) 豊中市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/play_sports/event/index.html",
+      "title": "大会・イベント・講習会など 豊中市",
+      "relevant": false,
+      "skip_reason": "グラウンド・ゴルフは「現在、お知らせはありません」の一覧項目のみ",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ニノ切少年球技場(旧青少年運動広場)",
+      "address": "〒560-0003 東豊中町5丁目2154番他",
+      "phone": "",
+      "inquiry_dept": "マリンフード豊中テニスコート(ふれあい緑地テニスコート)",
+      "inquiry_phone": "06-4866-1717",
+      "usage_note": "開場時間 9月から4月は午前9時から午後5時、5月から8月は午前9時から午後7時。料金 無料(1区分2時間)。運動広場6000平方メートル。利用はマリンフード豊中テニスコート窓口またはオーパス・スポーツ施設情報システムで申込み",
+      "gg_evidence": "高齢者団体のゲートボール、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/hiroba.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "マリンフード豊中少年野球場(ふれあい緑地少年野球場)",
+      "address": "〒561-0857 服部寿町4丁目272番1",
+      "phone": "",
+      "inquiry_dept": "マリンフード豊中テニスコート(ふれあい緑地テニスコート)",
+      "inquiry_phone": "06-4866-1717",
+      "usage_note": "利用種目は少年野球(軟式・硬式)で、空き区分のみグラウンドゴルフ等も利用可。グラウンド使用料金 平日・土曜 1区分 2時間3,000円、日曜・祝日 1区分 2時間3,600円。高齢者(65歳以上)の団体は半額。市外者団体は2倍。開場時間 9月~4月は午前9時~午後5時、5月~8月は午前9時~午後7時",
+      "gg_evidence": "※ただし空き区分は女性ソフトボール、グラウンドゴルフ等の利用も可能です。",
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/yakyuuzyou.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

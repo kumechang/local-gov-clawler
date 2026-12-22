@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/tendou-taiikukyoukai.html",
+      "title": "山形県天童市/天童市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -84,7 +91,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "天童市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "20 | 天童市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/tendou-taiikukyoukai.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",

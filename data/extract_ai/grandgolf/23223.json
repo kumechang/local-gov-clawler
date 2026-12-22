@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.obu.aichi.jp/bunka/sports/sports_shisetsu/1007094.html",
+      "title": "グラウンド|大府市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.obu.aichi.jp/shisetsu/bunka_sports/park_ishigase/1005232/1005233.html",
+      "title": "運動広場|大府市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -34,6 +48,17 @@
       "pdf_url": "https://www.city.obu.aichi.jp/_res/projects/default_project/_page_/001/017/267/2026tebiki.pdf",
       "confidence": "medium",
       "note": "利用時間は表の崩れで確定できない"
+    },
+    {
+      "facility_name": "運動広場(グラウンド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部 水緑公園課",
+      "inquiry_phone": "0562-45-6236",
+      "usage_note": "予約制。午前の部 8時30分から12時30分、午後の部 13時00分から17時00分。利用資格は大府市内に在住または在勤の者のいる団体(指導者を除き5名以上)",
+      "gg_evidence": "グラウンド(少年野球、ソフトボール、グラウンド・ゴルフなどができます)",
+      "pdf_url": "https://www.city.obu.aichi.jp/shisetsu/bunka_sports/park_ishigase/1005232/1005233.html",
+      "confidence": "high"
     }
   ],
   "events": [],

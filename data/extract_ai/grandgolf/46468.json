@@ -1,0 +1,29 @@
+{
+  "municipality_code": "46468",
+  "municipality_name": "大崎町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.kagoshima-osaki.lg.jp/kh_shougaisports/supotsukyouksi.html",
+      "title": "スポーツ協会|鹿児島県大崎町 各種目団体",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "http://www.town.kagoshima-osaki.lg.jp/kh_shougaisports/supotsukyouksi.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

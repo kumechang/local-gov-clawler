@@ -50,6 +50,27 @@
       "relevant": false,
       "skip_reason": "整備方針の施設数集計表に「グラウンド・ゴルフ場」の数があるだけで、施設名・場所が無い",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083136.html",
+      "title": "さいたま市/さいたま市レクリエーション協会とは",
+      "relevant": false,
+      "skip_reason": "加盟種目の一覧の中の一言で、グラウンド・ゴルフの団体名・活動場所・連絡先の記述がない",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/007/p122939.html",
+      "title": "さいたま市/スポーツ少年団やスポーツ団体をお探しの方へ",
+      "relevant": false,
+      "skip_reason": "加盟種目の一覧の中の一言で、グラウンド・ゴルフの団体名・連絡先の記述がない",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033550.html",
+      "title": "さいたま市/岩槻諏訪公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -98,6 +119,17 @@
       "gg_evidence": "※宝来グラウンド・ゴルフ場は 利用日の10日前の17時まで",
       "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "岩槻諏訪公園(一般競技場)",
+      "address": "さいたま市岩槻区諏訪4-4",
+      "phone": "048-798-8411",
+      "inquiry_dept": "都市局/みどり公園推進部/北部公園整備課",
+      "inquiry_phone": "048-646-3179",
+      "usage_note": "利用種目 グラウンドゴルフ(全面・半面可)。料金(市内・一般) 全面 午前1,980円・午後2,860円・全日4,280円、半面 午前980円・午後1,420円・全日2,080円。市外は2倍。公共施設予約システムあり。電話048-798-8411は岩槻文化公園",
+      "gg_evidence": "一般競技場:少年サッカー1面・フットサル2面・グラウンドゴルフ",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033550.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -167,6 +199,10 @@
     {
       "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746.html",
       "note": "宝来グラウンド・ゴルフ場は名称と予約期限の記載のみで、所在地・料金は本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083136.html",
+      "note": "さいたま市レクリエーション協会の加盟団体にグラウンド・ゴルフ(の団体)があるが、団体名・活動場所・連絡先は本文になく(別PDFの加盟団体紹介に記載とのみ)、行にできない。人の確認用"
     }
   ]
 }

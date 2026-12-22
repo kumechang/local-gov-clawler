@@ -8,10 +8,36 @@
       "relevant": false,
       "skip_reason": "2016年の健康意識調査。自由回答に『グランドゴルフ』が出るだけ(過去資料)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.noshiro.lg.jp/res/sports/dantai/sports-club/11057",
+      "title": "能代市内の総合型地域スポーツクラブ - 能代市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.noshiro.lg.jp/section/kyoiku/gakushu-sports/sports/11057",
+      "title": "能代市内の総合型地域スポーツクラブ - 能代市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "東能代地区にこにこスポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "第五小学校、東部公民館、機織地区公民館",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "・主な種目 グラウンド・ゴルフ、健康体操、ラージボール卓球、太極拳、ミニテニス、バドミントン、ユニカール)",
+      "pdf_url": "https://www.city.noshiro.lg.jp/res/sports/dantai/sports-club/11057",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

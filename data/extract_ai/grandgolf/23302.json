@@ -43,6 +43,27 @@
       "relevant": false,
       "skip_reason": "アンケート結果の選択肢",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "title": "学校開放体育施設/東郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5573.html",
+      "title": "境川多目的広場/東郷町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/7569.html",
+      "title": "TOGOスポーツクラブが誕生しました!!/東郷町",
+      "relevant": false,
+      "skip_reason": "総合型クラブの紹介で、グラウンドゴルフは人気種目として一言触れるのみ(グラウンドゴルフの団体・教室の記述ではない)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -81,6 +102,94 @@
       "pdf_url": "https://www.town.aichi-togo.lg.jp/material/files/group/25/riyounotebiki.pdf",
       "confidence": "medium",
       "note": "『境川緑地公園』は第1・第2多目的運動広場の左見出しで、第2のみの行か表の崩れで確定できない"
+    },
+    {
+      "facility_name": "東郷小学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "あらかじめ登録された団体を対象に土・日曜日、祝日、長期休業日に一般開放。小学校運動場 2時間 200円",
+      "gg_evidence": "東郷小学校 春木台小学校 諸輪小学校 音貝小学校 高嶺小学校 兵庫小学校 | 少年軟式野球 ソフトボール サッカー グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "春木台小学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "あらかじめ登録された団体を対象に土・日曜日、祝日、長期休業日に一般開放。小学校運動場 2時間 200円",
+      "gg_evidence": "東郷小学校 春木台小学校 諸輪小学校 音貝小学校 高嶺小学校 兵庫小学校 | 少年軟式野球 ソフトボール サッカー グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "諸輪小学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "あらかじめ登録された団体を対象に土・日曜日、祝日、長期休業日に一般開放。小学校運動場 2時間 200円",
+      "gg_evidence": "東郷小学校 春木台小学校 諸輪小学校 音貝小学校 高嶺小学校 兵庫小学校 | 少年軟式野球 ソフトボール サッカー グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "音貝小学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "あらかじめ登録された団体を対象に土・日曜日、祝日、長期休業日に一般開放。小学校運動場 2時間 200円",
+      "gg_evidence": "東郷小学校 春木台小学校 諸輪小学校 音貝小学校 高嶺小学校 兵庫小学校 | 少年軟式野球 ソフトボール サッカー グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "高嶺小学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "あらかじめ登録された団体を対象に土・日曜日、祝日、長期休業日に一般開放。小学校運動場 2時間 200円",
+      "gg_evidence": "東郷小学校 春木台小学校 諸輪小学校 音貝小学校 高嶺小学校 兵庫小学校 | 少年軟式野球 ソフトボール サッカー グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "兵庫小学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "あらかじめ登録された団体を対象に土・日曜日、祝日、長期休業日に一般開放。小学校運動場 2時間 200円",
+      "gg_evidence": "東郷小学校 春木台小学校 諸輪小学校 音貝小学校 高嶺小学校 兵庫小学校 | 少年軟式野球 ソフトボール サッカー グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "東郷中学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "あらかじめ登録された団体を対象に開放。ナイター設備あり(午後7時~午後9時など)",
+      "gg_evidence": "東郷中学校 | 少年軟式野球 ソフトボール サッカー グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "境川多目的広場(第2多目的広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0561-38-6411",
+      "usage_note": "第2多目的広場 340円(2時間)。指定管理者:東郷町施設サービス株式会社。公共施設予約システムを利用",
+      "gg_evidence": "第2多目的広場-サッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5573.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -89,6 +198,10 @@
     {
       "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/7522.html",
       "note": "TOGOスポーツクラブが毎月第3日曜日の家族体力つくりの日にGG備品を使うとあるが2016年の記事で、活動場所が書かれておらず団体の行にしていない"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html",
+      "note": "『春木中学校 諸輪中学校』の行は列数が少なく、運動場の開放種目が書かれているか確定できないため行にしなかった"
     }
   ]
 }

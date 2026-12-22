@@ -9,11 +9,13 @@
 02209,つがる市,https://www.city.tsugaru.aomori.jp/material/files/group/52/R8seihokugosuports.pdf,『芝生広場 グラウンドゴルフ等 8時〜19時』があるが、どの町の施設か表の崩れで確定できない(鰺ヶ沢町・深浦町の同じ一覧にもある)
 02210,平川市,https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf,『〔5〕グラウンド・ゴルフ競技 競技日程』(9月27日(日)12時40分、ひらかわドリームアリーナ)が、どの大会の日程か本文だけでは確定できない
 02210,平川市,https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf,年が書かれておらず date_start は空。開始式・表彰式はひらかわドリームアリーナ。競技会場は縦書き『平川市陸上競技場・平賀多目的広場』を採ったが表が崩れており確定は弱い
+02210,平川市,https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/taikaigaiyou.html,記載の会期(令和8年10月10日〜20日)は国スポ全体のもので、グラウンド・ゴルフ自体の日程と会場は本文に無いため date_start と venue は空にした
 02321,鰺ヶ沢町,https://www.town.ajigasawa.lg.jp/kurashi/shisetsu/sportsshisetsu.files/seihokugo_sportsshisetsu_20201221.pdf,『芝生広場 グラウンドゴルフ等』の施設名が表の崩れで確定できない
 02323,深浦町,https://www.town.fukaura.lg.jp/doc/2020013000017/file_contents/file_2026619593052_1.pdf,『芝生広場 グラウンドゴルフ等』の施設名が表の崩れで確定できない
 02323,深浦町,https://www.town.fukaura.lg.jp/doc/2020013000017/file_contents/file_2026619593127_1.pdf,鰺ヶ沢町の大高山総合公園【芝生広場】にグラウンドゴルフ等とある(西北五圏域施設一覧)。深浦町の資料ではないので行にしていない。鰺ヶ沢町(02321)側で拾う候補
 02387,中泊町,https://www.town.nakadomari.lg.jp/material/files/group/14/20201224-164932.pdf,OCRで表が崩れ、『グラウンドゴルフ』列の○と各施設の対応が確定できない(大高山総合公園以外は行にしていない)。一覧は西北五圏域全体で中泊町の施設は含まれていない。住所は『鰺ヶ沢町』をOCR誤字から補正
 02405,六戸町,https://www.town.rokunohe.aomori.jp/docs/2025061700018/file_contents/kokuspo-kaiki20250604.pdf,公開競技『グラウンド・ゴルフ 9月26日(土) ~ 9月27日(日)』(青の煌めきあおもり国スポ、2026年)。会場は表が崩れて確定できない(平川市の行が並ぶが対応不明)。平川市(02210)の資料と合わせて見る
+03205,花巻市,https://hanamaki-sports.com/facilitys_tag/indoor/,本文は途中からの抜粋。毘沙門ドームの施設概要『グラウンドゴルフ、ゲートボールコート 2面』はグラウンドゴルフ用コートの面数が明記されていないため confidence を medium とした
 03206,北上市,https://kitakami-sports.com/event/,市民スポーツ大会の会場がGGの行では示されていない(venue空)。年は2026年度総合成績・令和8年の表記と曜日(7/18=土)から2026年と判断。電話は市外局番なしの『67-6720』
 03209,一関市,https://www.city.ichinoseki.iwate.jp/uploads/public/archive_0000003369_00/【様式】令和８年１２月（東山・室根・川崎・藤沢）.pdf,表は地域別の列。月例大会(グラウンドゴルフ)は同じ行の最初の事業名で、会場『室根テニスコート』が隣に付く(室根地域の列と読んだ)
 03211,釜石市,https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/2026122.pdf,発行年は『令和8年12月発行』から2026年と補い、11月13日(金)の曜日が合うことを確認。甲子グラウンドゴルフクラブの活動場所・日は本文に無い。主催は本文に明記なし(公民館長杯)で空欄。
@@ -37,21 +39,29 @@
 05203,横手市,https://www.city.yokote.lg.jp/shisei/1001176/1001445/1001545/1002739.html,大雄地区交流センターだよりの目次に、令和8年度の『(募集)大雄地域グラウンドゴルフ大会』(8月1日号)・『(報告)大雄地域グラウンドゴルフ交流大会』(10月15日号)が出るが、日付・会場は目次だけでは確定できないため行にしない(号のPDF本体を見れば取れる可能性)
 05203,横手市,https://yokote-taikyo.org/clubs/omori-sports-club/,大森スポーツクラブさくらは2020年度計画に『笑顔満開!さくらカップグラウンドゴルフ大会 場所:大森GG場』等が並ぶが、過去の計画でGG団体としての紹介でもないため行にしない
 05203,横手市,https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/479/sakura.pdf,申請書の様式で、大森の利用施設の選択肢にグラウンドゴルフ場があることのみ。所在地・料金は本文に無い
+05203,横手市,https://www.city.yokote.lg.jp/shisetsu/1005531/1005534/1003991.html,吉田地区交流センターは「第1種公認グラウンド・ゴルフ場を隣接しています」とあるのみで、センター自体でグラウンドゴルフができるとは読めず、隣接するゴルフ場の名称も本文にないため施設行にしていない(吉田多目的運動広場と同一かは本文から確定できない)
+05204,大館市,https://www.city.odate.lg.jp/city/soshiki/sportskouryu/p8850,ページに年の記載がない。9月6日が日曜・8月7日が金曜となる2026年と判断して補った(曜日一致)。
 05210,由利本荘市,https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/index.html,ページ名は『パークゴルフ場・グランドゴルフ場』。名称にグラウンドゴルフとあるのはぽぽろっこのみ。他4か所(芋川桜づつみ・鳥海高原子供の国・新鶴潟公園・八塩いこいの森)はパークゴルフ場の名で、GGができるか不明のため行にしない。所在地等は一覧に無い
 05210,由利本荘市,https://www.city.yurihonjo.lg.jp/_res/projects/default_project/_page_/001/011/650/r7.pdf,「室内グラウンドゴルフ教室を開催しています」はどの地域(岩城地域など)の記述か段組みから確定できず、日時・会場もないため行にしない
+05211,潟上市,https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/supotsu/692.html,潟上南スポーツクラブの活動種目にグラウンドゴルフ交流大会があるが、同クラブは「現在、活動休止中」で、日付もないため行にしていない。
+05211,潟上市,https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6123.html,施設の所在地は本文にない(末尾の住所は問い合わせ先の課の住所)ため address は空。
 05212,大仙市,https://www.city.daisen.lg.jp/genre/facilities,中川原運動公園・西仙北緑地運動広場は、スポーツ施設の『グラウンドゴルフ』見出し下の一覧に名前があるだけ(括弧書きのGG場の表記なし)。区分見出しに基づくためconfidence=medium
 05214,にかほ市,https://www.city.nikaho.akita.jp/material/files/group/12/R3tamokutekiriyoujoukyou.pdf,メインアリーナのイベントに「グラウンドゴルフ大会」(令和3年度)とあるが、日付・開催日が書かれておらず、過去の資料のため行にしない。所在地も本文にない
+05348,三種町,https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html,八竜地域グラウンドゴルフ大会は「夏開催」とあるのみで、年・日付・会場が本文にない。ページ更新日は2024年05月08日。
 06201,山形市,https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/index.html,南石関グラウンド・ゴルフ場は名称のみで所在地・料金・問い合わせ先が本文に無い
+06201,山形市,https://www.yamagatasi-taikyou.jp/shisetsu-index.html,管理施設の一覧にグラウンド・ゴルフ場の名前があるだけで、所在地・料金などは本文にない。「2020年7月現在」の注記があり、情報が古い可能性がある
 06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/asahi.files/asahi2025.pdf,GG大会の月(6月・9月・3月)は2列の表の左列から読んだ。会場・日付は記載なし(令和7年度の会員募集チラシ)。
 06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/inaho.html,GG大会(春・秋)は日付・会場なし、ページ更新2021年のため行にしない。活動場所は団体全体のもので、けやき元気村の場所は確定できない
 06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sports-shisetsu/sports01202202091514.files/Fujishima_shiyouryou20261001.pdf,藤島地域の体育施設使用料一覧に「グラウンドゴルフ場」があるが、表が崩れていて施設名(鶴岡市藤島体育館の屋外運動場か、ふれあいと躍動の広場か)との対応を確定できないため行にしない
 06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/tsuruoka.files/tsuruokashiminkenkou_SC_R8.pdf,OCRで段組みが崩れており、GGコースの「6」番号・場所(いこいの広場他)・曜日時間は並びから推定。火曜日13:30~15:00は別コース(楽らく健康体操)にも出るため、対応は要確認
+06203,鶴岡市,https://www.city.tsuruoka.lg.jp/bunka/sports/sogosportsclub/haguro.html,総合型スポーツクラブで、グラウンドゴルフは主な活動種目の一つとして並ぶのみ。活動場所(羽黒体育館等)がグラウンドゴルフの場所か確定できないため空にした。更新日は2024年6月3日
 06204,酒田市,https://www.city.sakata.lg.jp/bunka/sports/sportskatsudo/sports022020041.files/20250508kaihou.pdf,世代間グラウンドゴルフ大会(7月)の記述があるが、どの地区の記事か・年が確定できない(縦書きが崩れている)ため行にしない
 06204,酒田市,https://www.city.sakata.lg.jp/jyutaku/kouenryokuchi/kouen/dokusen.html,最上川下流緑地の所在地が、公園ガイドは『落野目地内』、手続きページの表は『堤町地内外』で食い違う
 06204,酒田市,https://www.city.sakata.lg.jp/bunka/sports/sportskatsudo/sports022020041.files/kaihouNo46.pdf,「グラウンドゴルフ…2回」の記述はあるが、学区名・日時・会場が本文の並びから確定できない
 06208,村山市,https://murayama-sports.com/,イベント情報にGGの行事は無い(陸上教室・ウォーキング体操教室のみ)。施設の問い合わせ先・料金はこの抜粋に無い
 06210,天童市,https://www.tendocity-sports.or.jp/introduction/,所在地・料金・問い合わせ先は抜粋に無いため空欄
 06212,尾花沢市,https://www.city.obanazawa.yamagata.jp/files/original/20250116091227032a977ff92.pdf,徳良湖畔に「グラウンドゴルフ場」(施設名未記載)が地図にあるが、名称・住所・利用の記述が本文にないため施設行にしない
+06212,尾花沢市,https://www.city.obanazawa.yamagata.jp/kosodate-bunka/sports/sports-info/3001,グラウンド・ゴルフの実施日・会場は「競技団体毎に別に定める」とあり本文にない。申込締切(令和8年6月26日)は競技団体が実施計画書を出す期限で、参加者の締切ではないため deadline は空にした。fiscal_yearは申込締切の令和8年からの推定
 06302,中山町,https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/161.html,問合せ先は個人名・個人の電話番号のため省略。代表者の氏名・住所も省略
 06302,中山町,https://www.town.nakayama.yamagata.jp/soshiki/kyoikuiinkai/shougaigakushuu/265.html,全国ひまわり杯の開催日・会場の記載はなし(毎年秋とのみ)
 06361,金山町,https://www.town.kaneyama.yamagata.jp/material/files/group/1/206.pdf,『安沢:避難訓練・グラウンドゴルフ大会』『宮:グラウンドゴルフ・レクリエーション芋煮会』(集落ごとの行事)があるが、日付との対応が確定できない
@@ -60,12 +70,16 @@
 06367,戸沢村,https://www.vill.tozawa.yamagata.jp/files/libs/4234/202511261834397106.pdf,「ぽんぽ館グランドゴルフ愛好会」「グランドゴルフ大会」が出るが、活動場所・日時・開催日がないため行にしない
 06426,三川町,https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.2.pdf,かっぱつ広場・アスレなの花は練習場所として出るのみで、GG専用か利用種目かは不明のため施設の行にしていない。連絡先電話は市外局番なし(64-8310)。会員募集の申込先は担当理事(個人)のため省略
 06426,三川町,https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.5.pdf,日時・会場・参加料の囲みと大会名の見出しが離れて並ぶ。見出し「三川町スポーツ協会長杯グラウンド・ゴルフ交歓大会」は、6月8日・かっぱつ広場の囲みの直後に置かれていると読んで対応させた(隣のソフトボール大会は6月22日・町民グラウンドで別の囲み)。年は6月8日が日曜であることから2025年とした
+06428,庄内町,https://wakucome.com/,本文は途中(「導が受けられ…」)から始まる抜粋で、主催クラブ名はページの題名から。対象の「大人」は項目の直前に並ぶ区分表示。毎週の定例活動で年・具体日付は本文にない
 06461,遊佐町,https://www.town.yuza.yamagata.jp/archive/contents-284,公園の問合せ先電話の記載なし。掲載更新日は2021年5月
 07201,福島市,https://www.sportspc.jp/,施設の利用種目一覧にグランドゴルフがある4施設を行にした(GG専用コースかは不明)。施設ごとの利用種目は名称の次に並ぶ一覧で対応を確認
 07205,白河市,https://www.city.shirakawa.fukushima.jp/data/doc/1692244373_doc_132_0.pdf,教室一覧の「37 グラウンドゴルフ教室 白河市総合運動公園 多目的グラウンド 一般男女」は開催日・年度が抜粋から確定できず、計画の資料のため行にしない
 07207,須賀川市,https://www.city.sukagawa.fukushima.jp/material/files/group/20/59sukagawa_groundgolf.pdf,PDFはOCRで誤字あり(日付・会場は2回出る本文と市のHTML一覧の表の「10月16日(金曜)|市民スポーツ広場」で一致)。申込先は個人名のため省略
 07214,本宮市,https://www.city.motomiya.lg.jp/map/66.html,電話0243-24-5517は管理棟、0243-24-5406は都市整備課
 07308,川俣町,https://www.town.kawamata.lg.jp/uploaded/attachment/13401.pdf,申請書様式で住所・所在地の記載がなく、農村広場の所在地は不明。申請書の使用種目欄の記載のため、GG専用かは未確定
+07421,会津坂下町,https://www.town.aizubange.fukushima.jp/soshiki/30/83.html,加盟団体の表の1行で、団体の正式名称は本文になく「団体名」列に「グラウンド・ゴルフ」とだけある。会長・理事は個人名のため省略
+07461,西郷村,https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/1925.html,各団体の事務局連絡先は文化スポーツ課から案内とあり、グラウンド・ゴルフ協会個別の連絡先は本文にない。contact は課の代表連絡先(協会全体の入会案内先)
+07464,泉崎村,https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/news/page002158.html,開催日(月日)が本文にない。「令和8年」(2026年)とあるが、4月以降かどうか確定できないため period は日付不明。同内容のpage002159も同じ。優勝者名は個人名のため記載しない
 07484,鮫川村,https://www.vill.samegawa.fukushima.jp/kosodate-kyoiku/sports/sports-dantai/page001063.html,定期教室に「グラウンドゴルフ教室」、イベントに「グラウンドゴルフ大会」とあるが、日時・場所の記載なし
 08203,土浦市,https://www.city.tsuchiura.lg.jp/data/doc/1792980868_doc_47_0.pdf,料金表の表が崩れており、南部田中冷設スポーツフィールドの料金は確定できない
 08203,土浦市,https://www.city.tsuchiura.lg.jp/data/doc/1789525834_doc_174_0.pdf,活動日の末尾A/P/Nの凡例は抜粋内に無く、時間帯の意味は不明
@@ -86,6 +100,7 @@
 09202,足利市,https://www.city.ashikaga.tochigi.jp/education/000032/000190/000633/index.html,一覧ページでは各クラブの名称行と事業説明が別行に並ぶ(名称→課名→事業の順)。団体行の対応はこの並びと北郷ページの一致から読んだ。活動場所・日は記載なし。
 09203,栃木市,https://www.city.tochigi.lg.jp/site/culture/68649.html,岩舟町グラウンドゴルフ協会が岩舟公民館いきいき教室のGG講師(2022・2023年度)。団体の活動場所・日の記載がなく、資料も過去のため団体行にしなかった。
 09204,佐野市,https://www.city.sano.lg.jp/material/files/group/52/r07_spcal.pdf,第4回佐野市長杯大会(グラウンド・ゴルフ)、第26・27回佐野市G・G協会長杯親善大会などがあるが、カレンダーが1行に詰め込まれ、日付との対応が確定できない
+09205,鹿沼市,http://www.bc9.ne.jp/~forest/sports.html,グラウンド・ゴルフ大会の会場が一覧に明記されていないため、venueは空
 09210,大田原市,https://www.city.ohtawara.tochigi.jp/docs/2013082773432/file_contents/file_20263264134750_1.pdf,『スポーツ講座「グラウンド・ゴルフ大会」』『グラウンドゴルフ(雨天順延)』が各学級の講座表にあるが、表が崩れてどの学級か・実施月・会場が確定できない。
 09210,大田原市,https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20268285115234_1.pdf,10月15日の合同GG大会は『今後の行事(予定)』の月日のみ。年は号外の発行日(令和8年9月1日)から補った。会場の記載なし。
 09210,大田原市,https://www.city.ohtawara.tochigi.jp/docs/2013082773043/file_contents/file_20261271141834_1.pdf,2号は市公連GG大会を『10 月 3 日開催、24チーム・120名参加』と記載(1号の事業予定は9月26日)。実施日が予定と異なる可能性があり、開催日は要確認。2号には会場の記載なし
@@ -106,6 +121,7 @@
 10203,桐生市,https://www.city.kiryu.lg.jp/_res/projects/default_project/_page_/001/001/082/r8showasaakuru.pdf,昭和公民館加盟サークルだが、活動場所(会場)の記載は一覧になく空にした
 10204,伊勢崎市,https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/17472.html,ラブリバー親水公園うぬき(安堀町1292番地外)は『グラウンドゴルフのできる施設』の見出し下に『芝生広場』として載るが、施設内容にGGの記載がないため行にしていない
 10204,伊勢崎市,https://www.city.isesaki.lg.jp/material/files/group/34/azuma_new.pdf,表が崩れていて『利用種目は少年野球・グランドゴルフ』がどの施設(三室西公園運動場かあずま総合運動場か)の行か確定できないため行にしていない
+10204,伊勢崎市,https://www.city.isesaki.lg.jp/soshiki/kensui/sport/kokuminsports/22006.html,グラウンド・ゴルフが国スポの公開競技に挙がっているが、このページには開催年・会場・日程がないため行にしない
 10205,太田市,https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf,チャレンジ・ザ・スポーツは『25日(土)』のみで月の記載が本文抜粋に無く(同ページ周辺に令和7年10月26日(日)のマラソンの記載あり)、会場も見出しの並びが崩れていて確定できないため、日付・会場は空にした
 10205,太田市,https://www.city.ota.gunma.jp/uploaded/attachment/40965.pdf,太田市グラウンド・ゴルフ協会はスポーツ功労者賞の受賞者の所属として名前が出るだけで、活動場所・日が無いため団体の行にしていない
 10206,沼田市,https://www.city.numata.gunma.jp/event/taiiku/index.html,『令和8年度 第34回沼田市民グラウンド・ゴルフ大会』『【中止】令和7年度 第33回沼田市民グラウンド・ゴルフ大会』は題名のみで、日付・会場が確定できないため行にしていない
@@ -113,8 +129,11 @@
 10212,みどり市,https://midoricity-sports.jp/pub/event.html,行事予定は「2026年度 行事予定」の見出しで、年なしの月日は2026年として補った。会場はどの行にも書かれていない。グラウンド・ゴルフ協会は備考欄に名前が出るだけで、活動場所・日が無いので団体行にしない。
 10464,玉村町,https://www.town.tamamura.lg.jp/docs/2024040800022/file_contents/file_2026413132850_1.pdf,申込締切・会議の日が表の数字(9 9)だけで対応が確定できないため空にした。(10月3日)は表記上の予備日
 10522,明和町,https://www.town.meiwa.gunma.jp/material/files/group/13/HP_R8taiikugyouji.pdf,計画表の月の見出し(4月・5月…)が表の外に離れて並び、各行の月が確定できない。日と曜日だけ書かれた行は date_start を空にした(曜日だけでは月が複数考えられる)。第64回グラウンドゴルフ交流大会・第44回協会杯グラウンドゴルフ大会は日の記載も本文に見当たらない。年度は表題の令和8年度(2026年度)。
+10522,明和町,https://www.town.meiwa.gunma.jp/life/kurashi_tetsuzuki/shisetsu/7/4630.html,利用優先日の表が崩れていて、グラウンドゴルフ利用優先日の曜日(●がどの曜日か)が確定できない。そのため usage_note には曜日を書いていない
 10523,千代田町,https://www.town.chiyoda.gunma.jp/files/c42f25d5eee5976fe847609fbf541cdd.pdf,GGは体育祭のプログラムの1種目(リレー)。体育祭全体の日時・場所を見出しから補った
 11100,さいたま市,https://www.city.saitama.lg.jp/008/002/001/p001746.html,宝来グラウンド・ゴルフ場は名称と予約期限の記載のみで、所在地・料金は本文から確定できない
+11100,さいたま市,https://www.city.saitama.lg.jp/004/006/013/002/006/p083136.html,さいたま市レクリエーション協会の加盟団体にグラウンド・ゴルフ(の団体)があるが、団体名・活動場所・連絡先は本文になく(別PDFの加盟団体紹介に記載とのみ)、行にできない。人の確認用
+11206,行田市,https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/sports/sports/gyodacitysportskyoukai/2075.html,行田市スポーツ協会の種目別競技団体の一覧に名前があるだけで、活動場所・連絡先は本文にない。この団体の連絡先は書いていない(ページ末尾の問い合わせ先は行田市スポーツ協会を所管するスポーツ振興課)
 11208,所沢市,https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/bunkakyoyo/sports/gakkoukaihoukyuusinoosirase.files/R8gakkoukaihousisetu.syumokuitirann.pdf,校庭の種目に「グランドゴルフ」が複数の開放校で出るが、表が崩れていて学校名・曜日との対応が確定できないため行にしない
 11208,所沢市,https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi/kotesashitop.files/R8kouminkan_sa-kuru.pdf,早稲田グラウンド・ゴルフクラブの活動内容欄は「会議」。センターでの活動は会議で、プレーの場所ではない可能性
 11208,所沢市,https://www.city.tokorozawa.saitama.jp/iitokoro/enjoy/kominkan/kotesashi_bunkan/kotesashibunkan_top.files/sa-kuruannnaiR80717.pdf,所沢市グラウンド・ゴルフ連盟のセンターでの活動は役員会・総会で、プレーの場所ではない
@@ -146,6 +165,7 @@
 12100,千葉市,https://www.city.chiba.jp/hanamigawa/hokenfukushi/kenko/undougroup.html,みすみ朝顔会・ハッスル会・花見川団地住宅自治会むつみ会は、ラジオ体操等との複合の活動で、グラウンドゴルフを行う日時は表から確定できない(行の活動日時をそのまま記載)。
 12203,市川市,https://www.city.ichikawa.lg.jp/page/4758.html,8地区の第2土曜日13時~15時の行は日付セルが上の行と共通と読んだ(備考「午後の部は、不定期」)。年が書かれていないため date_start は空。
 12205,館山市,https://www.city.tateyama.chiba.jp/files/300390607.pdf,館山ファミリースポーツクラブ“わかしお”の定期スポーツ教室にグラウンドゴルフがあるが、曜日・時間・会場(北条中央公園など)の対応が表の崩れで確定できない
+12205,館山市,https://www.city.tateyama.chiba.jp/sports/page100517.html,令和4年(2022年)の結果報告に、主管として館山市グラウンドゴルフ協会の記述がある。現在も活動しているかは本文から確定できないため、団体の行にしない
 12207,松戸市,https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/culturesports/sportsseibihousin.files/sportssisetuseibihousinngaiyoubann.pdf,施設一覧の表は列が崩れており、古ヶ崎・六高台・六実・市民交流会館は同じ行の備考にグラウンドゴルフとあるものだけ採った(所在地・連絡先は無し)。千駄堀の行は折返しで切れているため根拠に使わず、HTMLページの記述を採った。
 12207,松戸市,https://www.city.matsudo.chiba.jp/kurashi/kyouiku_sports/suports/sougousportclub.html,総合型クラブ(すぽ・かる小金原、矢切スポーツクラブ)の種目にグラウンド・ゴルフがあるが、GGの活動場所・日時が確定できず、更新が2020年のため行にしない。連絡先は個人名のため省略。
 12208,野田市,https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/001/068/R8ziyuuoohirobashibahuhirobakasennzikihiroba.pdf,野田市総合公園(自由大広場・芝生広場・江戸川河川敷広場)の予約カレンダー。表が崩れ、日付の列と行事名が別々に並び、どの日・どの広場の行事か対応が確定できないため行にしない。GG関連の行事名は『清水・堤台支部交歓親睦グラウンド・ゴルフ大会(いきいきクラブ連合会清水・堤台支部)』『第5回東支部大会・新春東支部交流大会・南支部大会・第7回東支部大会(グラウンド・ゴルフ協会)』『グラウンドゴルフ大会(女性団体連絡協議会)』『交歓親睦グラウンドゴルフ大会(いきいきクラブ連合)』など。
@@ -177,6 +197,9 @@
 13111,大田区,https://www.city.ota.tokyo.jp/seikatsu/manabu/sports/torikumi/map.files/map4.pdf,施設マップの総合型クラブ一覧(OCR)に『グラウンドゴルフ』があるが、どのクラブか確定できない
 13114,中野区,https://www.city.tokyo-nakano.lg.jp/kurashi/bunka/sports/nakanosuposinn.html,スポコミDAYの実施日(日付)が本文にないため date_start は空。実施内容は予定で変わる旨の注記あり。
 13114,中野区,https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.files/riyouannnai.pdf,多目的運動場の団体登録の『利用可能種目』にグラウンドゴルフがあるが、対象の運動場名(平和の森公園を除く多目的運動場)の一覧が抜粋に無く施設名を確定できない
+13114,中野区,https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.html,「団体利用できる種目」にグラウンドゴルフがあるが、4つの多目的運動場(白鷺せせらぎ・本五ふれあい・南台いちょう・平和の森)のうちどこで可能かは本文から確定できない(南台いちょうはサッカー・フットサル用コート、平和の森は指定管理者でルールが異なる)。そのため施設の行は一覧全体の名称にした
+13117,北区,https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010365/1010373.html,グラウンドゴルフの自主事業の実施日・時間・場所の個別施設は本文に無い(3施設の見出しの下にまとめて記載)。日付不明
+13118,荒川区,https://www.city.arakawa.tokyo.jp/a017/sport/recreation/syuukitaikai.html,本文の抜粋は表の見出し行が欠けている。年は本文に無く、10月22日(木曜)・10月27日(火曜)の曜日が2026年と合うため2026-10-22とした。表の最後の列(7月1日から9月6日)は見出しが無いため締切・申込期間として記録していない
 13120,練馬区,https://www.city.nerima.tokyo.jp/shisetsu/community/shohi/sunlife.files/riyouguidebook.pdf,野球場の予約で『ゲートボール・グラウンドゴルフ・ターゲットバードゴルフで利用する場合は利用日の30日前から予約可能』とあるが、対象の野球場(北大泉野球場・東台野球場など)の範囲が確定できない
 13122,葛飾区,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/031/811/groundgolf.pdf,お問合せ先は個人名つきの電話番号(青木・佐藤)のため個人の連絡先として省略。OCR文字化けあり、活動日は『每週水·土(不定休)』、時間は午前9時~午前11時30分と読めるが協会名はOCR誤字
 13122,葛飾区,https://www.city.katsushika.lg.jp/_res/projects/default_project/_page_/001/038/810/gg2026_autumn_result.pdf,結果表PDF。会場の見出し『柴又少年野球場B・C面 球技場』が1会場か2会場か本文から確定できない。主催・申込などは本文なし
@@ -196,18 +219,24 @@
 13212,日野市,https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/003/186/2023.02.pdf,平山台文化スポーツクラブのグラウンドゴルフ(グラウンド、参加費100円とみられる)は、曜日・時間との対応が表の崩れで確定できない
 13212,日野市,https://www.city.hino.lg.jp/_res/projects/default_project/_page_/001/008/157/hinosupo14.pdf,令和6年1月28日(日)日野市立第三小学校グラウンドでGG(スポーツ体験会)は2024年で期間外のため行にしない
 13214,国分寺市,https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011397/1016245/1025879/1025880.html,「体育施設個人開放日(関連情報参照)には指導員もいる」とあるが、どの施設・いつかは本文に無く(関連情報ページは別資料)、行にしない
+13214,国分寺市,https://www.city.kokubunji.tokyo.jp/shisetsu/sport/yakyuu/1004202.html,所在地が本文では『小平市上水本町6-22-2』と書かれている(国分寺市の施設ページなので本文のまま記録。要確認)
+13214,国分寺市,https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011437/1020534/1020535.html,グラウンドゴルフ連盟は加盟団体名の列挙のみで、活動場所・連絡先は本文に無い。ページの問い合わせ先は市のスポーツ課で団体のものではないため記録していない
 13218,福生市,https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf,体育協会加盟団体の一覧に「グラウンドゴルフ協会 5チーム 86人(令和3年度)」とあるが、活動場所・日の記載が無いため団体の行にしない。施設表は列が崩れており、各施設と利用種目の対応は表の並び順から読んだ
 13223,武蔵村山市,https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1001764.html,各回の内容は「グラウンド・ゴルフ、ボッチャ等」で、回ごとにGGを行うかは本文から確定できない。年のない日付は令和8年度(令和8年4月~令和9年3月)の表から補い、曜日が土曜で合うことを確認した
 13224,多摩市,https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/018/228/97gou.pdf,97号の5/28・6/11・6/25のグラウンド・ゴルフ教室は会場・時刻・申込の記載が本文に無い(縦書き文字が崩れている)。発行年(2026年5月25日)と曜日(木)が合うので2026年とした。HTMLの定例開催(第2・第4木曜)と同じ事業の可能性があるが、本文からは確定できないので会場は空にした
 13224,多摩市,https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/018/228/97gou.pdf,稲城市との交流研修でのグラウンド・ゴルフ大会の記述は、日付・会場が確定できないため行にしない
 13224,多摩市,https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html,定例開催の15回は同じ事業(旧豊ヶ丘中学校跡地)。『開催概要』の開催日は11/12~1/14の5回のみ。開催時間は各行に入れず施設行の利用メモに記載
+13224,多摩市,https://www.city.tama.lg.jp/kurashi/kouen/midori/1002543.html,表の『活動箇所』(諏訪第2公園)・『活動内容』(公園内美化清掃)はアダプト制度での公園清掃の場所と内容で、グラウンドゴルフの活動場所とは確定できないため activity_place は空にした。団体の連絡先も本文に無い
 13225,稲城市,https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/004/106/r8gg_dantai.pdf,R8のグラウンドゴルフ大会(団体戦)の成績表。大会の日付・会場が本文に無いため行にしない
 13225,稲城市,https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf,GGの『11/3(月・祝)』は、同じ表の他の日付(9/6(日)など)は2026年と曜日が合うが、11/3は2026年は火曜で月曜と合わない(2025年は月曜)ため、年を補わず date_start は空にした
+13225,稲城市,https://www.city.inagi.tokyo.jp/event/kourei/index.html,題名の一覧のみで、開催日・場所・申込方法は本文に無い
+13225,稲城市,https://www.city.inagi.tokyo.jp/event/sports/index.html,題名の一覧のみで、第58回大会の開催日・年度は本文に無い(2025年4月以降か不明のため日付不明)
 13227,羽村市,https://www.city.hamura.tokyo.jp/prsite/0000006941.html,各団体の問合せ先は個人名・個人の電話のため省略。フィールドゴルフの団体(バーディークラブ等)はグラウンドゴルフではないため行にしない。S&Dスポーツパーク富士見・あさひ公園は団体の活動場所として出るのみで、施設としてのGG利用可否の記載は無いので施設の行にしない
 13228,あきる野市,https://www.city.akiruno.tokyo.jp/cmsfiles/contents/0000012/12218/(R7-8).pdf,あきる野市高齢者クラブ連合会が10月にグラウンドゴルフ大会を開催し延べ79チームが参加、とあるが、年・日付・会場が書かれていないため行にしない
 13305,日の出町,https://www.town.hinode.tokyo.jp/cmsfiles/contents/0000002/2055/sportshiroba46.pdf,過去事業の報告のみ(スキップ)。参考: 令和4年12月18日にグランドゴルフ連盟の指導でグランドゴルフ教室(会場の記載なし、子ども15名)、令和5年5月21日に日の出町民グラウンドでグランドゴルフ教室(小中学生9名)。令和6年度の予定表にGGの事業は無い
 14100,横浜市,https://www.city.yokohama.lg.jp/kanko-bunka/sports/shinko/shinko/club.html,総合型クラブの『主な活動場所』は団体全体の場所で、グラウンドゴルフの活動場所・日とは限らない(若葉台・クローバーは特に)。活動日は記載なし
 14100,横浜市,https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html,区民グラウンドゴルフ大会は年間スケジュールの『6月中旬(日曜日)』のみで年・日付が確定できないため period は日付不明。参加者募集のリンク見出しの下に並ぶ『青葉スポーツプラザ』『新石川スポーツ会館』は別項目のため会場に使っていない
+14100,横浜市,https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/sports/calendar/list_calendar.html,青葉区民グラウンドゴルフ大会は関連ページ一覧のリンク題名のみ。開催日・年度・会場は本文に無く、他の項目の日付は根拠にしない
 14150,相模原市,https://sagamihara-sport.or.jp/tournament,年は書かれていないが、同ページの令和8年度表記(R9.3/6など、年齢は令和8年4月1日現在)から2026年と補った。曜日の記載は無い。
 14205,藤沢市,https://www.city.fujisawa.kanagawa.jp/documents/10821/fujisawasportsfacilitiesmap2025.pdf,野球場の利用種目に「軟式、ソフトボール、グラウンドゴルフ、ターゲット・バードゴルフ」と書かれた箇所が複数あるが、地図・表が崩れていて、どの施設(番号の公園・広場)の記述か確定できないため施設の行にしなかった。
 14206,小田原市,https://www.city.odawara.kanagawa.jp/field/lifelong/sports/movement/sporting_goods/p0841011.html,市が年に1回大会を主催とあるが、日付・会場の記載が無いためイベントの行にしなかった。
@@ -220,6 +249,7 @@
 14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_2026330114575_1.pdf,第37号: 桜台学区『年2回のグラウンドゴルフ大会』、竹園学区の体験種目にGGの記載はあるが、日付・会場が確定できず行にしない
 14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/file_20262172132338_1.pdf,第36号: 大山地区『年2回のグラウンドゴルフ大会』、高部屋地区『すこやかスポーツデー』でGG(月は表が崩れ対応不確実)。日付・会場が確定できず行にしない
 14214,伊勢原市,https://www.city.isehara.kanagawa.jp/docs/2025092200129/file_contents/35.pdf,第35号: 成瀬地区『グラウンドゴルフ大会(年3回)』6月/9月/3月の月のみで会場なし。行にしない
+14215,海老名市,https://www.city.ebina.kanagawa.jp/guide/bunka/sports/1011492/1011818.html,「利用可能時間 9時30分から16時30分まで」は親水広場の説明の後にあり、多目的広場の時間か確定できないため usage_note に入れていない
 14218,綾瀬市,https://www.city.ayase.kanagawa.jp/material/files/group/26/kyoukaidayorigogou.pdf,綾瀬市スポーツ協会だより第5号(令和8年3月)に「グラウンド・ゴルフ」の項があり「綾瀬市近隣7市4町「533名」参加の交流親睦大会」「研修会」「千葉「ロマンの森」一泊ツアー大会」とあるが、開催日・会場・活動場所・活動日が抜粋内に無く、団体の行にも行事の行にもできない
 14301,葉山町,https://www.hayama-sports.com/about/,葉山町スポーツ協会の加盟団体『グラウンドゴルフ』の紹介文はあるが団体名・活動場所・日時の記載なし(連絡先の電話は個人のものと思われるため記載しない)。行にしない
 14301,葉山町,https://www.town.hayama.lg.jp/material/files/group/23/R812hashou.pdf,小学校の施設予約一覧表。GGを名乗る団体が校庭を予約している記録で、施設としてGG利用可かは未確認のため facilities は出していない(団体の行のみ)
@@ -231,10 +261,12 @@
 14401,愛川町,https://www.town.aikawa.kanagawa.jp/material/files/group/28/20241013spo998.pdf,2024年チラシ(OCR)はGG体験の会場が表の崩れで確定できないため、会場はギャラリーページ記載の『第1号公園野球場』を採用
 14401,愛川町,https://www.town.aikawa.kanagawa.jp/material/files/group/28/20261011aikawaspolec003.pdf,2026あいかわスポーツ・レクリエーション・フェスティバルに「グラウンド・ゴルフを楽しもう 9:30〜14:00 グゴ協会」とあるが、OCRとタイムテーブルが崩れており、開催日・会場の対応が抜粋内で確定できない(雨天時「中止」の表記もある)
 15205,柏崎市,https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html,ページ題名に【開催中止】とあり、中止された大会の可能性が高い(中止の日付・理由は本文に無い)。チラシPDFはOCRで崩れており、同内容のHTMLページを根拠にした。
+15205,柏崎市,https://www.ksz.or.jp/soutai/event/,会場はこの表に書かれていないため空(柏崎市総合体育館のページだが会場とは明記なし)
 15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r6.5.pdf,2024年5月20日『グラウンドゴルフ協会春の定期大会』、5月24日・30日『グラウンドゴルフ協会定例会』が中央公園スポーツ施設の予定表にあるが、表が崩れて会場列(アリーナ/柔・剣道場/人工芝グラウンド)が確定できず、期間外(2024年)のため行にしない。
 15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.5.pdf,グランドゴルフ協会春の定期大会(2025-05-21)は、施設別の列(アリーナ/柔・剣道場/人工芝グラウンド)のどれか表が崩れていて会場を確定できないため venue は空
 15206,新発田市,https://www.city.shibata.lg.jp/_res/projects/default_project/_page_/001/001/565/r7.9.pdf,9月28日(日)の『市民総体グラウンドゴルフ』は2025年カレンダーの市民総合スポーツ大会(グラウンド・ゴルフ)と同じ行事とみて1行にまとめた。列(会場)は表が崩れて確定できない
 15209,加茂市,https://www.city.kamo.niigata.jp/fs/1/5/8/6/8/4/_/(GG)R5%E8%A6%81%E9%A0%85%E3%83%BB%E7%94%B3%E8%BE%BC%E6%9B%B8.pdf,第66回加茂市総合体育大会グラウンド・ゴルフ大会は令和5年10月7日(2023年)でリバーサイド加茂グラウンド・ゴルフコース開催。期間外のため行にしない(コースはGG専用施設の可能性)。
+15210,十日町市,https://www.city.tokamachi.lg.jp/kanko_bunka_sports/sports_undo/kakusyukyosshitsu/2106.html,出前の随時講座でグラウンドゴルフ専用の教室・団体ではない。日付・会場は申込ごとに決まるため空
 15461,湯沢町,https://yuzawa-culture.com/?page_id=94,グラウンドゴルフ場の所在地(住所)は本文に無い。2026年度の屋外スポーツ施設の営業は終了との記載あり。
 16201,富山市,https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/018/004/kaigisiryou.pdf,『グラウンド・ゴルフ 10月 富山南総合公園芝生広場』という種目・期日・会場の表が崩れており、GGの行事名・開催日・会場の対応が確定できない(ビーチボール/フレッシュテニス/パークゴルフと会場が並ぶ)
 16202,高岡市,https://www.city.takaoka.toyama.jp/gyosei/kanko_bunka_sports/sports/5/3/index.html,施設名のリンク一覧のみ(『パークゴルフ・グラウンドゴルフ』ページ配下)で、住所・料金・詳細は本文に無い。
@@ -242,7 +274,10 @@
 17203,小松市,https://www.city.komatsu.lg.jp/material/files/group/56/skypark.pdf,オープン予定時点(平成23年ごろ)の古い施設紹介。現在の利用状況は資料から確認できない
 17204,輪島市,https://www.city.wajima.ishikawa.jp/shougai/wajimasports/establish/monzen_gateball.html,住所・電話は町野スポーツ施設管理棟のもの。ゴルフ場自体の所在地と同一かは本文から確定できないが管理棟の記載を採用
 17207,羽咋市,https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/6/8129.html,屋内ゲートボール場 すぱーく羽咋などはGGの記載なく対象外。問い合わせ先はページ末尾のスポーツ推進室
+17209,かほく市,https://www.city.kahoku.lg.jp/004/407/409/d011487.html,日付は大会全体の期間(6月7日~8月3日)で、グラウンド・ゴルフ個別の日程・会場は本文にない(日程はPDF)。名簿・結果の列はリンクのため本文に出ない
+17209,かほく市,https://www.city.kahoku.lg.jp/004/407/409/d011813.html,第78回は開催日が本文になく(更新日2026年6月10日、主会場金沢市)、日付と年度は空にした
 17211,能美市,https://www.city.nomi.lg.jp/fs/2/6/4/3/3/_/kandayori202612.pdf,サークル『グラウンドゴルフ 毎週(金) 9:30』は本文が崩れて、どのコミュニティセンター(久常・辰口・宮竹・国造・緑が丘・岩内のいずれか)の活動か確定できないため団体の行にしない
+17211,能美市,https://www.city.nomi.lg.jp/docs/2991.html,グラウンドゴルフ大会の予定日は令和6年度(2024年度)のもので期間外のため events には出していない。現在もグラウンドゴルフに使えるかは本文から確定できない
 17212,野々市市,http://taikyo.nono1.jp/,月例大会・ごくろうさん大会・優良プレーヤー大会・第2回エチケット大会(2026年R8)の結果投稿があるが、日付は投稿日のみで開催日・会場が不明のためイベント行にしない
 17212,野々市市,https://www.city.nonoichi.lg.jp/uploaded/attachment/27035.pdf,整備計画の資料。施設説明文にGGの記載がある2施設のみ行にした。末尾の『グラウンドが狭く』の課題は対象施設が確定できない
 17212,野々市市,https://www.city.nonoichi.lg.jp/uploaded/attachment/43577.pdf,スポーツ協会一覧にグランドゴルフ協会があるが、代表者の個人名・携帯電話のみで活動場所・日が書かれていない(『詳細は代表者に確認』)ため団体の行にしない。個人の連絡先のため省略
@@ -260,6 +295,7 @@
 20212,大町市,https://omachi-sports.jp/event/,『グラウンドゴルフ教室』の項目は日付が2023年4月10日(過去)で日程の記載なし。さつき杯の年は『2026年度スポーツ大会(予定)』の見出しと曜日(6/9=火)から2026年と補った
 20217,佐久市,https://www.city.saku.nagano.jp/shisetsu/teijujiritsuken/sports_genre.html,グラウンドゴルフ場の項に『やまゆり公園グラウンドゴルフ場 | グラウンドゴルフ場1面 | 御代田町』あり(御代田町の施設。20217佐久市の行にはしない。御代田町側で拾うべき)
 20219,東御市,https://www.city.tomi.nagano.jp/file/184027.pdf,『ストラックアウト、グラウンドゴルフ等』のブースがどの団体(東御市スポーツ少年団のスポーツ体験等)のものか、配置図の崩れで確定できない。開催日も本文にない
+20323,御代田町,https://www.town.miyota.nagano.jp/category/shisetsuannai/2143.html,貸出し施設一覧の『グラウンドゴルフ場(1面)』が、やまゆり公園のグランドゴルフ場(8ホール)と同一かは本文から確定できない(別行にした)
 21203,高山市,https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6suporekusuportusuisin1.pdf,公共施設カルテの抜粋で、カードのページが前後して並ぶ。施設名と所在地・主な利用形態の対応は『施設名 N』と同じページの記述で取ったが、所在地末尾の数字(列番号か番地の枝番か)は一部確定できない。
 21203,高山市,https://www.city.takayama.lg.jp/_res/projects/default_project/_page_/001/008/053/r6sangyousyoukoushinkou.pdf,施設カルテの改修履歴の行のみで、所在地・利用方法・料金は本文から確定できない(カルテの施設名はひだ朝日村)
 21205,関市,https://www.city.seki.lg.jp/cmsfiles/contents/0000018/18641/r8dai1kaishingikaibesshi.pdf,中池公園の施設一覧(陸上400mトラック・芝生広場・野球ソフト場にGG記載)は表が崩れ、施設名との対応が確定できないため、料金表で名前と内容が並ぶ中池かわせみスタジアムのみ行にした。
@@ -268,6 +304,8 @@
 21212,土岐市,https://www.city.toki.lg.jp/_res/projects/default_project/_page_/001/006/863/festinval-2023.pdf,ファイル名が2023で、日付・年が本文に無い。グラウンドゴルフ体験の会場はセラトピア土岐大ホールの区画だが、過去の行事のため行にしない。
 21213,各務原市,https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/023/907/zissiyoukou.pdf,第64回各務原市民スポーツ大会(令和8年5月24日ほか、会場プリニーの総合体育館ほか)の実施競技にグラウンド・ゴルフがあるが、GGの日程・会場が個別に確定できないため行にしない
 21217,飛騨市,https://www.city.hida.gifu.jp/uploaded/attachment/24642.pdf,公共施設使用料一覧表(同一内容の複数URL)に『グラウンドゴルフ場』の項目があるが、表が崩れて施設名・場所との対応が確定できない
+21217,飛騨市,https://www.city.hida.gifu.jp/map/s915.html,隣のグラウンドの名称・住所・利用条件が本文にない
+21217,飛騨市,https://www.city.hida.gifu.jp/map/s917.html,隣のグラウンドの名称・住所・利用条件が本文にない
 21218,本巣市,https://www.city.motosu.lg.jp/0000001120.html,糸貫支部の「年間5回の大会開催」は日付・会場が無いため大会の行にしていない。代表者の個人名は省略
 21220,下呂市,https://www.city.gero.lg.jp/uploaded/attachment/9816.pdf,湯之島グラウンドは『詳細情報』版(18203.pdf)と旧版が同内容のため1行にまとめた
 21303,笠松町,https://www.town.kasamatsu.gifu.jp/docs/2021081200026/,申込期限『9月30日(月曜日)』は2026年では水曜日にあたり曜日が合わない(原文のまま記載)
@@ -304,6 +342,7 @@
 23207,豊川市,https://www.city.toyokawa.lg.jp/material/files/group/48/siryou3_2R6.pdf,豊川市グラウンド・ゴルフ協会が令和6年度の豊川市スポーツ協会加盟団体に含まれるが、活動場所・日の記載が無いため団体の行は出さない
 23209,碧南市,https://www.city.hekinan.lg.jp/material/files/group/60/sports_rec2026.pdf,グラウンドゴルフ協会は出展団体の一つとして名前が出るだけで、グラウンドゴルフ自体の実施内容は記載なし(複数競技のレクリエーション行事)。問合先の個人携帯電話は省略。
 23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf,1/6の「後期協会杯(12/16の予備日)」・12/24の「JA…グラウンド・ゴルフ中央大会(12/4の予備日)」・1/27の「月例会(1/13の予備日)」は予備日の記載のため、元の開催日の行にまとめた。12/23「碧信杯か月例会(10/21か12/9の予備日)」と12/6「郵友…大会(11/23の予備日)」は、元の日が過ぎた予備日の枠で、実際に開催されたかは不明。施設の正式名(総合運動公園内か)は表題以外に記載がなく、施設の行は名称のみ
+23212,安城市,https://www.city.anjo.aichi.jp/tanoshimu/sports/asiakouenkisei.html,ページ本文はアジア競技大会に伴う総合運動公園内の規制の案内で、グラウンドゴルフ場は『スポーツ施設について』のリンク一覧に名前が出るだけ。所在地・利用条件は本文から分からず、規制対象に含まれるかも確定できない
 23214,蒲郡市,https://www.city.gamagori.lg.jp/site/yakyuujou,末尾スラッシュ無しのURLは同内容のため、施設の行は先のURLにまとめた
 23215,犬山市,https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1000797.html,グラウンド・ゴルフ場空き状況お問い合わせ専用電話は090番号のため、個人の連絡先の可能性があり省略。ページの更新日は令和1年8月24日
 23215,犬山市,https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf,表が崩れており、グラウンドゴルフ場の料金額・単位と野外活動センターの見出しとの対応は確定できない。用具貸出(1式200)は数値の対応から推定のため行にしない。
@@ -314,10 +353,12 @@
 23228,岩倉市,https://www.city.iwakura.aichi.jp/0000006623.html,市民グラウンドゴルフ大会が毎年11月に石仏スポーツ広場で開催されている(2019〜2023年の報告)。2025年度以降の開催案内は入力に無く、行にしていない
 23229,豊明市,https://www.city.toyoake.lg.jp/3409.htm,市長杯争奪大会のGGは大会案内が令和8年6月3日だが、結果欄は『令和8年6月5日開催 グラウンド・ゴルフ大会 豊明市長杯結果』で日付が食い違う。案内の6/3を採用
 23229,豊明市,https://www.city.toyoake.lg.jp/3409.htm,会場は本文に書かれていない(詳細は大会案内PDFや各競技団体への問い合わせ)ため venue は空
+23232,愛西市,https://www.city.aisai.lg.jp/0000001036.html,グラウンド・ゴルフ協会の行は ○ が3つだが、列見出し(佐屋|立田|八開|佐織)のどれに対応するか本文から確定できない。活動地区は空にした
 23234,北名古屋市,https://www.city.kitanagoya.lg.jp/bunka/sports/1004073/1004093.html,全運動広場に『バット・ゴルフクラブの使用はできません』の注意があるが、グラウンドゴルフ場と明記された2か所を行にした。専用使用の運用は本文どおり
 23236,みよし市,https://www.city.aichi-miyoshi.lg.jp/material/files/group/33/2shingikaikaigikekka.pdf,明知下ふるさとふれあい広場について『主な利用がグラウンドゴルフ』『年1回のグラウンドゴルフ大会』とあるが、審議中の施設の説明か実績の説明か確定できず、会議録のため行にしない
 23236,みよし市,https://www.city.aichi-miyoshi.lg.jp/material/files/group/33/R7-11.pdf,三好ともいきスポーツクラブのグラウンドゴルフ俱楽部の名前のみで、活動場所・日が無い
 23302,東郷町,https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sports_jigyo/7522.html,TOGOスポーツクラブが毎月第3日曜日の家族体力つくりの日にGG備品を使うとあるが2016年の記事で、活動場所が書かれておらず団体の行にしていない
+23302,東郷町,https://www.town.aichi-togo.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/5568.html,『春木中学校 諸輪中学校』の行は列数が少なく、運動場の開放種目が書かれているか確定できないため行にしなかった
 23342,豊山町,https://www.town.toyoyama.lg.jp/_res/projects/default_project/_page_/001/006/893/r7/kayoi-uchi.pdf,『グラウンドゴルフクラブ』(No.9)の活動場所・日・時間は表が崩れて列の対応が確定できない(場所は『豊山グランド』の可能性)。行にしない
 23361,大口町,https://www.town.oguchi.lg.jp/7371.htm,地区別グラウンドゴルフ大会の会場は本文に無く空欄。令和7年度の結果報告で、開催案内ではない
 23424,大治町,https://www.town.oharu.aichi.jp/3044.htm,町民グラウンドゴルフ大会は大治西小学校運動場で毎年開催の様子だが、2021年・2019年の過去資料のみで最新の日程は無い
@@ -331,10 +372,12 @@
 24202,四日市市,https://www.city.yokkaichi.lg.jp/www/contents/1720053850192/index.html,第55回(令和6年10月13日)・第54回(令和5年10月8日)は2024年以前のため行にしていない
 24203,伊勢市,https://www.city.ise.mie.jp/kyouiku/sports/shinko/club/1001824.html,いすずウキウキクラブ等8クラブの活動種目にグラウンドゴルフがあるが、場所・日時の記載がなく行にしていない(クラブ代表の携帯番号あり)
 24205,桑名市,https://www.city.kuwana.lg.jp/sports/bunka/sports/60shiminntaiikutaikaiichirann.html,協会事務局の連絡先は個人の携帯電話のため省略。第62回の申込期限は8月23日(土曜日)で、2025-08-23と曜日が合う
+24205,桑名市,https://www.city.kuwana.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10,カレンダーが崩れていて、グラウンド・ゴルフの大会が10月のどの日か確定できない(11日の週の行に並ぶが、日との対応が不明)。月は2026年10月。会場も不明
 24207,鈴鹿市,https://www.city.suzuka.lg.jp/_res/projects/default_project/_page_/001/009/830/suposui42.pdf,一ノ宮地区グラウンドゴルフ大会(一ノ宮小グラウンド、5月27日、55名参加)の記事は2023年9月発行の過去資料のため行にしない
 24209,尾鷲市,https://pref-mie.recsite.jp/miespo/,みえスポーツフェスティバル2026(2026年10月・11月の土日中心、県内全域)の58種目にグラウンドゴルフあり。GG個別の日付・会場は本文にない。尾鷲市のページではなく三重県レクリエーション協会のページ
 24212,熊野市,https://www.lsf.or.jp/josei/golf/,ライフ親子グラウンド・ゴルフ大会の事業一覧(令和4〜8年度)に三重県・熊野市の団体は無く、熊野市との対応が確認できない
 24215,志摩市,https://www.shima-sportsclub.com/activity-report/,開催報告で年の記載なし。11月19日が水曜になる直近の年は2025年のため補った(medium)。会場は本文になく空欄
+24344,川越町,https://www.town.kawagoe.mie.jp/bunka_sports_event/1002592/index.html,イベント一覧の題名だけで日付・対象が無い。同じ一覧を載せた別ページは令和6年2月20日更新で、過去の行事の可能性が高い
 24470,度会町,https://www.town.watarai.lg.jp/cmsfiles/contents/0000001/1956/r3kaihi.pdf,度会スポーツクラブの受講料表に「シニアグランドゴルフ」教室(年1回の大会実施予定)があるが、活動場所・日時の記載がなく行にしない
 25202,彦根市,http://www.koujinyama-park.com/event.html,年間予定表の年は不明のため4月の指定管理者杯・通年の例会は日付不明。9月の指定管理者杯は2026-09-16の第40回の行に集約
 25202,彦根市,http://www.koujinyama-park.com/event.html,彦根市グラウンド・ゴルフ協会は大会への協力の謝辞のみで、活動場所・日の記載がなく団体の行にしていない
@@ -344,9 +387,11 @@
 25204,近江八幡市,https://www.city.omihachiman.lg.jp/material/files/group/132/undoukouenriyouryou01.pdf,運動公園のグラウンドA・Bでグラウンドゴルフができるかは本文から確定できない(用具貸出のみ記載)
 25206,草津市,https://www.city.kusatsu.shiga.jp/kurashi/chikicommunity/yakudachi/0704-1.files/5020715yasusupo.pdf,令和2年の表で、グランドゴルフ場の記述が他市(守山・野洲側)の欄にあり、草津市の施設との対応が確定できない
 25207,守山市,https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/003/605/s.shisetu.r8.pdf,野洲川河川公園(野洲市)に「グランドゴルフ 24ホール」とあるが、守山市の施設ではなく、表が崩れていて運営主体との対応も確定できない
+25207,守山市,https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012871.html,7月9日のふれあいグランドゴルフには「施設」「対象」の項目が無く、会場・対象を確定できない(会場はイベント名の「ビッグレイク無料開放」からのみ)
 25210,野洲市,https://www.city.yasu.lg.jp/material/files/group/1/kasenjiki_map.pdf,野洲川河川公園・野洲川立入河川公園(守山市)・野洲川運動公園(栗東市)それぞれにグラウンドゴルフ場の表記があるが、地図の文字が崩れていてどの公園のものか確定できないため行にしない
 25210,野洲市,http://www5f.biglobe.ne.jp/~hohoemi-club/kasen/,「グラウンド・ゴルフ月例会 2026年度年間予定表」の題名のみで日付・会場が本文にないため、イベント行にしない
 25212,高島市,https://www.city.takashima.lg.jp/material/files/group/80/sposuikeikakukaiteiban.pdf,総合型クラブ(いまづジョイナスクラブ・Enjoyマキノ)の活動内容にグラウンドゴルフがあるが活動場所・日が書かれていないため団体行にしない
+25212,高島市,https://www.city.takashima.lg.jp/kanko_bunka_sports/event/15917.html,「萩の浜芝特設会場(グラウンド・ゴルフ)」は高島地域スポーツカーニバルの場所欄の続きの行と読めるが、グラウンド・ゴルフ自体の開始時刻・日付は書かれていない(カーニバルの日付を記載)
 25214,米原市,https://www.kamon310.com/home,「グラウンドゴルフ秋季大会」(2025年10月1日掲載)、「お出かけグラウンドゴルフ」(2024年10月23日・2025年10月21日・2026年6月26日掲載)、「カモン理事長杯GG大会」(2024年8月27日掲載)の題名のみで、開催日・会場が確定できない
 25214,米原市,https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4812.html,総合型クラブで、活動場所・曜日の記載がないため activity_place は空。ふれあい伊吹グラウンドゴルフリーグの日程・会場も本文に無い
 25383,日野町,https://www.town.shiga-hino.lg.jp/0000008507.html,西大路地区GG大会(2025-11-08)の行は場所の列が欠けており(時間の次が内容)、会場が確定できないため venue は空
@@ -370,6 +415,7 @@
 27222,羽曳野市,https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/ibenntotaikai/1268.html,月例大会の成績PDFは題名・表題に「令和○年度…(○月)」とあるだけで開催日(日)は本文に無いため、date_start は空・period は日付不明とした(令和7年度4月〜令和8年度11月分の16行)。会場は表題の「羽曳野グラウンド・ゴルフコース」をそのまま記載。同じ市の「健康ふれあいの郷グラウンド・ゴルフ場」(3コース)との同一性は本文から確定できない。7・8月、12月〜3月(令和8年度)は掲載なし。
 27222,羽曳野市,https://cleankobo-groundgolfhabikino.com/event/,大会・イベント案内の一覧に「第2回クリーン工房CUP」「第33回SCはびきのグラウンド・ゴルフ大会」「第10回3市町ふれあい交流グラウンド・ゴルフ大会」等の名前があるが日付・会場なし。
 27223,門真市,https://www.city.kadoma.osaka.jp/event/36556.html,2025年は雨天のため「グラウンド種目は中止」とあり、グラウンドゴルフ体験が実施されたか本文から確定できない(体験の会場が体育館かグラウンドかも不明)。
+27223,門真市,https://www.city.kadoma.osaka.jp/soshiki/shiminbunkabu/shogaigakushuka/sports/4/2/3/34016.html,グラウンドゴルフ大会の開催日・会場は大会要項PDFにあるはずで、このページ本文には書かれていない(日付不明のまま令和7年度=期間内とした)
 27227,東大阪市,https://www.city.higashiosaka.lg.jp/0000013360.html,年間行事の文化祭(競技の部にグラウンドゴルフ)は日付・会場が書かれておらず行にしていない。同好会の活動場所は施設ページの記載から荒本老人センターとした(表中に場所の明記はない)
 27227,東大阪市,https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000003/3147/20260225001.pdf,八戸の里老人センターのグランドゴルフ同好会。日程・時間の列との対応が確定できず、行にしない
 27227,東大阪市,https://www.city.higashiosaka.lg.jp/cmsfiles/contents/0000003/3017/20260304002.pdf,27227aと同内容。同好会と日程の対応が確定できない
@@ -377,6 +423,7 @@
 27361,熊取町,https://www.town.kumatori.lg.jp/material/files/group/32/8supokyou1.pdf,表が崩れており、練習場所「中央公園 多目的広場」と曜日(○印)がグラウンドゴルフ連盟の行のものか順序からの判断。会長の連絡先は個人のため省略
 27381,太子町,https://www.town.taishi.osaka.jp/material/files/group/17/ggshinnsei_55194466.pdf,使用許可申請書の様式のみ。所在地・問い合わせ先・料金額は本文にない。無料対象の記載が表のどの区分に掛かるかは崩れていて完全には確定できないため、usage_noteは要約にとどめた
 27382,河南町,https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf,グラウンド・ゴルフの部は連盟の担当者名・電話が個人の連絡先のため省略。ぷくぷくドームの電話は市外局番が本文にない
+27382,河南町,https://www.town.kanan.osaka.jp/kanko_bunka_sports/sports/1/8480.html,グラウンド・ゴルフの会場は本文に書かれておらず(各種目の会場は実施要項PDFを参照とのみ)、確定できないため空にした
 28100,神戸市,https://www.city.kobe.lg.jp/documents/62425/97youkou.pdf,全11講座の1科目(9種目の入門体験)。表が崩れており、グラウンドゴルフの会場(三菱重工和田グラウンド/中央体育館のどちらか)と、講座番号・月日の対応は確定できないため venue は空。9月18日は※1(グラウンドゴルフ※1)の予備日注記から読み取った。同窓会のグラウンドゴルフ部は活動場所・日の記載がなく団体の行にしていない
 28201,姫路市,https://www.city.himeji.lg.jp/kanko/0000003809.html,令和7年度の全市交流大会(年5回、バドミントン・グラウンドゴルフ・ペタンク・モルック)は日付・会場がなく行にしていない。クラブごとの活動種目は別PDFの一覧にあるため本文に無い
 28202,尼崎市,https://www.city.amagasaki.hyogo.jp/manabu/sports_act/1029729/107sawayaka.html,開催曜日・場所の表が崩れている。金曜日の行でグラウンド・ゴルフの列にあたる浜田公園(大庄)だけ採用。田能西公園(園田)はどの種目の列か確定できないため行にしていない。水曜の稲川公園(小田)も同様
@@ -385,9 +432,15 @@
 28204,西宮市,https://www.nishi.or.jp/access/sports/tamokuteki/index.files/20250328sportsnetriyouannai.pdf,『施設/利用可能種目』の表は3施設と種目一覧がまとめて並ぶ(結合セル)。3施設とも種目にグラウンド・ゴルフを含むと読んだが、施設ごとの対応は表の崩れから確実ではない
 28204,西宮市,https://www.nishi.or.jp/access/sports/tamokuteki/index.files/R8muryoannai.pdf,『施設/利用可能種目』の表は3施設と種目の一覧が結合セルのまま並び、施設ごとのグラウンド・ゴルフ可否が確定できない。読み済みの令和7年版(20250328)と同じ3施設の表のため、行は増やさない
 28205,洲本市,https://www.city.sumoto.lg.jp/uploaded/attachment/22677.pdf,『※⛳はグラウンドゴルフを表しており、一般のゴルフは禁止です。』とあり、研修棟・多目的グラウンドの予約状況表(令和8年12月、令和9年1月)に⛳が並ぶ。施設名(親施設)と⛳の列が確定できないため行にしない。多目的グラウンドのGG利用の可能性あり
+28206,芦屋市,https://www.city.ashiya.lg.jp/sports/rekurie-syonnsports.html,芦屋市グラウンド・ゴルフ協会は、令和8年5月26日に解散した芦屋市レクリエーションスポーツ協会の所属団体として載っている。協会自体の現在の活動状況は本文から確定できない。連絡先の課は親協会のページのもの
 28207,伊丹市,https://www.city.itami.lg.jp/material/files/group/60/tou.pdf,学校施設開放の登録団体一覧。学校名が縦書きで別に並び、各団体がどの小・中学校の開放かが本文から確定できないため、団体の活動場所は空にした(GG団体4件:土9~11、月・木16~17:30、第2・4土午前中、第1・3土9~12)
 28207,伊丹市,https://www.city.itami.lg.jp/material/files/group/60/tou.pdf,「ニュースポーツ(スポンジボールテニス・グラウンドゴルフ) 土9:30~11:30」は複数種目の団体のため行にしなかった。末尾の「2 つくし会 〇 / 1グラウンドゴルフ」は表が崩れて対応が確定できない
+28207,伊丹市,https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386765054136.html,団体一覧の表で、グラウンドゴルフの行に場所の列が無く(上の行の「運動場」が続くのかもしれない)、場所が確定できないため空にした
+28207,伊丹市,https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386762640242.html,花里グラウンドゴルフの行に場所の列が無く、場所が確定できないため空にした。曜日・時間も「(月・木・土) 16:00~18:00 9:00~11:00」とあり曜日と時間の対応が確定できないため原文のまま
+28207,伊丹市,https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386761819190.html,グラウンドゴルフの行に場所の列が無く、場所が確定できないため空にした
+28207,伊丹市,https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386758477436.html,つくし会のグラウンドゴルフの行に場所の列が無く、場所が確定できないため空にした
 28208,相生市,https://www.city.aioi.lg.jp/soshiki/taiikushinko/nennkan2026.html,年は令和8年度の表から補った(3月2日は年度末のため2027年)。会場「スポーツセンター」は表の表記のまま(5月の行のみ「相生スポーツセンター」)
+28212,赤穂市,https://www.city.ako.lg.jp/edu/sports/74th_syumokubetsu_result.html,本文に年の記載が無い。曜日(6月14日が日曜日)が2026年に合うため2026-06-14としたが、年は推定。会場も本文に無い
 28214,宝塚市,https://www.city.takarazuka.hyogo.jp/1060683/1060710/1061599/1002656/1000335.html,地区スポーツクラブ21の「主な活動内容」にグラウンドゴルフがある15クラブを団体として記載。活動場所・日時は本文になく空。各クラブの連絡先は「スポーツ振興課にお問い合わせください」とあり、課の電話を記載
 28215,三木市,https://www.city.miki.lg.jp/uploaded/life/49890_110805_misc.pdf,計画中に「三木総合防災公園(…グランドゴルフ場)」の記述があるが、計画資料(平成20年度時点)のため行にしていない。現行の案内ページで確認要
 28216,高砂市,https://www.city.takasago.lg.jp/material/files/group/20/sc21.pdf,地区別の種目表だが、表が崩れて地区名と種目の対応が確定できない。連絡先は個人(会長)の電話のため記載しない。行にしていない(GGを種目に持つ地区が複数ある)
@@ -418,6 +471,8 @@
 30209,岩出市,https://www.city.iwade.lg.jp/soshiki/8/1446.html,団体の問合せ先は個人の氏名・携帯電話のため省略(個人の連絡先のため省略)。さぎのせ公園の他の団体(あじさい・日の出会)はGGではない
 31201,鳥取市,https://www.city.tottori.lg.jp/page/35046.html,第69回ページ(令和8年度)の日程表の見出しに『第68回鳥取市民スポーツ大会 大会結果』『令和8年度第68回』と回の表記ゆれがある。日付と曜日(2026年6月21日=日)は令和8年度に合うため第69回の行にしたが、念のため確認が要る。
 31201,鳥取市,https://www.city.tottori.lg.jp/page/6155.html,施設一覧は本文の抜粋。『運動場』『スポーツ広場』などの表の利用種目欄にGGがあるかは抜粋からは確認できないため、GG専用の表(グラウンドゴルフ場)の4行だけを行にした。
+31201,鳥取市,https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html,10月の「地区ゴルフ大会」はグラウンドゴルフかどうか本文から確定できないため行にしない。年間行事予定に年(年度)の記載がなく、5月・7月の大会の年は確定できない
+31201,鳥取市,https://www.city.tottori.lg.jp/site/kasenkouen-kouenn,「湖山池公園(多目的広場)でのグラウンドゴルフ等の使用について」というリンク題名のみ。使用が可能か制限かは本文から分からず、施設の行にできない
 31202,米子市,https://www.city.yonago.lg.jp/secure/62482/13gyoujiyoteimatome.pdf,表に年の記載はなく、題名の『令和8年度』から2026年度(4~12月=2026年)とした。曜日の記載が無く曜日での確認はできない。第77・78回米子市大会の回数が前年度(第75・76回)から続く点は整合する。
 31202,米子市,https://www.city.yonago.lg.jp/secure/62482/13gyoujiyoteimatome.pdf,『米子市7月、月例会』が6月の頁(6月23日)、『米子市8月、月例会』が9月の頁(9月1日)に並んでいる。名称の月と頁の月が合わないため、日付は低信頼(頁の見出しの月に従った)。
 31202,米子市,https://www.city.yonago.lg.jp/secure/62482/13gyoujiyoteimatome.pdf,本文は抜粋(0~7585字目、8062~15165字目)。8月の前半と1~3月は抜粋に無く、そこにあるGG行事は拾えていない。令和7年度の資料も同様(1720~2510字目、8884~16047字目が欠ける)。
@@ -437,6 +492,7 @@
 32202,浜田市,https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html,東公園 ふれあい広場の連絡先が本文では 0822-22-2310(他の東公園施設は 0855-22-2310)で誤記の可能性があるため、電話は空にした
 32202,浜田市,https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html,施設表では今福スポーツ広場GG場を『冬期(1~2月)閉鎖』とするが、公式の施設ページ(fureaigym-kanagi.jp)は『12/29~2月末は閉場』。後者を採用
 32202,浜田市,https://fureaigym-kanagi.jp/imahuku/,お知らせ『2025.03.25 かなぎアスレチックきんた杯 グラウンドゴルフ大会 開催日程』は見出しのみで、大会の日付・会場が本文にないためイベント行にしない(2025.03.25は掲載日)
+32202,浜田市,https://fureaigym-kanagi.jp,お知らせ(2025.03.25)の見出しのみで、きんた杯の開催日は本文にない。会場の「今福スポーツ広場」はお知らせの分類表示としての記載で、大会会場と確定はできない(medium)
 32203,出雲市,https://www.city.izumo.shimane.jp/www/contents/1763452399665/index.html,出雲総合体育館・平田スポーツ公園・大社健康スポーツ公園でGG用具(クラブ・ホール)を無料貸出。貸出施設でのGGプレー可否は本文に書かれていないため施設行にしない
 32206,安来市,https://www.city.yasugi.shimane.jp/kurashi/bunka/sports/sports-event/2026year.data/R8yotei_5.pdf,"5/7・6/9・11/5の行はOCRで日付や名称が崩れており(例: 577, 679)、同じ資料の整った表記で補正したため confidence=medium。主催者の記載は本文になく空欄"
 32505,吉賀町,https://www.town.yoshika.lg.jp/kurashi/kyouiku/supotsushisetsu/supotsu.html,大野原運動交流広場はゴルフ練習場であり、グラウンドゴルフの記載ではないため行にしていない
@@ -467,6 +523,7 @@
 35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/29700.pdf,年は資料名『2025年』と、3/1(土)・3/6(木)・3/7(金)などの曜日が2025年と合うことから2025年3月と判断(本文に年の記載なし)。日付はいずれも2025-04-01より前のため期間外
 35204,萩市,https://www.city.hagi.lg.jp/uploaded/attachment/20750.pdf,週間スケジュール表で、年の記載が本文に無い(題名は「2020年」。5/23が土曜は2020年・2026年のどちらも合う)ため日付は空にした。時間は9:00~(本文)
 35305,周防大島町,https://www.town.suo-oshima.lg.jp/soshiki/27/2101.html,地区ごとの表で複数のグラウンド名が1セルに並び、使用可能種目(グラウンドゴルフを含む)がどの施設のものか確定できないため行にしなかった(大島・久賀・東和地区)
+35343,田布施町,https://www.town.tabuse.lg.jp/soshiki/7/8273.html,11月18日のTAIKOスポーツセンターの敬老イベントは実施団体が田布施グラウンドゴルフ長寿の会だが、イベントの内容(グラウンドゴルフを行うか)は本文に書かれていないため、イベント行にはしない。
 36202,鳴門市,https://www.city.naruto.lg.jp/news/2026120300033/file_contents/02.pdf,当日連絡先は個人の携帯電話のため省略
 36203,小松島市,https://www.city.komatsushima.lg.jp/fs/6/1/5/8/0/2/_/%E5%9D%82%E9%87%8E%E9%81%8B%E5%8B%95%E5%BA%83%E5%A0%B4_%E5%A4%A7%E4%BC%9A%E4%BA%88%E5%AE%9A%E6%A1%88.pdf,坂野運動広場の大会予定案。GGと明記があるのは「JAねんきん友の会GG大会」と「グランドゴルフ練習」のみ。花水木大会・市長杯大会・ふれあい大会など他の大会名は、GGかどうか本文から確定できないため行にしていない
 36203,小松島市,https://www.city.komatsushima.lg.jp/fs/6/1/5/8/0/2/_/%E5%9D%82%E9%87%8E%E9%81%8B%E5%8B%95%E5%BA%83%E5%A0%B4_%E5%A4%A7%E4%BC%9A%E4%BA%88%E5%AE%9A%E6%A1%88.pdf,場所欄は「坂野運」(題名は坂野運動広場)。坂野運動広場はサッカー大会等にも使われる。施設の行はGG練習の記述だけが根拠のため confidence=low
@@ -493,6 +550,7 @@
 40230,糸島市,https://www.city.itoshima.lg.jp/s005/010/010/020/050/020/9719-1.pdf,整備方針に二丈コミュニティプラザ・志摩中央公園(予約で占用しグラウンドゴルフ団体が使用)の記述があるが、計画の中の記述で住所・利用条件が確定できないため行にしていない
 40383,岡垣町,https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_itiran.pdf,表が崩れている。『JA北九岡垣支店年金友の会』が前行にあり『グラウンドゴルフ同好会』の親団体かは確定できない。次行の『岡垣町グラウンド/ゴルフ同好会 大人 毎週火~金曜日 09時00分~11時00分 総合グラウンドB面』は団体名が行をまたぎ対応が確定できないため行にしていない。『高塚区むつみクラブ』の競技種目も不明
 40383,岡垣町,https://www.town.okagaki.lg.jp/s035/100/060/040/R7-8_taiku_teiki_ninteikijun.pdf,松ケ台グラウンドの『グラウンドゴルフ』は表4の1面単位欄(2面区分の少年軟式野球等と並ぶ)にある。表2/表3の窓口と施設の対応は表が崩れていて確定できないため問い合わせ先は空
+40503,大刀洗町,https://www.town.tachiarai.fukuoka.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=269,一覧ページのため、春季グラウンドゴルフ大会の会場・主催・申込方法は本文にない
 40605,川崎町,https://www.town-kawasaki.com/wp-content/uploads/2022/09/川崎町勢要覧2020-1.pdf,『町民運動公園・G海洋センター&B』の施設一覧の近くに『、相撲場、陸上競技場、テニス場、野球場 グラウンドゴルフ場』があるが、施設名・住所との対応が確定できない(2020年の資料)
 40610,福智町,https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html,方城グラウンドは見出しに【利用停止中】とあるため、現在使えない可能性(行には残し usage_note に記載)。ページ末尾の問い合わせ先は 生涯学習課 社会体育係 0947-22-1521(ページ全体の窓口)
 40647,築上町,https://www.town.chikujo.fukuoka.jp/s046/030/010/010/110/110/sports_festival.html,パークゴルフ体験・チャレンジ・ザ・ゲーム体験会は別競技のため行にしていない。申込期間は令和8年9月1日~9月11日。参加費無料は『各種大会・体験会については、参加費は無料』の記載による
@@ -520,40 +578,59 @@
 43100,熊本市,https://www.city.kumamoto.jp/kiji00315359/3_15359_up_bd6wmxq1.pdf,帯山地域スポーツクラブ(中央区)は活動種目にグラウンドゴルフがあるが、総合型クラブの一般的な活動種目で、GGの活動場所・日が確定できないため行にしない
 43100,熊本市,https://www.city.kumamoto.jp/kiji00315359/3_15359_up_14qs7h5c.pdf,西区の総合型クラブの表(2団体並び)で、グラウンドゴルフがどちらのクラブの種目か確定できない
 43100,熊本市,https://www.city.kumamoto.jp/kiji00315359/3_15359_up_empebd8o.pdf,南区の総合型クラブの表が崩れ、グラウンドゴルフがどのクラブの種目か確定できない
+43204,荒尾市,https://www.city.arao.lg.jp/0/8087.html,グラウンド・ゴルフの会場と実施日は本文にない(会場は「熊本県民総合運動公園ほか」で全競技共通、開催時期は5月としか分からない)。「開催時期や開催場所が昨年と大きく異なる競技種目があります」とあるため会場は空にした
 43208,山鹿市,https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_11534_up_onqcijbb.pdf,年は記載なし。2026年2月発刊の広報のため11月16日を2025年と判断(confidence=medium)。開催後の報告記事
 43208,山鹿市,https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_9632_up_ohggtteb.pdf,令和7年度山鹿支部活動計画のGG大会(川辺・平小城・山鹿・三岳・三玉・米田)は文字が1字ずつ縦に崩れ、会場・日が確定できない。八幡地区軽スポーツ大会の記述も会場・日不明
 43208,山鹿市,https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_10893_up_3ry15kij.pdf,米田グラウンドゴルフ大会の会場は本文に書かれていない(米田公民館と共催とのみ)
 43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1163/15298.html,2件の大会の年は本文に書かれていない。記事の日付(2025年09月25日)と『去る5月23日』『11月28日に…開催され(今後)』から2025年と補った(曜日の記載なし)。
+43210,菊池市,https://www.city.kikuchi.lg.jp/article/view/1021/16404.html,行の根拠は設備表の行(〇/✕)で、「グラウンドゴルフ」の語は別の行の見出し(施設名\競技 | 硬式野球 | 軟式野球 | サッカー | グラウンドゴルフ | ソフトボール)にある。列の対応(左から4番目の〇)で判断した。施設ごとの詳細はPDF資料で、本文にない
 43211,宇土市,https://uto-sc.jp/school.php,"総合型地域スポーツクラブ内のサークル(対象は一般60歳~、種目費1,000円/年)。org_kind は該当が無くその他とした。"
+43212,上天草市,https://www.city.kamiamakusa.kumamoto.jp/q/aview/5/23630.html,市長の行事予定のため、グラウンドゴルフ大会の会場・主催・申込は本文にない(年は更新日2026年10月23日と曜日(10月24日=土曜日)から2026年と判断)
+43213,宇城市,https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shogaisports/2010441,施設一覧のページで、グラウンドゴルフ場の名称が付く2施設のみ行にした。他のグラウンドでの利用可否は本文にない。ページの更新日は2022年03月28日
 43442,嘉島町,https://www.town.kumamoto-kashima.lg.jp/q/list/253.html,宮ノ前公園・金畑公園・上仲間公園・北甘木公園・上川原公園・下仲間公園は一覧の紹介文に『ゲートボールやグラウンドゴルフを楽しむお年寄り』とあるが、本文が切れていて利用種目・場所の詳細が確定できないため行にしない。
 43447,山都町,https://www.town.kumamoto-yamato.lg.jp/kiji00310684/3_10684_29479_up_yet5us30.pdf,年は総則の『令和8年9月5日(土)~11月22日(日)』と(土)の曜日一致から2026年とした。申込方法・参加料は本文抜粋に無い。
 43484,津奈木町,https://www.town.tsunagi.lg.jp/page3737.html,年は最終更新日2023年3月7日と3月5日が日曜で一致することから2023年。平国グランドゴルフ同好会は参加者として出るのみで活動場所・日が不明のため団体行にしない。主催者は本文に明記が無い(たっしゃか塾は協力)。
 43501,錦町,https://www.town.kumamoto-nishiki.lg.jp/kiji0031163/3_1163_up_0vud3wdz.pdf,月の表示が行の近くに無く、4日(日)の前後の行の並び(9月25日の次、10月17・18日の前)と曜日(2026-10-04は日曜)から10月4日と推定
 43501,錦町,https://www.town.kumamoto-nishiki.lg.jp/kiji0031011/3_1011_up_oonx0zuh.pdf,令和7年度版は日付・場所の列が分かれて並び、第11回分館対抗GG大会の日付が確定できない
 43501,錦町,https://www.town.kumamoto-nishiki.lg.jp/kiji0031061/3_1061_2287_up_vqzjlh4x.pdf,第62回町民体育祭(令和7年10月5日)にGGスティックを使うゲームがあるが、GG大会ではないため行にしない
+44202,別府市,https://www.city.beppu.oita.jp/kosodate/kouza_event_saakuru/hokubu_gyouji.html,「行事の様子」の月別一覧で、年・会場・主催が書かれていないため日付と場所は空にした
+44203,中津市,https://www.city-nakatsu.jp/doc/2026092800029/,県民スポーツ大会の結果報告で、グラウンド・ゴルフの会場・日程は書かれていない(大会全体の日程のみ)
+44208,竹田市,https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/12706.html,第22回の会場は書かれていないためグラウンド・ゴルフの会場は空にした。主催者欄は問い合わせ先の記載から事務局名を入れたが、主催と明記されてはいない
+44208,竹田市,https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/11381.html,第21回の結果ページは開催ページ(11225.html)と同じ大会のため1行にまとめた
 44209,豊後高田市,https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html,主催の章子祭実行委員会は章子祭全体の主催で、GG大会の主催と断定はできない。令和8年2月22日(日)は記事の開催日。
 44211,宇佐市,https://www.city.usa.oita.jp/material/files/group/66/15004.pdf,スポーツ公園(旧ポリテクセンター跡地)のサッカー場を平日にグランドゴルフで利用、シニアグランドゴルフ大会が年2回(200名規模)との記述があるが、平成25年度の利用状況で現在の開催日・場所が確定できないため行にしない
 44211,宇佐市,https://www.city.usa.oita.jp/material/files/group/66/15004.pdf,計画書で作成年が本文から確定できない(利用データは平成25年度)。はちまんの郷宇佐の行も古い可能性
+44211,宇佐市,http://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/24399/13798.html,PR動画の団体名の一覧に名前があるのみで、活動場所・日時・連絡先は書かれていない(ページ更新は2021年)
+44462,玖珠町,https://www.town.kusu.oita.jp/choseijoho/machinoshisetsuichiran/5/1741.html,施設の所在地が書かれていないため address は空(〒879-4401 は問い合わせ先の住所)。同内容の別URL(1328.html)は1行にまとめた
 45201,宮崎市,https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/8/_/_58_.pdf,令和7年8月発行の今後の日程にある『3月8日』は年の記載がない(曜日なし)。発行月と日程の並び(9月7日→12月7日→1月→3月8日)から2026年と補ったが推定。会場の記載なし。OCR誤字(ダランドゴルフ)あり。主催は会長あいさつの『グラウンドゴルフを主催する』による。
 45201,宮崎市,https://www.m-hsc.com/大会-イベント/大会-イベントの報告/,報告・要綱ページの一覧で、会場・主催の記載なし(主催は掲載元クラブ名から)。2025年度『第49回健康づくりグラウンドゴルフ大会(雨天のため中止)』は日付なし・中止のため行にしていない。2024年度以前の大会は対象外。
 45201,宮崎市,https://www.city.miyazaki.miyazaki.jp/fs/8/8/0/1/1/4/_/__8________________________.pdf,総合型クラブのパンフレット。東大宮SC・住吉SC・潮見SC・小林・真幸ホットほっと・ひむかYOUゆう等のイベント欄に『グラウンドゴルフ大会』、都農enjoySC・のべおかSCの活動種目にグラウンドゴルフとあるが、段組みが崩れ活動場所・日時との対応が確定できないため行にしていない。
 45201,宮崎市,https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf,第24回GG大会の見出し・会場・日付(3/8(日))は並びが一致し、曜日から2026年と判断。ただし下の報告文は駅伝の内容で、レイアウトが崩れている
 45201,宮崎市,https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf,第2回自主研修(GG)と第3回自主研修(ピックルボール)の日付は末尾に2/22(日)と9/28(日)だけが並び、どちらの日か確定できない
+45201,宮崎市,https://www.city.miyazaki.miyazaki.jp/health/sports/205079.html,グラウンド・ゴルフ大会は「準備中」で、会場・要項・申込方法は未掲載
 45204,日南市,https://www.city.nichinan.lg.jp/material/files/group/86/e879f10afd5f21e76258e43e2aede8e2.pdf,施設一覧の段組みが崩れ、『芝生広場』『【主な利用】グラウンドゴルフ、四半的、フットサル』『多目的芝生広場 【主な利用】グラウンドゴルフ、ウォーキング』がどの公園・施設の記述か確定できない(日南総合運動公園/天福公園/南郷中央公園など)。芝生広場の所在地は空にした。南郷側の多目的芝生広場は行にしていない。
 45204,日南市,https://www.city.nichinan.lg.jp/material/files/group/86/35631703.pdf,パンフレットの料金表で『グラウンドゴルフ』は野球・フットサルと並ぶ種目欄にあり、おびすぎドームの利用料表に属すると読んだが、表が崩れており金額の対応は転記していない。芝生広場(◦ゲートボール ◦グラウンドゴルフ)も段組みで見出しとの対応が確かでないため、計画資料の記述を根拠にした。パンフ末尾の加盟団体一覧に『日南市グラウンド・ゴルフ協会』があるが名称のみで活動場所なし。
 45204,日南市,https://www.city.nichinan.lg.jp/material/files/group/86/3787ddfc8b9316185f9c7b606152b4fe.pdf,日南総合運動公園の項に「ゲートボール ・グラウンドゴルフ」があるが、表が崩れてどの施設(おびすぎドーム・多目的広場等)の項目か確定できない
 45209,えびの市,https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html,所在地・電話番号欄は2公園分が1つで、永山運動公園のものとして記載した(河川敷運動公園の住所は空)。施設利用申込先の携帯電話は連絡先のため省略。同内容の3URLを1行にまとめた。
 45209,えびの市,https://www.city.ebino.lg.jp/material/files/group/29/T140703173617201510161623572f.pdf,申請書様式に「グラウンドゴルフ場」の選択肢があるが、どの運動公園の項目か確定できない
+45209,えびの市,https://www.city.ebino.lg.jp/benri_service/shisetsuannai/2896.html,同じ内容が3つのURL(2896/1876/731)にあるため1行にまとめた。王子原(1875/730/2895)も同様。ページ更新は2022年2月。申込先の携帯電話番号は載せていない
 46203,鹿屋市,https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/gg.html,かごしま国体開催記念グラウンド・ゴルフ交流鹿屋大会(かのやグラウンド・ゴルフ場、172チーム860人)は2024年開催済みで期間外のため行にしていない。ページ内の一覧に『南日本新聞社杯グラウンド・ゴルフ鹿屋大会』の名称があるが日時・会場なし。
+46203,鹿屋市,https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/event.html,イベント2件は月のみで年の記載がなく(ページ更新日は2026年3月17日)、開催年・会場・主催が確定できないため日付不明とした
 46214,垂水市,https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/guraunndogoruhujyou.html,施設自体の所在地の記載なし(記載の住所は文化会館・体育館のもの)のため address は空。オープニングセレモニー(令和8年9月18日)はグラウンドゴルフの行事かどうか本文から確定できず、イベント行にしていない。
 46215,薩摩川内市,https://www.city.satsumasendai.lg.jp/material/files/group/29/1011_4.pdf,第23回スポーツフェスタのチラシに『グラウンドゴルフ 1ホール対決』(対抗戦マッチ、陸上競技場)があるが、実施日・年の記載が抜粋内になく、時刻と種目の対応も表の崩れで確定できないため行にしない
+46216,日置市,https://www.city.hioki.kagoshima.jp/kouho/event/2026/kibaimonso/11.html,きばいもんそ運動教室がグラウンドゴルフの教室かどうかは本文から確定できないため、イベント行にしていない。会場の吹上浜公園グラウンドゴルフ場のみ施設の行にした。
 46223,南九州市,https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html,マルシェ・セミナーとの複合イベント。『グランドゴルフ大会は今年が最後』とあるが主催者名は記載なし(問合せ先はグループホームみどりの郷)
+46223,南九州市,https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/event/2/12183.html,地区グランドゴルフ大会の会場が確定できない(まつりの会場は大丸小学校グラウンドだが、大会の会場とは書かれていない)。日付は『午前中』の記述から祭り当日の令和8年11月22日と読んだ。日付はまつりの日時の欄(14時から18時)の日付で、大会自体の日時の記載ではない
 46225,姶良市,https://www.city.aira.lg.jp/sports/documents/20230327dai2ki.pdf,姶良市スポーツ協会の令和4年度加盟団体に『グラウンド・ゴルフ協会』(No.15)とあるが、名称のみで活動場所・日が無いため団体行にしていない
 46225,姶良市,https://www.city.aira.lg.jp/sports/documents/20230327dai2ki.pdf,令和3年度『校区対抗グラウンド・ゴルフ大会』(参加160人)は実績表のみで日付・会場なし、過去のため行にしていない
 46392,さつま町,https://www.satsuma-net.jp/material/files/group/25/ko-suannnaizu.pdf,第22回さつま町区公民館対抗グラウンド・ゴルフ大会のコース案内図。実施日・年・会場名の記載がなく(総合体育館側・多目的芝生広場側の語のみ)、日付と会場が確定できないため行にしない
+46501,中種子町,http://town.nakatane.kagoshima.jp/taiku/kyoiku-bunka/sports/shisetsu/yakyujo.html,グラウンドゴルフコースだけの料金が書かれていない(表は野球場の使用料)。野球場の所在地の記載もない(本文の住所は問い合わせ先の体育館)
 46505,屋久島町,https://www.town.yakushima.kagoshima.jp/material/files/group/19/20261011_15syumokubetuseiseki.pdf,成績表の見出しに(健康の森公園陸上競技場)とあるが、グラウンド・ゴルフ種目の実施場所が同競技場かは表からは断定できない(会場は見出し由来)
+46524,宇検村,http://www.uken.net/kouhoutoukei/shisetsu/kyoiku/index.html,施設名の一覧だけで、グランドゴルフ場の所在地・料金・問い合わせ先の記載がない
 46525,瀬戸内町,https://www.town.setouchi.lg.jp/syakyou/spofes.html,与路会場は台風の影響で『規模縮小開催』(与路地区住民中心)と告知されている。清水会場のGG(No.12)の会場は種目表のエリア『グラウンド』と日時表の『清水公園・清水海岸』から補った
 46529,喜界町,http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2026&month=11,カレンダーのため会場・時刻・申込先は不明。複数行事が同じ日の行に並ぶため、日付は一覧表示(c2)の同じ行のものを採用。11/15は『もっと見る』で省略がある
+46529,喜界町,http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10,2026年10月のカレンダーは表が崩れていて、年代別大会【グラウンドゴルフ協会】(10月4日~10日の週の行)と早町校区壮年・女性グラウンドゴルフ大会(10月25日~31日の週の行)が、何日にあるか確定できない。日付は空、period=日付不明にした
+46530,徳之島町,http://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9,2026年9月のカレンダーは表が崩れていて、どんどん祭りグラウンド・ゴルフ大会が6日~12日の週の行にあることは分かるが、何日か確定できない。日付は空、period=日付不明にした
 47207,石垣市,https://www.city.ishigaki.okinawa.jp/material/files/group/12/ishigakicity_sports_suishinkeikaku.pdf,『石垣市グラウンド・ゴルフ協会』が石垣市体育協会の加盟団体として名前のみ列挙(活動場所・日の記載なし)のため団体行にしていない。市民アンケートで『グラウンド・ゴルフ場』を充実してほしい施設に挙げる回答あり
 47350,南風原町,https://www.town.haebaru.lg.jp/soshiki/17/3358.html,黄金森公園陸上競技場がグランドゴルフ会場だった旨の記載があるが、平成27年(2015年)の大会結果のため施設・イベント行にしていない
 47362,八重瀬町,https://www.town.yaese.lg.jp/docs/2014032200022/file_contents/B2.pdf,令和8年度行事予定表に『町老連グラウンドゴルフ大会』『女性連合会グランドゴルフ大会』の語があるが、抜粋は表が崩れて月日・会場との対応が確定できないため行にしない

@@ -1,0 +1,24 @@
+{
+  "municipality_code": "31203",
+  "municipality_name": "倉吉市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/3569.htm",
+      "title": "令和5年度倉吉市民体育大会 大会結果/倉吉市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年度・2023年の大会)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/7899.htm",
+      "title": "令和6年度倉吉市民スポーツ大会 大会結果/倉吉市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年度・2024年の大会、結果報告)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

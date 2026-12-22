@@ -1,0 +1,80 @@
+{
+  "municipality_code": "05348",
+  "municipality_name": "三種町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/1/2138.html",
+      "title": "三種町スポーツ協会/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/2137.html",
+      "title": "三種町スポーツ協会/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "title": "町内の総合型地域スポーツクラブ/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "八竜地域グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "夏開催",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "八竜地域スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "八竜地域スポーツクラブ事務局",
+      "contact_phone": "0185-85-2930",
+      "evidence": "八竜地域グラウンドゴルフ大会(夏開催)",
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4 | グラウンドゴルフ協会",
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/1/2138.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "山本地域スポーツクラブ グラウンドゴルフサークル",
+      "org_kind": "同好会",
+      "activity_place": "あめふらんど",
+      "activity_schedule": "毎週火、金曜日9時30分~11時30分",
+      "contact_dept": "山本地域スポーツクラブ事務局",
+      "contact_phone": "0185-83-2693(山本体育館)",
+      "evidence": "グラウンドゴルフサークル(毎週火、金曜日9時30分~11時30分、あめふらんど)",
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "note": "八竜地域グラウンドゴルフ大会は「夏開催」とあるのみで、年・日付・会場が本文にない。ページ更新日は2024年05月08日。"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "municipality_code": "42201",
+  "municipality_name": "長崎市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/3449.html",
+      "title": "西浦上スポーツクラブ - 長崎市ウェブサイト(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "西浦上スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "西浦上小運動場",
+      "activity_schedule": "グランドゴルフ&ペタンク 第2土曜日 第4日曜日 14時~16時",
+      "contact_dept": "市民生活部スポーツ振興課",
+      "contact_phone": "095-824-3728",
+      "evidence": "グランドゴルフ&ペタンク | 第2土曜日 第4日曜日 | 西浦上小運動場 | 14時~16時",
+      "note": "クラブの代表者の氏名・電話・メールは個人の連絡先の可能性があるため省略。ウオーキング・ハイキングも行う総合的なクラブで、グランドゴルフはその活動種目の1つ。会員数は平成26年7月時点の記載",
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/3449.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

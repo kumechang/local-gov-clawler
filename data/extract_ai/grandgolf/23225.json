@@ -8,9 +8,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/1/1451813692260.html",
+      "title": "北林運動広場紹介/知立市 -輝くまち、みんなの知立‐",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chiryu.aichi.jp/shisetsu/koen_sports/1451813692336.html",
+      "title": "北林運動広場紹介/知立市 -輝くまち、みんなの知立‐",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(行は代表URLの1行に集約)",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "北林運動広場",
+      "address": "知立市新林町北林15番地63",
+      "phone": "",
+      "inquiry_dept": "生涯学習スポーツ課 スポーツ振興係",
+      "inquiry_phone": "0566-82-5151",
+      "usage_note": "利用料は無料。知立市内に活動拠点がある団体(10名以上で、かつ、市内在住、在勤、在学者が8割以上在籍し、登録をしたもの)が利用できる。利用日の3ヶ月前から市民体育館窓口で申請",
+      "gg_evidence": "利用可能種目 | ゲートボール・グラウンドゴルフ・ペタンク など",
+      "pdf_url": "https://www.city.chiryu.aichi.jp/kanko_bunka_sports/sports/1/1451813692260.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "令和8年度 グラウンド・ゴルフ教室",

@@ -22,6 +22,20 @@
       "relevant": false,
       "skip_reason": "スポーツ推進計画(案)。アンケート結果の種目名のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.yonezawa.yamagata.jp/category/bunka_sports/6/2/4935.html",
+      "title": "【都市公園でイベント等を実施したい方へ】使用許可申請書一覧/米沢市",
+      "relevant": false,
+      "skip_reason": "公園使用届出の手続き案内で、グラウンドゴルフができる特定の場所・大会・団体の記述がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yonezawa.yamagata.jp/soshiki/6/1025/2/359.html",
+      "title": "【都市公園でイベント等を実施したい方へ】使用許可申請書一覧/米沢市",
+      "relevant": false,
+      "skip_reason": "公園使用届出の手続き案内で、グラウンドゴルフができる特定の場所・大会・団体の記述がない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

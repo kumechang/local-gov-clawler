@@ -29,6 +29,27 @@
       "relevant": false,
       "skip_reason": "スポーツ振興計画。アンケートの種目名として出るのみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002027/1007240.html",
+      "title": "西目カントリーパーク多目的広場|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002027/1006344.html",
+      "title": "田頭河川敷運動公園|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1005614/1009271.html",
+      "title": "県立大学前農村公園|由利本荘市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -54,6 +75,39 @@
       "gg_evidence": "ぽぽろっこグラウンドゴルフ場",
       "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002035/index.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "西目カントリーパーク多目的広場",
+      "address": "由利本荘市西目町出戸字浜山6-412",
+      "phone": "0184-33-4440",
+      "inquiry_dept": "観光文化スポーツ部スポーツ振興課",
+      "inquiry_phone": "0184-74-8038",
+      "usage_note": "グラウンドゴルフコース 各8ホール4コース。利用料金 半日 中学生以下100円・一般160円、1日 中学生以下100円・一般310円、シーズン券 10,480円。利用時間 午前8時30分から午後7時00分。休館日 12月から3月末。管理棟で使用申請・使用料支払い",
+      "gg_evidence": "グラウンドゴルフコース 各8ホール4コース",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002027/1007240.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "田頭河川敷運動公園",
+      "address": "由利本荘市石脇字田頭207",
+      "phone": "0184-44-8698(指定管理者:由利本荘体育施設共同事業体)",
+      "inquiry_dept": "観光文化スポーツ部スポーツ振興課",
+      "inquiry_phone": "0184-74-8038",
+      "usage_note": "利用料金 無料。利用時間 午前9時00分から午後7時00分。休館日 11月から3月末。市公共施設予約システムまたは電話で仮予約",
+      "gg_evidence": "使用可能な競技\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1002011/1002027/1006344.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "県立大学前農村公園",
+      "address": "由利本荘市川口字大覚地内",
+      "phone": "0184-24-6355(農山漁村振興課)",
+      "inquiry_dept": "産業振興部農山漁村振興課",
+      "inquiry_phone": "0184-24-6355",
+      "usage_note": "使用料(1時間当たり) 多目的グラウンド210円、多目的芝生広場210円。利用時間 午前7時から午後9時。休館日 冬期間(11月1日から3月31日まで)。公共施設予約システムまたは電話で仮予約のうえ農山漁村振興課へ申請",
+      "gg_evidence": "敷地内南側にある多目的芝生広場と多目的グラウンドでは各種イベントやグラウンドゴルフなどを楽しむことができます。",
+      "pdf_url": "https://www.city.yurihonjo.lg.jp/shisetsu/1005614/1009271.html",
+      "confidence": "high"
     }
   ],
   "events": [],

@@ -22,6 +22,13 @@
       "relevant": false,
       "doc_kind": "団体紹介",
       "skip_reason": "表が崩れて、グランドゴルフ同好会と日程の対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000003017.html",
+      "title": "八戸の里老人センター教室・同好会の紹介 | 東大阪市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -36,6 +43,17 @@
       "contact_phone": "06(6788)2214",
       "evidence": "グラウンドゴルフ | 月曜日(午前) 水曜日(午前) 金曜日(午前)",
       "pdf_url": "https://www.city.higashiosaka.lg.jp/0000013360.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "グランドゴルフ(八戸の里老人センター同好会)",
+      "org_kind": "同好会",
+      "activity_place": "八戸の里老人センター",
+      "activity_schedule": "月曜日・木曜日・土曜日 13時から15時",
+      "contact_dept": "東大阪市福祉部 八戸の里老人センター",
+      "contact_phone": "06-6724-6220",
+      "evidence": "グランドゴルフ | 月曜日・木曜日・土曜日 | 13時から15時",
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000003017.html",
       "confidence": "high"
     }
   ],

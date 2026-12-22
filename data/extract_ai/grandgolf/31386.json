@@ -14,6 +14,13 @@
       "title": "スポーツ推進計画(2025~2034) [ pdf : 667.4 KB ]",
       "relevant": true,
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.daisen.jp/10/13/6/v308/",
+      "title": "大山町スポーツ協会・大会情報|鳥取県大山町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -40,7 +47,28 @@
       "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第22回大山町民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月7日(日曜日)",
+      "date_start": "2026-06-07",
+      "date_end": "2026-06-07",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "仁王堂公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "5月8日",
+      "contact_dept": "社会教育課",
+      "contact_phone": "",
+      "evidence": "6月7日(日曜日) | 第22回大山町民グラウンドゴルフ大会(申込締切:5月8日) | 仁王堂公園",
+      "pdf_url": "https://www.daisen.jp/10/13/6/v308/",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

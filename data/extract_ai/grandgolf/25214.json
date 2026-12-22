@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4813.html",
+      "title": "一般社団法人近江スポーツクラブ(近江地区)/米原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4811.html",
+      "title": "NPO法人カモンスポーツクラブ(山東地区)/米原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -38,7 +52,28 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "カモン理事長杯グラウンドゴルフ大会(春季大会・秋季大会)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "特定非営利活動法人カモンスポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "特定非営利活動法人カモンスポーツクラブ事務局",
+      "contact_phone": "0749-55-2578",
+      "evidence": "カモン理事長杯グラウンドゴルフ大会(春季大会・秋季大会)",
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4811.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "いぶきスポーツクラブ",
@@ -49,6 +84,28 @@
       "contact_phone": "0749-58-1155",
       "evidence": "通年リーグの「グラウンドゴルフ」",
       "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4812.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "一般社団法人近江スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "一般社団法人近江スポーツクラブ事務局",
+      "contact_phone": "0749-52-0858",
+      "evidence": "YOU・遊スポーツ(卓球・グラウンドゴルフ)",
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4813.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "特定非営利活動法人カモンスポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "特定非営利活動法人カモンスポーツクラブ事務局",
+      "contact_phone": "0749-55-2578",
+      "evidence": "カモン理事長杯グラウンドゴルフ大会(春季大会・秋季大会)",
+      "pdf_url": "https://www.city.maibara.lg.jp/kanko/sport/kankeidantai/sports_club/4811.html",
       "confidence": "medium"
     }
   ],

@@ -26,6 +26,13 @@
       "title": "申請書ダウンロード",
       "relevant": true,
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/kurashi/shougaigakushu_sports/shougaigakushu_sports/nagi_sports_club.html",
+      "title": "奈義町/なぎスポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -52,7 +59,28 @@
       "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ(なぎスポーツクラブ主催スポーツ教室)",
+      "event_kind": "教室",
+      "date_text": "毎週水曜日 9時00分~ 11時30分",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "グラウンドゴルフ場",
+      "organizer": "なぎスポーツクラブ",
+      "target": "一般",
+      "fee": "300円/年",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "なぎスポーツクラブ事務局 奈義町B&G海洋センター",
+      "contact_phone": "(0868)36-3300",
+      "evidence": "2 | グラウンドゴルフ | 一般 300円/年 | 毎週水曜日 9時00分~ 11時30分 | グラウンドゴルフ場",
+      "pdf_url": "https://www.town.nagi.okayama.jp/gyousei/kurashi/shougaigakushu_sports/shougaigakushu_sports/nagi_sports_club.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

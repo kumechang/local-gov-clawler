@@ -8,9 +8,46 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出用具の保管場所一覧のみ"
+    },
+    {
+      "pdf_url": "https://www.city.minami-alps.yamanashi.jp/sisetsu/shisetsu/kushigatashibafu/",
+      "title": "櫛形総合公園芝生広場 - 山梨県 南アルプス市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minami-alps.yamanashi.jp/sisetsu/shisetsu/ground-kosai/",
+      "title": "甲西市民総合グラウンド - 山梨県 南アルプス市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "櫛形総合公園芝生広場",
+      "address": "山梨県南アルプス市桃園1600",
+      "phone": "055-236-8555",
+      "inquiry_dept": "南アルプス市スポーツ協会",
+      "inquiry_phone": "055-236-8555",
+      "usage_note": "定休日 なし。利用時間 いつでも。",
+      "gg_evidence": "また、平日にはグラウンドゴルフをされるかたでにぎわっています。",
+      "pdf_url": "https://www.city.minami-alps.yamanashi.jp/sisetsu/shisetsu/kushigatashibafu/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "甲西市民総合グラウンド",
+      "address": "山梨県南アルプス市宮沢288-3",
+      "phone": "",
+      "inquiry_dept": "櫛形コミュニティープール事務局",
+      "inquiry_phone": "055-284-3333",
+      "usage_note": "令和7年4月から利用可能。利用時間 9:00から22:00まで。料金 9:00から17:00まで 半面1時間310円・全面1時間620円、17:00から22:00まで 半面1時間620円。月曜定休。",
+      "gg_evidence": "グラウンドゴルフ2面",
+      "pdf_url": "https://www.city.minami-alps.yamanashi.jp/sisetsu/shisetsu/ground-kosai/",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

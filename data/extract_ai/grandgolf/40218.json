@@ -1,0 +1,38 @@
+{
+  "municipality_code": "40218",
+  "municipality_name": "春日市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kasuga.fukuoka.jp/bunka_sports/sports/1017982/1009118/1010675.html",
+      "title": "スポーツ・パラスポーツフェスタ(体験教室)|春日市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "スポーツ・パラスポーツフェスタ(体験教室)のグラウンドゴルフ体験",
+      "event_kind": "体験会",
+      "date_text": "令和8年11月7日(土曜日) 午前10時~午後1時",
+      "date_start": "2026-11-07",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "春日市総合スポーツセンター(福岡県春日市大谷6-28-1)",
+      "organizer": "春日市スポーツフェスタ実行委員会",
+      "target": "競技経験がなくても気軽に参加できます",
+      "fee": "参加費無料",
+      "entry": "申し込みも不要です",
+      "deadline": "",
+      "contact_dept": "春日市スポーツフェスタ実行委員会事務局(春日市 文化スポーツ課 スポーツ担当)",
+      "contact_phone": "092-571-3247",
+      "evidence": "野球・ソフトボール、ラグビー、グラウンドゴルフ、テニス、ウォーキングフットボール、モルック",
+      "pdf_url": "https://www.city.kasuga.fukuoka.jp/bunka_sports/sports/1017982/1009118/1010675.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

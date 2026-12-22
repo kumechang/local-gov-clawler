@@ -1,0 +1,29 @@
+{
+  "municipality_code": "20208",
+  "municipality_name": "小諸市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.komoro.lg.jp/official/benri/facility_map/shisetsuannai/sportsshisetsu/3870.html",
+      "title": "屋内ゲートボール場すぱーく小諸/小諸市オフィシャルサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "屋内ゲートボール場すぱーく小諸",
+      "address": "小諸市甲2197-2",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0267-22-1700",
+      "usage_note": "開設期間 午前9時から午後9時まで、毎月第3月曜休館、年末年始休館。利用申込・空き状況の確認は小諸市公共施設予約システム。使用料は使用目的によって異なる。",
+      "gg_evidence": "ゲートボール、グラウンド・ゴルフ、サッカーの練習、",
+      "pdf_url": "https://www.city.komoro.lg.jp/official/benri/facility_map/shisetsuannai/sportsshisetsu/3870.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

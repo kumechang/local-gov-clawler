@@ -50,6 +50,20 @@
       "relevant": false,
       "skip_reason": "過去(2021〜2022年)の実施報告",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/event2/0next_1.html",
+      "title": "イベント (1月) | 全10件中1から10件目 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000004564.html",
+      "title": "佐貫クラブ(総合型地域スポーツクラブ)に参加してみませんか | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -63,6 +77,17 @@
       "gg_evidence": "5 会 場 市民ふれあい公園 多目的広場",
       "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "佐貫運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "富津市役所 教育部(教育委員会) 生涯学習課",
+      "inquiry_phone": "0439-80-1345",
+      "usage_note": "佐貫クラブの定期教室(グラウンドゴルフ)の開催場所。火、土 午後1時から、対象は壮年。ページの日付は2020年10月14日",
+      "gg_evidence": "グラウンドゴルフ | 火、土 | 佐貫運動広場 | 午後1時から | 壮年",
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000004564.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -138,6 +163,18 @@
       "contact_phone": "",
       "evidence": "3 主 管 富津市グラウンド・ゴルフ協会",
       "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "佐貫クラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "佐貫運動広場(グラウンドゴルフ教室)",
+      "activity_schedule": "グラウンドゴルフ教室: 火、土 午後1時から(対象: 壮年)",
+      "contact_dept": "富津市役所 教育部(教育委員会) 生涯学習課",
+      "contact_phone": "0439-80-1345",
+      "evidence": "グラウンドゴルフ | 火、土 | 佐貫運動広場 | 午後1時から | 壮年",
+      "note": "会長のメールアドレスは個人の連絡先のため省略。ページの日付は2020年10月14日。グラウンドゴルフ専門の団体ではなく、複数種目の総合型クラブ",
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000004564.html",
       "confidence": "medium"
     }
   ],

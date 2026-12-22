@@ -36,6 +36,20 @@
       "relevant": false,
       "doc_kind": "料金表",
       "skip_reason": "運動公園の料金表にグラウンドゴルフセット貸出(1セット100円)があるのみで、GGの利用場所が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.omihachiman.lg.jp/kanko/sports/shisetsu/17512.html",
+      "title": "市内スポーツ施設 地図情報/近江八幡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.omihachiman.lg.jp/soshiki/sports/shisetsu-riyou/11866.html",
+      "title": "市内スポーツ施設 地図情報/近江八幡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

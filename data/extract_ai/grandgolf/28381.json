@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kakogun-sjc.org/parks/use/",
+      "title": "公園を利用する - 公益社団法人 加古郡広域シルバー人材センター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -102,6 +109,17 @@
       "usage_note": "指定管理者 公益社団法人加古郡広域シルバー人材センター。グラウンドゴルフの予約に関する案内あり",
       "gg_evidence": "公園内に万葉森林浴グラウンドゴルフ場があります。",
       "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000000053.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "稲美中央公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "079-492-9006",
+      "inquiry_dept": "稲美町公園管理事務所",
+      "inquiry_phone": "079-492-9006",
+      "usage_note": "利用時間 9時から17時(最終スタート16時)。休場日 毎週月曜日、12月28日から1月4日。利用料金 町内在住の方 2ゲームまで(32ホール)100円、町外在住の方 2ゲームまで(32ホール)300円。受付期間 町内1カ月前から、町外1週間前から。公園管理事務所で受付、当日利用も可(電話で空き状況を確認)",
+      "gg_evidence": "稲美中央公園\nグラウンドゴルフ場",
+      "pdf_url": "https://www.kakogun-sjc.org/parks/use/",
       "confidence": "high"
     }
   ],

@@ -22,10 +22,48 @@
       "relevant": false,
       "skip_reason": "スポーツ推進計画の資料編。功労者の一言の言及",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/sportsdantai/page003548.html",
+      "title": "スポーツ団体 - スポーツ振興課",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/shisetsu/page007337.html",
+      "title": "市体育施設の紹介(山川地域体育施設) - スポーツ振興課",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "山川運動場",
+      "address": "指宿市山川福元22番地",
+      "phone": "0993-34-0101",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0993-27-0203",
+      "usage_note": "利用時間 【火~金】 13:00~17:00 【土日祝】 9:00~17:00(月曜休館、12月28日~1月4日は休館日)。申込窓口は山川勤労者体育センター(体育館)",
+      "gg_evidence": "設備 | 芝生広場 ※グラウンド・ゴルフ等に使用されています。",
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/shisetsu/page007337.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ボウリング協会(休止中) | グラウンド・ゴルフ協会 | スポーツ少年団本部 | スポーツ推進委員会 | ゴルフ協会",
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/sportsdantai/page003548.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

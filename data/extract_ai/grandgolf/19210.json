@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/19599.html",
+      "title": "市スポーツ少年団交流会(まちできweb 2026年10月17日) - 甲斐市公式ウェブサイト(秘書課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -23,7 +30,29 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "市スポーツ少年団交流会(グラウンドゴルフ「めざせ!ホールインワン」を含む4種目)",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "敷島総合公園多目的運動場",
+      "organizer": "",
+      "target": "市内のスポーツ少年団",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "大縄跳びの他、グラウンドゴルフ「めざせ!ホールインワン」の4種目を行い",
+      "note": "記事の更新日は2026年10月17日だが、開催日は本文に書かれていない",
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/19599.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

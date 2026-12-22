@@ -50,6 +50,20 @@
       "relevant": false,
       "skip_reason": "総合型スポーツクラブの種目一覧にGGが並ぶだけで、GGの活動場所・日時が確定できない",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/shisei/p_facility/1002954/1002982/1008670.html",
+      "title": "施設案内 矢田部ふれあい館 / 茨城県神栖市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/kanko_sports/sports/1002351/1002360.html",
+      "title": "いきいき茨城ゆめ国体2019大会結果・報告書 / 茨城県神栖市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -62,6 +76,17 @@
       "usage_note": "",
       "gg_evidence": "第25回神栖市長杯グラウンド・ゴルフ大会 | 神之池グラウンド・ゴルフ場",
       "pdf_url": "https://k-bssk-budoukan.sakura.ne.jp/event.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "矢田部ふれあい館 グラウンド・ゴルフ場",
+      "address": "神栖市矢田部6515",
+      "phone": "0479-21-3618",
+      "inquiry_dept": "企画部 市民協働課",
+      "inquiry_phone": "0299-90-1178",
+      "usage_note": "施設面積1,530平方メートル(8ホール)。利用料金 無料。午前9時から利用でき、季節により利用できる時間が変わる。予約はふれあい館窓口で申し込み。クラブなどの道具は無料で貸し出し(数に限りあり)",
+      "gg_evidence": "グラウンドゴルフ場(1,530平方メートル、8ホール)",
+      "pdf_url": "https://www.city.kamisu.ibaraki.jp/shisei/p_facility/1002954/1002982/1008670.html",
       "confidence": "high"
     }
   ],

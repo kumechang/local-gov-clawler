@@ -1,0 +1,29 @@
+{
+  "municipality_code": "46219",
+  "municipality_name": "いちき串木野市",
+  "documents": [
+    {
+      "pdf_url": "http://www.city.ichikikushikino.lg.jp/sport1/sports_kyoukai.html",
+      "title": "いちき串木野市/いちき串木野市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ(いちき串木野市スポーツ協会の種目団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "(19)グラウンドゴルフ | (20)合気道 | (21)ゴルフ",
+      "pdf_url": "http://www.city.ichikikushikino.lg.jp/sport1/sports_kyoukai.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

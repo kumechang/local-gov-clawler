@@ -15,6 +15,20 @@
       "relevant": false,
       "skip_reason": "ニュースポーツ貸出用具の一覧。グラウンドゴルフ用具の貸出のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hekinan.lg.jp/soshiki/kyouiku/sports/dantai/6499.html",
+      "title": "碧南市レクリエーション協会/碧南市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hekinan.lg.jp/event_sports/sports_promotion/sports_association/14744.html",
+      "title": "碧南市レクリエーション協会/碧南市",
+      "relevant": true,
+      "skip_reason": "同内容(6499.htmlと同じページ)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -40,7 +54,19 @@
       "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "碧南市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "毎週1~6回の練習、毎月例会",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "碧南市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.hekinan.lg.jp/soshiki/kyouiku/sports/dantai/6499.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.hekinan.lg.jp/material/files/group/60/sports_rec2026.pdf",

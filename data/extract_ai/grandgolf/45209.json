@@ -29,6 +29,48 @@
       "relevant": false,
       "skip_reason": "使用許可申請書の様式。選択肢の並びからは施設との対応が確定できない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/benri_service/shisetsuannai/2896.html",
+      "title": "神社原運動公園・ソフト球場/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1876.html",
+      "title": "神社原運動公園・ソフト球場/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1875.html",
+      "title": "王子原運動公園・野球場/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/1/1/731.html",
+      "title": "神社原運動公園・ソフト球場/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/soshiki/shakaikyoiku/1/1/730.html",
+      "title": "王子原運動公園・野球場/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/benri_service/shisetsuannai/2895.html",
+      "title": "王子原運動公園・野球場/えびの市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -53,6 +95,28 @@
       "gg_evidence": "多目的グラウンド (サッカー・ラグビー1面分相当・ゲートボール20面分相当・グラウンドゴルフ 4ホール分相当)",
       "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1877.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "神社原運動公園・ソフト球場",
+      "address": "宮崎県えびの市大字原田2000番地",
+      "phone": "0984-48-9677",
+      "inquiry_dept": "えびの市総合型地域スポーツクラブ連絡協議会",
+      "inquiry_phone": "0984-48-9677",
+      "usage_note": "使用料 無料(ナイター使用に限り有料 1時間あたり1,720円)。運動公園使用許可願を使用前2日までに提出。受付 月曜日~金曜日 午前8時30分~午後5時15分",
+      "gg_evidence": "施設規模 | ソフトボール 1面 グラウンドゴルフ 2ホール ゲートボール 2面",
+      "pdf_url": "https://www.city.ebino.lg.jp/benri_service/shisetsuannai/2896.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "王子原運動公園・野球場",
+      "address": "宮崎県えびの市大字島内字王子原2044番地",
+      "phone": "0984-48-9677",
+      "inquiry_dept": "えびの市総合型地域スポーツクラブ連絡協議会",
+      "inquiry_phone": "0984-48-9677",
+      "usage_note": "運動公園にグラウンドゴルフ4ホール。その他の球場施設の使用については使用料を徴収しない。運動公園使用許可願を使用前2日までに提出。受付 月曜日~金曜日 午前8時30分~午後5時15分",
+      "gg_evidence": "運動公園 | ソフトボール 2面 グラウンドゴルフ 4ホール",
+      "pdf_url": "https://www.city.ebino.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/1875.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -65,6 +129,10 @@
     {
       "pdf_url": "https://www.city.ebino.lg.jp/material/files/group/29/T140703173617201510161623572f.pdf",
       "note": "申請書様式に「グラウンドゴルフ場」の選択肢があるが、どの運動公園の項目か確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.ebino.lg.jp/benri_service/shisetsuannai/2896.html",
+      "note": "同じ内容が3つのURL(2896/1876/731)にあるため1行にまとめた。王子原(1875/730/2895)も同様。ページ更新は2022年2月。申込先の携帯電話番号は載せていない"
     }
   ]
 }

@@ -1,0 +1,48 @@
+{
+  "municipality_code": "40544",
+  "municipality_name": "広川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.hirokawa.fukuoka.jp/kanko_bunka_sports/sports/2028.html",
+      "title": "広川町スポーツ協会/広川町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.hirokawa.fukuoka.jp/chosei/chosha_shisetsu/kouen/2080.html",
+      "title": "広川町運動公園(久泉地区内)/広川町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "広川町運動公園(久泉地区内)",
+      "address": "福岡県八女郡広川町大字久泉306番地",
+      "phone": "0943-32-0093",
+      "inquiry_dept": "教育委員会事務局 生涯学習課 生涯学習係",
+      "inquiry_phone": "0943-32-0093",
+      "usage_note": "町内団体のみ利用可能。ナイター照明なし。グラウンドの使用可能時間は平日・土日祝とも8時30分から19時まで。料金は1時間あたり300円",
+      "gg_evidence": "サッカーコート(1面)・グラウンドゴルフなどに利用できます。",
+      "pdf_url": "https://www.town.hirokawa.fukuoka.jp/chosei/chosha_shisetsu/kouen/2080.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ部(広川町スポーツ協会)",
+      "org_kind": "その他",
+      "activity_place": "広川運動公園",
+      "activity_schedule": "毎週月・金曜日 (8月休み) 7時半から10時",
+      "contact_dept": "教育委員会事務局 生涯学習課 生涯学習係",
+      "contact_phone": "0943-32-0093",
+      "evidence": "グラウンドゴルフ部 | 毎週月・金曜日 (8月休み) | 7時半から10時 | 広川運動公園",
+      "pdf_url": "https://www.town.hirokawa.fukuoka.jp/kanko_bunka_sports/sports/2028.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

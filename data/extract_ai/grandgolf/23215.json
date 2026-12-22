@@ -50,6 +50,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/index.html",
+      "title": "施設案内 文化・スポーツ|犬山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001561.html",
+      "title": "施設案内 山の田公園(野球場/テニスコート)|犬山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -109,6 +123,17 @@
       "gg_evidence": "グラウンドゴルフ場 1人",
       "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf",
       "confidence": "low"
+    },
+    {
+      "facility_name": "山の田公園野球場",
+      "address": "犬山市大字羽黒新田字高見地内",
+      "phone": "0568-67-3772",
+      "inquiry_dept": "教育部 スポーツ交流課",
+      "inquiry_phone": "0568-44-0353",
+      "usage_note": "野球場 午前8時30分~午後9時。受付は犬山市勤労青少年ホームへ直接(電話、ファクス不可)。利用者は市内在住、在勤の10名以上で団体登録が必要",
+      "gg_evidence": "野球以外に、ソフトボール、グラウンド・ゴルフなども利用可能です。",
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001561.html",
+      "confidence": "high"
     }
   ],
   "events": [],

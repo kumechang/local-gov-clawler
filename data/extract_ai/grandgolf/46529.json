@@ -85,6 +85,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
+      "title": "イベントカレンダー|鹿児島県喜界町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=12",
+      "title": "イベントカレンダー|鹿児島県喜界町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi",
+      "title": "イベントカレンダー|鹿児島県喜界町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "title": "イベントカレンダー|鹿児島県喜界町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=14",
+      "title": "イベントカレンダー|鹿児島県喜界町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2026&month=12&day=6",
+      "title": "イベントカレンダー|鹿児島県喜界町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -418,13 +460,69 @@
       "evidence": "ファミリー大会【グラウンドゴルフ協会】",
       "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2026&month=11",
       "confidence": "medium"
+    },
+    {
+      "event_name": "年代別大会【グラウンドゴルフ協会】",
+      "event_kind": "大会",
+      "date_text": "2026年10月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "年代別大会【グラウンドゴルフ協会】",
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "早町校区壮年・女性グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年10月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "壮年・女性(早町校区)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "早町校区壮年・女性グラウンドゴルフ大会",
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "年代別大会【グラウンドゴルフ協会】",
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=2&year=2026&month=11",
       "note": "カレンダーのため会場・時刻・申込先は不明。複数行事が同じ日の行に並ぶため、日付は一覧表示(c2)の同じ行のものを採用。11/15は『もっと見る』で省略がある"
+    },
+    {
+      "pdf_url": "http://www.town.kikai.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "note": "2026年10月のカレンダーは表が崩れていて、年代別大会【グラウンドゴルフ協会】(10月4日~10日の週の行)と早町校区壮年・女性グラウンドゴルフ大会(10月25日~31日の週の行)が、何日にあるか確定できない。日付は空、period=日付不明にした"
     }
   ]
 }

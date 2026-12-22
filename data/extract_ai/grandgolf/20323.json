@@ -15,6 +15,20 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出用具の一覧のみ"
+    },
+    {
+      "pdf_url": "https://www.town.miyota.nagano.jp/category/kouen/2207.html",
+      "title": "やまゆり公園 | 御代田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyota.nagano.jp/category/shisetsuannai/2143.html",
+      "title": "B&G海洋センター(体育館) | 御代田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,9 +43,25 @@
       "pdf_url": "https://www.town.miyota.nagano.jp/category/shisetsuannai/163684.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "やまゆり公園 グランドゴルフ場",
+      "address": "長野県北佐久郡御代田町大字塩野3036番48",
+      "phone": "",
+      "inquiry_dept": "教育委員会社会体育係",
+      "inquiry_phone": "0267-32-6114",
+      "usage_note": "8ホール。住所はやまゆり公園の位置。",
+      "gg_evidence": "グランドゴルフ場 | 8ホール | 教育委員会社会体育係 0267-32-6114",
+      "pdf_url": "https://www.town.miyota.nagano.jp/category/kouen/2207.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.miyota.nagano.jp/category/shisetsuannai/2143.html",
+      "note": "貸出し施設一覧の『グラウンドゴルフ場(1面)』が、やまゆり公園のグランドゴルフ場(8ホール)と同一かは本文から確定できない(別行にした)"
+    }
+  ]
 }

@@ -1,0 +1,35 @@
+{
+  "municipality_code": "23232",
+  "municipality_name": "愛西市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.aisai.lg.jp/0000001036.html",
+      "title": "愛西市スポーツ協会(一般団体・愛西市スポーツ少年団) | 愛西市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習スポーツ課(スポーツグループ)",
+      "contact_phone": "0567-55-7138",
+      "evidence": "グラウンド・ゴルフ協会 | ○ | ○ | ○",
+      "pdf_url": "https://www.city.aisai.lg.jp/0000001036.html",
+      "confidence": "medium",
+      "note": "愛西市スポーツ協会の加盟一般団体"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.aisai.lg.jp/0000001036.html",
+      "note": "グラウンド・ゴルフ協会の行は ○ が3つだが、列見出し(佐屋|立田|八開|佐織)のどれに対応するか本文から確定できない。活動地区は空にした"
+    }
+  ]
+}

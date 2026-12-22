@@ -64,6 +64,13 @@
       "relevant": false,
       "skip_reason": "2014年(平成26年)の開催要項。過去の資料",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.hanyu-gym.com/スポーツ団体紹介/",
+      "title": "市内スポーツ団体紹介(Introduction of city sports groups) - 羽生市体育館",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],

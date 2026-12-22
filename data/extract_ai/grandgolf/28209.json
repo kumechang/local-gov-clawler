@@ -15,6 +15,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "用具の貸出一覧"
+    },
+    {
+      "pdf_url": "https://www.city.toyooka.lg.jp/kurashi/shogaisports/sports/1019458/1027977.html",
+      "title": "玄武洞スポーツ公園開園5周年記念事業記念動画のご紹介|豊岡市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

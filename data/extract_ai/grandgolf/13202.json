@@ -22,6 +22,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024008.html",
+      "title": "泉町野球場|立川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024073.html",
+      "title": "一番町少年野球場|立川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024076.html",
+      "title": "中里野球場|立川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024079.html",
+      "title": "中里多目的運動広場|立川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024081.html",
+      "title": "砂川中央地区多目的運動広場|立川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024080.html",
+      "title": "砂川中央地区北多目的運動広場|立川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -58,6 +100,61 @@
       "usage_note": "平日の9~11時はグラウンドゴルフ及びゲートボール専用枠。利用種目 西面:軟式野球・少年野球・ソフトボール・グラウンドゴルフ・ゲートボール/東面:グラウンドゴルフ・ゲートボール。利用時間 3月~10月 午前9時~午後9時、11月~2月 午前9時~午後5時。休業日 12月29日から翌年1月3日。見影橋公園陸上競技場と兼用",
       "gg_evidence": "平日の9~11時は、グラウンドゴルフ及びゲートボール専用枠です。",
       "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024066.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "泉町野球場",
+      "address": "東京都立川市泉町786-13",
+      "phone": "042-535-7371",
+      "inquiry_dept": "文化スポーツ部 スポーツ振興課 企画調整係",
+      "inquiry_phone": "042-529-8515",
+      "usage_note": "利用時間 3月~10月 午前9時~午後9時、11月~2月 午前9時~午後5時。休業日 12月29日から翌年1月3日。利用料金はスポーツ施設利用の手引きを参照。",
+      "gg_evidence": "少年野球・ソフトボール・グラウンドゴルフ等ができる野球場です。",
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024008.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "一番町少年野球場",
+      "address": "東京都立川市一番町6-17",
+      "phone": "042-531-5936",
+      "inquiry_dept": "文化スポーツ部 スポーツ振興課 企画調整係",
+      "inquiry_phone": "042-529-8515",
+      "usage_note": "市内団体のみ使用可能。利用時間 4月~10月 午前9時~午後5時、11月 午前10時~午後4時。休業日 12月1日から翌年3月31日。利用料金はスポーツ施設利用の手引きを参照。",
+      "gg_evidence": "少年野球・グラウンドゴルフ・ゲートボール等ができる野球場です。",
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024073.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中里野球場",
+      "address": "東京都立川市西砂町3-47",
+      "phone": "042-531-5733",
+      "inquiry_dept": "文化スポーツ部 スポーツ振興課 企画調整係",
+      "inquiry_phone": "042-529-8515",
+      "usage_note": "市内団体のみ使用可能。利用時間 4月~10月 午前9時~午後5時、11月~3月 午前10時~午後4時。休業日 12月29日から翌年1月3日。利用料金はスポーツ施設利用の手引きを参照。",
+      "gg_evidence": "西面では、軟式野球・少年野球・ソフトボール・グラウンドゴルフ、東面では少年野球・ソフトボール・グラウンドゴルフができる野球場です。",
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024076.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "砂川中央地区多目的運動広場",
+      "address": "東京都立川市砂川町1-54-1",
+      "phone": "042-536-6684",
+      "inquiry_dept": "文化スポーツ部 スポーツ振興課 企画調整係",
+      "inquiry_phone": "042-529-8515",
+      "usage_note": "市内団体のみ使用可能。事前に施設予約システム利用者登録が必要。利用時間 4月~10月 午前9時~午後5時(1コマ2時間)、11月~3月 午前10時~午後4時(1コマ2時間)。休業日 12月29日から翌年1月3日。",
+      "gg_evidence": "サッカー(練習利用)・グラウンドゴルフ・ゲートボール・少年野球等ができる多目的運動広場です。",
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024081.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "砂川中央地区北多目的運動広場",
+      "address": "東京都立川市砂川町5-12-1",
+      "phone": "042-534-3899(砂川中央地区北野球場、砂川中央地区東野球場、砂川中央地区北多目的運動広場、砂川中央地区東ゲートボール場、管理棟共通窓口)",
+      "inquiry_dept": "文化スポーツ部 スポーツ振興課 企画調整係",
+      "inquiry_phone": "042-529-8515",
+      "usage_note": "市内団体のみ使用可能。事前に施設予約システム利用者登録が必要。利用時間 4月~10月 午前9時~午後5時(1コマ2時間)、11月~3月 午前10時~午後4時(1コマ2時間)。休業日 12月29日から翌年1月3日。",
+      "gg_evidence": "サッカー・ラグビー(練習利用)・ラクロス(練習利用)・グラウンドゴルフ・ゲートボール等ができる多目的運動広場です。",
+      "pdf_url": "https://www.city.tachikawa.lg.jp/shisetsu/1008063/1024080.html",
       "confidence": "high"
     }
   ],

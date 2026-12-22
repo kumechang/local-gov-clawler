@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/ground.html",
+      "title": "グラウンド(鬼久保ふれあい広場):新城市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shinshiro.lg.jp/kanko/sports/svss.html",
+      "title": "ジュニアスポーツ教室:新城市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -21,9 +35,42 @@
       "gg_evidence": "平面側の広場にはグラウンド・ゴルフのコースが常設してあります。",
       "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/sibafu.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "鬼久保ふれあい広場 グラウンド",
+      "address": "愛知県新城市作手白鳥字鬼久保5番地23",
+      "phone": "",
+      "inquiry_dept": "新城市 教育部 生涯共育課 B&G海洋センター",
+      "inquiry_phone": "0536-38-1431",
+      "usage_note": "使用時間:午前9時から午後10時まで。休業日:毎週月曜日と12月29日から翌年1月3日まで。使用料 グラウンド 1団体・1時間 810円(市内)。予約は新城市施設予約システム",
+      "gg_evidence": "軟式野球やサッカー、グラウンド・ゴルフなど様々な種目の大会や合宿、練習場所の会場として使用できます。",
+      "pdf_url": "https://www.city.shinshiro.lg.jp/mokuteki/shisetu/kyoiku-bunka/onikubo/ground.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "ジュニアスポーツ教室(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "新城市 教育部 生涯共育課",
+      "target": "市内小学生及び中学生",
+      "fee": "600円(保険代含む)",
+      "entry": "オンライン(学校を通じて配布するチラシに記載のQRコードまたはURLからオンライン申込)",
+      "deadline": "令和8年6月19日(金曜日)まで(申込期間 令和8年6月4日(木曜日)から)",
+      "contact_dept": "新城市 教育部 生涯共育課",
+      "contact_phone": "0536-23-7639",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.shinshiro.lg.jp/kanko/sports/svss.html",
+      "confidence": "medium",
+      "note": "開催日は『種目によって開催日が異なります』とあり、本文に記載なし。fiscal_yearは申込期間(令和8年)から"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

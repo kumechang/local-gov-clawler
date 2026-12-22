@@ -29,6 +29,27 @@
       "relevant": false,
       "skip_reason": "アンケート報告書(2019年)。選択肢の言及のみ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kuwana.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "title": "イベント情報/桑名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kuwana.lg.jp/shisetsu/sports/002.html",
+      "title": "星川公園運動広場/桑名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuwana.lg.jp/shisetsu/sports/003.html",
+      "title": "NTN総合運動公園多目的運動広場/桑名市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -42,6 +63,28 @@
       "gg_evidence": "グラウンド・ゴルフ | 10月11日(日曜日) | NTN総合運動公園 グラウンドゴルフ場 多目的運動広場",
       "pdf_url": "https://www.city.kuwana.lg.jp/sports/bunka/sports/60shiminntaiikutaikaiichirann.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "星川公園運動広場",
+      "address": "桑名市星見ヶ丘五丁目701番地",
+      "phone": "0594-32-2000",
+      "inquiry_dept": "地域コミュニティ部 スポーツ振興課 スポーツ振興係",
+      "inquiry_phone": "0594-24-1251",
+      "usage_note": "料金 無料。開庁・開館時間 午前9時から午後5時まで(専用利用の場合)。閉庁・休館日 12月29日から翌年1月3日まで(12月28日までに申請し許可された場合を除く)。管理運営は受託者。電話0594-32-2000はNTN総合運動公園",
+      "gg_evidence": "ソフトボール、グラウンドゴルフ等にご利用いただけます。",
+      "pdf_url": "https://www.city.kuwana.lg.jp/shisetsu/sports/002.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "NTN総合運動公園多目的運動広場",
+      "address": "桑名市大字西方2223番地1他",
+      "phone": "0594-32-2000",
+      "inquiry_dept": "地域コミュニティ部 スポーツ振興課 スポーツ振興係",
+      "inquiry_phone": "0594-24-1251",
+      "usage_note": "料金 無料。開庁・開館時間 午前9時から午後5時まで(専用利用の場合)。閉庁・休館日 12月29日から翌年1月3日まで(12月28日までに申請し許可された場合を除く)。管理運営は受託者",
+      "gg_evidence": "陸上競技、グラウンドゴルフにご利用いただけます。",
+      "pdf_url": "https://www.city.kuwana.lg.jp/shisetsu/sports/003.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -105,6 +148,26 @@
       "evidence": "グラウンド・ゴルフ | 10月12日(日曜日) | NTN総合運動公園 グラウンドゴルフ場 多目的運動広場",
       "pdf_url": "https://www.city.kuwana.lg.jp/sports/bunka/sports/60shiminntaiikutaikaiichirann.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第63回桑名市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "2026年10月(日は特定できない)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第63回桑名市民スポーツ大会(グラウンド・ゴルフ)",
+      "pdf_url": "https://www.city.kuwana.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "confidence": "low"
     }
   ],
   "organizations": [
@@ -124,6 +187,10 @@
     {
       "pdf_url": "https://www.city.kuwana.lg.jp/sports/bunka/sports/60shiminntaiikutaikaiichirann.html",
       "note": "協会事務局の連絡先は個人の携帯電話のため省略。第62回の申込期限は8月23日(土曜日)で、2025-08-23と曜日が合う"
+    },
+    {
+      "pdf_url": "https://www.city.kuwana.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=10",
+      "note": "カレンダーが崩れていて、グラウンド・ゴルフの大会が10月のどの日か確定できない(11日の週の行に並ぶが、日との対応が不明)。月は2026年10月。会場も不明"
     }
   ]
 }

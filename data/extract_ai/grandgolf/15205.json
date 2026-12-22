@@ -64,6 +64,13 @@
       "relevant": false,
       "skip_reason": "ニュースポーツ用具一覧(貸出用具)。場所・日時なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.ksz.or.jp/soutai/event/",
+      "title": "イベント | 柏崎市総合体育館",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -129,6 +136,26 @@
       "evidence": "2026年6月21日(日曜日)午前8時~受け付け",
       "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "室内グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2027年2月17日",
+      "date_start": "2027-02-17",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "財団",
+      "target": "",
+      "fee": "",
+      "entry": "1/12~申込開始",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2027年2月17日 | 室内グラウンドゴルフ大会【1/12~申込開始】",
+      "pdf_url": "https://www.ksz.or.jp/soutai/event/",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -136,6 +163,10 @@
     {
       "pdf_url": "https://www.city.kashiwazaki.lg.jp/soshikiichiran/kyoikuiinkai/sportsshinkoka/6/7/48352.html",
       "note": "ページ題名に【開催中止】とあり、中止された大会の可能性が高い(中止の日付・理由は本文に無い)。チラシPDFはOCRで崩れており、同内容のHTMLページを根拠にした。"
+    },
+    {
+      "pdf_url": "https://www.ksz.or.jp/soutai/event/",
+      "note": "会場はこの表に書かれていないため空(柏崎市総合体育館のページだが会場とは明記なし)"
     }
   ]
 }

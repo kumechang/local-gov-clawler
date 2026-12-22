@@ -111,6 +111,62 @@
       "title": "横手市社会体育施設使用許可申請書・許可書(大森体育館他)",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002541.html",
+      "title": "施設案内 吉田多目的運動広場|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002562.html",
+      "title": "施設案内 増田ニュースポーツ広場|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002580.html",
+      "title": "施設案内 大森前田運動場|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1004541.html",
+      "title": "施設案内 記念公園運動広場(施設情報)|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002552.html",
+      "title": "施設案内 山内陸上競技場|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1005542/1002561.html",
+      "title": "施設案内 増田体育館|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1005531/1005534/1003991.html",
+      "title": "施設案内 吉田地区交流センター|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002560.html",
+      "title": "施設案内 大雄運動公園(スタジアム大雄、ゲートボール場、子ども広場)|横手市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -193,6 +249,83 @@
       "gg_evidence": "大 森 体育館・多目的広場・野球場・テニスコート・グラウンドゴルフ場",
       "pdf_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/479/sakura.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "吉田多目的運動広場",
+      "address": "横手市平鹿町上吉田字公地119",
+      "phone": "0182-24-1131(吉田地区交流センター)",
+      "inquiry_dept": "吉田地区交流センター",
+      "inquiry_phone": "0182-24-1131",
+      "usage_note": "第1種公認グラウンドゴルフ場。料金 無料",
+      "gg_evidence": "第1種公認グラウンドゴルフ場です。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002541.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "増田ニュースポーツ広場",
+      "address": "横手市増田町増田字七日町177",
+      "phone": "0182-45-3978(増田体育館)",
+      "inquiry_dept": "増田地域局増田地域課地域協働係",
+      "inquiry_phone": "0182-45-5510",
+      "usage_note": "グラウンド・ゴルフ専用コート2面。料金 無料",
+      "gg_evidence": "グラウンド・ゴルフ専用コートで2面ご利用いただけます。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002562.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大森前田運動場",
+      "address": "横手市大森町八沢木字前田100番地",
+      "phone": "0182-26-6040(ほろわ地区交流センター)",
+      "inquiry_dept": "大森地域局大森地域課地域協働係",
+      "inquiry_phone": "0182-26-4073",
+      "usage_note": "開館時間 午前9時~午後5時。料金 無料",
+      "gg_evidence": "野球、グラウンドゴルフ、運動会など多目的にご利用いただけます。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002580.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "記念公園運動広場",
+      "address": "横手市南町13-1",
+      "phone": "0182-33-2102(横手体育館内)",
+      "inquiry_dept": "教育委員会教育総務部スポーツ振興課スポーツ振興係",
+      "inquiry_phone": "0182-35-2173",
+      "usage_note": "開場時間 午前4時~午後5時、開場期間 4月15日~11月30日(令和8年度は3月28日から開場)。使用料 1時間につき200円",
+      "gg_evidence": "サッカー、陸上競技広場内でのグラウンド・ゴルフやウォーキングにもご使用いただけます。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1004541.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "山内陸上競技場",
+      "address": "横手市山内筏字力石126-3",
+      "phone": "0182-53-2187(山内地域課地域協働係)",
+      "inquiry_dept": "山内地域局山内地域課地域協働係",
+      "inquiry_phone": "0182-53-2187",
+      "usage_note": "開場時間 午前6時~午後7時、休場日 冬期間。使用料(1時間) 市内の方100円、市外の方200円",
+      "gg_evidence": "直線100m、1周200mのコースとなっておりますが、グラウンドゴルフ場としてもご利用いただけます。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002552.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "増田体育館(イベント広場)",
+      "address": "横手市増田町増田字若松44-4",
+      "phone": "0182-45-3978",
+      "inquiry_dept": "増田体育館",
+      "inquiry_phone": "0182-45-3978",
+      "usage_note": "開館時間 午前9時~午後10時、休館日 毎週月曜日、年末年始。イベント広場の設備にグラウンドゴルフ用品あり。料金は添付ファイル参照",
+      "gg_evidence": "土の室内運動場で、野球・グラウンドゴルフなどの練習に適しています。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1005542/1002561.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大雄運動公園",
+      "address": "横手市大雄字本庄道下20",
+      "phone": "0182-52-2111(大雄地域課地域協働係)",
+      "inquiry_dept": "大雄地域局大雄地域課地域協働係",
+      "inquiry_phone": "0182-52-2111",
+      "usage_note": "開館時間 午前5時~午後7時30分、休館日 毎週月曜日、冬期間",
+      "gg_evidence": "野球場とゲートボール場のある運動公園です。芝生では、グラウンドゴルフなどもできます。",
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1001526/1002560.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -294,6 +427,10 @@
     {
       "pdf_url": "https://www.city.yokote.lg.jp/_res/projects/default_project/_page_/001/003/479/sakura.pdf",
       "note": "申請書の様式で、大森の利用施設の選択肢にグラウンドゴルフ場があることのみ。所在地・料金は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.yokote.lg.jp/shisetsu/1005531/1005534/1003991.html",
+      "note": "吉田地区交流センターは「第1種公認グラウンド・ゴルフ場を隣接しています」とあるのみで、センター自体でグラウンドゴルフができるとは読めず、隣接するゴルフ場の名称も本文にないため施設行にしていない(吉田多目的運動広場と同一かは本文から確定できない)"
     }
   ]
 }

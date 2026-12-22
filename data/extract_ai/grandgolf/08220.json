@@ -22,6 +22,20 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "未整備の陸上競技場の構想に関する意見交換録での一言の言及"
+    },
+    {
+      "pdf_url": "https://www.city.tsukuba.lg.jp/shisetsu/kouensports/kouen/1002826.html",
+      "title": "東光台運動公園/つくば市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tsukuba.lg.jp/soshikikarasagasu/kensetsubukoen_shisetsuka/gyomuannai/6/1/1002826.html",
+      "title": "東光台運動公園/つくば市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -46,6 +60,17 @@
       "usage_note": "天然芝。利用時間9時〜17時、休場日は毎週月曜・火曜(祝日を除く)・雨天・年末年始。1時間2,090円、事前予約が必要。水〜金はスパイクを使用しない競技",
       "gg_evidence": "サッカー及びグラウンドゴルフなどに使用できる天然芝の多目的広場です。",
       "pdf_url": "https://tsukuba-wp.com/location/%e3%82%a8%e3%83%aa%e3%82%a2%ef%bd%83%e3%80%80%e3%82%b9%e3%83%9d%e3%83%bc%e3%83%84%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89-2/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東光台運動公園 多目的広場",
+      "address": "茨城県つくば市東光台5-1-2",
+      "phone": "029-847-8272(東光台体育館)",
+      "inquiry_dept": "建設部 公園・施設課",
+      "inquiry_phone": "029-883-1111",
+      "usage_note": "時間: 午前9時から午後5時まで。料金: 1時間帯(2時間)=全面1,060円、半面530円。芝生の養生のため利用できない日あり。受付窓口は東光台体育館",
+      "gg_evidence": "利用可能種目: フットサル、小学生までのサッカー練習、グラウンドゴルフ、その他管理者が適当と認める競技、イベント",
+      "pdf_url": "https://www.city.tsukuba.lg.jp/shisetsu/kouensports/kouen/1002826.html",
       "confidence": "high"
     }
   ],

@@ -22,6 +22,13 @@
       "relevant": true,
       "skip_reason": "同一ページの別URL(行は342に代表)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/5/23630.html",
+      "title": "10月24日から10月30日までの市長行事予定|上天草市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -37,7 +44,33 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "上天草市ボランティア連絡協議会グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "27日 (火曜日) 9時00分(10月24日から10月30日までの市長行事予定、更新日2026年10月23日)",
+      "date_start": "2026-10-27",
+      "date_end": "2026-10-27",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "27日 (火曜日) | 9時00分 上天草市ボランティア連絡協議会グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/5/23630.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kamiamakusa.kumamoto.jp/q/aview/5/23630.html",
+      "note": "市長の行事予定のため、グラウンドゴルフ大会の会場・主催・申込は本文にない(年は更新日2026年10月23日と曜日(10月24日=土曜日)から2026年と判断)"
+    }
+  ]
 }

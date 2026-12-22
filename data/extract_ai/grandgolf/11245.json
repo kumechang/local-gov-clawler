@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/bunka_sports_shakaikyoiku/sports/13899.html",
+      "title": "「第21回ふじみ野市市民スポーツ大会」/ふじみ野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/bunka_sports_shakaikyoiku/sports/3276.html",
+      "title": "ふじみ野市スポーツ協会/ふじみ野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -55,7 +69,42 @@
       "note": ""
     }
   ],
-  "events": [],
-  "organizations": [],
+  "events": [
+    {
+      "event_name": "第21回ふじみ野市市民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "8月から翌年2月までの期間に開催",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "市内の選手",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化・スポーツ振興課 スポーツ振興係",
+      "contact_phone": "049-220-2090",
+      "evidence": "グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/bunka_sports_shakaikyoiku/sports/13899.html",
+      "confidence": "medium",
+      "note": "実施17種目の一つ。開催年は本文に明記なし(ページ更新日2026年07月07日)のため日付は空"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ連盟",
+      "pdf_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/bunka_sports_shakaikyoiku/sports/3276.html",
+      "confidence": "low",
+      "note": "ふじみ野市スポーツ協会加盟団体。ページ更新日は2020年06月02日で古い"
+    }
+  ],
   "unsure": []
 }

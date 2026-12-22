@@ -84,6 +84,13 @@
       "relevant": false,
       "doc_kind": "年間予定",
       "skip_reason": "種目一覧にグラウンドゴルフの語はあるが、どの日・会場で行うか確定できない(年なし日付はdoc2で採用)"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/region/sports/1211.html",
+      "title": "総合型地域スポーツクラブ 高田倶楽部 | 柏市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -293,6 +300,18 @@
       "pdf_url": "https://www.city.kashiwa.lg.jp/documents/34867/03kashiwa3shou.pdf",
       "confidence": "medium",
       "note": "団体名・種目の記載のみ"
+    },
+    {
+      "org_name": "総合型地域スポーツクラブ 高田倶楽部",
+      "org_kind": "クラブ",
+      "activity_place": "高田小学校(校庭・体育館)",
+      "activity_schedule": "毎週土曜日・日曜日 午前9時から午後5時(種目や時期により異なる)",
+      "contact_dept": "市民生活部スポーツ課",
+      "contact_phone": "04-7167-1133",
+      "evidence": "主に、次の種目を実施しています。\nグラウンドゴルフ",
+      "note": "クラブマネージャーの携帯電話は個人の連絡先のため省略。ページの更新日は令和2(2020)年11月17日。グラウンドゴルフ専門の団体ではなく、複数種目の総合型クラブ",
+      "pdf_url": "https://www.city.kashiwa.lg.jp/sports/region/sports/1211.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [

@@ -43,6 +43,13 @@
       "relevant": false,
       "skip_reason": "パブリックコメント結果。公園整備への回答で将来の利用に触れるだけ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000002190.html",
+      "title": "岩倉市スポーツレクリエーション協会 | 岩倉市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -69,7 +76,20 @@
       "note": ""
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "市内グラウンド各所",
+      "activity_schedule": "日曜日・火曜日・水曜日・金曜日 午前9時から午前11時",
+      "contact_dept": "岩倉市役所教育部生涯学習課スポーツグループ",
+      "contact_phone": "0587-38-5819",
+      "evidence": "グラウンドゴルフクラブ",
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000002190.html",
+      "confidence": "medium",
+      "note": "会費 月300円、対象 高校生以上、会場で受け付け。代表者は個人のため省略"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.iwakura.aichi.jp/0000006623.html",

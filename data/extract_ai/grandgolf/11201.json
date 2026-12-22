@@ -1,0 +1,29 @@
+{
+  "municipality_code": "11201",
+  "municipality_name": "川越市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kawagoe.saitama.jp/kurashi/sports/1003258/1003275/1003291.html",
+      "title": "高階運動広場(たかしなうんどうひろば)|川越市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "高階運動広場",
+      "address": "川越市大字砂字卯ノ木451-1",
+      "phone": "",
+      "inquiry_dept": "都市計画部 公園整備課 公園建設担当",
+      "inquiry_phone": "049-224-5965",
+      "usage_note": "利用時間は午前8時から午後5時。グラウンドと多目的広場は利用したい日の前月1日から高階市民センターにて予約受付",
+      "gg_evidence": "ソフトボールやグラウンドゴルフなどができるグラウンド",
+      "pdf_url": "https://www.city.kawagoe.saitama.jp/kurashi/sports/1003258/1003275/1003291.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

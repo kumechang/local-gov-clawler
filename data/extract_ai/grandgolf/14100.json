@@ -29,6 +29,20 @@
       "relevant": false,
       "skip_reason": "地区の活動紹介の一言のみ(上郷東地区でGG実施、日付・会場なし)。令和元年度の記事を含む",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/sports/calendar/list_calendar.html",
+      "title": "2026年12月イベントカレンダー(スポーツ) 横浜市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/baystars.html",
+      "title": "【参加者募集】横浜DeNAベイスターズによる野球体験イベント(令和8年10月24日開催) 横浜市青葉区",
+      "relevant": false,
+      "skip_reason": "野球体験イベントのページ。関連ページ一覧のリンク題名に一言あるだけ(同じ題名は別ページで記録)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -141,6 +155,10 @@
     {
       "pdf_url": "https://www.city.yokohama.lg.jp/aoba/kurashi/kyodo_manabi/manabi/sports/community_sports.html",
       "note": "区民グラウンドゴルフ大会は年間スケジュールの『6月中旬(日曜日)』のみで年・日付が確定できないため period は日付不明。参加者募集のリンク見出しの下に並ぶ『青葉スポーツプラザ』『新石川スポーツ会館』は別項目のため会場に使っていない"
+    },
+    {
+      "pdf_url": "https://www.city.yokohama.lg.jp/kanko-bunka/kanko-event/eventannai/sports/calendar/list_calendar.html",
+      "note": "青葉区民グラウンドゴルフ大会は関連ページ一覧のリンク題名のみ。開催日・年度・会場は本文に無く、他の項目の日付は根拠にしない"
     }
   ]
 }

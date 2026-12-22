@@ -1,0 +1,137 @@
+{
+  "municipality_code": "44204",
+  "municipality_name": "日田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/2102.html",
+      "title": "広川運動広場 - スポーツ施設 - 日田市(文化スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1348.html",
+      "title": "三和スポーツ広場 - スポーツ施設 - 日田市(文化スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1358.html",
+      "title": "上津江グラウンド - スポーツ施設 - 日田市(文化スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1848.html",
+      "title": "天瀬スポーツ広場 - スポーツ施設 - 日田市(文化スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1382.html",
+      "title": "中城グラウンド - スポーツ施設 - 日田市(文化スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1850.html",
+      "title": "天瀬屋根付き運動広場 - スポーツ施設 - 日田市(文化スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1855.html",
+      "title": "天瀬総合グラウンド - スポーツ施設 - 日田市(文化スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "広川運動広場",
+      "address": "日田市上津江町川原9番地1地先",
+      "phone": "",
+      "inquiry_dept": "日田市上津江振興局",
+      "inquiry_phone": "0973-55-2011",
+      "usage_note": "使用料 無料。グラウンド面積3,332平方メートル",
+      "gg_evidence": "ゲートボールやグラウンドゴルフなどに利用されています",
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/2102.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "三和スポーツ広場",
+      "address": "日田市大字三和1833番1",
+      "phone": "",
+      "inquiry_dept": "日田市市民サービス公社(総合体育館内)",
+      "inquiry_phone": "0973-24-6750",
+      "usage_note": "使用料 1時間につき260円(市外の利用者は1.5倍)",
+      "gg_evidence": "ソフトボール・サッカー・ゲートボール・グラウンドゴルフなどに利用されています",
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1348.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上津江グラウンド",
+      "address": "日田市上津江町川原2458番地3",
+      "phone": "",
+      "inquiry_dept": "日田市上津江振興局",
+      "inquiry_phone": "0973-55-2011",
+      "usage_note": "グラウンド 1時間につき260円、夜間照明 30分につき910円(市外の利用者は1.5倍)。照明設備あり",
+      "gg_evidence": "軟式野球・ソフトボール・グラウンドゴルフなどに利用されています",
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1358.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "天瀬スポーツ広場",
+      "address": "日田市天瀬町桜竹117番地1",
+      "phone": "",
+      "inquiry_dept": "日田市B&G天瀬海洋センター",
+      "inquiry_phone": "0973-57-3999",
+      "usage_note": "利用時間 午前9時~午後9時。火曜日は休場日",
+      "gg_evidence": "ソフトボール・サッカー・グラウンドゴルフ・ゲートボールなどに利用されています",
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1848.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中城グラウンド",
+      "address": "日田市中城町225番",
+      "phone": "",
+      "inquiry_dept": "日田市市民サービス公社(総合体育館内)",
+      "inquiry_phone": "0973-24-6750",
+      "usage_note": "利用時間 午前6時~午後9時。使用料 1時間につき260円(市外の利用者は1.5倍)。照明設備あり",
+      "gg_evidence": "ソフトボールやグラウンドゴルフなどに利用されています",
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1382.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "天瀬屋根付き運動広場",
+      "address": "日田市天瀬町桜竹145番地",
+      "phone": "",
+      "inquiry_dept": "日田市B&G天瀬海洋センター",
+      "inquiry_phone": "0973-57-3999",
+      "usage_note": "雨天利用可、照明設備あり。利用時間 午前9時~午後9時。火曜日は休場日",
+      "gg_evidence": "主にゲートボール・グラウンドゴルフに利用されています",
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1850.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "天瀬総合グラウンド",
+      "address": "日田市天瀬町桜竹95番地1",
+      "phone": "",
+      "inquiry_dept": "日田市B&G天瀬海洋センター",
+      "inquiry_phone": "0973-57-3999",
+      "usage_note": "利用時間 午前9時~午後8時(日曜日・祝日は午後5時まで)。火曜日は休場日。照明設備あり",
+      "gg_evidence": "サッカー・ソフトボール・軟式野球・グラウンドゴルフなど、様々なスポーツに利用されています",
+      "pdf_url": "https://www.city.hita.oita.jp/site/sports/1855.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

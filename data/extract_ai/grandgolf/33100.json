@@ -43,6 +43,20 @@
       "relevant": false,
       "skip_reason": "施設種別のカテゴリ一覧のみで、場所・施設の個別情報なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041453.html",
+      "title": "承芳ふれあい広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013484.html",
+      "title": "建部町総合スポーツセンター案内 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

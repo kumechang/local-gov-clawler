@@ -43,6 +43,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "県民スポーツ大会の種目別成績表(開催年・会場なし)"
+    },
+    {
+      "pdf_url": "https://www.city.toki.lg.jp/kanko/sports/1004864/1003286.html",
+      "title": "土岐市スポーツ協会|土岐市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],

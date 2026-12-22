@@ -8,9 +8,28 @@
       "relevant": false,
       "skip_reason": "用具貸出の備品一覧のみ。施設・大会・団体の記述なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yotsukaido.chiba.jp/kurashi/shisetsu/sports/roppoutamoku.html",
+      "title": "鹿放ケ丘多目的スポーツ広場の利用登録について 四街道市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "鹿放ケ丘多目的スポーツ広場",
+      "address": "〒284-0008 四街道市鹿放ケ丘424",
+      "phone": "",
+      "inquiry_dept": "四街道市教育委員会文化・スポーツ課(スポーツ振興係)",
+      "inquiry_phone": "043-424-8926",
+      "usage_note": "利用時間 午前9時から午後5時(2時間を一単位とする)。休場日 毎週月曜日(休日に当たるときはその翌日)、年末年始(12月28日から1月4日)。使用料 無料(ただし、草刈作業があります)。利用条件 7割以上が市内在住・在勤・在学の人で構成され、責任者が成人である団体(おおむね10人以上)。利用登録期間 令和8年4月1日から令和9年3月31日",
+      "gg_evidence": "ゲートボール、グラウンドゴルフ、子ども会でのレクリエーション活動など",
+      "pdf_url": "https://www.city.yotsukaido.chiba.jp/kurashi/shisetsu/sports/roppoutamoku.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://wakucome.com/",
+      "title": "一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ | 庄内町体育館は子どもから大人、障がいの有無を問わず、誰もがスポーツや文化活動を通じて健康づくり、福祉、子育て支援、地域交流に参加できる施設です",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -24,7 +31,33 @@
       "note": "指定管理の経過の資料"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ(コメっちわくわくクラブ教室)",
+      "event_kind": "教室",
+      "date_text": "第1・3・5木曜日(月2~3回)10:00~11:00",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "ほたるドーム他",
+      "organizer": "一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ",
+      "target": "大人",
+      "fee": "500円/月・300円/回",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4グラウンドゴルフ\n専用用具を使って、ゴルフのようにボールをクラブで打ちホールポストに入れるまでの打数を競います。",
+      "pdf_url": "https://wakucome.com/",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://wakucome.com/",
+      "note": "本文は途中(「導が受けられ…」)から始まる抜粋で、主催クラブ名はページの題名から。対象の「大人」は項目の直前に並ぶ区分表示。毎週の定例活動で年・具体日付は本文にない"
+    }
+  ]
 }

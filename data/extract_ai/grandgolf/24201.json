@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004418.html",
+      "title": "津市スポーツ協会|津市公式ウェブサイト-Official Website of Tsu City",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -85,6 +92,18 @@
       "evidence": "バレーボール、バドミントン、ユニカール、グラウンドゴルフ、ペタンク、シャフルボード など",
       "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
       "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンドゴルフ(津市スポーツ協会加盟の競技団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "津市スポーツ協会事務局",
+      "contact_phone": "059-273-5522",
+      "note": "津市スポーツ協会に加盟する42種目の競技団体の一覧に掲載。個別の団体名・活動場所は記載なし",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004418.html",
+      "confidence": "low"
     }
   ],
   "unsure": [

@@ -50,6 +50,20 @@
       "relevant": false,
       "skip_reason": "競技種目の列挙のみ(会場・日付は大会一覧表にあり、行は一覧表に集約)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/kourei/index.html",
+      "title": "高齢福祉(イベント・講座)|稲城市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/sports/index.html",
+      "title": "スポーツ(イベント・講座)|稲城市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -148,6 +162,46 @@
       "evidence": "(グラウンドゴルフ) 稲城長峰ヴェルディフィールド 11/3(月・祝) スポーツ推進課",
       "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ講習会",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "参加者募集!グラウンドゴルフ講習会",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/kourei/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第58回稲城市民スポーツ・レクリエーション大会「グラウンドゴルフ大会」",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【結果公表】第58回稲城市民スポーツ・レクリエーション大会「グラウンドゴルフ大会」",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/sports/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -159,6 +213,14 @@
     {
       "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
       "note": "GGの『11/3(月・祝)』は、同じ表の他の日付(9/6(日)など)は2026年と曜日が合うが、11/3は2026年は火曜で月曜と合わない(2025年は月曜)ため、年を補わず date_start は空にした"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/kourei/index.html",
+      "note": "題名の一覧のみで、開催日・場所・申込方法は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/sports/index.html",
+      "note": "題名の一覧のみで、第58回大会の開催日・年度は本文に無い(2025年4月以降か不明のため日付不明)"
     }
   ]
 }

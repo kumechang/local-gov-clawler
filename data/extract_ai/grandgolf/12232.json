@@ -22,6 +22,27 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出備品の一覧のみ"
+    },
+    {
+      "pdf_url": "https://www.city.shiroi.chiba.jp/manabu/sports/s02/1421729880895.html",
+      "title": "総合型地域スポーツクラブ/白井市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.shiroi.chiba.jp/manabu/koen/kouenkyoka/1551835636401.html",
+      "title": "公園内行為届出書について/白井市",
+      "relevant": false,
+      "skip_reason": "都市公園の届出手続きの一般案内で、届出例に一言触れているだけ(特定の施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shiroi.chiba.jp/manabu/koen/kouenkyoka/1551835550963.html",
+      "title": "都市公園内行為許可申請について/白井市",
+      "relevant": false,
+      "skip_reason": "都市公園の許可申請の一般案内で、届出例に一言触れているだけ(特定の施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -48,6 +69,31 @@
       "note": "会場は抜粋に無い"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "ONスポーツクラブ (ONSC)",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会 生涯学習課 スポーツ振興係",
+      "contact_phone": "047-401-8953",
+      "evidence": "ソフトボール・グラウンドゴルフ・太極拳",
+      "note": "総合型地域スポーツクラブ(複数種目)。活動種目の表の1行にグラウンドゴルフがある。各クラブのプログラムは電話または各クラブのホームページで確認とのこと",
+      "pdf_url": "https://www.city.shiroi.chiba.jp/manabu/sports/s02/1421729880895.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "しろいスポーツヴィレッジ (SSV)",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会 生涯学習課 スポーツ振興係",
+      "contact_phone": "047-401-8953",
+      "evidence": "しろいスポーツヴィレッジ (SSV) | 筋トレ&ストレッチ・卓球・硬式テニス ソフトテニス・バドミントン グラウンドゴルフ",
+      "note": "総合型地域スポーツクラブ(複数種目)。活動種目の表の1行にグラウンドゴルフがある",
+      "pdf_url": "https://www.city.shiroi.chiba.jp/manabu/sports/s02/1421729880895.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

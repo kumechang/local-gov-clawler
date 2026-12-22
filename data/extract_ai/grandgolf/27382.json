@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kanan.osaka.jp/kanko_bunka_sports/sports/2/3157.html",
+      "title": "河南町体育協会/河南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kanan.osaka.jp/kanko_bunka_sports/sports/1/8480.html",
+      "title": "令和8年度第50回河南町総合スポーツ大会開催のお知らせ/河南町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -82,6 +96,10 @@
     {
       "pdf_url": "https://www.town.kanan.osaka.jp/material/files/group/20/2026akitaikaiyoukou.pdf",
       "note": "グラウンド・ゴルフの部は連盟の担当者名・電話が個人の連絡先のため省略。ぷくぷくドームの電話は市外局番が本文にない"
+    },
+    {
+      "pdf_url": "https://www.town.kanan.osaka.jp/kanko_bunka_sports/sports/1/8480.html",
+      "note": "グラウンド・ゴルフの会場は本文に書かれておらず(各種目の会場は実施要項PDFを参照とのみ)、確定できないため空にした"
     }
   ]
 }

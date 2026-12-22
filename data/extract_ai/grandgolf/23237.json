@@ -1,0 +1,29 @@
+{
+  "municipality_code": "23237",
+  "municipality_name": "あま市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ama.aichi.jp/shisetsu/1004201/1004584/1004209.html",
+      "title": "施設案内 森グラウンド|あま市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "森グラウンド",
+      "address": "あま市森二丁目6番地4",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ課(甚目寺総合体育館)",
+      "inquiry_phone": "052-443-8151",
+      "usage_note": "利用時間 午前7時から午後7時まで。使用料 1,860円(全面) 930円(半面)(1区分)。あま市公共施設予約システムにて予約。クラブ登録団体(あま市在住・在勤・在学者10名以上必要)に限る",
+      "gg_evidence": "少年野球 2面\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.ama.aichi.jp/shisetsu/1004201/1004584/1004209.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

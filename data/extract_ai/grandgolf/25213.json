@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003356.html",
+      "title": "ふれあい運動公園|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004195/1004218.html",
+      "title": "ふれあい運動公園|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,6 +35,18 @@
       "gg_evidence": "布引グラウンドゴルフ場(8ホール)",
       "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003331.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "ふれあい運動公園(グラウンドゴルフ場)",
+      "address": "東近江市栗見新田町1224番地",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ部スポーツ課",
+      "inquiry_phone": "0748-24-5674",
+      "usage_note": "利用時間 通年 午前9時~午後4時。休園日 毎週月曜日ほか。市外の方が利用される場合は施設使用料が2.0倍(パターゴルフは除く)。グラウンドゴルフ場 16,180平方メートル",
+      "gg_evidence": "ソフトボール場、サッカーグラウンドをはじめとして、家族で楽しめるパターゴルフ場やグラウンドゴルフ場があります。",
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003356.html",
+      "confidence": "high",
+      "note": "携帯番号のため電話は省略"
     }
   ],
   "events": [],

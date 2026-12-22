@@ -1,0 +1,52 @@
+{
+  "municipality_code": "14204",
+  "municipality_name": "鎌倉市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/2024sportsrec-2.html",
+      "title": "鎌倉市/かまくらスポーツレクリエーションフェア2024を開催しました",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/2023suporekufea.html",
+      "title": "鎌倉市/かまくらスポーツレクリエーションフェア2023を開催しました",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/2026sporec-1.html",
+      "title": "鎌倉市/かまくらスポーツレクリエーションフェア2026を開催しました",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "かまくらスポーツレクリエーションフェア2026 室内グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年(2026年)11月15日(日曜日)",
+      "date_start": "2026-11-15",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "鎌倉武道館",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化観光部スポーツ課スポーツ担当",
+      "contact_phone": "0467-43-3419",
+      "evidence": "室内グラウンド・ゴルフ(午前)",
+      "pdf_url": "https://www.city.kamakura.kanagawa.jp/sports/2026sporec-1.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

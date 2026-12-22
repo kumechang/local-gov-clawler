@@ -29,10 +29,73 @@
       "relevant": false,
       "skip_reason": "更新日2021年(過去の資料)",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386765054136.html",
+      "title": "スポーツクラブ21ささはら/伊丹市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386762640242.html",
+      "title": "スポーツクラブ21はなさと/伊丹市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386758157018.html",
+      "title": "スポーツクラブ21おぎの/伊丹市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386761819190.html",
+      "title": "スポーツクラブ21天神川/伊丹市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386758477436.html",
+      "title": "スポーツクラブ21すずはら/伊丹市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386764536351.html",
+      "title": "スポーツクラブ21有岡/伊丹市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グランドゴルフ大会(スポーツクラブ21有岡)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "スポーツクラブ21有岡",
+      "target": "一般会員",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局生涯学習部スポーツ振興課",
+      "contact_phone": "072-784-8088",
+      "evidence": "一般会員対象に、グランドゴルフ大会、",
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386764536351.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "グラウンドゴルフクラブ",
@@ -77,6 +140,28 @@
       "evidence": "9 SC21グランドゴルフ 〇 グラウンドゴルフ 第1・3土9~12",
       "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "スポーツクラブ21すずはら(グラウンドゴルフ・ニュースポーツ)",
+      "org_kind": "クラブ",
+      "activity_place": "運動場",
+      "activity_schedule": "(土・日) 9:00~12:00",
+      "contact_dept": "教育委員会事務局生涯学習部スポーツ振興課",
+      "contact_phone": "072-784-8088",
+      "evidence": "スポーツクラブ21すずはら | グラウンドゴルフ ニュースポーツ | 運動場 | (土・日) 9:00~12:00",
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386758477436.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "つくし会(グラウンドゴルフ)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "(土曜) 9:00~12:00 (第2日曜) 13:00~15:00 (第4日曜) 9:00~12:00",
+      "contact_dept": "教育委員会事務局生涯学習部スポーツ振興課",
+      "contact_phone": "072-784-8088",
+      "evidence": "つくし会 | グラウンドゴルフ | (土曜) 9:00~12:00 (第2日曜) 13:00~15:00 (第4日曜) 9:00~12:00",
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386758477436.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [
@@ -87,6 +172,22 @@
     {
       "pdf_url": "https://www.city.itami.lg.jp/material/files/group/60/tou.pdf",
       "note": "「ニュースポーツ(スポンジボールテニス・グラウンドゴルフ) 土9:30~11:30」は複数種目の団体のため行にしなかった。末尾の「2 つくし会 〇 / 1グラウンドゴルフ」は表が崩れて対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386765054136.html",
+      "note": "団体一覧の表で、グラウンドゴルフの行に場所の列が無く(上の行の「運動場」が続くのかもしれない)、場所が確定できないため空にした"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386762640242.html",
+      "note": "花里グラウンドゴルフの行に場所の列が無く、場所が確定できないため空にした。曜日・時間も「(月・木・土) 16:00~18:00 9:00~11:00」とあり曜日と時間の対応が確定できないため原文のまま"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386761819190.html",
+      "note": "グラウンドゴルフの行に場所の列が無く、場所が確定できないため空にした"
+    },
+    {
+      "pdf_url": "https://www.city.itami.lg.jp/SOSIKI/EDSHOGAI/EDSPORTS/sportsdantai/ITAMI_SPROTS_CLUB_21/ITAMI_SC21_LIST/1386758477436.html",
+      "note": "つくし会のグラウンドゴルフの行に場所の列が無く、場所が確定できないため空にした"
     }
   ]
 }

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "22211",
+  "municipality_name": "磐田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.iwata.shizuoka.jp/shisetsu_guide/koen_shisetsu/kouen/1003388.html",
+      "title": "施設ガイド 中央公園|磐田市公式ウェブサイト 施設ガイド 中央公園 (ちゅうおうこうえん)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "中央公園",
+      "address": "磐田市見付(中央町)5912-1",
+      "phone": "",
+      "inquiry_dept": "建設部 都市整備課 公園・みどりのまちグループ",
+      "inquiry_phone": "0538-37-4806",
+      "usage_note": "駐車場有り。多目的グラウンド1面",
+      "gg_evidence": "多目的グラウンド1面(ゲートボール、グラウンドゴルフ、ミニサッカーなど)",
+      "pdf_url": "https://www.city.iwata.shizuoka.jp/shisetsu_guide/koen_shisetsu/kouen/1003388.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

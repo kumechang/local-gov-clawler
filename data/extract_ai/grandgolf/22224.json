@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/hasuikekouen.html",
+      "title": "菊川市/蓮池公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -139,6 +146,17 @@
       "gg_evidence": "河川防災ステーション多目的広場 | 多目的 | グラウンドゴルフ、ゲートボール、ほか",
       "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/kouen.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "蓮池公園",
+      "address": "静岡県菊川市大石1番地",
+      "phone": "",
+      "inquiry_dept": "小菊荘(グラウンド利用の手続き)",
+      "inquiry_phone": "0537-73-2460",
+      "usage_note": "多目的広場。夜間照明施設完備の市営のグラウンドに隣接。グラウンド利用の手続きは小菊荘へ直接お問い合わせ",
+      "gg_evidence": "主な競技\n野球、ソフトボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kikugawa.shizuoka.jp/shakaikyouiku/hasuikekouen.html",
+      "confidence": "high"
     }
   ],
   "events": [],

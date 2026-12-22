@@ -1,0 +1,36 @@
+{
+  "municipality_code": "43424",
+  "municipality_name": "小国町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kumamoto-oguni.lg.jp/kurashinojyoho/kurashi_shisetsu/20235",
+      "title": "林間広場 / 小国町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-oguni.lg.jp/kantankensaku/kantan_shisetsu/20235",
+      "title": "林間広場 / 小国町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "林間広場(運動広場)",
+      "address": "熊本県阿蘇郡小国町宮原2677番地8",
+      "phone": "",
+      "inquiry_dept": "小国町役場 教育委員会事務局 社会教育係",
+      "inquiry_phone": "0967-46-3317",
+      "usage_note": "運動広場の利用時間 午前8時30分から午後10時まで。使用料 1時間当り 1/8面100円・1/4面200円・1/2面400円・全面800円。夜間照明(野球,ソフトボール等)1面につき500円。町外者は倍額。午後7時から夜間照明料金が発生。同じ内容の別URLあり",
+      "gg_evidence": "ホッケー2面、野球2面、ソフトボール4面、グランドゴルフ、ゲートボール",
+      "pdf_url": "https://www.town.kumamoto-oguni.lg.jp/kurashinojyoho/kurashi_shisetsu/20235",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.yoshioka-taikyo.jp/event/index.html",
+      "title": "スポーツ大会|吉岡町スポーツ協会",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.yoshioka-taikyo.jp/school/index.html",
+      "title": "スポーツ教室|吉岡町スポーツ協会",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [

@@ -50,6 +50,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画の概要版。文字が崩れ、グラウンドゴルフができる施設を確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.takasago.lg.jp/soshikikarasagasu/sportssuishinka/1/11790.html",
+      "title": "スポーツ教室・イベント・大会・団体・施設一覧/高砂市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -67,7 +74,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ(高砂市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "協働部 スポーツ推進課",
+      "contact_phone": "079-443-9136",
+      "evidence": "ハンドボール、グラウンドゴルフ、合気道",
+      "pdf_url": "https://www.city.takasago.lg.jp/soshikikarasagasu/sportssuishinka/1/11790.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.takasago.lg.jp/material/files/group/20/sc21.pdf",

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "31364",
+  "municipality_name": "三朝町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.misasa.tottori.jp/315/319/446/332/1734/2130.html",
+      "title": "多目的スポーツ広場 | 鳥取県三朝町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的スポーツ広場",
+      "address": "",
+      "phone": "0858-43-3510",
+      "inquiry_dept": "三朝町教育委員会事務局 文化・スポーツ室",
+      "inquiry_phone": "0858-43-3510",
+      "usage_note": "面積16,800m2、照明施設なし、駐車場約35台。使用料(1時間あたり) 町民 全面200円・半面100円、町外者 全面800円・半面400円",
+      "gg_evidence": "●できる種目 | グラウンドゴルフ・サッカー・ペタンクなど",
+      "pdf_url": "http://www.town.misasa.tottori.jp/315/319/446/332/1734/2130.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

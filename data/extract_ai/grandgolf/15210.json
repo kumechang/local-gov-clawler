@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/sports_undo/kakusyukyosshitsu/2106.html",
+      "title": "十日町市スポーツ推進委員「出前指導講座」/十日町市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -24,7 +31,33 @@
       "note": "広場の個別名は抜粋に無い"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "十日町市スポーツ推進委員「出前指導講座」",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "十日町市スポーツ推進委員会事務局(スポーツ振興課)",
+      "target": "学校・PTA・地域などの団体",
+      "fee": "",
+      "entry": "実施希望日の1ヶ月前までに申込書をファックス、郵送、持参で提出",
+      "deadline": "実施希望日の1ヶ月前まで",
+      "contact_dept": "スポーツ推進委員会事務局(スポーツ振興課)",
+      "contact_phone": "025-756-5013",
+      "evidence": "主な種目は、グラウンドゴルフ・ボッチャ・キンボール です。",
+      "pdf_url": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/sports_undo/kakusyukyosshitsu/2106.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tokamachi.lg.jp/kanko_bunka_sports/sports_undo/kakusyukyosshitsu/2106.html",
+      "note": "出前の随時講座でグラウンドゴルフ専用の教室・団体ではない。日付・会場は申込ごとに決まるため空"
+    }
+  ]
 }

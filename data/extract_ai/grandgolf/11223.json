@@ -8,10 +8,49 @@
       "relevant": false,
       "skip_reason": "会議録",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.warabi.saitama.jp/shogaigakushu/sports/dantai/1002220.html",
+      "title": "スポーツ・レクリエーション団体の紹介|蕨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.warabi.saitama.jp/shisei/soshiki/shisetsu/sports/1003624.html",
+      "title": "施設案内 塚越公園内野球場|蕨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "塚越公園内野球場(多目的グラウンド)",
+      "address": "蕨市塚越3-19",
+      "phone": "",
+      "inquiry_dept": "生涯学習スポーツ課",
+      "inquiry_phone": "048-433-7730",
+      "usage_note": "使用料 市内登録団体1,030円(2時間)・市外登録団体1,540円(2時間)、夜間照明1時間1,150円。利用期間1月4日~12月28日。蕨市公共スポーツ施設予約システムで事前登録が必要。野球の試合・練習は不可",
+      "gg_evidence": "利用例:ソフトボール、グラウンドゴルフ、キックベース等",
+      "pdf_url": "https://www.city.warabi.saitama.jp/shisei/soshiki/shisetsu/sports/1003624.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "蕨市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "蕨市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.warabi.saitama.jp/shogaigakushu/sports/dantai/1002220.html",
+      "confidence": "high",
+      "note": "蕨市レクリエーション協会の団体"
+    }
+  ],
   "unsure": []
 }

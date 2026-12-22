@@ -8,15 +8,68 @@
       "relevant": false,
       "skip_reason": "令和3年6月更新のスポーツ紹介ページ。体育施設の個人開放日に指導員がいるとあるが、施設名・日時は無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011397/1016245/1002614.html",
+      "title": "体育施設の個人開放|国分寺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/shisetsu/sport/yakyuu/1004202.html",
+      "title": "けやき運動場(人工芝)|国分寺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011437/1020534/1020535.html",
+      "title": "国分寺市スポーツ協会|国分寺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "市民けやき運動場(けやき運動場(人工芝))",
+      "address": "小平市上水本町6-22-2",
+      "phone": "042-326-2211(市民スポーツセンター)",
+      "inquiry_dept": "市民部 スポーツ課 スポーツ振興担当",
+      "inquiry_phone": "042-325-0145",
+      "usage_note": "個人開放(グラウンドゴルフ)は毎週金曜日 午前9時から午前11時(1月と2月は午後1時から午後3時)。「一般開放」「個人開放」「臨時開放」の使用料は全て無料。団体貸切は1コマ(2時間)2,000円で市内在住・在勤・在学の10名以上の団体のみ。熱中症警戒アラート発令時は個人開放中止(体育施設の個人開放ページ)。",
+      "gg_evidence": "(注釈)ターゲットバードゴルフ、グラウンドゴルフなど、その他の競技でもご利用いただけます。",
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/shisetsu/sport/yakyuu/1004202.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ連盟",
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011437/1020534/1020535.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011397/1016245/1025879/1025880.html",
       "note": "「体育施設個人開放日(関連情報参照)には指導員もいる」とあるが、どの施設・いつかは本文に無く(関連情報ページは別資料)、行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/shisetsu/sport/yakyuu/1004202.html",
+      "note": "所在地が本文では『小平市上水本町6-22-2』と書かれている(国分寺市の施設ページなので本文のまま記録。要確認)"
+    },
+    {
+      "pdf_url": "https://www.city.kokubunji.tokyo.jp/culture-sports-tourism/sports/1011437/1020534/1020535.html",
+      "note": "グラウンドゴルフ連盟は加盟団体名の列挙のみで、活動場所・連絡先は本文に無い。ページの問い合わせ先は市のスポーツ課で団体のものではないため記録していない"
     }
   ]
 }

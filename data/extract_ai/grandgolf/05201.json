@@ -70,6 +70,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006402.html",
+      "title": "施設案内 八橋多目的グラウンド|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1010318.html",
+      "title": "施設案内 北野田公園アリーナ|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006419.html",
+      "title": "施設案内 工藤興業アリーナ(雄和南体育館)|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006418.html",
+      "title": "施設案内 伊藤工業アリーナ(雄和体育館)|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -140,6 +168,50 @@
       "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/449/gaido.pdf",
       "confidence": "medium",
       "note": "英語版(2018年7月版)。段組みが崩れており、Sakigake Yabase Field(野球場)ではなく Multipurpose Ground の項目と読んだ(『nanshiki baseball・softball・throwing sports』の説明が Multipurpose Ground の説明文と一致するため)。所在地・電話は見出しとの対応が確定できないため空"
+    },
+    {
+      "facility_name": "八橋多目的グラウンド",
+      "address": "秋田市八橋運動公園1-10",
+      "phone": "018-823-1472(八橋運動公園陸上競技場内)",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 4月1日から11月30日まで。利用時間 6時から21時30分。ナイターは団体登録者に限りシステムで予約可。日中分の予約は陸上競技場窓口",
+      "gg_evidence": "軟式野球、ソフトボール、陸上競技(投てき)練習、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006402.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北野田公園アリーナ",
+      "address": "〒019-2625 河辺北野田高屋字小高37-1",
+      "phone": "018-881-1950",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 1月4日から12月28日まで。利用時間 9時から21時まで。靴底の平坦な運動靴以外(スパイクやヒール付等)の使用は禁止",
+      "gg_evidence": "硬式テニス、ソフトテニス、グラウンドゴルフ、その他",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1010318.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "工藤興業アリーナ(雄和南体育館)",
+      "address": "〒010-1342 秋田市雄和神ヶ村字陳笠259番地",
+      "phone": "018-887-2318",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 1月4日から12月28日まで。利用時間 9時から21時まで。グラウンドゴルフで利用する場合は室内用のボールおよび保護シートが必要。利用申込等には団体登録が必要",
+      "gg_evidence": "グラウンドゴルフで利用する場合は、室内用のボールおよび保護シートが必要です。",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006419.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "伊藤工業アリーナ(雄和体育館)",
+      "address": "〒010-1223 秋田市雄和妙法字上大部95番地1",
+      "phone": "018-886-2844",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 1月4日から12月28日まで。利用時間 9時から21時まで。グラウンドゴルフで利用する場合は室内用のボールおよび保護シートが必要。利用申込等には団体登録が必要",
+      "gg_evidence": "グラウンドゴルフで利用する場合は、室内用のボールおよび保護シートが必要です。",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006418.html",
+      "confidence": "high"
     }
   ],
   "events": [],

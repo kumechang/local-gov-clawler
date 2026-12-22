@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "補助金案内だが施設一覧表にGG場の所在地・電話あり",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kouho/event/2026/kibaimonso/11.html",
+      "title": "きばいもんそ運動教室|鹿児島県日置市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -103,5 +110,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kouho/event/2026/kibaimonso/11.html",
+      "note": "きばいもんそ運動教室がグラウンドゴルフの教室かどうかは本文から確定できないため、イベント行にしていない。会場の吹上浜公園グラウンドゴルフ場のみ施設の行にした。"
+    }
+  ]
 }

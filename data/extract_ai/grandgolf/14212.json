@@ -78,6 +78,27 @@
       "relevant": false,
       "skip_reason": "計画の施策。GG施設の新設検討の一般記述",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/3/47019.html",
+      "title": "スポーツ施設利用申請書/厚木市",
+      "relevant": false,
+      "skip_reason": "申請書の案内で、施設の種別名にグラウンドゴルフ場が出るだけ(個別の施設が分からない)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/10/3/43837.html",
+      "title": "厚木青少年広場/厚木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/10/1/43819.html",
+      "title": "厚木野球場/厚木市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -125,6 +146,28 @@
       "usage_note": "",
       "gg_evidence": "グラウンド・ゴルフ教室 | ツユキ及川球技場",
       "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/4/36268.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "厚木青少年広場",
+      "address": "厚木市厚木2348",
+      "phone": "046-225-2533",
+      "inquiry_dept": "産業文化スポーツ部 スポーツ魅力創造課 スポーツ施設係",
+      "inquiry_phone": "046-225-2530",
+      "usage_note": "開場時間 8時から18時(4月から9月)、9時から17時(10月から3月)。貸出は2時間単位。定休日 年末年始(12月29日から1月3日)。料金 無料。公共施設予約システムからお申し込み。電話は厚木野球場・テニスコート管理事務所。",
+      "gg_evidence": "貸出備品\nターゲットバードゴルフ\nグラウンドゴルフなど",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/10/3/43837.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "厚木野球場",
+      "address": "厚木市厚木2348",
+      "phone": "046-225-2533",
+      "inquiry_dept": "産業文化スポーツ部 スポーツ魅力創造課 スポーツ施設係",
+      "inquiry_phone": "046-225-2530",
+      "usage_note": "料金 2時間につき1,400円(2時間単位の貸出)。開場時間 8時から18時(4月から9月)、9時から17時(10月から3月)。定休日 年末年始(12月29日から1月3日)。公共施設予約システムからお申し込み。",
+      "gg_evidence": "グラウンド・ゴルフでも利用可能です。",
+      "pdf_url": "https://www.city.atsugi.kanagawa.jp/bunka_sports/sports/10/1/43819.html",
       "confidence": "high"
     }
   ],

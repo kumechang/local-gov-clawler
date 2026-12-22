@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010365/1010373.html",
+      "title": "個人で参加できるスポーツ教室|東京都北区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010385/1010387/1010388.html",
+      "title": "北ノ台スポーツ多目的広場|東京都北区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -42,7 +56,33 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ(指定管理者の自主事業)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "赤羽スポーツの森公園競技場・浮間舟渡庭球場・中央公園運動場",
+      "organizer": "指定管理者",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "地域振興部 スポーツ推進課 スポーツ支援係",
+      "contact_phone": "03-5390-1135",
+      "evidence": "自主事業:グラウンドゴルフ、卓球、麻雀、カラオケサロン、テニスなど",
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010365/1010373.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kita.lg.jp/culture-tourism-sports/sports/1010365/1010373.html",
+      "note": "グラウンドゴルフの自主事業の実施日・時間・場所の個別施設は本文に無い(3施設の見出しの下にまとめて記載)。日付不明"
+    }
+  ]
 }

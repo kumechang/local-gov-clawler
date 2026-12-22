@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.meiwa.gunma.jp/life/kurashi_tetsuzuki/shisetsu/7/4630.html",
+      "title": "おおざぬき公園(通称:ふれあいパーク)/群馬県明和町|公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,6 +28,17 @@
       "gg_evidence": "第43回協会杯グラウンドゴルフ大会 会 員 ふるさとの広場",
       "pdf_url": "https://www.town.meiwa.gunma.jp/material/files/group/13/HP_R8taiikugyouji.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "おおざぬき公園(通称:ふれあいパーク)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市建設課 都市開発係",
+      "inquiry_phone": "0276-84-3111",
+      "usage_note": "パークゴルフとグラウンドゴルフで利用の優先日を設けている",
+      "gg_evidence": "パークゴルフ兼グランドゴルフ場",
+      "pdf_url": "https://www.town.meiwa.gunma.jp/life/kurashi_tetsuzuki/shisetsu/7/4630.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -190,6 +208,10 @@
     {
       "pdf_url": "https://www.town.meiwa.gunma.jp/material/files/group/13/HP_R8taiikugyouji.pdf",
       "note": "計画表の月の見出し(4月・5月…)が表の外に離れて並び、各行の月が確定できない。日と曜日だけ書かれた行は date_start を空にした(曜日だけでは月が複数考えられる)。第64回グラウンドゴルフ交流大会・第44回協会杯グラウンドゴルフ大会は日の記載も本文に見当たらない。年度は表題の令和8年度(2026年度)。"
+    },
+    {
+      "pdf_url": "https://www.town.meiwa.gunma.jp/life/kurashi_tetsuzuki/shisetsu/7/4630.html",
+      "note": "利用優先日の表が崩れていて、グラウンドゴルフ利用優先日の曜日(●がどの曜日か)が確定できない。そのため usage_note には曜日を書いていない"
     }
   ]
 }

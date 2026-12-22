@@ -28,6 +28,13 @@
       "title": "第37回市民レクスポ祭チラシ",
       "relevant": true,
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2027&month=1&day=23",
+      "title": "イベントカレンダー | 静岡県富士宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -104,6 +111,26 @@
       "evidence": "・グラウンド・ゴルフ",
       "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/8529/tirashi.pdf",
       "confidence": "low"
+    },
+    {
+      "event_name": "みんなでグラウンド・ゴルフ",
+      "event_kind": "その他",
+      "date_text": "2027年1月23日(土曜日) 10時 ~ 2027年1月23日(土曜日) 12時",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "みんなでグラウンド・ゴルフ 2027年1月23日(土曜日) 10時 ~ 2027年1月23日(土曜日) 12時",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2027&month=1&day=23",
+      "confidence": "high"
     }
   ],
   "organizations": [],

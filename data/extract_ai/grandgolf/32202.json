@@ -36,6 +36,34 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "レクリエーション機器の貸出一覧"
+    },
+    {
+      "pdf_url": "https://fureaigym-kanagi.jp",
+      "title": "ふれあいジム・かなぎ -金城総合運動公園・今福スポーツ広場-",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://fureaigym-kanagi.jp/square/",
+      "title": "多目的広場 - ふれあいジム・かなぎ -金城総合運動公園・今福スポーツ広場-",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1408405465939/index.html",
+      "title": "浜田市弥栄運動広場施設|浜田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1408405465939/index_k.html",
+      "title": "浜田市弥栄運動広場施設|浜田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -71,6 +99,28 @@
       "gg_evidence": "面積 10,700m2 野球 両翼90m中堅120m ソフトボール グラウンド・ゴルフ",
       "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1610955203431/index.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "ふれあいジム・かなぎ(金城総合運動公園・今福スポーツ広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設案内に総合体育館・多目的広場・多目的コート・今福スポーツ広場。どの施設でできるかはこのページでは確定できない",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://fureaigym-kanagi.jp",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "浜田市弥栄運動広場施設",
+      "address": "浜田市弥栄町長安本郷223番地1",
+      "phone": "0855-48-2121",
+      "inquiry_dept": "浜田市教育委員会弥栄分室",
+      "inquiry_phone": "0855-48-2121",
+      "usage_note": "利用時間 8:30~17:00。定休日 日曜日、年末年始(12/29~1/3)",
+      "gg_evidence": "利用可能なスポーツジャンル | ゲートボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1408405465939/index.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -94,6 +144,26 @@
       "pdf_url": "https://www.city.hamada.shimane.jp/www/contents/1001000002124/simple/kaisaiitirann.pdf",
       "confidence": "medium",
       "note": "競技別開催一覧。年は書かれていない。10月24日が土曜日になる2026年とした"
+    },
+    {
+      "event_name": "かなぎアスレチックきんた杯 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "今福スポーツ広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "かなぎアスレチックきんた杯 グラウンドゴルフ大会 開催日程",
+      "pdf_url": "https://fureaigym-kanagi.jp",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -109,6 +179,10 @@
     {
       "pdf_url": "https://fureaigym-kanagi.jp/imahuku/",
       "note": "お知らせ『2025.03.25 かなぎアスレチックきんた杯 グラウンドゴルフ大会 開催日程』は見出しのみで、大会の日付・会場が本文にないためイベント行にしない(2025.03.25は掲載日)"
+    },
+    {
+      "pdf_url": "https://fureaigym-kanagi.jp",
+      "note": "お知らせ(2025.03.25)の見出しのみで、きんた杯の開催日は本文にない。会場の「今福スポーツ広場」はお知らせの分類表示としての記載で、大会会場と確定はできない(medium)"
     }
   ]
 }

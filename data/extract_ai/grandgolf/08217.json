@@ -29,9 +29,42 @@
       "relevant": true,
       "skip_reason": "同内容(1行目のURLと重複)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/hula.html",
+      "title": "取手市/市民所属団体がフラダンス全国大会で優勝しました",
+      "relevant": false,
+      "skip_reason": "フラダンスの記事。グラウンドゴルフは「スポーツ」のお知らせ目次の見出しに出るだけ",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/sports/bunkakatsudo/shogaigakushu/sportsoshirase/fes2026.html",
+      "title": "取手市/取手市スポーツ協会「スポーツフェスティバル」",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフは「スポーツ」のお知らせ目次の見出しに出るだけ(抜粋に詳細なし)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.city.toride.ibaraki.jp/life-long-fujishiro/shisetsu/sports/huzisupogaiyou.html",
+      "title": "取手市/藤代スポーツセンター施設紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "藤代スポーツセンター ピクニック広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0297-82-7200",
+      "usage_note": "ピクニック広場 14,000平方メートル",
+      "gg_evidence": "(グランドゴルフ、ターゲットバードゴルフ等に使用できます)",
+      "pdf_url": "http://www.city.toride.ibaraki.jp/life-long-fujishiro/shisetsu/sports/huzisupogaiyou.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第27回取手市民グラウンドゴルフ大会",

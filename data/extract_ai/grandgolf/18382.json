@@ -1,0 +1,29 @@
+{
+  "municipality_code": "18382",
+  "municipality_name": "池田町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.ikeda.fukui.jp/shisetsu/taiiku/p002489.html",
+      "title": "野尻グラウンド | 福井県池田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "野尻グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局",
+      "inquiry_phone": "0778-44-8006",
+      "usage_note": "利用時間 午前8時~午後10時。ナイター設備あり。ご使用の際は、教育委員会までご連絡ください。",
+      "gg_evidence": "ゲートボール、グラウンドゴルフ等でご利用できます。(ナイター設備あり)",
+      "pdf_url": "http://www.town.ikeda.fukui.jp/shisetsu/taiiku/p002489.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

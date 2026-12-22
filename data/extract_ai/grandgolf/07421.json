@@ -1,0 +1,34 @@
+{
+  "municipality_code": "07421",
+  "municipality_name": "会津坂下町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.aizubange.fukushima.jp/soshiki/30/83.html",
+      "title": "会津坂下町スポーツ協会加盟団体 - 会津坂下町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(会津坂下町スポーツ協会加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "13 | グラウンド・ゴルフ",
+      "pdf_url": "https://www.town.aizubange.fukushima.jp/soshiki/30/83.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.aizubange.fukushima.jp/soshiki/30/83.html",
+      "note": "加盟団体の表の1行で、団体の正式名称は本文になく「団体名」列に「グラウンド・ゴルフ」とだけある。会長・理事は個人名のため省略"
+    }
+  ]
+}

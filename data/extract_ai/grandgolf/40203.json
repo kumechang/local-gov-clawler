@@ -14,6 +14,34 @@
       "title": "久留米市土づくり広場位置図 (87キロバイト)",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/2015-0422-1527-553.html",
+      "title": "久留米市:公園多目的グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4090softball/2015-0422-1446-553.html",
+      "title": "久留米市:北野筑後川グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/2015-0422-1541-553.html",
+      "title": "久留米市:山本運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/2015-0422-1557-553.html",
+      "title": "久留米市:東部運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -27,6 +55,50 @@
       "gg_evidence": "ソフトボール、少年野球、少年 天建寺橋 サッカー、グラウンドゴルフなど",
       "pdf_url": "https://www.city.kurume.fukuoka.jp/1090sangyou/2070nourin/3140taiken/files/tsuchidukurihiroba2.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "西部防災公園",
+      "address": "久留米市大善寺町",
+      "phone": "",
+      "inquiry_dept": "荘島体育館(予約等問い合わせ先 スポーツ利用の場合)",
+      "inquiry_phone": "0942-33-3003",
+      "usage_note": "調整会議(毎月1日 午前8時30分)で予約。通常のスポーツに使用する場合は無料(各グラウンド 7時〜20時)",
+      "gg_evidence": "西部防災公園 | 久留米市大善寺町 | 少年野球、少年サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/2015-0422-1527-553.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北野筑後川グラウンド",
+      "address": "久留米市北野町大城299-4",
+      "phone": "",
+      "inquiry_dept": "北野武道場(予約・問合せ先)",
+      "inquiry_phone": "0942-78-7797",
+      "usage_note": "上流側が多目的グラウンド。開館時間 7時〜17時(11月〜2月)、6時〜19時(3月〜10月)、利用料 無料、休館日 12月28日〜1月4日",
+      "gg_evidence": "多目的グラウンド(グラウンド・ゴルフ等)",
+      "pdf_url": "http://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4090softball/2015-0422-1446-553.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "山本運動広場",
+      "address": "久留米市山本町豊田1337",
+      "phone": "",
+      "inquiry_dept": "荘島体育館(予約・問合せ先)",
+      "inquiry_phone": "0942-33-3003",
+      "usage_note": "駐車場31台。開館時間 9時〜17時(11月〜2月)、9時〜19時(3月〜10月)、使用料 無料、休場日 12月28日〜1月4日",
+      "gg_evidence": "運動広場(軟式野球:少年、サッカー:少年8人制、グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/2015-0422-1541-553.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東部運動公園(芝生広場)",
+      "address": "久留米市田主丸町中尾1270",
+      "phone": "",
+      "inquiry_dept": "田主丸カル・スポクラブ(指定管理者)",
+      "inquiry_phone": "0943-73-3060",
+      "usage_note": "芝生広場の利用料金は無料。開館時間 9時から17時まで(11月から2月まで)、9時から19時まで(3月から10月まで)、休場日 12月28日から1月4日まで",
+      "gg_evidence": "芝生広場(グラウンドゴルフ)",
+      "pdf_url": "https://www.city.kurume.fukuoka.jp/1060manabi/2040sports/3010shisetsu/4100ground/2015-0422-1557-553.html",
+      "confidence": "high"
     }
   ],
   "events": [

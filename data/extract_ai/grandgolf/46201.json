@@ -8,6 +8,62 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/shimatiduku/shisetsu/kanko/440005.html",
+      "title": "かんまちあ(上町ふれあい広場)|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/023_40001_232.html",
+      "title": "多目的広場|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/023_40001_120.html",
+      "title": "ファミリー広場|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/051_50026_361.html",
+      "title": "多目的広場|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/054_50019_315.html",
+      "title": "補助グラウンド|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/044_50025_325.html",
+      "title": "多目的競技場|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/40063.html",
+      "title": "玉里中央公園|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/044.html",
+      "title": "郡山総合運動場|鹿児島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +78,72 @@
       "pdf_url": "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/044_50025_329.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "かんまちあ(上町ふれあい広場)",
+      "address": "鹿児島市浜町2番20号",
+      "phone": "099-225-4141",
+      "inquiry_dept": "かんまちあ管理事務所",
+      "inquiry_phone": "099-225-4141",
+      "usage_note": "開業時間 午前8時30分から午後9時まで。休業日 12月29日から1月3日まで。利用料金 屋根付きイベント広場 その他の場合 1時間につき1,800円、屋外イベント広場 その他の場合 1時間につき全面1,430円、半面710円",
+      "gg_evidence": "イベントやフットサル、グラウンドゴルフなどに利用できる人工芝の屋根付きイベント広場と",
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/toshikeikaku/shimatiduku/shisetsu/kanko/440005.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "多目的広場(かごしま健康の森公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グランドゴルフの大会等各種イベントの開催にも利用される芝生広場です。",
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/023_40001_232.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ファミリー広場(かごしま健康の森公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グランドゴルフの大会等各種イベントの開催にも利用される芝生広場です。",
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/023_40001_120.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "補助グラウンド(あいハウジンググラウンド松元(松元平野岡運動場))",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "体育館事務所で受付をすませてから利用。予約は使用日の前月同日から電話で受け付け",
+      "gg_evidence": "全面芝のグラウンドで、ゲートボールやグラウンドゴルフ、その他レクリエーションなどに利用できます。",
+      "pdf_url": "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/054_50019_315.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "多目的競技場(郡山総合運動場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "予約は使用日の前月同日から電話で受け付け",
+      "gg_evidence": "グラウンドゴルフ、ゲートボール場としても利用できます。",
+      "pdf_url": "https://www.city.kagoshima.lg.jp/sports/shisetsu/kanko/044_50025_325.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "玉里中央公園",
+      "address": "鹿児島市玉里団地一丁目79番",
+      "phone": "099-229-6985",
+      "inquiry_dept": "公園緑化課",
+      "inquiry_phone": "099-216-1366",
+      "usage_note": "利用料金 広場:無料。休業日 特にありません。駐車場 無し",
+      "gg_evidence": "広場ではグランドゴルフや小学生以下のソフトボール・サッカーの練習ができます。",
+      "pdf_url": "https://www.city.kagoshima.lg.jp/kensetu/kensetukanri/kouenryokuka/shisetsu/kanko/40063.html",
+      "confidence": "high"
     }
   ],
   "events": [],

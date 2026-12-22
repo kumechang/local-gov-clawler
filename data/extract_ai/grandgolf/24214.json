@@ -1,0 +1,29 @@
+{
+  "municipality_code": "24214",
+  "municipality_name": "いなべ市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.inabe.mie.jp/shisetsu/sportsshisetsu/sportsshisetsu/1002767.html",
+      "title": "施設案内 大安スポーツ公園運動場|いなべ市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大安スポーツ公園運動場",
+      "address": "いなべ市大安町大井田2704",
+      "phone": "0594-78-3510",
+      "inquiry_dept": "教育委員会 生涯学習課",
+      "inquiry_phone": "0594-86-7846",
+      "usage_note": "利用時間 午前9時から午後6時(鍵の返却時間を含む)。冬季は日没により利用時間内でも使用できない場合あり。休館日 12月28日から1月5日、その他(施設修繕・点検期間)。多目的運動場(夜間照明設備使用できません)。共用駐車場97台。電話0594-78-3510は大安スポーツ公園体育館(お問合先)",
+      "gg_evidence": "(サッカー、ソフトボール、グランドゴルフ利用可)",
+      "pdf_url": "https://www.city.inabe.mie.jp/shisetsu/sportsshisetsu/sportsshisetsu/1002767.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

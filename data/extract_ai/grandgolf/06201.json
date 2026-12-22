@@ -85,6 +85,13 @@
       "relevant": false,
       "skip_reason": "健康ポイント事業の説明(2023年)。施設は既出の施設行で扱う",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.yamagatasi-taikyou.jp/shisetsu-index.html",
+      "title": "公益財団法人山形市スポーツ協会 管理施設のご紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -187,6 +194,10 @@
     {
       "pdf_url": "https://www.city.yamagata-yamagata.lg.jp/shisetsu/bunkasports/sports/1007199/index.html",
       "note": "南石関グラウンド・ゴルフ場は名称のみで所在地・料金・問い合わせ先が本文に無い"
+    },
+    {
+      "pdf_url": "https://www.yamagatasi-taikyou.jp/shisetsu-index.html",
+      "note": "管理施設の一覧にグラウンド・ゴルフ場の名前があるだけで、所在地・料金などは本文にない。「2020年7月現在」の注記があり、情報が古い可能性がある"
     }
   ]
 }

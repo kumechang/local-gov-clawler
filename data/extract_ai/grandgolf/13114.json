@@ -43,6 +43,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "申請様式(利用目的のチェック欄)"
+    },
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.html",
+      "title": "中野区立公園多目的運動場の団体利用について | 中野区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -122,6 +129,10 @@
     {
       "pdf_url": "https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.files/riyouannnai.pdf",
       "note": "多目的運動場の団体登録の『利用可能種目』にグラウンドゴルフがあるが、対象の運動場名(平和の森公園を除く多目的運動場)の一覧が抜粋に無く施設名を確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.html",
+      "note": "「団体利用できる種目」にグラウンドゴルフがあるが、4つの多目的運動場(白鷺せせらぎ・本五ふれあい・南台いちょう・平和の森)のうちどこで可能かは本文から確定できない(南台いちょうはサッカー・フットサル用コート、平和の森は指定管理者でルールが異なる)。そのため施設の行は一覧全体の名称にした"
     }
   ]
 }

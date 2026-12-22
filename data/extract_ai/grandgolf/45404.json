@@ -1,0 +1,29 @@
+{
+  "municipality_code": "45404",
+  "municipality_name": "木城町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kijo.lg.jp/sosikikarasagasu/kyouikuiinkai_kyouikuka/sport/1801.html",
+      "title": "木城町スポーツ協会/木城町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "木城町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "山塚運動広場",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会(教育課)",
+      "contact_phone": "0983-32-2369",
+      "evidence": "木城町グラウンド・ゴルフ協会 | グラウンド・ゴルフ | 山塚運動広場",
+      "pdf_url": "https://www.town.kijo.lg.jp/sosikikarasagasu/kyouikuiinkai_kyouikuka/sport/1801.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

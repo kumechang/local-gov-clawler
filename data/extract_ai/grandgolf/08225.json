@@ -8,10 +8,39 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画の写真キャプションにグラウンドゴルフ体験会とあるのみで、日時・会場が無い"
+    },
+    {
+      "pdf_url": "https://www.city.hitachiomiya.lg.jp/kurashi_gyousei/kankou_bunka/sports/page012200.html",
+      "title": "【ひたまる25】クラブ祭08”を開催します | 常陸大宮市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "クラブ祭08”",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年12月19日(土曜日)",
+      "date_start": "2026-12-19",
+      "date_end": "2026-12-19",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "旧大場小学校(小野451)",
+      "organizer": "スポーツクラブひたまる25",
+      "target": "一般、親子",
+      "fee": "500円(保険料込み。当日徴収)",
+      "entry": "スポーツクラブひたまる25事務局へ電話。氏名、住所、日中の連絡先、参加したい種目を申し出る",
+      "deadline": "",
+      "contact_dept": "文化スポーツ課 スポーツ振興G",
+      "contact_phone": "0295-52-1111",
+      "evidence": "9時00分〜12時00分 グラウンドゴルフ",
+      "note": "グラウンドゴルフは午前の部 9:00-12:00。事務局の電話は携帯番号のため省略",
+      "pdf_url": "https://www.city.hitachiomiya.lg.jp/kurashi_gyousei/kankou_bunka/sports/page012200.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

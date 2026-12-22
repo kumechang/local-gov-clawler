@@ -1,0 +1,47 @@
+{
+  "municipality_code": "03303",
+  "municipality_name": "岩手町",
+  "documents": [
+    {
+      "pdf_url": "https://town.iwate.iwate.jp/town/accessmap/tamokuteki/?v=cat-accessmap&w=culture-map&x=culture-map",
+      "title": "多目的グラウンド | 【岩手町】公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://town.iwate.iwate.jp/town/accessmap/sogoguraundo/?v=cat-accessmap&w=culture-map&x=culture-map",
+      "title": "総合グラウンド | 【岩手町】公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的グラウンド",
+      "address": "岩手県岩手郡岩手町子抱第4地割12",
+      "phone": "0195-62-4835",
+      "inquiry_dept": "(一財)岩手町体育協会",
+      "inquiry_phone": "0195-62-4835",
+      "usage_note": "高麗芝の天然芝広場。広場三区画あり。開館時間 午前9時00分~日没まで。休館日 月曜日(月曜日が祝日の場合は、その翌日) 及び12月29日から翌年の1月3日までの期間。使用申込みは利用日の前月から電話で受付。使用料(一面/1時間あたり) 一般 団体400円・個人100円、高校生以下 団体200円・個人50円",
+      "gg_evidence": "利用種目 | グランドゴルフ、ニュースポーツなど",
+      "pdf_url": "https://town.iwate.iwate.jp/town/accessmap/tamokuteki/?v=cat-accessmap&w=culture-map&x=culture-map",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "総合グラウンド",
+      "address": "岩手県岩手郡岩手町子抱第5地割143",
+      "phone": "0195-62-4835",
+      "inquiry_dept": "(一財)岩手町体育協会",
+      "inquiry_phone": "0195-62-4835",
+      "usage_note": "人工芝フィールド。開館時間 午前9時00分から日没まで。休館日 月曜日(月曜日が祝日の場合は、その翌日) 及び12月29日から翌年の1月3日までの期間。使用料(1時間当たり) 一般 全面3,360円・半面1,680円・個人利用100円",
+      "gg_evidence": "利用種目 | 陸上競技、ホッケー、サッカー、ゲートボール、グラウンドゴルフ、ジョギング、軽運動など",
+      "pdf_url": "https://town.iwate.iwate.jp/town/accessmap/sogoguraundo/?v=cat-accessmap&w=culture-map&x=culture-map",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -29,9 +29,100 @@
       "relevant": false,
       "skip_reason": "野球場の要求水準書(同内容の別版)。計画内の一言のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/kwg_recreation.html",
+      "title": "川口運動公園レクリエーション施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/tr-park.html",
+      "title": "寺泊海浜公園多目的広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/yosimizu-undo.html",
+      "title": "吉水運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/goumoto-u.html",
+      "title": "郷本地区運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/mishima-yakyuu.html",
+      "title": "三島野球場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "川口運動公園レクリエーション施設(多目的芝生広場)",
+      "address": "〒949-7503 川口中山1451番地",
+      "phone": "0258-89-4171",
+      "inquiry_dept": "川口運動公園 管理事務所",
+      "inquiry_phone": "0258-89-4171",
+      "usage_note": "開館期間 4月1日から11月30日、午前9時~午後5時(積雪等により閉鎖あり)。多目的芝生広場 専用使用(1時間当たり)平日700円・土日祝日1,000円、個人使用(1人1日当たり)500円。利用方法は施設に問合せ。",
+      "gg_evidence": "多目的芝生広場では、パークゴルフやグラウンドゴルフもお楽しみいただけます。",
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/kwg_recreation.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "寺泊海浜公園多目的広場",
+      "address": "〒940-2502 長岡市寺泊坂井町9771番地1",
+      "phone": "0258-84-7535",
+      "inquiry_dept": "寺泊海浜公園管理棟",
+      "inquiry_phone": "0258-84-7535",
+      "usage_note": "開場時間 午前9時~午後9時30分(12月29日から翌年1月3日まで閉園)。人工芝サッカーコート1面。令和8年5月1日より管理棟オープンに伴い利用方法が変わる。使用料は1時間につき全面1,000円(照明なし・一般)など区分あり。",
+      "gg_evidence": "グラウンドゴルフポールポスト(2セット)",
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/tr-park.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "吉水運動広場",
+      "address": "〒940-0116 長岡市上樫出3033番地",
+      "phone": "0258-52-5571",
+      "inquiry_dept": "栃尾体育館",
+      "inquiry_phone": "0258-52-5571",
+      "usage_note": "開館時間 日の出から午後9時30分まで。冬期使用不可。夜間のみナイター使用料 30分につき1,100円。使用日前までに申請書を提出。",
+      "gg_evidence": "野球やグラウンドゴルフ、ゲートボールなど、様々な屋外スポーツに利用されている広場です。",
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/yosimizu-undo.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "郷本地区運動広場",
+      "address": "〒940-2528 長岡市寺泊郷本361番地",
+      "phone": "",
+      "inquiry_dept": "寺泊支所地域振興・市民生活課",
+      "inquiry_phone": "0258-75-3111",
+      "usage_note": "使用料 無料。供用期間 通年、開場時間 (4月~10月)午前5時~午後6時、(11月~3月)午前7時~午後5時。使用する日の3か月前の月の1日から前日までに使用申込書を提出。",
+      "gg_evidence": "グラウンドゴルフなどで地区民に親しまれている施設です。",
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/goumoto-u.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "三島野球場",
+      "address": "〒940-2313 長岡市蓮花寺260番地1",
+      "phone": "",
+      "inquiry_dept": "三島体育センター",
+      "inquiry_phone": "0258-42-2756",
+      "usage_note": "開場時間 午前8時30分~午後10時。使用料 1時間1,100円(ナイター設備は休止中)。利用日の2か月前の属する月の初日から受付(公共施設予約システムは2日)。硬球使用不可。",
+      "gg_evidence": "西山丘陵の麓にある野球場で、野球・ソフトボール・グランドゴルフなどができます。",
+      "pdf_url": "https://www.city.nagaoka.niigata.jp/shisetsu/sports/mishima-yakyuu.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

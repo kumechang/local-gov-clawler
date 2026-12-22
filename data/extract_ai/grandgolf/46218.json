@@ -22,6 +22,76 @@
       "relevant": true,
       "skip_reason": "溝辺グラウンドゴルフ場の使用料(施設行に集約)",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/111.html",
+      "title": "鹿児島県霧島市|松木野口地区ふれあい広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/shisetsu/kosodate-koen/120.html",
+      "title": "鹿児島県霧島市|溝辺上床公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city-kirishima.jp/bunka/sports-fes/sports-fes2026.html",
+      "title": "鹿児島県霧島市|きりしまスポーツまつり2026を開催します!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/bunka/sports-fes/sports-fes2026.html",
+      "title": "鹿児島県霧島市|きりしまスポーツまつり2026を開催します!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/kyoiku/sport/shisetsu/annai.html",
+      "title": "鹿児島県霧島市|スポーツ施設使用許可申請書等",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/109.html",
+      "title": "鹿児島県霧島市|中央公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/108.html",
+      "title": "鹿児島県霧島市|東公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/uenodanhirayamatukawaki.html",
+      "title": "鹿児島県霧島市|国分上之段・国分平山・国分塚脇地区コミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/110.html",
+      "title": "鹿児島県霧島市|西地区コミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/115.html",
+      "title": "鹿児島県霧島市|郡山地区コミュニティ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -47,9 +117,119 @@
       "gg_evidence": "日本グラウンドゴルフ協会認定コース全16ホール",
       "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/shisetsu/sports/049.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "松木野口地区ふれあい広場",
+      "address": "霧島市国分松木町41-5",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "駐車場 20台",
+      "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/111.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "溝辺上床公園",
+      "address": "霧島市溝辺町麓3391",
+      "phone": "0995-58-2451",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "その他 | 【施設】 体育館、運動場、庭球場、グラウンドゴルフ場、野外ステージ、弓道場、多目的交流施設",
+      "pdf_url": "https://www.city-kirishima.jp/hoken-taiiku/shisetsu/kosodate-koen/120.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中央公園",
+      "address": "霧島市国分中央5-842-1",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "駐車場 30台",
+      "gg_evidence": "憩いの場・ふれあいの場として、またゲートボール・グラウンドゴルフ場として、ご利用いただけます。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/109.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "東公園",
+      "address": "霧島市国分中央4-3078",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "駐車場 16台",
+      "gg_evidence": "ゲートボールやグラウンドゴルフが利用できる芝広場と児童広場があります。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/108.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "国分上之段・国分平山・国分塚脇地区コミュニティ広場",
+      "address": "霧島市国分下井4294",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "ナイター施設あり、駐車場 20台",
+      "gg_evidence": "またゲートボール、グラウンドゴルフ場、野球場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/uenodanhirayamatukawaki.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "西地区コミュニティ広場",
+      "address": "霧島市国分福島35-1",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "駐車場 20台",
+      "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/110.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "郡山地区コミュニティ広場",
+      "address": "霧島市国分郡田1211",
+      "phone": "0995-64-0921",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "駐車場 16台",
+      "gg_evidence": "またゲートボールやグラウンドゴルフ場として利用されています。",
+      "pdf_url": "https://www.city-kirishima.jp/ken-cho/shisetsu/kosodate-koen/115.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
-  "organizations": [],
+  "events": [
+    {
+      "event_name": "きりしまスポーツまつり2026 グラウンド・ゴルフ体験",
+      "event_kind": "体験会",
+      "date_text": "2026年11月3日(火曜・祝日)9時~15時",
+      "date_start": "2026-11-03",
+      "date_end": "2026-11-03",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "桷志田多目的屋内運動場",
+      "organizer": "市スポーツ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民環境部スポーツ・文化振興課スポーツ・文化グループ",
+      "contact_phone": "0995-64-0710",
+      "evidence": "グラウンド・ゴルフ協会 | グラウンド・ゴルフ体験",
+      "pdf_url": "https://www.city-kirishima.jp/bunka/sports-fes/sports-fes2026.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会 | グラウンド・ゴルフ体験",
+      "pdf_url": "https://www.city-kirishima.jp/bunka/sports-fes/sports-fes2026.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

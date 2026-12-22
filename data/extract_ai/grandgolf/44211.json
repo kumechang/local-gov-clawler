@@ -36,6 +36,13 @@
       "relevant": false,
       "skip_reason": "スポーツ施設整備計画。推進方策の中の言及",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "http://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/24399/13798.html",
+      "title": "宇佐市のスポーツ団体及びスポーツ施設PR動画/宇佐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -64,7 +71,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "宇佐市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "宇佐市グラウンド・ゴルフ協会",
+      "pdf_url": "http://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/24399/13798.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.usa.oita.jp/material/files/group/66/15004.pdf",
@@ -73,6 +92,10 @@
     {
       "pdf_url": "https://www.city.usa.oita.jp/material/files/group/66/15004.pdf",
       "note": "計画書で作成年が本文から確定できない(利用データは平成25年度)。はちまんの郷宇佐の行も古い可能性"
+    },
+    {
+      "pdf_url": "http://www.city.usa.oita.jp/sougo/soshiki/13/shinko/1/24399/13798.html",
+      "note": "PR動画の団体名の一覧に名前があるのみで、活動場所・日時・連絡先は書かれていない(ページ更新は2021年)"
     }
   ]
 }

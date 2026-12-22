@@ -28,6 +28,13 @@
       "title": "令和7年度第77回県民スポーツ大会 競技種目・日程・会場一覧 [PDFファイル/138KB]",
       "relevant": true,
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.taku.lg.jp/map/board-of-education/map20.html",
+      "title": "東部ふれあい運動広場 - 多久市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -52,6 +59,17 @@
       "gg_evidence": "20 グラウンド・ゴルフ 一般男女混成 〇 大和中央公園自由広場 佐賀市",
       "pdf_url": "https://www.city.taku.lg.jp/uploaded/life/34964_897539_misc.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "東部ふれあい運動広場",
+      "address": "多久市東多久町大字別府5232番地1",
+      "phone": "0952-75-8022",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 8時30分から21時30分まで(料金表の見出しは使用時間8時30分~日没)。定期休日 12月29日から1月3日。使用料(令和6年4月1日改定)一般 市内者160円・市外者320円(単位は本文に記載なし)。申請は多久市公共施設予約システムまたは書面で(一財)多久市スポーツ協会へ",
+      "gg_evidence": "施設内容 | グランドゴルフ場、自由広場、あずまや、トイレ",
+      "pdf_url": "https://www.city.taku.lg.jp/map/board-of-education/map20.html",
+      "confidence": "high"
     }
   ],
   "events": [

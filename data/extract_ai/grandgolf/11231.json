@@ -134,6 +134,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/facilities/facilities_list/sports/koen/3848.html",
+      "title": "上日出谷原新田広場利用のお知らせ/桶川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/facilities/facilities_list/sports/koen/3847.html",
+      "title": "ことぶき広場利用のお知らせ/桶川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/facilities/facilities_list/sports/sonota/3854.html",
+      "title": "『桶川市新小針領家グラウンド』について/桶川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/shiminkatsudo/sports/supo-tusisetunadonoriyou/3930.html",
+      "title": "『桶川市新小針領家グラウンド』について/桶川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -148,6 +176,28 @@
       "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/sportskyokai_70kinenshi.pdf",
       "confidence": "medium",
       "note": "グラウンドゴルフの専用設備の記述はなく、加盟団体の利用の記述"
+    },
+    {
+      "facility_name": "上日出谷原新田広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "市街地整備課 公園係",
+      "inquiry_phone": "048-788-4951",
+      "usage_note": "団体利用は事前申請が必要。団体利用できる時間は午前8時30分から午後1時まで(一般開放は午後7時まで)。受付は市役所市街地整備課",
+      "gg_evidence": "グラウンドゴルフなどの団体利用も可能です。",
+      "pdf_url": "https://www.city.okegawa.lg.jp/facilities/facilities_list/sports/koen/3848.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ことぶき広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "市街地整備課 公園係",
+      "inquiry_phone": "048-788-4951",
+      "usage_note": "団体利用は事前申請が必要。団体利用できる時間は午前8時30分から午後1時まで(一般開放は午後7時まで)。受付は市役所市街地整備課",
+      "gg_evidence": "グラウンドゴルフやイベントなどの団体利用も可能です。",
+      "pdf_url": "https://www.city.okegawa.lg.jp/facilities/facilities_list/sports/koen/3847.html",
+      "confidence": "high"
     }
   ],
   "events": [

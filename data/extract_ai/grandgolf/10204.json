@@ -106,6 +106,34 @@
       "relevant": false,
       "skip_reason": "計画の案内ページ。施設名の一覧のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/kokuminsports/22006.html",
+      "title": "国民スポーツ大会とは/伊勢崎市",
+      "relevant": false,
+      "skip_reason": "国スポの競技一覧にグラウンド・ゴルフ(公開競技)が並ぶだけで、開催年・会場・日程の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/kanko_bunka_sports/sports/sportsshisetsu_yagaikatsudoshisetsu/16638.html",
+      "title": "多目的広場・スケートボード場・ターゲットバードゴルフ場/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/17591.html",
+      "title": "多目的広場・スケートボード場・ターゲットバードゴルフ場/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/sisetukanri/shisetsu/2612.html",
+      "title": "多目的広場・スケートボード場・ターゲットバードゴルフ場/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -307,6 +335,10 @@
     {
       "pdf_url": "https://www.city.isesaki.lg.jp/material/files/group/34/azuma_new.pdf",
       "note": "表が崩れていて『利用種目は少年野球・グランドゴルフ』がどの施設(三室西公園運動場かあずま総合運動場か)の行か確定できないため行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/kokuminsports/22006.html",
+      "note": "グラウンド・ゴルフが国スポの公開競技に挙がっているが、このページには開催年・会場・日程がないため行にしない"
     }
   ]
 }

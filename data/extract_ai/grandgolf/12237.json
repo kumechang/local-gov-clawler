@@ -1,0 +1,29 @@
+{
+  "municipality_code": "12237",
+  "municipality_name": "山武市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sammu.lg.jp/kyouiku/sports-shisetsu/shisetsu-sammu-kouen/page001816.html",
+      "title": "さんぶの森ふれあい公園 多目的広場 | 山武市教育委員会 | 山武市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "さんぶの森ふれあい公園 多目的広場",
+      "address": "山武市埴谷1884番地41",
+      "phone": "0475-80-9100",
+      "inquiry_dept": "さんぶの森公園管理課 さんぶの森公園管理係",
+      "inquiry_phone": "0475-80-9100",
+      "usage_note": "使用可能時間帯 午前9時から午後5時まで(12月29日から翌年1月3日は使用不可)。1時間あたりの使用料: 市民または市内に勤務する者880円(高校生以下440円)、それ以外の者1,760円、営利目的・入場料徴収の場合2,640円。ご予約は1時間ごとの区切り。駐車場176台",
+      "gg_evidence": "サッカー・グラウンドゴルフなどに利用できる多目的運動場です。",
+      "pdf_url": "https://www.city.sammu.lg.jp/kyouiku/sports-shisetsu/shisetsu-sammu-kouen/page001816.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

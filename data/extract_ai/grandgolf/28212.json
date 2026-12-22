@@ -1,0 +1,80 @@
+{
+  "municipality_code": "28212",
+  "municipality_name": "赤穂市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ako.lg.jp/edu/sports/74th_syumokubetsu_result.html",
+      "title": "赤穂市/第75回赤穂市民総合体育祭(種目別競技大会)結果",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.ako.lg.jp/kensetsu/kouen/shisetsu/bunka/kaihinminato.html",
+      "title": "赤穂市/赤穂元禄スポーツセンター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ako.lg.jp/kensetsu/kouen/shisetsu/bunka/kaihin.html",
+      "title": "赤穂市/赤穂の天塩海浜スポーツセンター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "赤穂元禄スポーツセンター",
+      "address": "赤穂市御崎1783-1",
+      "phone": "0791-56-5137",
+      "inquiry_dept": "建設部公園街路課公園街路係",
+      "inquiry_phone": "0791-43-6828",
+      "usage_note": "施設概要:全体面積30,455平方メートル、多目的グラウンド25,847平方メートル(真砂土グラウンド)、駐車場88台。施設予約等はホームページ参照",
+      "gg_evidence": "グラウンドゴルフ、軟式野球などを楽しめる施設です。",
+      "pdf_url": "https://www.city.ako.lg.jp/kensetsu/kouen/shisetsu/bunka/kaihinminato.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "赤穂の天塩海浜スポーツセンター",
+      "address": "赤穂市海浜町141番地",
+      "phone": "0791-56-5137",
+      "inquiry_dept": "建設部公園街路課公園街路係",
+      "inquiry_phone": "0791-43-6828",
+      "usage_note": "施設概要:全体面積35,787平方メートル、人工芝多目的グラウンド13,110平方メートル、一般用サッカーコート1面、フットサルコート3面、真砂土多目的グラウンド5,360平方メートル、駐車場150台。施設予約等はホームページ参照",
+      "gg_evidence": "サッカー、フットサル、グラウンドゴルフなど多目的にスポーツを行える施設です。",
+      "pdf_url": "https://www.city.ako.lg.jp/kensetsu/kouen/shisetsu/bunka/kaihin.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第75回赤穂市民総合体育祭 グラウンド・ゴルフ協会主管大会",
+      "event_kind": "大会",
+      "date_text": "6月14日(日曜日)",
+      "date_start": "2026-06-14",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "6月14日(日曜日) | グラウンド・ゴルフ協会 | 結果(PDF:20KB)",
+      "pdf_url": "https://www.city.ako.lg.jp/edu/sports/74th_syumokubetsu_result.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ako.lg.jp/edu/sports/74th_syumokubetsu_result.html",
+      "note": "本文に年の記載が無い。曜日(6月14日が日曜日)が2026年に合うため2026-06-14としたが、年は推定。会場も本文に無い"
+    }
+  ]
+}

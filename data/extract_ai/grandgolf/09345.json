@@ -1,0 +1,29 @@
+{
+  "municipality_code": "09345",
+  "municipality_name": "芳賀町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.tochigi-haga.lg.jp/shisetsu/sport-kouen_index.html",
+      "title": "芳賀町/スポーツ・公園施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "総合運動公園(運動場)",
+      "address": "芳賀町大字祖母井1631-1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設内容: 野球場(夜間照明)、弓道場、トラック、遊具、グラウンドゴルフ場。ページ更新日は2015年3月26日",
+      "gg_evidence": "総合運動公園(運動場 ) | 芳賀町大字祖母井1631-1 | 野球場(夜間照明)、弓道場、トラック、遊具、グラウンドゴルフ場",
+      "pdf_url": "https://www.town.tochigi-haga.lg.jp/shisetsu/sport-kouen_index.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

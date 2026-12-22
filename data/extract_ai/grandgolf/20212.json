@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.omachi.nagano.jp/shisei/shisetsu/sports/wqrxhzgwha5m6m3yd55lvz5r",
+      "title": "運動公園 多目的芝生広場 | 大町市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "運動公園 多目的芝生広場",
+      "address": "大町市常盤5638-44",
+      "phone": "0261-22-8855",
+      "inquiry_dept": "教育委員会スポーツ推進係",
+      "inquiry_phone": "0261-22-8855",
+      "usage_note": "開場期間 5月1日〜10月31日。開場時間 午前5時〜午後6時。休場日 11月〜4月末まで。予約は大町市公共施設予約システム(事前に利用者登録が必要)または総合体育館窓口。",
+      "gg_evidence": "施設の概要 | 天然芝 ・グラウンド・ゴルフ ・ゲートボール",
+      "pdf_url": "https://www.city.omachi.nagano.jp/shisei/shisetsu/sports/wqrxhzgwha5m6m3yd55lvz5r",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第8回さつき杯グラウンドゴルフ大会",

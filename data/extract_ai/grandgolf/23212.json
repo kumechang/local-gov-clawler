@@ -50,6 +50,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/asiakouenkisei.html",
+      "title": "安城市/アジア競技大会開催に伴う総合運動公園内の規制について(規制解除しました)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -346,6 +353,10 @@
     {
       "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/2022/documents/12gatsugyojiyotei.pdf",
       "note": "1/6の「後期協会杯(12/16の予備日)」・12/24の「JA…グラウンド・ゴルフ中央大会(12/4の予備日)」・1/27の「月例会(1/13の予備日)」は予備日の記載のため、元の開催日の行にまとめた。12/23「碧信杯か月例会(10/21か12/9の予備日)」と12/6「郵友…大会(11/23の予備日)」は、元の日が過ぎた予備日の枠で、実際に開催されたかは不明。施設の正式名(総合運動公園内か)は表題以外に記載がなく、施設の行は名称のみ"
+    },
+    {
+      "pdf_url": "https://www.city.anjo.aichi.jp/tanoshimu/sports/asiakouenkisei.html",
+      "note": "ページ本文はアジア競技大会に伴う総合運動公園内の規制の案内で、グラウンドゴルフ場は『スポーツ施設について』のリンク一覧に名前が出るだけ。所在地・利用条件は本文から分からず、規制対象に含まれるかも確定できない"
     }
   ]
 }

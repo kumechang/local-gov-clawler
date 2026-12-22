@@ -1,0 +1,29 @@
+{
+  "municipality_code": "11232",
+  "municipality_name": "久喜市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006641.html",
+      "title": "ふれあい広場|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "ふれあい広場",
+      "address": "久喜市菖蒲町三箇2834番地",
+      "phone": "0480-87-2616",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "使用料無料。利用期間1月1日から12月31日、4月1日から9月30日は午前6時から午後6時(他の期間は午前8時から午後5時)。菖蒲温水プール窓口で申請、または公共施設予約サービスで予約",
+      "gg_evidence": "グラウンドゴルフ場",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006641.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -22,6 +22,13 @@
       "relevant": false,
       "skip_reason": "GGの会場地は府中市で多摩市の行事ではない(多摩市はスポーツウエルネス吹矢)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kurashi/kouen/midori/1002543.html",
+      "title": "多摩市アダプト制度の参加団体一覧(公園緑地課)|多摩市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -399,7 +406,19 @@
       "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グランドゴルフ会 スワニーズ",
+      "org_kind": "同好会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "35 | グランドゴルフ会 スワニーズ | 諏訪第2公園 | 公園内美化清掃",
+      "pdf_url": "https://www.city.tama.lg.jp/kurashi/kouen/midori/1002543.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.tama.lg.jp/_res/projects/default_project/_page_/001/018/228/97gou.pdf",
@@ -412,6 +431,10 @@
     {
       "pdf_url": "https://www.city.tama.lg.jp/kenkofukushi/1008238/sports/joho/kyoshitsu/1003884.html",
       "note": "定例開催の15回は同じ事業(旧豊ヶ丘中学校跡地)。『開催概要』の開催日は11/12~1/14の5回のみ。開催時間は各行に入れず施設行の利用メモに記載"
+    },
+    {
+      "pdf_url": "https://www.city.tama.lg.jp/kurashi/kouen/midori/1002543.html",
+      "note": "表の『活動箇所』(諏訪第2公園)・『活動内容』(公園内美化清掃)はアダプト制度での公園清掃の場所と内容で、グラウンドゴルフの活動場所とは確定できないため activity_place は空にした。団体の連絡先も本文に無い"
     }
   ]
 }

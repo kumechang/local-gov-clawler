@@ -43,6 +43,13 @@
       "relevant": false,
       "doc_kind": "年間予定",
       "skip_reason": "令和5年度(2023年度)の過去資料(GG大会2件: 第7回青森県グラウンド・ゴルフ交歓むつ大会=しもきた克雪ドーム、第5回むつ市長杯グラウンド・ゴルフ交歓大会=大畑あさひな丘陸上競技場)"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/event/2023-0911-1157-43.html",
+      "title": "(令和5年度)むつ市民体育大会|観光・文化・スポーツ|むつ市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [

@@ -1,0 +1,38 @@
+{
+  "municipality_code": "28217",
+  "municipality_name": "川西市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/fukushi_kaigo/syougai/1001038/1001047.html",
+      "title": "障がい者スポーツ教室|川西市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "障がい者スポーツ教室(障がい者テニス・グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "身体障がい 1~6級",
+      "fee": "",
+      "entry": "申請書(所定の様式が障害福祉課にあります)、障害者手帳。申請先は市役所1階 福祉部 障害福祉課",
+      "deadline": "",
+      "contact_dept": "福祉部 障害福祉課",
+      "contact_phone": "072-740-1178",
+      "evidence": "身体障がい | 1~6級 | 障がい者テニス・グラウンドゴルフ",
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/fukushi_kaigo/syougai/1001038/1001047.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

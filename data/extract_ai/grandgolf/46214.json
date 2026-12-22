@@ -29,6 +29,76 @@
       "relevant": false,
       "skip_reason": "同上(httpの重複URL)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/shisetsu/koen/nennkanngyouji.html",
+      "title": "鹿児島県垂水市/令和8年度社会体育施設年間行事予定一覧",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフはメニューの項目名(別ページへのリンク)にあるだけで、このページの内容ではない",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/shisetsu/koen/nennkanngyouji.html",
+      "title": "鹿児島県垂水市/令和8年度社会体育施設年間行事予定一覧",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフはメニューの項目名(別ページへのリンク)にあるだけで、このページの内容ではない",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/nenkann.html",
+      "title": "鹿児島県垂水市/令和7年度社会体育施設「年間行事調整会」の開催",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフはメニューの項目名(別ページへのリンク)にあるだけで、このページの内容ではない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/nenkann.html",
+      "title": "鹿児島県垂水市/令和7年度社会体育施設「年間行事調整会」の開催",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフはメニューの項目名(別ページへのリンク)にあるだけで、このページの内容ではない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/hisho/kurashi/kosodate/undoukouen_sisetu/index.html",
+      "title": "鹿児島県垂水市/社会体育施設情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/hisho/kurashi/kosodate/undoukouen_sisetu/index.html",
+      "title": "鹿児島県垂水市/社会体育施設情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/shisetsu/kyoiku-bunka-sports/06.html",
+      "title": "鹿児島県垂水市/旧協和中学校屋外運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/shisetsu/kyoiku-bunka-sports/06.html",
+      "title": "鹿児島県垂水市/旧協和中学校屋外運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.tarumizu.lg.jp/bunka/shisetsu/kyoiku-bunka-sports/04.html",
+      "title": "鹿児島県垂水市/旧牛根中学校屋外運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/shisetsu/kyoiku-bunka-sports/04.html",
+      "title": "鹿児島県垂水市/旧牛根中学校屋外運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -53,6 +123,28 @@
       "usage_note": "令和8年9月18日(金曜日)オープニングセレモニー終了後から利用開始。利用可能時間は8時30分〜日没まで。体育館事務所に使用許可申請書を提出。予約は2か月前から(9月・10月は電話予約のみ)",
       "gg_evidence": "中央地区多目的広場兼グラウンドゴルフ場",
       "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/kurashi/kosodate/undokoen/sisetu/guraunndogoruhujyou.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "旧協和中学校屋外運動場",
+      "address": "垂水市中俣302",
+      "phone": "0994-32-3091",
+      "inquiry_dept": "垂水市教育委員会社会教育課文化スポーツ係",
+      "inquiry_phone": "0994-32-3091",
+      "usage_note": "時間 午前8時30分~午後10時、休館 12月28日~1月3日",
+      "gg_evidence": "グラウンドゴルフやソフトボール等の練習が行われています。",
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/shisetsu/kyoiku-bunka-sports/06.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "旧牛根中学校屋外運動場",
+      "address": "垂水市二川135-1",
+      "phone": "0994-32-3091",
+      "inquiry_dept": "垂水市教育委員会社会教育課文化スポーツ係",
+      "inquiry_phone": "0994-32-3091",
+      "usage_note": "時間 午前8時30分~午後10時、休館 12月28日~1月3日",
+      "gg_evidence": "グラウンドゴルフやゲートボール等の練習が行われています。",
+      "pdf_url": "https://www.city.tarumizu.lg.jp/bunka/shisetsu/kyoiku-bunka-sports/04.html",
       "confidence": "high"
     }
   ],

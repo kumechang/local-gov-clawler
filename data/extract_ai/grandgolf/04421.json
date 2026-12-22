@@ -1,0 +1,29 @@
+{
+  "municipality_code": "04421",
+  "municipality_name": "大和町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/sportsshinko/sisetu/57.html",
+      "title": "大和町総合運動公園/大和町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大和町総合運動公園 多目的広場",
+      "address": "宮城県黒川郡大和町宮床字松倉92番地",
+      "phone": "022-346-2178",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "022-345-7508",
+      "usage_note": "",
+      "gg_evidence": "多目的広場 | 軟式野球(少年)、ソフトボール3面 グラウンドゴルフ等",
+      "pdf_url": "https://www.town.taiwa.miyagi.jp/soshiki/shogaigakushu/sportsshinko/sisetu/57.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

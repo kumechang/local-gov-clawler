@@ -34,6 +34,20 @@
       "title": "多目的広場利用案内(同内容の別URL)",
       "relevant": true,
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hachinohe.aomori.jp/bunka_sports/sports/8435.html",
+      "title": "八戸市スポーツ推進委員・八戸市スポーツ協会加盟団体/八戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hachinohe.aomori.jp/soshikikarasagasu/sportsshinkoka/sports/3998.html",
+      "title": "八戸市スポーツ推進委員・八戸市スポーツ協会加盟団体/八戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -86,7 +100,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "八戸市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課 スポーツ振興グループ",
+      "contact_phone": "0178-43-9159",
+      "evidence": "29 | 八戸市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.hachinohe.aomori.jp/bunka_sports/sports/8435.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.hachinohe.aomori.jp/material/files/group/9/20190925-142012.pdf",

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "46217",
+  "municipality_name": "曽於市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.soo.kagoshima.jp/kankou_event/nyuuyokusyukuhaku/takarabeonsen.html",
+      "title": "財部温泉健康センター|観光・イベント|曽於市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "財部温泉健康センター",
+      "address": "曽於市財部町下財部357-1",
+      "phone": "0986-72-3553",
+      "inquiry_dept": "曽於市役所 保健課",
+      "inquiry_phone": "0986-76-8806",
+      "usage_note": "営業時間 9時~22時 (令和2年10月1日より9時~21時)、休館日 毎月第2月曜日、第4月曜日 (ただし、祝日の場合はこの翌日)",
+      "gg_evidence": "主な施設 | 健康相談室、大広間など 食堂 市特産品コーナー グランドゴルフ、ゲートボール場など",
+      "pdf_url": "https://www.city.soo.kagoshima.jp/kankou_event/nyuuyokusyukuhaku/takarabeonsen.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

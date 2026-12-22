@@ -22,6 +22,27 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画内の一言の言及"
+    },
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/kurashi_tetsuzuki/shisetsuannai/1/4973.html",
+      "title": "マキノ屋内グラウンド/高島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/kanko_bunka_sports/sport/5477.html",
+      "title": "総合型地域スポーツクラブ/高島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/kanko_bunka_sports/event/15917.html",
+      "title": "地域スポーツ振興会のイベントが開催されます!/高島市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -35,14 +56,73 @@
       "gg_evidence": "公益社団法人日本グラウンドゴルフ協会認定コース",
       "pdf_url": "https://shiga-imazu.com/park/facility/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "マキノ屋内グラウンド",
+      "address": "高島市マキノ町蛭口1371番地",
+      "phone": "0740-27-1131 (マキノ公民館)",
+      "inquiry_dept": "マキノ公民館",
+      "inquiry_phone": "0740-27-1131",
+      "usage_note": "開場時間 午前9時~午後10時。休場日 月曜日(祝日を除く)ほか。屋根付き多目的グラウンド 半面につき 1時間あたり 600円(900円) 照明代400円。使用予約はマキノ公民館",
+      "gg_evidence": "(注意)施設形態より使用内容はゲートボール、グラウンドゴルフ等に制限されます。",
+      "pdf_url": "https://www.city.takashima.lg.jp/kurashi_tetsuzuki/shisetsuannai/1/4973.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
-  "organizations": [],
+  "events": [
+    {
+      "event_name": "2026高島地域スポーツカーニバル",
+      "event_kind": "複数競技の大会",
+      "date_text": "開催日:令和8年10月4日(日曜日)午前8時20分から",
+      "date_start": "2026-10-04",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "萩の浜芝特設会場(グラウンド・ゴルフ)",
+      "organizer": "高島地域スポーツ振興会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "高島地域スポーツ振興会(高島公民館内)",
+      "contact_phone": "0740-36-0219",
+      "evidence": "萩の浜芝特設会場(グラウンド・ゴルフ)",
+      "pdf_url": "https://www.city.takashima.lg.jp/kanko_bunka_sports/event/15917.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "Enjoyマキノ",
+      "org_kind": "クラブ",
+      "activity_place": "マキノ土に学ぶ里研修センター ほか",
+      "activity_schedule": "",
+      "contact_dept": "事務局(マキノ土に学ぶ里研修センター内)",
+      "contact_phone": "0740-27-1131",
+      "evidence": "種 目 ビーチボール、グラウンドゴルフ、ソフトテニス、リズム体操、卓球、気功、ウォーキング、ビーチボールリーグ、ヨガ",
+      "pdf_url": "https://www.city.takashima.lg.jp/kanko_bunka_sports/sport/5477.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "一般社団法人 いまづジョイナスクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "今津勤労者体育センター、高島公民館、新旭森林スポーツ公園、 安曇川スポーツセンター、働く女性の家 など",
+      "activity_schedule": "",
+      "contact_dept": "事務局(新旭森林スポーツ公園事務所内)",
+      "contact_phone": "0740-25-3927",
+      "evidence": "種 目 ゴルフ、硬式テニス、健康教室、気功・太極拳、グラウンドゴルフ、 バドミントン、ラージボール卓球、ビーチボール、ボッチャ",
+      "pdf_url": "https://www.city.takashima.lg.jp/kanko_bunka_sports/sport/5477.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.takashima.lg.jp/material/files/group/80/sposuikeikakukaiteiban.pdf",
       "note": "総合型クラブ(いまづジョイナスクラブ・Enjoyマキノ)の活動内容にグラウンドゴルフがあるが活動場所・日が書かれていないため団体行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.takashima.lg.jp/kanko_bunka_sports/event/15917.html",
+      "note": "「萩の浜芝特設会場(グラウンド・ゴルフ)」は高島地域スポーツカーニバルの場所欄の続きの行と読めるが、グラウンド・ゴルフ自体の開始時刻・日付は書かれていない(カーニバルの日付を記載)"
     }
   ]
 }

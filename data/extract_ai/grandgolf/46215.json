@@ -50,6 +50,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/20250808/19887.html",
+      "title": "【募集中】「川内スポーツクラブ01」及び「ひわきYOU遊スポーツクラブ」の会員になって一緒に体を動かそう/薩摩川内市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/1/14423.html",
+      "title": "第3回スポーツフェスタを開催しました/薩摩川内市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -130,9 +144,42 @@
       "evidence": "令和7年5月26日(月曜日)から300枚配布終了まで",
       "pdf_url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/16635.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第3回薩摩川内市スポーツフェスタ(グラウンド・ゴルフ1ホール対決)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月11日(日曜日)",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市総合運動公園",
+      "organizer": "",
+      "target": "自由参加(地域・家族・職場・グループ単位)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "経済シティセールス部 文化スポーツ課 スポーツグループ",
+      "contact_phone": "0996-23-5111",
+      "evidence": "・グラウンド・ゴルフ1ホール対決(32チーム参加)",
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/kanko_bunka_sports/sports/1/14423.html",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "ひわきYOU遊スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "ひわきYOU遊スポーツクラブ事務局",
+      "contact_phone": "",
+      "note": "事務局の電話番号は070で始まる携帯番号のため、個人の連絡先のため省略",
+      "evidence": "種目(サークル):バドミントン、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.satsumasendai.lg.jp/20250808/19887.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.satsumasendai.lg.jp/material/files/group/29/1011_4.pdf",

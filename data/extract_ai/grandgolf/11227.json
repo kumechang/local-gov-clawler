@@ -1,0 +1,30 @@
+{
+  "municipality_code": "11227",
+  "municipality_name": "朝霞市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/sports-dantai.html",
+      "title": "朝霞市スポーツ協会加盟団体 - 朝霞市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "朝霞市グラウンド・ゴルフ連合",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "朝霞市グラウンド・ゴルフ連合",
+      "pdf_url": "https://www.city.asaka.lg.jp/soshiki/41/sports-dantai.html",
+      "confidence": "high",
+      "note": "朝霞市スポーツ協会の加盟団体。個人の連絡先のため省略"
+    }
+  ],
+  "unsure": []
+}

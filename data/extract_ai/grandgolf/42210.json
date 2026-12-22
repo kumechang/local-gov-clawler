@@ -1,0 +1,29 @@
+{
+  "municipality_code": "42210",
+  "municipality_name": "壱岐市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.iki.nagasaki.jp/soshiki/bunkasportssinkou/sport_facility/4203.html",
+      "title": "全天候型多目的施設/壱岐市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "全天候型多目的施設",
+      "address": "壱岐市芦辺町諸吉大石触179番地4",
+      "phone": "0920-45-3693",
+      "inquiry_dept": "全天候型多目的施設(壱岐島開発総合センター内)",
+      "inquiry_phone": "0920-45-3693",
+      "usage_note": "開館時間 午前8時30分~午後9時。休館日 毎週火曜日(但し、火曜日が祝日の場合は翌日)、年末年始(12月29日~1月3日)。利用許可申請書・減免申請書・使用料一覧あり",
+      "gg_evidence": "ゲートボールコート(4面)、グランドゴルフ、各種イベント 他",
+      "pdf_url": "https://www.city.iki.nagasaki.jp/soshiki/bunkasportssinkou/sport_facility/4203.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

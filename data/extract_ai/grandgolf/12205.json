@@ -22,9 +22,42 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "使用料減免の例にグランドゴルフ大会が出るだけ(場所・日時なし)"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100676.html",
+      "title": "【募集終了】館山市社会体育施設のネーミングライツ・パートナー募集について | 館山市役所",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100749.html",
+      "title": "館山市スポーツ少年団交流大会が開催! | 館山市役所",
+      "relevant": false,
+      "skip_reason": "親子グラウンドゴルフ大会は悪天候で室内種目(フリスビー的あて・ボッチャ)に変更され、グラウンドゴルフは行われていない",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100517.html",
+      "title": "第32回市民スポーツ・レクリエーション祭が開催されました! | 館山市役所",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "出野尾多目的広場",
+      "address": "館山市出野尾536番地の1",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部スポーツ課スポーツ施設係",
+      "inquiry_phone": "0470-22-3696",
+      "usage_note": "多目的グラウンド(ティフトン芝)1面。サッカーの場合2面、少年サッカーの場合4面、グラウンドゴルフの場合6面",
+      "gg_evidence": "−グラウンドゴルフの場合6面",
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100676.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "館山市スポーツ少年団親子グラウンドゴルフ大会",
@@ -53,6 +86,10 @@
     {
       "pdf_url": "https://www.city.tateyama.chiba.jp/files/300390607.pdf",
       "note": "館山ファミリースポーツクラブ“わかしお”の定期スポーツ教室にグラウンドゴルフがあるが、曜日・時間・会場(北条中央公園など)の対応が表の崩れで確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tateyama.chiba.jp/sports/page100517.html",
+      "note": "令和4年(2022年)の結果報告に、主管として館山市グラウンドゴルフ協会の記述がある。現在も活動しているかは本文から確定できないため、団体の行にしない"
     }
   ]
 }

@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "同内容(10952.htmlに集約)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsjoho/11686.html",
+      "title": "小野市スポーツ協会/兵庫県小野市行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -111,7 +118,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "小野市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会 教育管理部 スポーツ振興課",
+      "contact_phone": "0794-63-2591",
+      "evidence": "19 | グラウンドゴルフ | 小野市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsjoho/11686.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.ono.hyogo.jp/kanko_sports/sports/sportsshisetsu/12672.html",

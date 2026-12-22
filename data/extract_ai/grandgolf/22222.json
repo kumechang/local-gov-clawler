@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.izu.shizuoka.jp/bunka_sports/3/4113.html",
+      "title": "スポーツイベント/伊豆市 公式ポータルサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年度のグラウンド・ゴルフ大会の結果記事の見出しのみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.izu.shizuoka.jp/soshiki/1013/1/suport-event/index.html",
+      "title": "スポーツイベント/伊豆市 公式ポータルサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年度のグラウンド・ゴルフ大会の結果記事の見出しのみ)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

@@ -29,6 +29,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kazo.lg.jp/iryo_hukushi/sports/2/38521.html",
+      "title": "柏戸スポーツ公園/加須市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kazo.lg.jp/kanko_sports/sports/2/34437.html",
+      "title": "柏戸スポーツ公園/加須市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kazo.lg.jp/iryo_hukushi/sports/2/38527.html",
+      "title": "大利根西部公園/加須市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kazo.lg.jp/kanko_sports/sports/2/34442.html",
+      "title": "大利根西部公園/加須市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -120,6 +148,28 @@
       "usage_note": "多目的広場は1時間 市内無料・市外500円。ナイター照明あり(夜間照明使用料 1時間800円・市外1,600円)。市内の方は利用日の3か月前から予約可。騎西総合体育館窓口またはインターネットで仮予約(本予約は窓口)",
       "gg_evidence": "多目的広場:少年野球(軟式)、ソフトボール、グラウンド・ゴルフ ※ナイター照明あり",
       "pdf_url": "https://www.city.kazo.lg.jp/iryo_hukushi/sports/2/38517.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "柏戸スポーツ公園",
+      "address": "加須市柏戸2019",
+      "phone": "",
+      "inquiry_dept": "北川辺体育館",
+      "inquiry_phone": "0280-62-1590",
+      "usage_note": "利用料金 無料。休館日 12月29日から1月3日まで。グランドゴルフ場1コース(8ホール)",
+      "gg_evidence": "ゲートボール場3面およびグランドゴルフ場1コース(8ホール)",
+      "pdf_url": "https://www.city.kazo.lg.jp/iryo_hukushi/sports/2/38521.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大利根西部公園",
+      "address": "加須市新利根1丁目4-1",
+      "phone": "0480-72-5488",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課(大利根文化体育館内)",
+      "inquiry_phone": "0480-72-5488",
+      "usage_note": "多目的広場。利用時間 午前8時30分~午後5時00分。利用料金(市内) 2時間以内200円、4時間以内400円、8時間以内800円、10時間以内1,000円。市外は1.5倍。利用日の3ヶ月前から大利根文化体育館受付窓口で予約",
+      "gg_evidence": "多目的広場(少年野球、ソフトボール、グラウンド・ゴルフ等)",
+      "pdf_url": "https://www.city.kazo.lg.jp/iryo_hukushi/sports/2/38527.html",
       "confidence": "high"
     }
   ],

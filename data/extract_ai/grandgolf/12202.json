@@ -1,0 +1,30 @@
+{
+  "municipality_code": "12202",
+  "municipality_name": "銚子市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210006.html",
+      "title": "銚子市スポーツ協会|銚子市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(銚子市スポーツ協会 加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "24 | グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210006.html",
+      "confidence": "medium",
+      "note": "加盟団体一覧表の種目欄に掲載(団体名は記載なし)"
+    }
+  ],
+  "unsure": []
+}

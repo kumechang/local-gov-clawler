@@ -8,6 +8,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/taiikushisetsu/1/1859.html",
+      "title": "主競技場(メインアリーナ)/青森県中泊町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/taiikushisetsu/2/2128.html",
+      "title": "陸上競技場/青森県中泊町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/shogaigakushu/4878.html",
+      "title": "第2回「なかどまりスポーツフェスティバル」/青森県中泊町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/4877.html",
+      "title": "第2回「なかどまりスポーツフェスティバル」/青森県中泊町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/soshikikarasagasu/kyoikuiinkai/supo-tu/taikai-gyouzi/4876.html",
+      "title": "第2回「なかどまりスポーツフェスティバル」/青森県中泊町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/5565.html",
+      "title": "第3回「なかどまりスポーツフェスティバル」を開催しました/青森県中泊町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.nakadomari.lg.jp/soshikikarasagasu/kyoikuiinkai/supo-tu/taikai-gyouzi/5566.html",
+      "title": "第3回「なかどまりスポーツフェスティバル」を開催しました/青森県中泊町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -21,9 +70,72 @@
       "gg_evidence": "グラウンドゴルフ等 | 8時<19時",
       "pdf_url": "https://www.town.nakadomari.lg.jp/material/files/group/14/20201224-164932.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "主競技場(メインアリーナ)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "中泊町教育委員会",
+      "inquiry_phone": "0173-57-2111(代表)",
+      "usage_note": "集会等の場合、約2,000人が収容可能です。",
+      "gg_evidence": "バスケットボール・バレーボール・バドミントン・テニス・柔道・剣道・ゲートボール・グラウンドゴルフ等が可能です。",
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/taiikushisetsu/1/1859.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "陸上競技場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "中泊町教育委員会",
+      "inquiry_phone": "0173-57-2111(代表)",
+      "usage_note": "全天候型400メートル陸上競技場。利用料金 午前(8時30分~12時)4,000円・午後(12時~17時)6,000円、全日(8時30分~17時)10,000円。個人使用料は1日(8時~17時)につき1人 高校生以下150円・一般300円。ご利用時間 8時30分~17時まで。予約受付時間 午前9時から午後9時まで",
+      "gg_evidence": "陸上競技等のトレーニングの他、グラウンドゴルフ・ウォーキングなどにご利用ください。",
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/taiikushisetsu/2/2128.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第2回なかどまりスポーツフェスティバル",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年10月13日(月曜日)",
+      "date_start": "2025-10-13",
+      "date_end": "2025-10-13",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "中泊町教育委員会",
+      "contact_phone": "0173-57-2111(代表)",
+      "evidence": "体験型の競技では、モルック、グラウンドゴルフ、ディスゲッターなど、多彩なスポーツを楽しみました。",
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/shogaigakushu/4878.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第3回なかどまりスポーツフェスティバル",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月12日",
+      "date_start": "2026-10-12",
+      "date_end": "2026-10-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "中泊町教育委員会",
+      "contact_phone": "0173-57-2111(代表)",
+      "evidence": "フリー競技:グラウンドゴルフ",
+      "pdf_url": "https://www.town.nakadomari.lg.jp/kanko_bunka_sports/sports/5565.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

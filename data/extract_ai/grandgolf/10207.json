@@ -8,6 +8,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/180/20201106164010.html",
+      "title": "高根中央公園|館林市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/170/20201106162812.html",
+      "title": "近藤沼公園|館林市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/120/20201106153943.html",
+      "title": "谷田川北部運動広場|館林市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/100/20201106152011.html",
+      "title": "大島東部運動広場|館林市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/130/20201106155612.html",
+      "title": "ブルドックTCCフィールド高根(高根運動場)|館林市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +57,61 @@
       "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/050/20201105162456.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "高根中央公園",
+      "address": "館林市西高根町31番地内",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ振興課 管理係",
+      "inquiry_phone": "0276-74-2611",
+      "usage_note": "利用料 無料。館林市公共施設予約システム又はダノン城沼アリーナへ電話で予約。照明なし",
+      "gg_evidence": "施設内容 | 多目的広場1面:少年野球、ソフトボール、グラウンドゴルフ 注:照明なし",
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/180/20201106164010.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "近藤沼公園",
+      "address": "館林市下三林町1638",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ振興課 管理係",
+      "inquiry_phone": "0276-74-2611",
+      "usage_note": "利用料 無料。館林市公共施設予約システム又はダノン城沼アリーナへ電話で予約。多目的広場2面(A面、B面)、照明なし",
+      "gg_evidence": "施設内容 | 多目的広場2面(A面、B面):少年野球、ソフトボール、グラウンドゴルフ 注:照明なし",
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/170/20201106162812.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "谷田川北部運動広場",
+      "address": "館林市赤生田本町3831-3",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ振興課 管理係",
+      "inquiry_phone": "0276-74-2611",
+      "usage_note": "利用料 無料。グラウンドゴルフは全16ホール、全長480メートル。館林市公共施設予約システム又はダノン城沼アリーナへ電話で予約",
+      "gg_evidence": "グラウンドゴルフ 注:全16ホール、全長480メートル",
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/120/20201106153943.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大島東部運動広場",
+      "address": "館林市大島町字東部工業団地6020",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ振興課 管理係",
+      "inquiry_phone": "0276-74-2611",
+      "usage_note": "利用料 無料。館林市公共施設予約システム又はダノン城沼アリーナへ電話で予約。照明なし",
+      "gg_evidence": "多目的広場:少年野球、ソフトボール、グラウンドゴルフ",
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/100/20201106152011.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ブルドックTCCフィールド高根(高根運動場)",
+      "address": "館林市高根町750番地先",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ振興課 管理係",
+      "inquiry_phone": "0276-74-2611",
+      "usage_note": "利用料 無料、照明料は別途かかります。館林市公共施設予約システム又はダノン城沼アリーナへ電話で予約",
+      "gg_evidence": "グラウンドゴルフ ゲートボール兼用",
+      "pdf_url": "https://www.city.tatebayashi.gunma.jp/s094/map/130/20201106155612.html",
+      "confidence": "high"
     }
   ],
   "events": [],

@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "用具貸出の案内で、GGの場所・日時・団体の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.oyama.tochigi.jp/kurashi/douro-kouen/kouen/page004452.html",
+      "title": "公園等愛護里親会募集について | 小山市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "公園愛護会の募集。構成員の例に「公園利用者(グランドゴルフ等)」と一言あるのみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

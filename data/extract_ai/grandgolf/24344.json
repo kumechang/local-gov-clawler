@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kawagoe.mie.jp/bunka_sports_event/1002592/index.html",
+      "title": "イベント|三重県川越町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kawagoe.mie.jp/bunka_sports_event/index.html",
+      "title": "文化・スポーツ・イベント|三重県川越町公式サイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年2月20日更新)の同じイベント一覧。日付なし。行は別URL(イベントページ)に記載",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -32,8 +46,33 @@
       "pdf_url": "https://www.town.kawagoe.mie.jp/bunka_sports_event/1002592/1004007.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "おひさま児童館 グラウンドゴルフ",
+      "event_kind": "その他",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "おひさま児童館",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "おひさま児童館 グラウンドゴルフ",
+      "pdf_url": "https://www.town.kawagoe.mie.jp/bunka_sports_event/1002592/index.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kawagoe.mie.jp/bunka_sports_event/1002592/index.html",
+      "note": "イベント一覧の題名だけで日付・対象が無い。同じ一覧を載せた別ページは令和6年2月20日更新で、過去の行事の可能性が高い"
+    }
+  ]
 }

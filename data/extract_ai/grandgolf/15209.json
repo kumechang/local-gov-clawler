@@ -36,6 +36,13 @@
       "relevant": false,
       "skip_reason": "過去(令和5年度)の総合体育大会一覧",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kamo.niigata.jp/shisetsu/list/",
+      "title": "施設一覧 - 新潟県加茂市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

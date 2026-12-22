@@ -57,10 +57,38 @@
       "relevant": false,
       "skip_reason": "2023年の市民体育大会日程(過去資料)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/gyouji/simintaiikutaikai/10637.html",
+      "title": "HIKARIスポーツフェスタ2026(競技スポーツの部)の開催について/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "HIKARIスポーツフェスタ2026(競技スポーツの部) グラウンドゴルフ",
+      "event_kind": "大会",
+      "date_text": "10月12日 (祝日)",
+      "date_start": "2026-10-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "光スポーツ公園",
+      "organizer": "各競技団体の主催による大会",
+      "target": "協会登録不要でフリー参加できます(各競技種目の大会)",
+      "fee": "",
+      "entry": "申込期間や申込方法など、詳しくはスポーツ推進課へ問い合わせください。",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ推進課 スポーツ推進係",
+      "contact_phone": "0833-74-3605",
+      "evidence": "10月12日 (祝日) | グラウンドゴルフ | 光スポーツ公園",
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/gyouji/simintaiikutaikai/10637.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

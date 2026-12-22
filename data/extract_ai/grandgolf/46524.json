@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "http://www.uken.net/kouhoutoukei/shisetsu/kyoiku/index.html",
+      "title": "教育・文化・スポーツ施設|鹿児島県宇検村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -26,5 +33,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "http://www.uken.net/kouhoutoukei/shisetsu/kyoiku/index.html",
+      "note": "施設名の一覧だけで、グランドゴルフ場の所在地・料金・問い合わせ先の記載がない"
+    }
+  ]
 }

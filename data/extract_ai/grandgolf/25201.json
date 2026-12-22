@@ -91,6 +91,13 @@
       "relevant": false,
       "skip_reason": "日ごとの貸切の予約カレンダー(12月〜2月)。同種の予約状況表は読み済みで、施設の行は既にある",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/soshiki/010/2405/g/shisetsu/index.html",
+      "title": "施設案内/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

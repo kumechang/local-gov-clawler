@@ -26,6 +26,20 @@
       "title": "スポーツ施設の利用可能時間等について",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "title": "年間行事予定 - 宮下地区公民館 - 鳥取市公式ウェブサイト(宮下地区公民館)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn",
+      "title": "公園係のおしごと - 鳥取市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "リンク題名に一言あるだけで、グラウンドゴルフの可否や内容が本文から分からない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -126,6 +140,46 @@
       "evidence": "グラウンド・ゴルフ | 白兎グラウンド・ゴルフ場 | 6月22日(日曜日) | 9時00分",
       "pdf_url": "https://www.city.tottori.lg.jp/page/6136.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "さつきまつりグラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "宮下地区公民館",
+      "contact_phone": "0857-26-5925",
+      "evidence": "さつきまつりグラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "校区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "7月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "宮下地区公民館",
+      "contact_phone": "0857-26-5925",
+      "evidence": "校区グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -137,6 +191,14 @@
     {
       "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
       "note": "施設一覧は本文の抜粋。『運動場』『スポーツ広場』などの表の利用種目欄にGGがあるかは抜粋からは確認できないため、GG専用の表(グラウンドゴルフ場)の4行だけを行にした。"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "note": "10月の「地区ゴルフ大会」はグラウンドゴルフかどうか本文から確定できないため行にしない。年間行事予定に年(年度)の記載がなく、5月・7月の大会の年は確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn",
+      "note": "「湖山池公園(多目的広場)でのグラウンドゴルフ等の使用について」というリンク題名のみ。使用が可能か制限かは本文から分からず、施設の行にできない"
     }
   ]
 }

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000516.html",
+      "title": "スポーツレクリエーション協会 | 稲沢市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -68,7 +75,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "稲沢市レクリエーション協会事務局(スポーツレクリエーション協会の加盟団体)",
+      "contact_phone": "0587-34-6318",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.inazawa.aichi.jp/0000000516.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.inazawa.aichi.jp/0000000524.html",

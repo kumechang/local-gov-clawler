@@ -14,6 +14,20 @@
       "title": "高山市公共施設カルテ(ひだ朝日村)",
       "relevant": true,
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.takayama.lg.jp/shisetsu/1004139/1000043/1001760.html",
+      "title": "施設案内 国府芝生広場|高山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takayama.lg.jp/shisetsu/1004139/1000043/1001721.html",
+      "title": "施設案内 南部グラウンド|高山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

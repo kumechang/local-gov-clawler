@@ -90,6 +90,20 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "会議録内の交流会の言及のみで日付・会場なし"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/index.html",
+      "title": "荒神山公園運動施設/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/4163.html",
+      "title": "荒神山公園運動施設(施設の概要)/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

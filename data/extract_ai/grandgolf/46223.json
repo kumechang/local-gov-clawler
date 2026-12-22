@@ -22,9 +22,60 @@
       "relevant": false,
       "skip_reason": "ニュースポーツ用具の保管数と遊び方の一覧のみ。グラウンドゴルフの場所・日時なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.kagoshima-sports.jp/kokutai/",
+      "title": "国民スポーツ大会 | 鹿児島県スポーツ協会 国民スポーツ大会|鹿児島県スポーツ協会",
+      "relevant": false,
+      "skip_reason": "国民スポーツ大会の公開競技の一覧にある一言(県の協会ページで、市の施設・大会・団体ではない)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/shakaikyoikuka/sportssuishin/1/141.html",
+      "title": "南九州市体育施設利用案内/南九州市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/koen_taiikushisetsu/1/3376.html",
+      "title": "知覧平和公園/南九州市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/event/2/12183.html",
+      "title": "第5回いきいき大丸未来まつり☆一般募集イベント☆/南九州市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "南九州市二松台公園",
+      "address": "南九州市知覧町塩屋24500",
+      "phone": "0993-83-2111",
+      "inquiry_dept": "社会教育課 スポーツ推進係",
+      "inquiry_phone": "0993-78-3066",
+      "usage_note": "ソフトボール1面、グラウンド・ゴルフ1面。通常利用は翌々月末日まで予約可。使用申請は南九州市公共施設予約システム、または知覧文化会館へ申請書を提出",
+      "gg_evidence": "南九州市二松台公園 | 南九州市知覧町塩屋24500 | 0993-83-2111 | ソフトボール1面 グラウンド・ゴルフ1面",
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/shakaikyoikuka/sportssuishin/1/141.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "知覧平和公園(公園内のゲートボール場)",
+      "address": "南九州市知覧町郡17919-1",
+      "phone": "",
+      "inquiry_dept": "都市政策課 公園管理係",
+      "inquiry_phone": "0993-83-2597",
+      "usage_note": "自由広場ではグラウンドゴルフ等の利用は遠慮。グラウンドゴルフはゲートボール場の利用を案内している",
+      "gg_evidence": "なお、グラウンドゴルフを楽しまれる際は、公園内のゲートボール場をご利用くださいますようお願いいたします。",
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/koen_taiikushisetsu/1/3376.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "こおりDeマーケット(グランドゴルフ大会あり)",
@@ -45,6 +96,26 @@
       "evidence": "グランドゴルフ大会に出場される方は、12時に集合してください。",
       "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "地区グランドゴルフ大会(大丸未来まつり当日の午前)",
+      "event_kind": "大会",
+      "date_text": "令和8年11月22日(日曜日)14時から18時",
+      "date_start": "2026-11-22",
+      "date_end": "2026-11-22",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "午前中は地区グランドゴルフ大会のため立入禁止です。",
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/event/2/12183.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -52,6 +123,10 @@
     {
       "pdf_url": "https://www.city.minamikyushu.lg.jp/soshikikarasagasu/miraisousei/ijyuteijyusokushin/8/12114.html",
       "note": "マルシェ・セミナーとの複合イベント。『グランドゴルフ大会は今年が最後』とあるが主催者名は記載なし(問合せ先はグループホームみどりの郷)"
+    },
+    {
+      "pdf_url": "https://www.city.minamikyushu.lg.jp/sport_bunka_kyoiku/event/2/12183.html",
+      "note": "地区グランドゴルフ大会の会場が確定できない(まつりの会場は大丸小学校グラウンドだが、大会の会場とは書かれていない)。日付は『午前中』の記述から祭り当日の令和8年11月22日と読んだ。日付はまつりの日時の欄(14時から18時)の日付で、大会自体の日時の記載ではない"
     }
   ]
 }

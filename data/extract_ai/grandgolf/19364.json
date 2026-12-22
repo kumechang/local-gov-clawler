@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.hayakawa.yamanashi.jp/people/sports/sports-hayakawa-assoc.html",
+      "title": "早川町スポーツ協会 | 早川町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -32,6 +39,26 @@
       "pdf_url": "https://www.town.hayakawa.yamanashi.jp/people/sports/groundgolf.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "町民グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "早川町スポーツ協会及び早川町教育委員会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "早川町教育委員会教育課",
+      "contact_phone": "0556-45-2547",
+      "evidence": "町民グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.town.hayakawa.yamanashi.jp/people/sports/sports-hayakawa-assoc.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],

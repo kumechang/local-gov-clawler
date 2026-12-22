@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040765.html",
+      "title": "【吹東小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040396.html",
+      "title": "【吹一小学校】学校体育施設開放運営委員会スポーツ教室|吹田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -30,6 +44,46 @@
       "contact_phone": "",
       "evidence": "グランドゴルフ教室 9時~10時40分",
       "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040803.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "【吹東小学校】学校体育施設開放運営委員会スポーツ教室 グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "土曜(月1・2回程度) 19時~21時",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "吹東小学校",
+      "organizer": "学校体育施設開放運営委員会",
+      "target": "一般",
+      "fee": "",
+      "entry": "直接開催場所へお越しください",
+      "deadline": "",
+      "contact_dept": "都市魅力部 文化スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ教室 | 土曜(月1・2回程度) 19時~21時 | 一般",
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040765.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "【吹一小学校】学校体育施設開放運営委員会スポーツ教室 グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "第3日曜 9時~13時",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "吹一小学校",
+      "organizer": "学校体育施設開放運営委員会",
+      "target": "一般",
+      "fee": "",
+      "entry": "直接、開催日時に開催場所へお越しください。",
+      "deadline": "",
+      "contact_dept": "都市魅力部 文化スポーツ推進室",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ教室 | 第3日曜 9時~13時 | 一般",
+      "pdf_url": "https://www.city.suita.osaka.jp/bunka/1018347/1021178/1040391/1040396.html",
       "confidence": "medium"
     }
   ],
