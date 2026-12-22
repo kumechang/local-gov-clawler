@@ -35,6 +35,13 @@
       "title": "五本松運動広場整備基本計画(概要版)(PDF:482KB)",
       "relevant": true,
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran09.pdf",
+      "title": "令和8年度体育施設使用許可一覧表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -82,6 +89,30 @@
       "gg_evidence": "主な利用種目 サッカー、野球、陸上、グラウンドゴルフ 等",
       "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0403gohonmatugaiyou.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "布佐下多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度のGG枠: 木曜日・金曜日 9時~11時 / 月曜日 9時~12時(祝日にあたる際も利用) / 水曜日・金曜日 13時~17時",
+      "gg_evidence": "4 布佐下多目的広場 グラウンド・ゴルフ 木曜日・金曜日 9時~11時",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran09.pdf",
+      "confidence": "high",
+      "note": "令和8年度版(既存の行は令和7年度版)。月曜枠・水金午後枠は同じ表の5・7行目"
+    },
+    {
+      "facility_name": "ゲートボール場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度のGG枠: 水曜日・土曜日 9時~12時",
+      "gg_evidence": "12 ゲートボール場 グラウンドゴルフ 水曜日・土曜日 9時~12時",
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran09.pdf",
+      "confidence": "low",
+      "note": "表の『利用施設』欄に『ゲートボール場』とだけあり、市内のどのゲートボール場か本文から確定できない"
     }
   ],
   "events": [],

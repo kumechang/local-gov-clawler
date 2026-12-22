@@ -190,6 +190,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/31934.pdf",
+      "title": "かかし 令和7年5月号(浅羽野地域交流センターだより)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -688,6 +695,27 @@
       "evidence": "翌日は、グラウンドゴルフで更に交流を深め、その後はタイムカプセルの埋設を行う",
       "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/32937.pdf",
       "confidence": "low"
+    },
+    {
+      "event_name": "第45回浅羽野地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月14日(土)",
+      "date_start": "2026-03-14",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "成人一般",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3月14日(土) 第45回浅羽野地区グラウンド・ゴルフ大会 成人一般",
+      "confidence": "medium",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/31934.pdf",
+      "note": "令和7年度の事業予定表(開催日は予定)。3月は2026年で、3月14日が土曜日と合う。同じ大会が別の資料(35194.pdf)では2026-03-07とあり、日程が変わった可能性がある(既存の行は変えない)。主催は表の見出しとの対応が崩れており確定できず空"
     }
   ],
   "organizations": [],

@@ -55,6 +55,20 @@
       "relevant": false,
       "doc_kind": "広報誌",
       "skip_reason": "2012年の広報紙で過去資料"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1395117485_doc_174_0.pdf",
+      "title": "亀城26号(平成26年3月15日)",
+      "relevant": false,
+      "skip_reason": "2014年(平成26年)の地区広報。町内会の高齢者活動の一言の言及(2024年以前)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tsuchiura.lg.jp/data/doc/1395202797_doc_174_4.pdf",
+      "title": "亀城25号(平成25年10月15日)",
+      "relevant": false,
+      "skip_reason": "2013年(平成25年)の地区広報。スポーツ教室の種目に並ぶ一言の言及(2024年以前)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

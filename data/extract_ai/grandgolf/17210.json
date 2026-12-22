@@ -22,6 +22,13 @@
       "relevant": false,
       "skip_reason": "健康プラン概要版(計画)。公園の充実という方針の一言のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/004/497/haitizu.pdf",
+      "title": "手取公園全体配置図",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -47,6 +54,18 @@
       "gg_evidence": "河内トリムパーク グラウンドゴルフ 専用 照明不使用時 全面 1時間 据置 1,460円 1,460円 0円",
       "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/002/851/shiyouryoukaiteiichiran081001.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "手取公園 和波・平加園地(グラウンドゴルフ場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "和波・平加園地(9.60ha)の園内施設の1つとして、グラウンドゴルフ場・マレットゴルフ場(4コース・各9ホール)・バーベキュー場・遊具広場などが紹介されている",
+      "gg_evidence": "大人気のウォオーターガーデンブールをはじめ、グラウン ドゴルフ場、",
+      "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/004/497/haitizu.pdf",
+      "confidence": "medium",
+      "note": "手取公園全域マップ(平成24年1月承認の都市計画基本図を使用した地図)の説明文。文字化けと段組みの崩れがあり、和波・平加園地の説明文の続きと読んだ。現在の利用可否・料金は本文に無い"
     }
   ],
   "events": [],

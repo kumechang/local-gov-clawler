@@ -127,6 +127,13 @@
       "relevant": false,
       "skip_reason": "2015年の広報誌。過去の資料",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/R8-9.pdf",
+      "title": "スポーツ推進委員だより 第50号(令和8年9月発行)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -205,6 +212,27 @@
       "evidence": "ディスゲッター、クロリティ、グラウンド・ゴルフ、8種目を体験してもらいました。",
       "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/sports_suisindayori_48.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "シルバーニュースポーツ教室",
+      "event_kind": "教室",
+      "date_text": "5月12日~6月9日の毎週火曜日、午後1時30分から3時30分まで(全5回)",
+      "date_start": "2026-05-12",
+      "date_end": "2026-06-09",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "サンアリーナ",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ディスゲッター、モルック、フロアーカーリング、グラウンドゴルフを体験して",
+      "confidence": "medium",
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/R8-9.pdf",
+      "note": "令和8年9月発行・令和8年度の記事。年は発行年から補い、2026-05-12・06-09がともに火曜日で『毎週火曜日』と合う。複数のニュースポーツの1つとしてGGを体験する教室。名称は段落の下に並ぶ見出しとの対応(既存の2025年の行と同名)で、主催は本文から確定できず空"
     }
   ],
   "organizations": [
@@ -225,6 +253,10 @@
     {
       "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/sports_suisindayori_48.pdf",
       "note": "ニュースポーツ8種目の1つとしてGGを体験する教室。教室名の見出しは本文の後ろに離れて置かれているが、段落の内容から対応と判断"
+    },
+    {
+      "pdf_url": "https://www.city.okegawa.lg.jp/material/files/group/57/R8-9.pdf",
+      "note": "令和8年度後期行事予定に『10月4日(日)シルバーレクリエーション大会』『11月1日(日)おけがわスポーツフェスティバル2026』があるが、GGの記載が無いため行にしていない"
     }
   ]
 }

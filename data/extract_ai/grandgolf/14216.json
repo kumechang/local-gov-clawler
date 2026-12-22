@@ -1,0 +1,17 @@
+{
+  "municipality_code": "14216",
+  "municipality_name": "座間市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.zama.kanagawa.jp/_res/projects/default_project/_page_/001/010/191/R89meibo.pdf",
+      "title": "令和8・9年度座間市スポーツ推進委員名簿",
+      "relevant": false,
+      "skip_reason": "スポーツ推進委員の名簿(個人名)。推薦母体に協会名が1行あるだけ",
+      "doc_kind": "名簿"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

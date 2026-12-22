@@ -1,0 +1,31 @@
+{
+  "municipality_code": "29209",
+  "municipality_name": "生駒市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/733/siryou.pdf",
+      "title": "令和元年度第1回スポーツ推進審議会 会議資料",
+      "relevant": false,
+      "skip_reason": "2019年度の審議会資料。大会の参加者数の表にGG種目名があるだけ(過去)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/733/siryou20220728.pdf",
+      "title": "令和4年度第1回スポーツ推進審議会 会議資料",
+      "relevant": false,
+      "skip_reason": "2022年度の審議会資料。年間予定表に地区のGG大会の名前が1行あるだけ(2024年以前)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ikoma.lg.jp/cmsfiles/contents/0000000/733/siryou20221019.pdf",
+      "title": "令和4年度第2回スポーツ推進審議会 会議資料",
+      "relevant": false,
+      "skip_reason": "2022年度の審議会資料。アンケートの選択肢の一覧にGGがあるだけ(2024年以前)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}
