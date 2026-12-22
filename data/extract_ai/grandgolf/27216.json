@@ -1,0 +1,72 @@
+{
+  "municipality_code": "27216",
+  "municipality_name": "河内長野市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/simozatoundoukouenjinkousiba.html",
+      "title": "コノミヤ・スペランツァ球技場(下里運動公園人工芝球技場) - 河内長野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/teragaikekouennyakyuujyou.html",
+      "title": "東尾メック寺ケ池公園野球場 - 河内長野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.ssksports.com/shisetsu/kawachinagano/about",
+      "title": "施設情報 - 河内長野市立スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/kidohigashiunndoujyou.html",
+      "title": "木戸東運動場 - 河内長野市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "コノミヤ・スペランツァ球技場(下里運動公園人工芝球技場)",
+      "address": "586-0087 河内長野市下里町809-9",
+      "phone": "0721-65-0121",
+      "inquiry_dept": "市民総合体育館(スポーツ施設指定管理者SSKクリーン工房共同事業体)",
+      "inquiry_phone": "0721-65-0121",
+      "usage_note": "開場時間7時00分~21時00分、無休。人工芝球技場(平日)2時間全面5,000円・半面2,500円、(土日祝日)2時間全面6,000円・半面3,000円。申込は市民総合体育館の窓口またはオーパス・スポーツ施設情報システム(事前登録が必要)",
+      "gg_evidence": "利用種目 サッカー、ラグビー、グラウンドゴルフ、その他人工芝でできる競技",
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/simozatoundoukouenjinkousiba.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東尾メック寺ケ池公園野球場",
+      "address": "586-0027 河内長野市千代田台19-1",
+      "phone": "0721-65-0121",
+      "inquiry_dept": "市民総合体育館(スポーツ施設指定管理者SSKクリーン工房共同事業体)",
+      "inquiry_phone": "0721-65-0121",
+      "usage_note": "4月1日~9月30日は7時00分~19時00分、10月1日~3月31日は7時00分~17時00分(いずれも日没まで)、無休。2時間1,600円。令和6年7月からグラウンドゴルフでの利用が可能",
+      "gg_evidence": "軟式野球、少年硬式野球、少年軟式野球、硬式野球(練習のみ)、グラウンドゴルフ",
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/teragaikekouennyakyuujyou.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "木戸東運動場",
+      "address": "586-0008 河内長野市木戸東町3-1",
+      "phone": "0721-65-0121",
+      "inquiry_dept": "市民総合体育館(スポーツ施設指定管理者SSKクリーン工房共同事業体)",
+      "inquiry_phone": "0721-65-0121",
+      "usage_note": "開場時間9時00分~17時00分、無休。2時間1,000円。運動場10,889平方メートル",
+      "gg_evidence": "軟式野球、ソフトボール、サッカー1面、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kawachinagano.lg.jp/map/kidohigashiunndoujyou.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

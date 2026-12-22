@@ -29,9 +29,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/205079.html",
+      "title": "地区対抗スポーツ大会 - 宮崎市 [Miyazaki City]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/8689.html",
+      "title": "高岡町域のスポーツ施設 - 宮崎市 [Miyazaki City]",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/",
+      "title": "大会・イベントのご案内 - 東大宮スポーツクラブ NPO法人 東大宮スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "穆佐運動広場",
+      "address": "高岡町小山田975番地2",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "穆佐運動広場 | 高岡町小山田975番地2 | グラウンドゴルフ等",
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/8689.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "宮崎市地区対抗グランドゴルフ大会",
@@ -152,6 +185,46 @@
       "evidence": "第 2 回 自 主 研 修 ( グ ラ ウ ン ド ・ ゴ ル フ )",
       "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "地区対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和9年3月14日(日)",
+      "date_start": "2027-03-14",
+      "date_end": "2027-03-14",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "宮崎市",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "地区対抗グラウンド・ゴルフ大会 (令和9年3月14日(日))",
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/205079.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第6回 ライフ親子グラウンド・ゴルフ大会in宮崎",
+      "event_kind": "大会",
+      "date_text": "R8年11月29日(日)",
+      "date_start": "2026-11-29",
+      "date_end": "2026-11-29",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "親子",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "R8年11月29日(日) 第6回 ライフ親子グラウンド・ゴルフ大会in宮崎 開催予定",
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -175,6 +248,14 @@
     {
       "pdf_url": "https://www.city.miyazaki.miyazaki.jp/fs/8/7/7/9/5/7/_/_59_.pdf",
       "note": "第2回自主研修(GG)と第3回自主研修(ピックルボール)の日付は末尾に2/22(日)と9/28(日)だけが並び、どちらの日か確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.miyazaki.miyazaki.jp/health/sports/205079.html",
+      "note": "グラウンド・ゴルフ大会は「準備中」で、会場・要項・申込方法は未掲載"
+    },
+    {
+      "pdf_url": "https://www.m-hsc.com/大会-イベント/",
+      "note": "会場・主催・申込方法は本文にない"
     }
   ]
 }

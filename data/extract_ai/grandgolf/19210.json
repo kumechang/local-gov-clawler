@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/19599.html",
+      "title": "市スポーツ少年団交流会(まちできweb 2026年10月17日) - 甲斐市公式ウェブサイト(秘書課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/20042.html",
+      "title": "外国人を囲む地域交流会 「フレンドシップパーティー」(まちできweb2026年11月29日)】 - 甲斐市公式ウェブサイト(秘書課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/4575.html",
+      "title": "鳥ヶ池芝生公園 - 甲斐市公式ウェブサイト(都市計画課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/4563.html",
+      "title": "中下条公園 - 甲斐市公式ウェブサイト(都市計画課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,9 +49,78 @@
       "gg_evidence": "3,500平方メートルのグラウンド・ゴルフ専用芝生広場",
       "pdf_url": "https://www.city.kai.yamanashi.jp/page/4597.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "鳥ヶ池芝生公園",
+      "address": "甲斐市竜地3376-86",
+      "phone": "",
+      "inquiry_dept": "まちづくり振興部 都市計画課",
+      "inquiry_phone": "055-278-1669",
+      "usage_note": "利用時間 いつでも利用可能。利用料金 無料。駐車場 10台",
+      "gg_evidence": "地域のみなさんがグラウンドゴルフなどを楽しんでいます。",
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/4575.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "中下条公園",
+      "address": "甲斐市中下条1021",
+      "phone": "",
+      "inquiry_dept": "まちづくり振興部 都市計画課",
+      "inquiry_phone": "055-278-1669",
+      "usage_note": "利用時間 いつでも利用可能(テニスコートは除く)。利用料金 無料(テニスコートは除く)。駐車場 なし",
+      "gg_evidence": "遊具で遊ぶ子供たちや、グラウンドゴルフを楽しむみなさんにご利用いただいています。",
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/4563.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "市スポーツ少年団交流会(グラウンドゴルフ「めざせ!ホールインワン」を含む4種目)",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "敷島総合公園多目的運動場",
+      "organizer": "",
+      "target": "市内のスポーツ少年団",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "大縄跳びの他、グラウンドゴルフ「めざせ!ホールインワン」の4種目を行い",
+      "note": "記事の更新日は2026年10月17日だが、開催日は本文に書かれていない",
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/19599.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第20回外国人を囲む地域交流会「フレンドシップパーティー」(グラウンドゴルフ等の軽スポーツ)",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "竜王小学校体育館",
+      "organizer": "甲斐国際交流協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ、輪投げ、ダーツ、カローリングの4種目の軽スポーツに挑戦し、高得点を目指しました。",
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/20042.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kai.yamanashi.jp/page/20042.html",
+      "note": "本文に開催日の記載がない(更新日は2026年12月2日)。題名の『2026年11月29日』は記事の日付で、開催日とは確定できないため date_start は空にした"
+    }
+  ]
 }

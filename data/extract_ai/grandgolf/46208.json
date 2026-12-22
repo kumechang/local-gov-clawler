@@ -1,0 +1,38 @@
+{
+  "municipality_code": "46208",
+  "municipality_name": "出水市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_00718.html",
+      "title": "総合型コミュニティスポーツクラブ いずみわくわく夢クラブ|鹿児島県出水市 みんなでつくる活力都市 住みたいまち 出水市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "いずみわくわく夢クラブ グラウンド・ゴルフ教室(令和8年度開設教室)",
+      "event_kind": "教室",
+      "date_text": "毎週木曜日 13:00~15:30",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "多目的広場 または米ノ津運動公園(8月は屋内ゲートボール場)",
+      "organizer": "いずみわくわく夢クラブ",
+      "target": "一般成人対象教室",
+      "fee": "",
+      "entry": "入会申込書に年会費とスポーツ安全保険料を添えて、いずみわくわく夢クラブ事務局(出水市役所2階 文化スポーツ課内)へ",
+      "deadline": "",
+      "contact_dept": "文化スポーツ課(いずみわくわく夢クラブ事務局)",
+      "contact_phone": "0996-63-4140",
+      "evidence": "グラウンド・ゴルフ | 毎週木曜日 | 13:00~15:30 | 多目的広場 または米ノ津運動公園 | 8月は屋内ゲートボール場",
+      "pdf_url": "https://www.city.kagoshima-izumi.lg.jp/page/page_00718.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

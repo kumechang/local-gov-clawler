@@ -1,0 +1,138 @@
+{
+  "municipality_code": "05348",
+  "municipality_name": "三種町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/1/2138.html",
+      "title": "三種町スポーツ協会/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/2137.html",
+      "title": "三種町スポーツ協会/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "title": "町内の総合型地域スポーツクラブ/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/2131.html",
+      "title": "町内の総合型地域スポーツクラブ/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://www.town.mitane.akita.jp/kanko_bunka_sports/sports/sportsfacilities/3469.html",
+      "title": "八竜体育施設/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/sportsfacilities/3470.html",
+      "title": "ことおか中央公園/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3377.html",
+      "title": "八竜体育施設/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "同じ内容の別URL(3469と同一)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/soshikikarasagasu/kyoikuiinkaijimukyoku/3/3334.html",
+      "title": "ことおか中央公園/秋田県三種町【公式】",
+      "relevant": true,
+      "skip_reason": "同じ内容の別URL(3470と同一)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "八竜多目的交流施設(ゆめすた)",
+      "address": "秋田県山本郡三種町鵜川字西本田10",
+      "phone": "0185-85-4800",
+      "inquiry_dept": "教育委員会事務局 スポーツ係",
+      "inquiry_phone": "0185-87-2222",
+      "usage_note": "開館時間 9時~22時、月曜日は17時~21時、月曜日が休日の場合は休館、4月~10月の月曜日は休館。使用料は八竜体育施設使用料金表(PDF)参照。",
+      "gg_evidence": "硬式・軟式テニス、ゲートボール、グラウンドゴルフ、ソフトボール、野球、フットサル等にご使用いただけます。",
+      "pdf_url": "http://www.town.mitane.akita.jp/kanko_bunka_sports/sports/sportsfacilities/3469.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ことおか中央公園 多目的広場",
+      "address": "秋田県山本郡三種町鹿渡字盤若台75-1外",
+      "phone": "0185-87-2222",
+      "inquiry_dept": "教育委員会事務局 スポーツ係",
+      "inquiry_phone": "0185-87-2222",
+      "usage_note": "約12,000平方メートル。開場時間 9時~21時、月曜日が休日の場合は休場。使用料はことおか中央公園施設使用料(PDF)参照。",
+      "gg_evidence": "グラウンドゴルフ、ターゲット・バードゴルフなどのニュースポーツからサッカー、ラグビーなどの競技スポーツ、",
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/sportsfacilities/3470.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "八竜地域グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "夏開催",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "八竜地域スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "八竜地域スポーツクラブ事務局",
+      "contact_phone": "0185-85-2930",
+      "evidence": "八竜地域グラウンドゴルフ大会(夏開催)",
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4 | グラウンドゴルフ協会",
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/1/2138.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "山本地域スポーツクラブ グラウンドゴルフサークル",
+      "org_kind": "同好会",
+      "activity_place": "あめふらんど",
+      "activity_schedule": "毎週火、金曜日9時30分~11時30分",
+      "contact_dept": "山本地域スポーツクラブ事務局",
+      "contact_phone": "0185-83-2693(山本体育館)",
+      "evidence": "グラウンドゴルフサークル(毎週火、金曜日9時30分~11時30分、あめふらんど)",
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mitane.akita.jp/kanko_bunka_sports/sports/2/2132.html",
+      "note": "八竜地域グラウンドゴルフ大会は「夏開催」とあるのみで、年・日付・会場が本文にない。ページ更新日は2024年05月08日。"
+    }
+  ]
+}

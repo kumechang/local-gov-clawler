@@ -1,0 +1,34 @@
+{
+  "municipality_code": "34309",
+  "municipality_name": "坂町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.saka.lg.jp/2017/08/01/taiikukyoukai/",
+      "title": "坂町体育協会 – 広島県 坂町役場 ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "坂町体育協会 グラウンドゴルフ部",
+      "org_kind": "その他",
+      "activity_place": "坂地区公園ほか / 横浜地区公園ほか / 小屋浦小学校グラウンド",
+      "activity_schedule": "坂地区公園ほか・横浜地区公園ほか: お問合せください / 小屋浦小学校グラウンド: 毎週土曜日 13時~15時 夏期(6~9月)のみ 毎週木曜日 19時~21時",
+      "contact_dept": "坂町B&G海洋センター内 坂町体育協会事務局",
+      "contact_phone": "082-884-2525",
+      "evidence": "グラウンドゴルフ部 | 町内在住の方 | お問合せください | 坂地区公園ほか",
+      "pdf_url": "https://www.town.saka.lg.jp/2017/08/01/taiikukyoukai/",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.saka.lg.jp/2017/08/01/taiikukyoukai/",
+      "note": "小屋浦小学校グラウンドの行の『夏期(6~9月)のみ』が土曜日にかかるか木曜日にかかるか、表の崩れで確定できないため原文のまま記載"
+    }
+  ]
+}

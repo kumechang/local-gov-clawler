@@ -29,6 +29,20 @@
       "relevant": false,
       "skip_reason": "学校体育施設利用登録申込書(様式)で、種目の選択肢に出るだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tokai.aichi.jp/shisetsu/index.html",
+      "title": "施設案内|東海市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tokai.aichi.jp/bunka/1002868/1002873/index.html",
+      "title": "スポーツ施設|東海市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

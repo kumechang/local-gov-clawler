@@ -1,0 +1,88 @@
+{
+  "municipality_code": "21404",
+  "municipality_name": "池田町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000000670.html",
+      "title": "池田公園 施設概要 | 岐阜県揖斐郡池田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000000734.html",
+      "title": "南部公園 施設概要 | 岐阜県揖斐郡池田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000003070.html",
+      "title": "★グラウンドのクギなどの対応について★ | 岐阜県揖斐郡池田町",
+      "relevant": false,
+      "skip_reason": "お知らせ。グラウンドゴルフのポイントの記述はあるが、どの施設でできるかは確定できない(unsure)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000000612.html",
+      "title": "総合体育館 施設概要 | 岐阜県揖斐郡池田町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000002879.html",
+      "title": "「池田公園人工芝グラウンド」オープニングセレモニーを行いました | 岐阜県揖斐郡池田町",
+      "relevant": false,
+      "skip_reason": "2024年以前(2023年4月のセレモニー報告)",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "池田公園 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "岐阜県 池田町役場 教育委員会 総合体育館",
+      "inquiry_phone": "0585-45-8711",
+      "usage_note": "面積 10125平方メートル。",
+      "gg_evidence": "目的 | 各種スポーツ(ソフトボール・グラウンドゴルフ等)",
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000000670.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南部公園 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "池田町役場 教育委員会 総合体育館",
+      "inquiry_phone": "0585-45-8711",
+      "usage_note": "面積 28718平方メートル",
+      "gg_evidence": "目的 | 各種スポーツ(野球・グラウンドゴルフ等)",
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000000734.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "芝生広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "池田町役場 教育委員会 総合体育館",
+      "inquiry_phone": "0585-45-8711",
+      "usage_note": "ナイター設備なし",
+      "gg_evidence": "ディスクゴルフ・グラウンドゴルフ等",
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000000612.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000000612.html",
+      "note": "芝生広場・多目的広場が霞間ヶ渓スポーツ公園の一部か、総合体育館の施設かが見出しの並びから確定できない(所在地は本文に無い)"
+    },
+    {
+      "pdf_url": "https://www.town.gifu-ikeda.lg.jp/0000003070.html",
+      "note": "「野球やグラウンドゴルフに使用するポイントを安全なマーカーに変更していきます」とあるが、池田公園多目的グラウンドでグラウンドゴルフができるかは本文から確定できない"
+    }
+  ]
+}

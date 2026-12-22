@@ -106,6 +106,83 @@
       "relevant": false,
       "skip_reason": "計画の案内ページ。施設名の一覧のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/kokuminsports/22006.html",
+      "title": "国民スポーツ大会とは/伊勢崎市",
+      "relevant": false,
+      "skip_reason": "国スポの競技一覧にグラウンド・ゴルフ(公開競技)が並ぶだけで、開催年・会場・日程の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/kanko_bunka_sports/sports/sportsshisetsu_yagaikatsudoshisetsu/16638.html",
+      "title": "多目的広場・スケートボード場・ターゲットバードゴルフ場/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/17591.html",
+      "title": "多目的広場・スケートボード場・ターゲットバードゴルフ場/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/sisetukanri/shisetsu/2612.html",
+      "title": "多目的広場・スケートボード場・ターゲットバードゴルフ場/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/kanko_bunka_sports/shizen_koen_seibutsu/17666.html",
+      "title": "ラブリバーうぬきハマサカパーク(ラブリバー親水公園うぬき)/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/tokeibu/koen/ijikannri/kouen/1570.html",
+      "title": "ラブリバーうぬきハマサカパーク(ラブリバー親水公園うぬき)/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/sisetukanri/shisetsu/index.html",
+      "title": "スポーツ施設/伊勢崎市",
+      "relevant": false,
+      "skip_reason": "施設種別の見出し(グラウンドゴルフ場・ゲートボール場)だけで、個別の施設名がない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/kanko_bunka_sports/sports/sportsshisetsu_yagaikatsudoshisetsu/index.html",
+      "title": "スポーツ施設・野外活動施設/伊勢崎市",
+      "relevant": false,
+      "skip_reason": "施設種別の見出しだけで、個別の施設名がない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/tokeibu/koen/ijikannri/kouen/21325.html",
+      "title": "アイ・エス・グリーン宮子イーストパーク(宮子東公園)/伊勢崎市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/sisetukanri/index.html",
+      "title": "施設管理係/伊勢崎市",
+      "relevant": false,
+      "skip_reason": "施設種別の見出しだけで、個別の施設名がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/index.html",
+      "title": "運動施設/伊勢崎市",
+      "relevant": false,
+      "skip_reason": "施設種別の見出しだけで、個別の施設名がない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -295,6 +372,28 @@
       "gg_evidence": "境広瀬川緑地グラウンドゴルフ場 所在地 伊勢崎市境中島442番地1 施設内容 第1グラウンドゴルフ場 全芝生 セパレート16コース",
       "pdf_url": "https://www.city.isesaki.lg.jp/kurashi_tetsuzuki/shisetsu/undoshisetsu/17472.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "ラブリバーうぬきハマサカパーク(ラブリバー親水公園うぬき)グラウンドゴルフ場",
+      "address": "伊勢崎市安堀町1292番地",
+      "phone": "",
+      "inquiry_dept": "伊勢崎市みらい公園(いせさき市民のもり公園)管理事務所",
+      "inquiry_phone": "0270-20-3333",
+      "usage_note": "グラウンドゴルフ場は利用許可が必要。申請は伊勢崎市みらい公園(いせさき市民のもり公園)管理事務所へ連絡。公園の施設や維持管理は公園緑地課(0270-27-2769)",
+      "gg_evidence": "公園を占有する利用やバーベキュー広場、多目的広場、グラウンドゴルフ場については利用許可が必要です。",
+      "pdf_url": "https://www.city.isesaki.lg.jp/kanko_bunka_sports/shizen_koen_seibutsu/17666.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "アイ・エス・グリーン宮子イーストパーク(宮子東公園)",
+      "address": "伊勢崎市宮子町3614番地",
+      "phone": "",
+      "inquiry_dept": "伊勢崎市役所 公園緑地課",
+      "inquiry_phone": "0270-27-2769",
+      "usage_note": "公園の利用は自由。公園を占有する利用については利用許可が必要",
+      "gg_evidence": "は少年野球やグラウンドゴルフなどの多目的利用が可能となっており",
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/tokeibu/koen/ijikannri/kouen/21325.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -307,6 +406,10 @@
     {
       "pdf_url": "https://www.city.isesaki.lg.jp/material/files/group/34/azuma_new.pdf",
       "note": "表が崩れていて『利用種目は少年野球・グランドゴルフ』がどの施設(三室西公園運動場かあずま総合運動場か)の行か確定できないため行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.isesaki.lg.jp/soshiki/kensui/sport/kokuminsports/22006.html",
+      "note": "グラウンド・ゴルフが国スポの公開競技に挙がっているが、このページには開催年・会場・日程がないため行にしない"
     }
   ]
 }

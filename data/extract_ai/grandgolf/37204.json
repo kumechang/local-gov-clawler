@@ -8,6 +8,13 @@
       "relevant": false,
       "skip_reason": "過去(2024年5月)の開催報告",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.zentsuji.kagawa.jp/life/3/25/310/",
+      "title": "公園・スポーツ施設 - 善通寺市",
+      "relevant": false,
+      "skip_reason": "2024年以前: 一覧ページの見出しに2024年5月のグラウンド・ゴルフ大会開催報告のタイトルがあるのみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

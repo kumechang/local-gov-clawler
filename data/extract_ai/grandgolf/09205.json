@@ -1,0 +1,63 @@
+{
+  "municipality_code": "09205",
+  "municipality_name": "鹿沼市",
+  "documents": [
+    {
+      "pdf_url": "http://www.bc9.ne.jp/~forest/sports.html",
+      "title": "スポーツ教室 鹿沼総合体育館は全国規模の大会を始め地域の各種スポーツ競技の開催また、体力・健康づくりを実施する地域密着型体育施設です",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kanuma.tochigi.jp/0294/info-0000000889-0.html",
+      "title": "鹿沼市スポーツ協会加盟団体 | 鹿沼市 公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第2回TKCいちごアリーナカップ グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月 18日(水)",
+      "date_start": "2026-11-18",
+      "date_end": "2026-11-18",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "鹿沼総合体育館",
+      "contact_phone": "0289-72-1300",
+      "evidence": "11月 18日(水) 第2回TKCいちごアリーナカップ\nグラウンド・ゴルフ大会 終了",
+      "note": "「令和8年度スポーツイベント」の一覧の1行で曜日(水)が2026-11-18と合う。一覧では「終了」と表示",
+      "pdf_url": "http://www.bc9.ne.jp/~forest/sports.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(鹿沼市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "22 | グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.kanuma.tochigi.jp/0294/info-0000000889-0.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "http://www.bc9.ne.jp/~forest/sports.html",
+      "note": "グラウンド・ゴルフ大会の会場が一覧に明記されていないため、venueは空"
+    }
+  ]
+}

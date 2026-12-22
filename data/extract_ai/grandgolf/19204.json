@@ -1,0 +1,29 @@
+{
+  "municipality_code": "19204",
+  "municipality_name": "都留市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tsuru.yamanashi.jp/benri_service/facility_map/1/8/9381.html",
+      "title": "玉川グラウンド/都留市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "玉川グラウンド",
+      "address": "都留市玉川637",
+      "phone": "",
+      "inquiry_dept": "生涯学習課スポーツ振興担当",
+      "inquiry_phone": "0554-43-1111",
+      "usage_note": "時間 午前7時〜午後10時。休場日 年末年始。使用料 グラウンド1時間1,570円、夜間照明1,320円。市民以外は2.5倍。",
+      "gg_evidence": "種目 | サッカー(1面)・フットサル(2面)・グラウンドゴルフなど",
+      "pdf_url": "https://www.city.tsuru.yamanashi.jp/benri_service/facility_map/1/8/9381.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

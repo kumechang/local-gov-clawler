@@ -22,6 +22,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "PFI要求水準書(2022年)。改修後の想定利用目的の記載のみ"
+    },
+    {
+      "pdf_url": "https://www.town.kotoura.tottori.jp/docs/2026042700034/",
+      "title": "【スポーツ】第72回東伯郡民スポーツ・レクリエーション祭について | 鳥取県琴浦町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -46,6 +53,26 @@
       "pdf_url": "https://www.town.kotoura.tottori.jp/docs/2026042700034/file_contents/youkou_guraundogoruhu1.pdf",
       "confidence": "medium",
       "note": "琴浦町掲載の要項。年は資料URLの日付(2026-04-27)と6/21が日曜であることから2026年と判断。大会の正式名は抜粋に無い"
+    },
+    {
+      "event_name": "第72回東伯郡民スポーツ・レクリエーション祭 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "6月21日(日)",
+      "date_start": "2026-06-21",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "北栄町レークサイド大栄",
+      "organizer": "",
+      "target": "出場を希望される団体・個人(町体育協会競技部及びスポーツ少年団等)",
+      "fee": "",
+      "entry": "参加申込書を総合体育館へ持参又はメール、FAXにより提出",
+      "deadline": "5月22日(金)",
+      "contact_dept": "琴浦町総合体育館(琴浦町スポーツ協会事務局)",
+      "contact_phone": "0858-52-2047",
+      "evidence": "グラウンド・ゴルフ | 6月21日(日) | 北栄町レークサイド大栄 | 要項.pdf(55KB) | 参加申込書.doc(37KB)",
+      "pdf_url": "https://www.town.kotoura.tottori.jp/docs/2026042700034/",
+      "confidence": "high"
     }
   ],
   "organizations": [],

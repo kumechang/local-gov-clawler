@@ -21,10 +21,75 @@
       "title": "神河町スポーツ協会加盟協会一覧",
       "relevant": true,
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000000647.html",
+      "title": "神河町スポーツ協会 | 兵庫県神河町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000001770.html",
+      "title": "令和8年度てくてく教室 | 兵庫県神河町",
+      "relevant": false,
+      "skip_reason": "令和8年度の教室にグラウンドゴルフなし。グランドゴルフは令和3年度(2021年)の過去の回のみ(2024年以前)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000002027.html",
+      "title": "令和8年度 健康づくりポイント事業のお知らせ | 兵庫県神河町",
+      "relevant": false,
+      "skip_reason": "健康づくり事業の説明の中の一言(ミニデイ、グランドゴルフ等)のみ",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "はにおか運動公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "神河町役場教育課",
+      "inquiry_phone": "0790-34-0212",
+      "usage_note": "神河町グラウンドゴルフ協会の活動場所(毎月第2土曜 13時から15時頃)",
+      "gg_evidence": "毎月第2土曜 13時から15時頃 場所:はにおか運動公園",
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000000647.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "町民グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "神河町役場教育課",
+      "inquiry_phone": "0790-34-0212",
+      "usage_note": "神河町グラウンドゴルフ協会の活動場所(毎月第3金曜 13時から15時頃)",
+      "gg_evidence": "毎月第3金曜 13時から15時頃 場所:町民グラウンド",
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000000647.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "神河町グラウンドゴルフ協会 夏季・秋季大会、町長杯大会、町民大会など",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "神河町グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "神河町役場教育課",
+      "contact_phone": "0790-34-0212",
+      "evidence": "夏季・秋季大会、町長杯大会、町民大会など",
+      "pdf_url": "https://www.town.kamikawa.hyogo.jp/0000000647.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "SC21かわかみグラウンドゴルフ",

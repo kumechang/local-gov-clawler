@@ -28,6 +28,13 @@
       "title": "第1回長岡公園ワークショップNEWS",
       "relevant": true,
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.sports-nagaokakyo.or.jp/sports-dan.html",
+      "title": "長岡京市スポーツ団体連合会|公益財団法人 長岡京市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -44,7 +51,20 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(長岡京市スポーツ団体連合会加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "スポーツセンターほか",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ | 8 | 200 | スポーツセンターほか | 成年",
+      "pdf_url": "https://www.sports-nagaokakyo.or.jp/sports-dan.html",
+      "confidence": "medium",
+      "note": "クラブ数8・登録人数200。問合せ先は個人の携帯電話のため省略"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.nagaokakyo.lg.jp/cmsfiles/contents/0000016/16003/NEWS.pdf",

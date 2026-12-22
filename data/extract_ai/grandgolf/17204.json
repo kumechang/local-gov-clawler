@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.wajima.ishikawa.jp/shougai/wajimasports/establish/marintown.html",
+      "title": "輪島市総合体育館/輪島市スポーツ合宿施設(輪島市マリンタウン競技場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.wajima.ishikawa.jp/shougai/wajimasports/list.html",
+      "title": "施設一覧|輪島市スポーツ合宿施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -59,6 +73,17 @@
       "gg_evidence": "輪島市町野グラウンドゴルフ場",
       "pdf_url": "https://www.city.wajima.ishikawa.jp/shougai/wajimasports/establish/monzen_gateball.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "輪島市マリンタウン競技場",
+      "address": "〒928-0008 輪島市マリンタウン3-1",
+      "phone": "0768-22-0350",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "日の出~21:00。12月29日~1月3日(積雪時使用不可)。夜間照明あり。犬等ペット禁止。飲み物は水のみ可",
+      "gg_evidence": "全天候型400mトラック サッカー1面(人工芝) グラウンドゴルフ場1面",
+      "pdf_url": "https://www.city.wajima.ishikawa.jp/shougai/wajimasports/establish/marintown.html",
+      "confidence": "high"
     }
   ],
   "events": [],

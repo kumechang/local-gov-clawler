@@ -1,0 +1,29 @@
+{
+  "municipality_code": "19366",
+  "municipality_name": "南部町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.nanbu.yamanashi.jp/shisetsu/syakaikyouiku/park_arukadia.html",
+      "title": "アルカディア南部総合公園|公共施設|山梨県南部町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "アルカディア南部総合公園 多目的運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "運動場使用料金 午前(午前8時30分~正午)2,080円、午後(午後1時~午後5時)2,080円、全日(午前8時30分~午後5時)4,160円。利用者の2分の1以上が町外に居住する者の使用料は2倍",
+      "gg_evidence": "サッカー・ゲートボール・グランドゴルフ大会等の開催に最適な施設です。",
+      "pdf_url": "https://www.town.nanbu.yamanashi.jp/shisetsu/syakaikyouiku/park_arukadia.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

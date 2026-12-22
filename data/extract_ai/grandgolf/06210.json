@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/tendou-taiikukyoukai.html",
+      "title": "山形県天童市/天童市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.tendocity-sports.or.jp/information/",
+      "title": "天童市スポーツセンター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/",
+      "title": "山形県天童市/スポーツ・文化",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -83,8 +104,42 @@
       "confidence": "high"
     }
   ],
-  "events": [],
-  "organizations": [],
+  "events": [
+    {
+      "event_name": "第24回グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "12月17日",
+      "date_start": "2026-12-17",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "天童市スポーツセンター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "26 | 第24回グラウンド・ゴルフ大会 受付は終了しました。 | 12月17日 | こちら | 11月1日",
+      "pdf_url": "https://www.tendocity-sports.or.jp/information/",
+      "confidence": "medium",
+      "note": "表見出しが『令和8年度 教室・イベント・大会』なので12月17日は2026年。受付開始日は11月1日、受付は終了"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "天童市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "20 | 天童市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.tendo.yamagata.jp/lifeinfo/sports/tendou-taiikukyoukai.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.tendocity-sports.or.jp/introduction/",

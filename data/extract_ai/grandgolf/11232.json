@@ -1,0 +1,197 @@
+{
+  "municipality_code": "11232",
+  "municipality_name": "久喜市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006641.html",
+      "title": "ふれあい広場|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/kenko/sports/shokai/1007655/index.html",
+      "title": "久喜市スポーツ協会をご紹介します|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006640.html",
+      "title": "あやめ公園|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006638.html",
+      "title": "寺田フィールドMOPS(寺田緑地グラウンド)|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sangyo/1006520.html",
+      "title": "花と香りのふれあいセンター(あおぞら)|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006639.html",
+      "title": "森下緑地グラウンド|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006643.html",
+      "title": "鷲宮運動広場|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006642.html",
+      "title": "南栗橋フィールドMOPS(南栗橋スポーツ広場)|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006634.html",
+      "title": "総合運動公園|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006628.html",
+      "title": "菖蒲パークMOPS(菖蒲運動公園)|久喜市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "ふれあい広場",
+      "address": "久喜市菖蒲町三箇2834番地",
+      "phone": "0480-87-2616",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "使用料無料。利用期間1月1日から12月31日、4月1日から9月30日は午前6時から午後6時(他の期間は午前8時から午後5時)。菖蒲温水プール窓口で申請、または公共施設予約サービスで予約",
+      "gg_evidence": "グラウンドゴルフ場",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006641.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "あやめ公園 運動広場",
+      "address": "〒346-0105 久喜市菖蒲町新堀1695番地",
+      "phone": "0480-87-2616(菖蒲温水プールアクレ)",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "利用期間 1月1日から12月31日。利用時間 1月1日から3月31日・10月1日から12月31日は午前8時から午後5時、4月1日から9月30日は午前6時から午後6時。使用料 無料。菖蒲温水プール窓口で申請するか公共施設予約サービスで予約。",
+      "gg_evidence": "運動広場(グラウンドゴルフ)",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006640.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "寺田フィールドMOPS(寺田緑地グラウンド)",
+      "address": "〒346-0106 久喜市菖蒲町菖蒲5013番地42",
+      "phone": "0480-87-2616(菖蒲温水プールアクレ)",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "利用期間 1月1日から12月31日。利用時間 1月1日から3月31日・10月1日から12月31日は午前8時から午後5時、4月1日から9月30日は午前6時から午後6時。使用料 無料。菖蒲温水プール窓口で申請するか公共施設予約サービスで予約。",
+      "gg_evidence": "グラウンド(ソフトボール、グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006638.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "花と香りのふれあいセンター(あおぞら)",
+      "address": "〒340-0201 久喜市八甫4-106-1",
+      "phone": "",
+      "inquiry_dept": "環境経済部 農業振興課",
+      "inquiry_phone": "0480-85-1111",
+      "usage_note": "グラウンドゴルフでの利用は平日の午前中のみ(小中学校の春休み・夏休み・冬休みおよび土曜日・日曜日・祝日は利用不可)。バーベキュー広場・芝生広場は使用料無料。芝生広場は鷲宮行政センター総務・人権係または農業振興課の窓口で申請。利用時間 午前9時から午後4時30分。",
+      "gg_evidence": "※グラウンドゴルフでのご利用は平日の午前中のみとなります。",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sangyo/1006520.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "森下緑地グラウンド",
+      "address": "〒346-0113 久喜市菖蒲町下栢間5495番地1",
+      "phone": "0480-87-2616(菖蒲温水プールアクレ)",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "グラウンドの利用時間 1月1日から3月31日・10月1日から12月31日は午前8時から午後5時、4月1日から9月30日は午前6時から午後6時。グラウンドは無料。菖蒲温水プール窓口で申請するか公共施設予約サービスで予約。",
+      "gg_evidence": "グラウンド(サッカー、ソフトボール、グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006639.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "鷲宮運動広場",
+      "address": "〒340-0217 久喜市鷲宮6-3120",
+      "phone": "0480-59-2288 (鷲宮温水プール)",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "利用時間 9時00分から21時00分(夜間照明は不具合のため夜間17時~21時は使用停止中)。休場日 年末年始(12月29日から1月3日)。使用料 全面 一般500円/時間・高校生以下250円/時間(市内・広域の方)。鷲宮温水プール窓口で利用者登録後、公共施設予約システムで予約。硬式野球は不可。",
+      "gg_evidence": "グラウンド(野球、サッカー、グラウンドゴルフ等)※硬式野球は不可",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006643.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南栗橋フィールドMOPS(南栗橋スポーツ広場)",
+      "address": "〒349-1117 久喜市南栗橋12-6-1",
+      "phone": "0480-52-5510 (栗橋B&G海洋センター)",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "利用時間 9時00分から18時00分。休場日 年末年始(12月29日から1月3日)。使用料 全面 一般900円/時間・高校生以下450円/時間(市内・広域の方)、A面・B面・C面 各一般300円/時間、ゲートボール場は無料。硬式野球は不可。",
+      "gg_evidence": "グラウンド(野球、ソフトボール、グラウンドゴルフ、ゲートボール) ※硬式野球は不可",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006642.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "総合運動公園 ゲートボール場(一部グラウンドゴルフ場)",
+      "address": "〒346-0029 久喜市江面1616",
+      "phone": "0480-21-3611 (毎日興業アリーナ 久喜 メインアリーナ(第1体育館))",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "ゲートボール場の利用時間 午前8時から午後6時、使用料は無料(1面、午前・午後)。利用期間 1月4日から12月28日。メインアリーナ窓口で申請するか公共施設予約サービスで予約。",
+      "gg_evidence": "ゲートボール場 6面(一部グラウンドゴルフ場)",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006634.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "菖蒲パークMOPS(菖蒲運動公園) メイングラウンド",
+      "address": "〒346-0106 久喜市菖蒲町菖蒲858、859‐1、880‐1",
+      "phone": "0480-85-0117",
+      "inquiry_dept": "健康スポーツ部 スポーツ振興課 スポーツ施設係",
+      "inquiry_phone": "0480-22-1111",
+      "usage_note": "利用時間 9時から18時まで。メイングラウンド1面1時間 一般500円・高校生以下250円(半面は一般250円・高校生以下125円、市内・広域の方)。多目的グラウンドもグラウンドゴルフなどに利用可(1面1時間 一般500円)。久喜市公共施設予約システムで予約。硬式野球、ゴルフ等は利用不可。",
+      "gg_evidence": "メイングラウンド 各種陸上競技、サッカー、フットサル、グラウンドゴルフ、各種レクリエーション(地域のイベントなど)",
+      "pdf_url": "https://www.city.kuki.lg.jp/shisei/shisetsu/sports/1006628.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "久喜市グラウンド・ゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "久喜市グラウンド・ゴルフ連盟",
+      "pdf_url": "https://www.city.kuki.lg.jp/kenko/sports/shokai/1007655/index.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kuki.lg.jp/kenko/sports/shokai/1007655/index.html",
+      "note": "久喜市グラウンド・ゴルフ連盟の連絡先は個人名・個人の電話番号のため省略(個人の連絡先のため省略)"
+    }
+  ]
+}

@@ -64,9 +64,74 @@
       "relevant": false,
       "skip_reason": "2014年(平成26年)の開催要項。過去の資料",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.hanyu-gym.com/スポーツ団体紹介/",
+      "title": "市内スポーツ団体紹介(Introduction of city sports groups) - 羽生市体育館",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.hanyu-gym.com/教室-講座/",
+      "title": "教室・講座 - 羽生市体育館",
+      "relevant": false,
+      "skip_reason": "メニューの団体名の列挙のみ(代表行は施設紹介ページ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.hanyu-gym.com/ホーム/羽生市体育館とは/",
+      "title": "羽生市体育館とは(What is Hanyu City Gymnasium?) - 羽生市体育館",
+      "relevant": false,
+      "skip_reason": "メニューの団体名の列挙のみ(代表行は施設紹介ページ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.hanyu-gym.com/ホーム/各種コート番号/",
+      "title": "コート番号、AED設置場所、ウォーキングコース - 羽生市体育館",
+      "relevant": false,
+      "skip_reason": "メニューの団体名の列挙のみ(代表行は施設紹介ページ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.hanyu-gym.com/ホーム/施設案内-利用料金/",
+      "title": "施設紹介(Facility introduction) - 羽生市体育館",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2013052800021/",
+      "title": "相互利用ができる公共施設(一覧) | 羽生市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "羽生市体育館 南広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "サッカーのトレーニングやグラウンドゴルフなどいろいろな用途でご利用いただけます",
+      "pdf_url": "https://www.hanyu-gym.com/ホーム/施設案内-利用料金/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "柏戸スポーツ公園グラウンドゴルフ場・ゲートボール場(加須市)",
+      "address": "加須市柏戸2019",
+      "phone": "",
+      "inquiry_dept": "加須市立北川辺体育館",
+      "inquiry_phone": "0280−62−1590",
+      "usage_note": "羽生市の「相互利用ができる公共施設(一覧)」の「その他の体育施設」に掲載",
+      "gg_evidence": "柏戸スポーツ公園グラウンドゴルフ場・ゲートボール場 | 加須市柏戸2019 | 加須市立北川辺体育館 | 0280−62−1590",
+      "pdf_url": "https://www.city.hanyu.lg.jp/docs/2013052800021/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "グランドゴルフ交歓GG大会",

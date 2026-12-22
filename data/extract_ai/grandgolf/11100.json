@@ -50,6 +50,97 @@
       "relevant": false,
       "skip_reason": "整備方針の施設数集計表に「グラウンド・ゴルフ場」の数があるだけで、施設名・場所が無い",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083136.html",
+      "title": "さいたま市/さいたま市レクリエーション協会とは",
+      "relevant": false,
+      "skip_reason": "加盟種目の一覧の中の一言で、グラウンド・ゴルフの団体名・活動場所・連絡先の記述がない",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/007/p122939.html",
+      "title": "さいたま市/スポーツ少年団やスポーツ団体をお探しの方へ",
+      "relevant": false,
+      "skip_reason": "加盟種目の一覧の中の一言で、グラウンド・ゴルフの団体名・連絡先の記述がない",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033550.html",
+      "title": "さいたま市/岩槻諏訪公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/008/012/002/p034832.html",
+      "title": "さいたま市/スポーツ施設の施設紹介ページ一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038269.html",
+      "title": "さいたま市/砂中央公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038301.html",
+      "title": "さいたま市/上落合北公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038270.html",
+      "title": "さいたま市/春岡中央公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038213.html",
+      "title": "さいたま市/七里総合公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033473.html",
+      "title": "さいたま市/西堀高沼公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033564.html",
+      "title": "さいたま市/北部工業団地記念公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033562.html",
+      "title": "さいたま市/東大宮中央公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033563.html",
+      "title": "さいたま市/観音寺下公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033560.html",
+      "title": "さいたま市/大平公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -98,6 +189,116 @@
       "gg_evidence": "※宝来グラウンド・ゴルフ場は 利用日の10日前の17時まで",
       "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "岩槻諏訪公園(一般競技場)",
+      "address": "さいたま市岩槻区諏訪4-4",
+      "phone": "048-798-8411",
+      "inquiry_dept": "都市局/みどり公園推進部/北部公園整備課",
+      "inquiry_phone": "048-646-3179",
+      "usage_note": "利用種目 グラウンドゴルフ(全面・半面可)。料金(市内・一般) 全面 午前1,980円・午後2,860円・全日4,280円、半面 午前980円・午後1,420円・全日2,080円。市外は2倍。公共施設予約システムあり。電話048-798-8411は岩槻文化公園",
+      "gg_evidence": "一般競技場:少年サッカー1面・フットサル2面・グラウンドゴルフ",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033550.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "砂中央公園 多目的広場",
+      "address": "さいたま市見沼区東大宮7-42",
+      "phone": "048-623-0505",
+      "inquiry_dept": "三橋総合公園",
+      "inquiry_phone": "048-623-0505",
+      "usage_note": "開園時間 9:00~17:00、多目的グラウンド 0円(市内一般)。毎月第4土日は一般開放日のため団体利用不可。駐車場なし",
+      "gg_evidence": "グラウンドゴルフのみの貸出しです。",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038269.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上落合北公園 多目的広場",
+      "address": "さいたま市中央区上落合7-9",
+      "phone": "048-711-2290",
+      "inquiry_dept": "別所沼公園",
+      "inquiry_phone": "048-711-2290",
+      "usage_note": "多目的広場 0円(市内一般)、午前 8:30~13:00。午後1時以降は一般開放となり予約での団体利用不可。駐車場なし",
+      "gg_evidence": "・サッカー(少年)、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038301.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "春岡中央公園 多目的広場",
+      "address": "さいたま市見沼区春岡3-42-1",
+      "phone": "048-623-0505",
+      "inquiry_dept": "三橋総合公園",
+      "inquiry_phone": "048-623-0505",
+      "usage_note": "開園時間 7:00~18:00、多目的広場 0円(市内一般)。駐車場なし",
+      "gg_evidence": "軟式野球・ソフトボール・サッカーの練習、グラウンドゴルフ、",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038270.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "七里総合公園 多目的広場",
+      "address": "さいたま市見沼区大字大谷字八石、大字膝子字見沼",
+      "phone": "048-623-0505",
+      "inquiry_dept": "三橋総合公園",
+      "inquiry_phone": "048-623-0505",
+      "usage_note": "開園時間 9:00~17:00、多目的広場 0円(市内一般)。駐車場28台。冠水した場合は復旧するまで利用不可",
+      "gg_evidence": "グラウンドゴルフ、ゲートボールのみの貸出しです。",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p038213.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西堀高沼公園 多目的グラウンド",
+      "address": "さいたま市桜区西掘8-2019-2",
+      "phone": "048-711-2290",
+      "inquiry_dept": "別所沼公園",
+      "inquiry_phone": "048-711-2290",
+      "usage_note": "多目的グラウンド 一般 0円(市内一般)、午前1 7:00~9:00 から午後2 15:00~18:00。グラウンドゴルフ(1面)",
+      "gg_evidence": "・グラウンドゴルフ・ゲートボール",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033473.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北部工業団地記念公園 多目的広場",
+      "address": "さいたま市岩槻区古ヶ場1-2-1",
+      "phone": "048-798-8411",
+      "inquiry_dept": "岩槻文化公園",
+      "inquiry_phone": "048-798-8411",
+      "usage_note": "多目的広場(無料)。Gゴルフ (1/2)面可。午前 9:00~12:00、午後1 12:00~15:00、午後2 15:00~18:00",
+      "gg_evidence": "ソフトボール4面 グラウンドゴルフ 少年野球4面",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033564.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東大宮中央公園 多目的グラウンド",
+      "address": "さいたま市見沼区東大宮5-42-1",
+      "phone": "048-623-0505",
+      "inquiry_dept": "三橋総合公園",
+      "inquiry_phone": "048-623-0505",
+      "usage_note": "多目的グラウンド 0円(市内一般)、午前1 7:00~9:00 から午後2 15:00~18:00。Gゴルフ (全)面可。専用の駐車場なし",
+      "gg_evidence": "・サッカー(少年) ・グラウンドゴルフ",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033562.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "観音寺下公園 多目的グラウンド",
+      "address": "さいたま市見沼区深作2-7",
+      "phone": "048-623-0505",
+      "inquiry_dept": "三橋総合公園",
+      "inquiry_phone": "048-623-0505",
+      "usage_note": "多目的グラウンド 0円(市内一般)、午前1 7:00~9:00 から午後2 15:00~18:00。Gゴルフ (全)面可。専用の駐車場なし",
+      "gg_evidence": "・サッカー(少年) ・グラウンドゴルフ",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033563.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大平公園 多目的グラウンド",
+      "address": "さいたま市大宮区三橋1-55",
+      "phone": "048-623-0505",
+      "inquiry_dept": "三橋総合公園",
+      "inquiry_phone": "048-623-0505",
+      "usage_note": "多目的グラウンド 0円(市内一般)、午前1 7:00~9:00 から午後2 15:00~18:00。Gゴルフ (1)面可。専用の駐車場なし",
+      "gg_evidence": "・軟式野球(少年)・ソフトボール(一般、少年)・サッカー(少年)・グラウンドゴルフ",
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/003/003/p033560.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -167,6 +368,10 @@
     {
       "pdf_url": "https://www.city.saitama.lg.jp/008/002/001/p001746.html",
       "note": "宝来グラウンド・ゴルフ場は名称と予約期限の記載のみで、所在地・料金は本文から確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.saitama.lg.jp/004/006/013/002/006/p083136.html",
+      "note": "さいたま市レクリエーション協会の加盟団体にグラウンド・ゴルフ(の団体)があるが、団体名・活動場所・連絡先は本文になく(別PDFの加盟団体紹介に記載とのみ)、行にできない。人の確認用"
     }
   ]
 }

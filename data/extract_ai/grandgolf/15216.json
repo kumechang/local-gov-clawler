@@ -15,6 +15,20 @@
       "relevant": false,
       "skip_reason": "本文が空(題名のみ・GG語0)で内容が確認できない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/site/itoigawa-sports/list178-340.html",
+      "title": "全国大会・国際大会出場者情報 - いといがわスポーツ情報サイト - 糸魚川市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/page/2360.html",
+      "title": "多目的交流センター(アクアホール) - 糸魚川市ホームページ(スポーツ振興係)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -29,9 +43,46 @@
       "pdf_url": "https://www.city.itoigawa.lg.jp/page/2342.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "多目的交流センター(アクアホール)",
+      "address": "〒941-0006 糸魚川市大字竹ヶ花579",
+      "phone": "025-553-0853",
+      "inquiry_dept": "文化スポーツ課スポーツ振興係",
+      "inquiry_phone": "025-552-1511",
+      "usage_note": "予約先 025-553-0853(多目的交流センター アクアホール)。利用時間 9時から22時。休館日 12月29日から1月3日(終日利用不可)",
+      "gg_evidence": "屋外コート グラウンドゴルフ",
+      "pdf_url": "https://www.city.itoigawa.lg.jp/page/2360.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "国民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "2026年10月19日更新",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年10月19日更新★全国大会優勝おめでとう★ 国民スポーツ大会【グラウンド・ゴルフ】",
+      "pdf_url": "https://www.city.itoigawa.lg.jp/site/itoigawa-sports/list178-340.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.itoigawa.lg.jp/site/itoigawa-sports/list178-340.html",
+      "note": "出場者情報の見出し一覧で、大会の開催日は書かれていない(2026年10月19日は記事の更新日)。日付不明とした"
+    }
+  ]
 }

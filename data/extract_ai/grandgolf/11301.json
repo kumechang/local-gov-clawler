@@ -1,0 +1,29 @@
+{
+  "municipality_code": "11301",
+  "municipality_name": "伊奈町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.saitama-ina.lg.jp/0000001933.html",
+      "title": "丸山スポーツ広場 | バラのまち埼玉県伊奈町公式ホームページ Ina Town Official Web site",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "丸山スポーツ広場",
+      "address": "伊奈町小室580",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "048-721-2111(内線2544・2545)",
+      "usage_note": "利用時間 8時~午後6時。多目的広場(クレイ1面)は無料、サッカー場(クレイ1面)はサッカー・グラウンドゴルフ、8時~午後5時、有料(4時間 町内2,000円・町外4,000円)。公共施設予約システムで予約",
+      "gg_evidence": "多目的広場 | クレイ1面 | グラウンドゴルフ等 | 8時~午後6時 | 無料",
+      "pdf_url": "http://www.town.saitama-ina.lg.jp/0000001933.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

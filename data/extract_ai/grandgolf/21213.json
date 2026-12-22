@@ -147,11 +147,86 @@
       "relevant": false,
       "doc_kind": "広報誌",
       "skip_reason": "2022年以前の広報紙(過去の資料)"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005060/1023907.html",
+      "title": "各務原市民スポーツ大会|各務原市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005060/1005062.html",
+      "title": "各種スポーツ団体情報|各務原市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/shisei/shisetsu/1005665/1022820.html",
+      "title": "学校体育施設の開放について|各務原市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005067.html",
+      "title": "軽スポーツ用具の貸出|各務原市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
-  "events": [],
-  "organizations": [],
+  "facilities": [
+    {
+      "facility_name": "かかみがはら支援学校運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "鵜沼福祉センター(申込先)",
+      "inquiry_phone": "058-384-2112",
+      "usage_note": "土日祝日(夏休みなど長期休業期間含む)午前9時~午後6時。1時間500円(高校生以下は半額)。使用月の2カ月前の月の初日から、インターネットおよび鵜沼福祉センターへ申込。備え付けの器具・備品なし",
+      "gg_evidence": "陸上(投てき種目を除く)、グラウンド・ゴルフなど",
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/shisei/shisetsu/1005665/1022820.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "各務原市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "5月13日(水曜日) 予備:14日",
+      "date_start": "2026-05-13",
+      "date_end": "2026-05-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "総合運動公園",
+      "organizer": "",
+      "target": "市内在住・在勤・在学・市内クラブに在籍の方(その他大会実施要項などによる)",
+      "fee": "",
+      "entry": "各申込期限(必着)までに各申込先へ、または4月20日(必着)までにスポーツ課(産業文化センター7階)にある申込用紙に必要事項を記入し、スポーツ課内スポーツ協会事務局へ提出(郵送またはファクス可)",
+      "deadline": "4月20日(必着)",
+      "contact_dept": "スポーツ課",
+      "contact_phone": "058-383-1231",
+      "evidence": "グラウンド・ゴルフ | 5月13日(水曜日) 予備:14日 | 総合運動公園",
+      "note": "年は本文にないが、更新日が令和8年3月30日で、5月13日(水曜日)が2026年の曜日と合う。date_endは予備日を含めず開催日のみ。",
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005060/1023907.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(各務原市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ | 理事長",
+      "note": "個人の連絡先のため省略",
+      "pdf_url": "https://www.city.kakamigahara.lg.jp/kankobunka/sports/1005060/1005062.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.kakamigahara.lg.jp/_res/projects/default_project/_page_/001/023/907/zissiyoukou.pdf",

@@ -57,6 +57,69 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6123.html",
+      "title": "潟上市天王屋内運動場(すぱーく天王)/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/supotsu/474.html",
+      "title": "一般社団法人 潟上市体育協会について/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/supotsu/692.html",
+      "title": "市内の総合型地域スポーツクラブについて/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/1469.html",
+      "title": "一般社団法人 潟上市体育協会について/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/lifescene/shogaigakushu/supotsu/2148.html",
+      "title": "一般社団法人 潟上市体育協会について/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/1724.html",
+      "title": "市内の総合型地域スポーツクラブについて/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/lifescene/shogaigakushu/supotsu/2251.html",
+      "title": "市内の総合型地域スポーツクラブについて/潟上市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.katagamipark.jp/",
+      "title": "潟上市都市公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://katagami-sports.sunnyday.jp/20anni/20syunen2.html",
+      "title": "一般社団法人 潟上市体育協会 一般社団法人潟上市体育協会",
+      "relevant": false,
+      "skip_reason": "賛助会員・功労賞受賞者の一覧に団体名があるのみ(団体は別ページで記録済み)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -198,6 +261,28 @@
       "gg_evidence": "飯田川二荒山 グラウンドゴルフ場",
       "pdf_url": "https://www.city.katagami.lg.jp/material/files/group/17/2026sisetuitiran.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "潟上市天王屋内運動場(すぱーく天王)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部文化スポーツ課スポーツ振興班",
+      "inquiry_phone": "018-853-5363",
+      "usage_note": "利用可能スポーツ: グラウンドゴルフはティーショットはマットを使用。使用可能時間 午前9時~午後9時、休館日 月曜日(祝日の場合は翌日)・12月29日~1月3日。団体登録が必要",
+      "gg_evidence": "グラウンドゴルフ | ティーショットはマットを使用",
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6123.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "潟上市都市公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "潟上市内の方と市外の方では利用料金が異なる。空き状況をネット上から確認・予約できる",
+      "gg_evidence": "潟上市には、野球場、サッカー場、陸上競技場、グラウンドゴルフ場をはじめ、バーベキュー広場や健康広場などさまざまな施設が沢山あります。",
+      "pdf_url": "https://www.katagamipark.jp/",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -223,6 +308,42 @@
       "note": "開催済み(開催報告ページ)。時間は9時~17時"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "潟上市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "潟上市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/supotsu/474.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "昭和スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "昭和体育館、昭和公民館、天王総合体育館",
+      "activity_schedule": "",
+      "contact_dept": "文化スポーツ課スポーツ振興班",
+      "contact_phone": "018-853-5363",
+      "evidence": "スポーツ吹矢、ウォーキング、ミニテニス、ペタンク(内・外)、マレットゴルフ、卓球、グラウンドゴルフ",
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/supotsu/692.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/supotsu/692.html",
+      "note": "潟上南スポーツクラブの活動種目にグラウンドゴルフ交流大会があるが、同クラブは「現在、活動休止中」で、日付もないため行にしていない。"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6123.html",
+      "note": "施設の所在地は本文にない(末尾の住所は問い合わせ先の課の住所)ため address は空。"
+    },
+    {
+      "pdf_url": "https://www.city.katagami.lg.jp/gyosei/kosodate_kyoiku_bunka/supotsu/1724.html",
+      "note": "潟上南スポーツクラブは活動種目にグラウンドゴルフ交流大会があるが「現在、活動休止中」のため行にしない"
+    }
+  ]
 }

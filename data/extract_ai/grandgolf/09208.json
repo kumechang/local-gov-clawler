@@ -8,9 +8,42 @@
       "relevant": false,
       "skip_reason": "用具貸出の案内で、GGの場所・日時・団体の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.oyama.tochigi.jp/kurashi/douro-kouen/kouen/page004452.html",
+      "title": "公園等愛護里親会募集について | 小山市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "公園愛護会の募集。構成員の例に「公園利用者(グランドゴルフ等)」と一言あるのみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.oyama.tochigi.jp/kurashi/sports-shogaigakushu/shogaigakushu/event/aitopia-shiba.html",
+      "title": "無料の遊び場!!あいとぴあ多目的広場 無料開放デー♪11月は、9日(月曜日)、25日(水曜日)、28日(土曜日)!! | 小山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.oyama.tochigi.jp/kurashi/douro-kouen/kouen/page008693.html",
+      "title": "公園に関するQ&A | 小山市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "公園全般のQ&Aで特定の施設・大会・団体の記述なし(グラウンドゴルフは許可が必要との一言のみ)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "小山市大谷市民交流センターあいとぴあ 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "大谷公民館",
+      "inquiry_phone": "0285-28-0004",
+      "usage_note": "6~9月は多目的広場の半分をグランドゴルフができるようコースを設定。無料開放デー(令和8年11月9日、11月25日、11月28日など)は午前9時から午後6時、予約なしで利用可",
+      "gg_evidence": "※6~9月は多目的広場の半分をグランドゴルフができるようコースを設定しております。",
+      "pdf_url": "https://www.city.oyama.tochigi.jp/kurashi/sports-shogaigakushu/shogaigakushu/event/aitopia-shiba.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

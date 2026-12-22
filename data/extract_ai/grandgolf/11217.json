@@ -8,9 +8,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kounosu.saitama.jp/site/konosu-education/16331.html",
+      "title": "鴻巣市レクリエーション協会 - 教育委員会 - 鴻巣市公式ホームページ(スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kounosu.saitama.jp/site/konosu-education/2201.html",
+      "title": "市内スポーツ施設のご案内 - 教育委員会 - 鴻巣市公式ホームページ(スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kounosu.saitama.jp/site/konosu-education/list195-702.html",
+      "title": "スポーツ団体 - 教育委員会 - 鴻巣市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "かわさとグラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "川里農業研修センター",
+      "inquiry_phone": "569-1763",
+      "usage_note": "受付施設(川里農業研修センター)の休館日は月曜日、年末年始。施設に関する問い合わせは受付施設へ",
+      "gg_evidence": "かわさとグラウンドゴルフ場 | 川里農業研修センター 電話:569-1763",
+      "pdf_url": "https://www.city.kounosu.saitama.jp/site/konosu-education/2201.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [
     {
@@ -26,5 +59,10 @@
       "note": "13クラブで構成。会長の氏名・連絡先(携帯電話)は個人のため省略"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kounosu.saitama.jp/site/konosu-education/2201.html",
+      "note": "電話番号は市外局番なしの表記(569-1763)のまま記載"
+    }
+  ]
 }

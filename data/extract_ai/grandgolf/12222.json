@@ -42,6 +42,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/event/sports/suishin/iin_katsudou.html",
+      "title": "我孫子市スポーツ推進委員の活動の紹介:我孫子市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの記述は令和6年度(2024年以前)の活動事例のみ",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/kenko/koureishafukushi/shisetsu/tsutsujisou.html",
+      "title": "高齢者福祉センター つつじ荘:我孫子市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -113,6 +127,17 @@
       "pdf_url": "https://www.city.abiko.chiba.jp/event/taiikukan_sport/sports_riyo/tamokuteki0225.files/shiyouichiran09.pdf",
       "confidence": "low",
       "note": "表の『利用施設』欄に『ゲートボール場』とだけあり、市内のどのゲートボール場か本文から確定できない"
+    },
+    {
+      "facility_name": "高齢者福祉センター つつじ荘",
+      "address": "",
+      "phone": "04-7188-0123",
+      "inquiry_dept": "",
+      "inquiry_phone": "04-7188-0123",
+      "usage_note": "開館時間は午前9時30分から午後4時まで。団体利用は予約が必要、個人利用は当日空いていれば利用可能。予約は前日までに電話",
+      "gg_evidence": "浴室\nグラウンドゴルフ\n囲碁・将棋",
+      "pdf_url": "https://www.city.abiko.chiba.jp/kenko/koureishafukushi/shisetsu/tsutsujisou.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -222,6 +247,10 @@
     {
       "pdf_url": "https://www.city.abiko.chiba.jp/shisei/keikauhoushin/shogaigakushu/gohonmatukeikaku.files/0403gohonmatugaiyou.pdf",
       "note": "整備基本計画の概要版だが、現況欄に主な利用種目としてグラウンドゴルフがあるため施設行にした。整備後の利用種目は不明"
+    },
+    {
+      "pdf_url": "https://www.city.abiko.chiba.jp/kenko/koureishafukushi/shisetsu/tsutsujisou.html",
+      "note": "サービス内容の一覧に『グラウンドゴルフ』とあるだけで、コースの有無・場所は書かれていない"
     }
   ]
 }

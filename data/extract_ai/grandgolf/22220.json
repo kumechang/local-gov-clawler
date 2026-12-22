@@ -1,0 +1,44 @@
+{
+  "municipality_code": "22220",
+  "municipality_name": "裾野市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kanko/1/1/2537.html",
+      "title": "裾野市スポーツ教室/裾野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "令和8年度裾野市民スポーツ教室(ニュースポーツ教室)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "裾野市内に住んでいる人",
+      "fee": "中学生以下 1,810円、高校生以上 3,010円、65歳以上 2,210円",
+      "entry": "4月2日(木曜日)9時から受け付けます。生涯学習センター窓口にある申し込み用紙に必要事項を記入し、参加費用を添えてお申し込みください。",
+      "deadline": "",
+      "contact_dept": "生涯学習課 スポーツ係",
+      "contact_phone": "055-992-6900",
+      "evidence": "ニュースポーツ:グラウンドゴルフ、ファミリーバドミントン、輪投げ、ペタンク",
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kanko/1/1/2537.html",
+      "confidence": "medium",
+      "note": "ニュースポーツの例としてグラウンドゴルフが挙がる。日程は別PDF(スポーツ教室一覧)で本文になし"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.susono.shizuoka.jp/kanko/1/1/2537.html",
+      "note": "各地区の教室の日程・会場・内容(グラウンドゴルフを実施する地区か)は別PDFで、本文からは確定できない"
+    }
+  ]
+}

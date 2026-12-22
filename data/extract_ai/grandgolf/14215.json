@@ -8,10 +8,63 @@
       "relevant": false,
       "skip_reason": "貸出用備品一式の図(用具の名称のみ)",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.city.ebina.kanagawa.jp/guide/bunka/sports/1011492/1011818.html",
+      "title": "北部公園 各広場|海老名市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ebina.kanagawa.jp/guide/bunka/sports/1011492/1011522.html",
+      "title": "海老名運動公園 各広場・野外炉(バーベキュー場)|海老名市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "北部公園 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "市民協働部 文化スポーツ課 スポーツ振興係",
+      "inquiry_phone": "046-235-4927",
+      "usage_note": "広さ 約5,300平方メートル。通常時:一般開放。半面・全面利用:利用者カードにて予約が必要。",
+      "gg_evidence": "ターゲットバードゴルフ、ゲートボール、グランドゴルフなど",
+      "pdf_url": "https://www.city.ebina.kanagawa.jp/guide/bunka/sports/1011492/1011818.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "芝生広場(海老名運動公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "市民協働部 文化スポーツ課 スポーツ振興係",
+      "inquiry_phone": "046-235-4927",
+      "usage_note": "広さ約5,000平方メートル。通常時:一般開放。全面利用:利用者カードにて予約が必要。団体利用(遠足など)は事前に総合体育館(046-235-7204)へ連絡し予約",
+      "gg_evidence": "適した用途\nグランドゴルフ、ターゲットバードゴルフ、その他ボール遊びなど",
+      "pdf_url": "https://www.city.ebina.kanagawa.jp/guide/bunka/sports/1011492/1011522.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "疎林広場(海老名運動公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "市民協働部 文化スポーツ課 スポーツ振興係",
+      "inquiry_phone": "046-235-4927",
+      "usage_note": "広さ約3,300平方メートル。通常時:一般開放。全面利用:利用者カードにて予約が必要。団体利用(遠足など)は事前に総合体育館(046-235-7204)へ連絡し予約",
+      "gg_evidence": "適した用途\nピクニック、グランドゴルフ、ターゲットバードゴルフなど",
+      "pdf_url": "https://www.city.ebina.kanagawa.jp/guide/bunka/sports/1011492/1011522.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ebina.kanagawa.jp/guide/bunka/sports/1011492/1011818.html",
+      "note": "「利用可能時間 9時30分から16時30分まで」は親水広場の説明の後にあり、多目的広場の時間か確定できないため usage_note に入れていない"
+    }
+  ]
 }

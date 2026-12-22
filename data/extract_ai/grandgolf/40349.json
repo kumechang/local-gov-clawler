@@ -1,0 +1,29 @@
+{
+  "municipality_code": "40349",
+  "municipality_name": "粕屋町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kasuya.fukuoka.jp/s038/010/010/020/20191128230123.html",
+      "title": "社会体育施設|粕屋町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "中央スポーツ公園グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "使用時間 午前7時から午後7時まで。使用料金は無料。町内の体育施設の使用には団体登録が必要",
+      "gg_evidence": "ソフトボール(ジュニア、女性)、陸上、グラウンドゴルフ等",
+      "pdf_url": "https://www.town.kasuya.fukuoka.jp/s038/010/010/020/20191128230123.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

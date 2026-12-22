@@ -29,6 +29,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/shisetsu/sports/1006489/1006500.html",
+      "title": "白山ろく多目的広場 施設案内|白山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/shisetsu/sports/1006489/1006498.html",
+      "title": "河内トリムパーク広場 施設案内|白山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/shisetsu/park/1004534.html",
+      "title": "松任海浜公園|白山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/machi/shiminkyodo/1007700/1002182.html",
+      "title": "舘畑コミュニティセンター 施設案内|白山市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -66,9 +94,57 @@
       "pdf_url": "https://www.city.hakusan.lg.jp/_res/projects/default_project/_page_/001/004/497/haitizu.pdf",
       "confidence": "medium",
       "note": "手取公園全域マップ(平成24年1月承認の都市計画基本図を使用した地図)の説明文。文字化けと段組みの崩れがあり、和波・平加園地の説明文の続きと読んだ。現在の利用可否・料金は本文に無い"
+    },
+    {
+      "facility_name": "白山ろく多目的広場",
+      "address": "白山市吉野北8-1",
+      "phone": "",
+      "inquiry_dept": "白山ろく体育館",
+      "inquiry_phone": "076-255-5648",
+      "usage_note": "利用時間 9時〜17時。休日 毎週月曜日、年末年始。使用料は別ページ",
+      "gg_evidence": "グラウンドゴルフコース16ホール",
+      "pdf_url": "https://www.city.hakusan.lg.jp/shisetsu/sports/1006489/1006500.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "松任海浜公園",
+      "address": "白山市徳光町、相川町",
+      "phone": "",
+      "inquiry_dept": "松任海浜公園管理事務所",
+      "inquiry_phone": "076-274-0639",
+      "usage_note": "イベント・撮影などする際は管理者の許可が必要",
+      "gg_evidence": "パークゴルフ場、グラウンドゴルフ場、バーベキューコーナーなどがあり",
+      "pdf_url": "https://www.city.hakusan.lg.jp/shisetsu/park/1004534.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "レッツ ゴルフ!地区グランドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "毎年9月最終日曜日",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "地区の各種団体や各町内会単位、または個人",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "舘畑コミュニティセンター",
+      "contact_phone": "076-272-1041",
+      "evidence": "毎年9月最終日曜日に開催されるグランドゴルフ大会は、地区の各種団体や各町内会単位、または個人で例年100人近くの方が参加され",
+      "pdf_url": "https://www.city.hakusan.lg.jp/machi/shiminkyodo/1007700/1002182.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hakusan.lg.jp/machi/shiminkyodo/1007700/1002182.html",
+      "note": "グランドゴルフ大会の会場・主催・開催年が本文にない(毎年9月最終日曜日とだけ書かれている)。"
+    }
+  ]
 }

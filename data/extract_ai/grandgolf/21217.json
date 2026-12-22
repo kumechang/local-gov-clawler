@@ -57,6 +57,34 @@
       "relevant": false,
       "doc_kind": "料金表",
       "skip_reason": "料金表の表が崩れ、グラウンドゴルフ場の施設名・所在地との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s915.html",
+      "title": "向町公園 - 飛騨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s917.html",
+      "title": "新栄公園 - 飛騨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://hida-sunsportsland.jp/facility/",
+      "title": "施設案内 | 飛驒市サン・スポーツランドふるかわ及び飛驒市古川町森林公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s030.html",
+      "title": "サン・スポーツランドふるかわ - 飛騨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -70,6 +98,39 @@
       "gg_evidence": "野球場、陸上競技場、テニスコート、グラウンドゴルフ場など、様々なスポーツ施設を備えており",
       "pdf_url": "https://hida-sunsportsland.jp/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "向町公園の隣のグラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "向町公園(飛騨市古川町向町二丁目8-3)の隣。グラウンド自体の名称・住所は本文にない。",
+      "gg_evidence": "隣にはグラウンドがあり、ゲートボールやグラウンドゴルフで賑わっています。",
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s915.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "新栄公園の隣のグラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "新栄公園(飛騨市古川町新栄町12-1)の隣。グラウンド自体の名称・住所は本文にない。",
+      "gg_evidence": "隣にはグラウンドがあり、ゲートボールやグラウンドゴルフに使用されています。",
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s917.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "サン・スポーツランドふるかわ グラウンドゴルフ場",
+      "address": "飛騨市古川町下野1322-2",
+      "phone": "0577-75-2901",
+      "inquiry_dept": "飛騨市サン・スポーツランドふるかわ管理事務所",
+      "inquiry_phone": "0577-75-2901",
+      "usage_note": "グラウンドゴルフ場 6時00分~17時00分。休場日 12月1日~翌年3月31日。予約は予約システム(利用日の前々月10~20日 抽選申込(市内団体のみ)、前々月25日以降 抽選結果公表及び一般開放)",
+      "gg_evidence": "施設内容 | ・野球場 ・ミーティングルーム ・グラウンドゴルフ場",
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s030.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -78,6 +139,14 @@
     {
       "pdf_url": "https://www.city.hida.gifu.jp/uploaded/attachment/24642.pdf",
       "note": "公共施設使用料一覧表(同一内容の複数URL)に『グラウンドゴルフ場』の項目があるが、表が崩れて施設名・場所との対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s915.html",
+      "note": "隣のグラウンドの名称・住所・利用条件が本文にない"
+    },
+    {
+      "pdf_url": "https://www.city.hida.gifu.jp/map/s917.html",
+      "note": "隣のグラウンドの名称・住所・利用条件が本文にない"
     }
   ]
 }

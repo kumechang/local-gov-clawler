@@ -8,9 +8,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.kishiwada.lg.jp/soshiki/list10-3.html",
+      "title": "イベント - 岸和田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kishiwada.lg.jp/life/3/22/99/",
+      "title": "スポーツ施設(生涯学習・スポーツ) - 岸和田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kishiwada.lg.jp/page/ushinokuti.html",
+      "title": "牛ノ口公園運動広場の整備について(進捗状況) - 岸和田市公式ウェブサイト(生涯学習部スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "牛ノ口公園運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会生涯学習部スポーツ振興課",
+      "inquiry_phone": "072-447-7072",
+      "usage_note": "大規模改修中。令和8年7月~令和9年3月工事、令和9年4月~供用開始予定。工事期間中、運動広場の利用はできません",
+      "gg_evidence": "牛ノ口公園運動広場は、野球、サッカー、グラウンドゴルフ等の稼働率が高く、",
+      "pdf_url": "https://www.city.kishiwada.lg.jp/page/ushinokuti.html",
+      "confidence": "low"
+    }
+  ],
   "events": [
     {
       "event_name": "スポーツ体験会(グラウンドゴルフ・モルック)(岸和田市)",
@@ -32,8 +65,33 @@
       "pdf_url": "https://www.city.kishiwada.lg.jp/page/sportstaiken20260621.html",
       "confidence": "high",
       "note": "当日予定どおり開催"
+    },
+    {
+      "event_name": "スポーツ体験会(グラウンドゴルフ・モルック)",
+      "event_kind": "体験会",
+      "date_text": "2026年6月21日掲載",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年6月21日掲載スポーツ体験会(グラウンドゴルフ・モルック)",
+      "pdf_url": "https://www.city.kishiwada.lg.jp/soshiki/list10-3.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kishiwada.lg.jp/soshiki/list10-3.html",
+      "note": "スポーツ体験会(グラウンドゴルフ・モルック)は掲載日のみで、開催日・会場が本文にない(同じ行が life/3/22/99/ にもある)"
+    }
+  ]
 }

@@ -15,15 +15,81 @@
       "relevant": false,
       "skip_reason": "過去(2021年)の実施報告で会場も無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1165.html",
+      "title": "鳥栖市ホームページ - スポーツ施設一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1167.html",
+      "title": "鳥栖市ホームページ - 北部グラウンドの紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1182.html",
+      "title": "鳥栖市ホームページ - 下野町運動広場の紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1180.html",
+      "title": "鳥栖市ホームページ - 儀徳町運動広場の紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "北部グラウンド",
+      "address": "鳥栖市弥生が丘五丁目374番地",
+      "phone": "0942-84-2562",
+      "inquiry_dept": "スポーツ振興課施設係",
+      "inquiry_phone": "0942-85-7332",
+      "usage_note": "利用時間 午前9時から午後5時まで。休場日 月曜日(月曜日が祝日の場合は翌日)および12月29日から1月3日まで。練習・大会等に利用できる。駐車場約60台",
+      "gg_evidence": "サッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1167.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "下野町運動広場",
+      "address": "鳥栖市下野町1906番地1",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課施設係",
+      "inquiry_phone": "0942-85-7332",
+      "usage_note": "利用時間 日の出から日没まで。休場日 12月29日から1月3日まで。同一団体の利用は1週間2回(1回あたり2時間)まで。毎週土曜日は一般開放日。利用料金 無料。河川工事に伴い利用範囲縮小のお知らせあり",
+      "gg_evidence": "グラウンドゴルフほか",
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1182.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "儀徳町運動広場",
+      "address": "鳥栖市儀徳町3155番地2",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課施設係",
+      "inquiry_phone": "0942-85-7332",
+      "usage_note": "利用時間 日の出から午後9時まで。休場日 12月29日から1月3日まで。同一団体の利用は1週間2回(1回あたり2時間)まで。毎週土曜日は一般開放日(夜間照明以外は午後5時まで自由に利用可)。利用料は無料(照明利用時は照明料金が必要)",
+      "gg_evidence": "ソフトボール、少年野球、サッカー、グラウンドゴルフほか(ナイター有)",
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1180.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.tosu.lg.jp/soshiki/13/52728.html",
       "note": "鳥栖市グラウンド・ゴルフ協会の名は出るが活動場所・日は書かれていないため団体行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.tosu.lg.jp/soshiki/12/1165.html",
+      "note": "スポーツ施設一覧(2021年更新)にも下野町運動広場・儀徳町運動広場のグラウンドゴルフの記載があるが、詳細ページの行にまとめた"
     }
   ]
 }

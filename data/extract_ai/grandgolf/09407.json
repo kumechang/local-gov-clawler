@@ -1,0 +1,36 @@
+{
+  "municipality_code": "09407",
+  "municipality_name": "那須町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.nasu.lg.jp/0150/info-0000000588-1.html",
+      "title": "那須町中央運動公園 | 那須町行政ページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.nasu.lg.jp/0227/info-0000000588-1.html",
+      "title": "那須町中央運動公園 | 那須町行政ページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "那須町中央運動公園 陸上競技場",
+      "address": "〒329-3222 那須町大字寺子丙100",
+      "phone": "0287-72-5959",
+      "inquiry_dept": "那須町スポーツセンター",
+      "inquiry_phone": "0287-72-5959",
+      "usage_note": "利用時間 午前8時30分~午後6時、夜間照明 無し。使用料 1時間 町内利用者300円・町外利用者450円。予約はお電話で、利用する期日の3カ月前の1日から受付",
+      "gg_evidence": "利用種目 陸上競技、少年サッカー、グラウンドゴルフ",
+      "pdf_url": "https://www.town.nasu.lg.jp/0150/info-0000000588-1.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

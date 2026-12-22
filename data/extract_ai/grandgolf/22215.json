@@ -1,0 +1,108 @@
+{
+  "municipality_code": "22215",
+  "municipality_name": "御殿場市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/239.html",
+      "title": "高根ふれあい広場 – 教育・文化・スポーツ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/233.html",
+      "title": "玉穂地区西広場 – 教育・文化・スポーツ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/235.html",
+      "title": "玉穂地区東広場 – 教育・文化・スポーツ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/237.html",
+      "title": "印野地区スポーツ公園(丸尾パーク) – 教育・文化・スポーツ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/229.html",
+      "title": "御殿場地区広場(パレットごてんば) – 教育・文化・スポーツ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://spotogotemba.com/sportsfacility/",
+      "title": "スポーツ施設 – sportstown",
+      "relevant": false,
+      "skip_reason": "施設の種別メニューに『グランドゴルフ場』とあるだけで、個別の施設が特定できない",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "高根ふれあい広場",
+      "address": "〒412-0018 静岡県御殿場市山之尻640",
+      "phone": "",
+      "inquiry_dept": "高根ふれあい広場中郷館",
+      "inquiry_phone": "0550-84-2001",
+      "usage_note": "開場時間 8:30~18:00(4月~9月末) 8:30~17:00(10月~3月末)。休場日 毎週月曜日(祝日の場合は翌日)、年末年始。利用日の3日前~60日前までの間で受付。ふれあい広場(グラウンド)Aコート・Bコート 御殿場市民 午前2,000円 午後3,000円 全日5,000円、市民以外 午前4,000円 午後5,000円 全日9,000円",
+      "gg_evidence": "多目的広場(34,926m2) | 400m及び200mトラック/グラウンドゴルフ/サッカー2面",
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/239.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "玉穂地区西広場",
+      "address": "静岡県御殿場市中畑1642-1",
+      "phone": "",
+      "inquiry_dept": "一般社団法人玉穂報徳会(ふれあいプール玉穂)",
+      "inquiry_phone": "0550-80-1515",
+      "usage_note": "グラウンド利用1時間当たり200円、夜間照明1時間当たり1,800円。休場日 年末年始(12月29日~1月3日)。ふれあいプール玉穂で直接来館にて受付、利用日の60日前から申込可。多目的広場(砂礫グラウンド)",
+      "gg_evidence": "ゲートボール4面/グラウンドゴルフ",
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/233.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "玉穂地区東広場",
+      "address": "静岡県御殿場市ぐみ沢819",
+      "phone": "",
+      "inquiry_dept": "一般社団法人玉穂報徳会(ふれあいプール玉穂)",
+      "inquiry_phone": "0550-80-1515",
+      "usage_note": "グラウンド利用1時間当たり 1面200円・2面400円、夜間照明1時間当たり 1面1,800円・2面3,600円。休場日 年末年始(12月29日~1月3日)。ふれあいプール玉穂で直接来館にて受付、利用日の60日前から申込可。多目的広場(砂礫グラウンド)",
+      "gg_evidence": "サッカー1面/ゲートボール6面\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/235.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "印野地区スポーツ公園(丸尾パーク)",
+      "address": "静岡県御殿場市印野1383-6",
+      "phone": "",
+      "inquiry_dept": "一般社団法人印野郷土振興協会",
+      "inquiry_phone": "0550-89-8009",
+      "usage_note": "日中利用 6:00~18:00(4月1日~11月30日)・8:00~17:00(12月1日~3月31日)、夜間利用 18:00~21:00(通年)。受付は火曜日定休。利用日の3日前~60日前に受付、電話での予約は不可。グラウンド(半面・1時間)昼間 市民300円・市外600円",
+      "gg_evidence": "サッカー1面/ゲートボール6面\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/237.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "御殿場地区広場(パレットごてんば)",
+      "address": "静岡県御殿場市東田中345",
+      "phone": "",
+      "inquiry_dept": "御殿場地区広場管理運営委員会(御殿場地域振興センター)",
+      "inquiry_phone": "0120-80-1042 ・ 0550-82-8010 ・ 0550-82-0912",
+      "usage_note": "利用時間 6:00~21:00(4月1日~11月30日)・7:45~21:00(12月1日~3月31日)、グラウンド使用 8:00~21:00。休場日 年末年始。御殿場地域振興センターに申請書を提出。御殿場地区民は利用日の2か月前から、地区民以外は45日前から申込可。1団体につき同月に5回まで",
+      "gg_evidence": "ソフトボール2面/グラウンドゴルフ",
+      "pdf_url": "https://www.city.gotemba.lg.jp/kyouiku/d-4/d-4-1/229.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

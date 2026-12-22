@@ -22,6 +22,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2021070300010/",
+      "title": "南5区多目的グラウンド | 知多市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/tag/%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E6%96%BD%E8%A8%AD/",
+      "title": "スポーツ施設 | 知多市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200127/",
+      "title": "生涯学習スポーツ課(メディアス体育館ちた内)の仕事 | 知多市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2026040700029/",
+      "title": "暮らしの情報ちた 公園 | 知多市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200134/",
+      "title": "レクリエーション・スポーツ | 知多市",
+      "relevant": false,
+      "skip_reason": "実施種目の一覧に名前があるだけ(場所・日程・団体の記載なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -69,9 +104,61 @@
       "gg_evidence": "利用可能種目 | 軟式野球(子どものみ) ソフトボール(1面) サッカー(子ども1面・大人は練習のみ) レク・スポーツ(グラウンドゴルフ等)",
       "pdf_url": "https://www.city.chita.lg.jp/docs/2014012300155/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "南5区多目的グラウンド",
+      "address": "緑浜町2-3、5-1",
+      "phone": "",
+      "inquiry_dept": "健康文化部 生涯学習スポーツ課(メディアス体育館ちた内)",
+      "inquiry_phone": "0562-33-3362",
+      "usage_note": "利用時間 午前9時~午後5時。休業日 12月28日~1月4日。使用料 無料",
+      "gg_evidence": "サッカー(大人2面、子ども2面) グラウンドゴルフ等",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2021070300010/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ベティさんの家旭公園(多目的グラウンド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備部 緑と花の推進課",
+      "inquiry_phone": "0562-36-2673",
+      "usage_note": "スポーツゾーン内。市南部にある運動公園、面積16.4ha。休業日は月曜日(祝日の場合は翌日)及び12月28日~1月4日(東屋の利用条件の記載)",
+      "gg_evidence": "多目的グラウンド(軟式野球、サッカー、グランドゴルフなど)",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2026040700029/",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "レクリエーション・スポーツ大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "生涯学習スポーツ課",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "健康文化部 生涯学習スポーツ課(メディアス体育館ちた内)",
+      "contact_phone": "0562-33-3362",
+      "evidence": "ペタンク、レク・インディアカ、グラウンド・ゴルフ、キンボールスポーツなど",
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200127/",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200127/",
+      "note": "「レクリエーション・スポーツ大会」は課の仕事の一覧の1項目で、日付・会場・開催頻度の記載が無い(主催が課かどうかも確定できないため organizer は一覧の見出しの課とした)"
+    },
+    {
+      "pdf_url": "https://www.city.chita.lg.jp/docs/2014012200134/",
+      "note": "知多市で実施している屋外スポーツの種目にグラウンド・ゴルフがあるが、場所・日程の記載が無く行にしない"
+    }
+  ]
 }

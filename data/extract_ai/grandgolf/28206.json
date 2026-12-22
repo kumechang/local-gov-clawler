@@ -1,0 +1,34 @@
+{
+  "municipality_code": "28206",
+  "municipality_name": "芦屋市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ashiya.lg.jp/sports/rekurie-syonnsports.html",
+      "title": "芦屋市/芦屋市レクリエーションスポーツ協会 芦屋市レクリエーションスポーツ協会(令和8年5月26日解散)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "芦屋市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "国際文化推進室スポーツ推進課スポーツ推進係",
+      "contact_phone": "0797-22-7910",
+      "evidence": "芦屋市グラウンド・ゴルフ協会(外部サイトへリンク)",
+      "pdf_url": "https://www.city.ashiya.lg.jp/sports/rekurie-syonnsports.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ashiya.lg.jp/sports/rekurie-syonnsports.html",
+      "note": "芦屋市グラウンド・ゴルフ協会は、令和8年5月26日に解散した芦屋市レクリエーションスポーツ協会の所属団体として載っている。協会自体の現在の活動状況は本文から確定できない。連絡先の課は親協会のページのもの"
+    }
+  ]
+}

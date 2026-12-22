@@ -90,6 +90,55 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "会議録内の交流会の言及のみで日付・会場なし"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/index.html",
+      "title": "荒神山公園運動施設/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/3/4163.html",
+      "title": "荒神山公園運動施設(施設の概要)/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/2/4143.html",
+      "title": "彦根市金亀公園運動施設(施設の概要)/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/2/4153.html",
+      "title": "彦根市金亀公園運動施設(施設外観)/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/8901.html",
+      "title": "都市公園/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kanko/4/2/20062.html",
+      "title": "イベント/彦根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/kanko_bunka/sports/syougai_suports/10694.html",
+      "title": "ニュースポーツ用具の貸出し/彦根市",
+      "relevant": false,
+      "skip_reason": "用具の貸出し備品一覧に競技名があるのみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -148,6 +197,28 @@
       "usage_note": "C・Dコースの見取図あり(コース図面)",
       "gg_evidence": "荒神山公園グラウンド・ゴルフ場",
       "pdf_url": "https://www.city.hikone.lg.jp/material/files/group/106/CDcourse.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "彦根市金亀公園運動施設 レイラックフィールド彦根(多目的競技場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市政策部 都市計画課",
+      "inquiry_phone": "0749-30-6124",
+      "usage_note": "",
+      "gg_evidence": "サッカー、ラグビー、グラウンドホッケー、グラウンドゴルフなど多目的にご利用いただけます。",
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/2/4143.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "彦根市金亀公園運動施設 ふれんどりーの里",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市政策部 都市計画課",
+      "inquiry_phone": "0749-30-6124",
+      "usage_note": "無料",
+      "gg_evidence": "ゲートボールコート2面・グラウンドゴルフ場1面・トリム広場をそなえ、大人から子どもまで幅広くご利用ください。",
+      "pdf_url": "https://www.city.hikone.lg.jp/kakuka/toshi_seisaku/7_1/kouen/2/2/4153.html",
       "confidence": "high"
     }
   ],
@@ -291,6 +362,26 @@
       "contact_phone": "",
       "evidence": "通年 | グラウンド・ゴルフ例会 | グラウンド・ゴルフ場",
       "pdf_url": "http://www.koujinyama-park.com/event.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "ふれあいグラウンドゴルフ交流会",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "彦根市スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ふれあいグラウンドゴルフ交流会",
+      "pdf_url": "https://www.city.hikone.lg.jp/kanko/4/2/20062.html",
       "confidence": "medium"
     }
   ],

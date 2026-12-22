@@ -1,0 +1,100 @@
+{
+  "municipality_code": "24216",
+  "municipality_name": "伊賀市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.iga.lg.jp/0000003248.html",
+      "title": "伊賀市スポーツ協会 | 三重県伊賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iga.lg.jp/0000003163.html",
+      "title": "上野運動公園のスポーツ施設 | 三重県伊賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.iga.lg.jp/0000003478.html",
+      "title": "総合型地域スポーツクラブをご利用ください | 三重県伊賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iga.lg.jp/0000002831.html",
+      "title": "ゆめが丘の施設 | 三重県伊賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "上野運動公園多目的グラウンド",
+      "address": "",
+      "phone": "0595-23-5191",
+      "inquiry_dept": "上野運動公園スポーツセンター",
+      "inquiry_phone": "0595-23-5191",
+      "usage_note": "クレイ舗装(72m×58m)、有料・予約制。利用時間 午前6時~午後5時(4月1日~9月30日は午後7時まで)。1時間の利用料金(多目的グラウンドのみ) 中学生以下210円、一般410円。野球場または競技場と併用の場合は中学生以下110円、一般210円。",
+      "gg_evidence": "少年野球、少年サッカー、グラウンド・ゴルフなどにご利用いただけます。",
+      "pdf_url": "https://www.city.iga.lg.jp/0000003163.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ゆめが丘多目的広場",
+      "address": "",
+      "phone": "0595-23-8331",
+      "inquiry_dept": "ゆめが丘多目的広場管理室",
+      "inquiry_phone": "0595-23-8331",
+      "usage_note": "全面芝生。利用時間 午前6時~午後5時(4月1日~9月30日午後7時まで、照明車利用の場合は午後9時)。休場日 無。",
+      "gg_evidence": "全面芝生のグラウンドで、サッカーやグラウンド・ゴルフなどさまざまなスポーツを行うことができます。",
+      "pdf_url": "https://www.city.iga.lg.jp/0000002831.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "府中スポーツクラブ グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "府中スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "伊賀市総合型地域スポーツクラブ連絡協議会事務局(スポーツ振興課内)",
+      "contact_phone": "0595-22-9635",
+      "evidence": "ジュニア3B体操教室、健康体操(3B)教室、卓球教室、グラウンドゴルフ教室、太極拳教室",
+      "pdf_url": "https://www.city.iga.lg.jp/0000003478.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会(伊賀市スポーツ協会 加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会",
+      "note": "伊賀市スポーツ協会の加盟団体(種目協会)の一覧にある。個別の連絡先は本文に無い",
+      "pdf_url": "https://www.city.iga.lg.jp/0000003248.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.iga.lg.jp/0000003478.html",
+      "note": "府中スポーツクラブのグラウンドゴルフ教室の会場・日時は、教室場所の一覧(他の教室と共通)のため確定できない"
+    }
+  ]
+}

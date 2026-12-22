@@ -22,6 +22,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/79/4799.html",
+      "title": "八千代市レクリエーション協会 - 八千代市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/4047.html",
+      "title": "八千代台近隣公園運動広場 - 八千代市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/79/4784.html",
+      "title": "上高野多目的グラウンド - 八千代市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -200,6 +221,17 @@
       "gg_evidence": "高津東第1公園〇 | グラウンドゴルフ、ゲートボール",
       "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "上高野多目的グラウンド",
+      "address": "八千代市上高野966",
+      "phone": "",
+      "inquiry_dept": "市民体育館(施設利用)/文化・スポーツ課(団体登録)",
+      "inquiry_phone": "047-485-7200",
+      "usage_note": "開場 午前9時から午後1時まで(午前の部)、午後1時から午後5時まで(午後の部)。休場日 月曜日(祝日の場合は翌平日)・年末年始。事前に団体登録が必要。利用料金 無料",
+      "gg_evidence": "少年野球、ソフトボール、少年サッカー、グラウンドゴルフ、ゲートゴルフ等",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/79/4784.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -225,7 +257,19 @@
       "note": ""
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(八千代市レクリエーション協会 加盟種目協会)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会(生涯学習部)文化・スポーツ課スポーツ推進班",
+      "contact_phone": "047-481-0305",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/79/4799.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.yachiyo.lg.jp/soshiki/46/35513.html",

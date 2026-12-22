@@ -22,10 +22,103 @@
       "relevant": false,
       "skip_reason": "スポーツ推進計画の資料編。功労者の一言の言及",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/sportsdantai/page003548.html",
+      "title": "スポーツ団体 - スポーツ振興課",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/shisetsu/page007337.html",
+      "title": "市体育施設の紹介(山川地域体育施設) - スポーツ振興課",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/shisetsu/page007338.html",
+      "title": "市体育施設の紹介(開聞地域体育施設) - スポーツ振興課",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/sportsuishin/page026900.html",
+      "title": "ニュースポーツの出前講座募集中! - スポーツ振興課",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
-  "events": [],
-  "organizations": [],
-  "unsure": []
+  "facilities": [
+    {
+      "facility_name": "山川運動場",
+      "address": "指宿市山川福元22番地",
+      "phone": "0993-34-0101",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0993-27-0203",
+      "usage_note": "利用時間 【火~金】 13:00~17:00 【土日祝】 9:00~17:00(月曜休館、12月28日~1月4日は休館日)。申込窓口は山川勤労者体育センター(体育館)",
+      "gg_evidence": "設備 | 芝生広場 ※グラウンド・ゴルフ等に使用されています。",
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/shisetsu/page007337.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "川尻運動場",
+      "address": "指宿市開聞川尻4985番地",
+      "phone": "0993-32-2059",
+      "inquiry_dept": "川尻ふれあい交流館",
+      "inquiry_phone": "0993-32-2059",
+      "usage_note": "利用時間 【月~金】8:30~18:00 ※17:00以降の利用については事前申請が必要 【土日祝】8:30~18:00 ※事前申請が必要。隣接する運動場は自由に使える旨の記述あり(川尻運動場との対応は本文の配置による)",
+      "gg_evidence": "隣接する運動場は、グラウンド・ゴルフやウォーキング、子供たちの遊び等では自由に使える為、",
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/shisetsu/page007338.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "ニュースポーツ体験会(出前講座)",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "市スポーツ推進委員会",
+      "target": "地区・子ども会・PTA・各種団体など",
+      "fee": "",
+      "entry": "申込書をメールまたはFAXで送付、または申込フォームから申請",
+      "deadline": "開催日1ヶ月前まで",
+      "contact_dept": "スポーツ振興課 スポーツ振興係",
+      "contact_phone": "0993-23-1014",
+      "evidence": "(例)ボッチャ,モルック,グラウンド・ゴルフ,ペタンク、ソフトバレーボール など",
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/sportsuishin/page026900.html",
+      "confidence": "low"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ボウリング協会(休止中) | グラウンド・ゴルフ協会 | スポーツ少年団本部 | スポーツ推進委員会 | ゴルフ協会",
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/sportsdantai/page003548.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/sportsuishin/page026900.html",
+      "note": "出前講座は申込み制の随時開催で、グラウンド・ゴルフはニュースポーツの例の一つにすぎない(実施日・実施内容は本文にない)"
+    },
+    {
+      "pdf_url": "https://www.city.ibusuki.lg.jp/main/kyoiku/sports/shisetsu/page007338.html",
+      "note": "川尻運動場の『設備』欄は空で、グラウンド・ゴルフの記述は川尻ふれあい交流館の紹介文中の『隣接する運動場』。川尻運動場を指すと読めるが施設名での明記はない"
+    }
+  ]
 }

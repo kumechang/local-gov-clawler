@@ -8,9 +8,53 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.shima-sportsclub.com/classroom-information/",
+      "title": "教室案内 | NPO法人志摩スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://www.shima.mctv.ne.jp/~hsc/riyou.html",
+      "title": "NPO法人浜島スポーツクラブ―浜島B&G海洋センターと浜島ふるさと公園のご利用について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.shima-sportsclub.com/facility-use/",
+      "title": "施設利用 | NPO法人志摩スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "志摩総合スポーツ公園 多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "NPO法人志摩スポーツクラブ",
+      "inquiry_phone": "0599-85-1123",
+      "usage_note": "施設の事前予約は利用日の4か月前から受付。多目的グラウンドは400mトラック1面/サッカー1面(少年サッカー2面)/グラウンドゴルフ",
+      "gg_evidence": "400mトラック1面/サッカー1面(少年サッカー2面)/グラウンドゴルフ",
+      "pdf_url": "https://www.shima-sportsclub.com/facility-use/",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "浜島ふるさと公園 多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "浜島B&G海洋センター(NPO法人浜島スポーツクラブ)",
+      "inquiry_phone": "0599-53-2636",
+      "usage_note": "ナイター設備なし、硬式野球不可。専用利用(団体貸切)は10名以上から、予約は4カ月前から可能",
+      "gg_evidence": "サッカー、軟式野球、グラウンドゴルフ等",
+      "pdf_url": "http://www.shima.mctv.ne.jp/~hsc/riyou.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第12回SSC杯グラウンドゴルフ大会",
@@ -31,6 +75,26 @@
       "evidence": "11月19日(水)に第12回SSC杯グラウンドゴルフ大会を開催しました。",
       "pdf_url": "https://www.shima-sportsclub.com/activity-report/",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンド・ゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "日時:水曜日/金曜日 12:00~15:00",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "志摩総合スポーツ公園 グラウンド",
+      "organizer": "NPO法人志摩スポーツクラブ",
+      "target": "一般・シニア",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "O.グラウンド・ゴルフ",
+      "pdf_url": "https://www.shima-sportsclub.com/classroom-information/",
+      "confidence": "high"
     }
   ],
   "organizations": [],

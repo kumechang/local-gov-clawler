@@ -8,6 +8,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/45494.html",
+      "title": "元気いっぱいの1日に~豊後高田市老人クラブ連合会スポーツ大会が行われました~",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/20430.html",
+      "title": "高齢者が元気なまちづくりのため-豊後高田市老人クラブ連合会スポーツ大会4年ぶりの開催-",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/soshiki/29/1913.html",
+      "title": "丘の公園スポーツ広場(トラック・フィールド)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/44546.html",
+      "title": "がんばれ!豊後高田市選手団~第79回大分県民スポーツ大会豊後高田市選手結団式~",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/45290.html",
+      "title": "秋の一大イベントで今年も大盛況!~豊後高田よっちょくれ祭りが開催されました~",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -20,6 +55,17 @@
       "usage_note": "",
       "gg_evidence": "また、香々地グラウンドゴルフ場では、章子祭グラウンドゴルフ大会も開催され、",
       "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "丘の公園スポーツ広場(トラック・フィールド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育総務課スポーツ振興係",
+      "inquiry_phone": "0978‐53‐5112",
+      "usage_note": "トラック・フィールドはご自由に利用できます。大会や練習などで団体で利用する場合は申請が必要。",
+      "gg_evidence": "フィールドは、サッカーやゲートボール、グラウンドゴルフなどにも活用できます!",
+      "pdf_url": "https://www.city.bungotakada.oita.jp/soshiki/29/1913.html",
       "confidence": "high"
     }
   ],
@@ -43,6 +89,66 @@
       "evidence": "また、香々地グラウンドゴルフ場では、章子祭グラウンドゴルフ大会も開催され、",
       "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "豊後高田市老人クラブ連合会スポーツ大会(玉入れ用の玉でグラウンドゴルフを行う競技を含む)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月27日",
+      "date_start": "2026-10-27",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "真玉体育センター",
+      "organizer": "豊後高田市老人クラブ連合会",
+      "target": "市内各地区の老人クラブ会員",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "「玉入れ用の玉でグラウンドゴルフを行う競技」「あんぱんを釣る競技」",
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/45494.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "第79回大分県民スポーツ大会(グラウンドゴルフ競技を含む)",
+      "event_kind": "複数競技の大会",
+      "date_text": "9月12日~13日を主日程(令和8年8月28日の結団式の記事)",
+      "date_start": "2026-09-12",
+      "date_end": "2026-09-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ競技に出場する野村憲次選手に選手団の団旗が手渡されました",
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/44546.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "市長杯グラウンドゴルフ大会(豊後高田よっちょくれ祭り内)",
+      "event_kind": "大会",
+      "date_text": "令和8年10月25日",
+      "date_start": "2026-10-25",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "旧真玉小グラウンド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "イベント会場横の旧真玉小グラウンドでは市長杯グラウンドゴルフ大会が行われました。",
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/45290.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -50,6 +156,14 @@
     {
       "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/41090.html",
       "note": "主催の章子祭実行委員会は章子祭全体の主催で、GG大会の主催と断定はできない。令和8年2月22日(日)は記事の開催日。"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/45290.html",
+      "note": "市長杯グラウンドゴルフ大会の主催者は本文に明記されていない(祭り全体の主催は実行委員会)ため空にした。"
+    },
+    {
+      "pdf_url": "https://www.city.bungotakada.oita.jp/site/dekigoto/44546.html",
+      "note": "県民スポーツ大会のグラウンドゴルフ競技の会場・日程は本文にない(大会全体の主日程のみ)。"
     }
   ]
 }

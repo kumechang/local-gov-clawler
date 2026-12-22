@@ -1,0 +1,17 @@
+{
+  "municipality_code": "12231",
+  "municipality_name": "印西市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.inzai.lg.jp/0000008799.html",
+      "title": "市民広場での手続き | 印西市ホームページ",
+      "relevant": false,
+      "skip_reason": "広場内行為許可の手続き案内の参考例に「グランドゴルフ等」とあるのみで、施設・大会・団体の記述なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

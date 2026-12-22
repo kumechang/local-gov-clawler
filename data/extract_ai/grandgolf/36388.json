@@ -1,0 +1,17 @@
+{
+  "municipality_code": "36388",
+  "municipality_name": "海陽町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kaiyo.lg.jp/docs/2024012600018/",
+      "title": "行事予定表(2024年2月) | 海陽町",
+      "relevant": false,
+      "skip_reason": "2024年以前(2024年2月)のイベント",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,87 @@
+{
+  "municipality_code": "42201",
+  "municipality_name": "長崎市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/3449.html",
+      "title": "西浦上スポーツクラブ - 長崎市ウェブサイト(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/5093.html",
+      "title": "長崎市西部総合スポーツクラブ - 長崎市ウェブサイト(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/53394.html",
+      "title": "第28回市民スポーツ・レクリエーション祭 - 長崎市ウェブサイト(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第28回市民スポーツ・レクリエーション祭 グラウンドゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月4日(日曜日)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "095-824-3728",
+      "evidence": "グラウンドゴルフ | 10月4日(日曜日) | 8月20日(木曜日)~9月19日(木曜日) | 要項 (PDFファイル/85KB)",
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/53394.html",
+      "confidence": "medium",
+      "note": "本文は途中から始まり、年・会場が本文にない"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "西浦上スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "西浦上小運動場",
+      "activity_schedule": "グランドゴルフ&ペタンク 第2土曜日 第4日曜日 14時~16時",
+      "contact_dept": "市民生活部スポーツ振興課",
+      "contact_phone": "095-824-3728",
+      "evidence": "グランドゴルフ&ペタンク | 第2土曜日 第4日曜日 | 西浦上小運動場 | 14時~16時",
+      "note": "クラブの代表者の氏名・電話・メールは個人の連絡先の可能性があるため省略。ウオーキング・ハイキングも行う総合的なクラブで、グランドゴルフはその活動種目の1つ。会員数は平成26年7月時点の記載",
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/3449.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "長崎市西部総合スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "市民生活部スポーツ振興課",
+      "contact_phone": "095-824-3728",
+      "evidence": "フットサル\nバドミントン\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/5093.html",
+      "confidence": "medium",
+      "note": "クラブの連絡先は個人(会長)のため省略。市スポーツ振興課の連絡先を記載。活動種目にグラウンドゴルフ"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/53394.html",
+      "note": "年が本文にない(10月4日が日曜日になる年は複数あるため date_start は空にした)。会場も本文なし"
+    },
+    {
+      "pdf_url": "https://www.city.nagasaki.lg.jp/page/5093.html",
+      "note": "活動場所が3か所並ぶが、グラウンドゴルフの活動場所がどれかは本文から確定できない"
+    }
+  ]
+}

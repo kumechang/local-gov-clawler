@@ -22,6 +22,55 @@
       "relevant": false,
       "skip_reason": "複数競技の総合成績表(OCR崩れ)。GGは競技名の列見出しのみで大会名・日付・会場の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/409/d011487.html",
+      "title": "第77回石川県民スポーツ大会(夏季大会)日程・会場・選手団一覧/大会結果 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/409/d011813.html",
+      "title": "第78回石川県民スポーツ大会(夏季大会)日程・会場・選手団一覧/大会結果 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/shisetu/index.html",
+      "title": "施設 | 石川県かほく市公式サイト 施設一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/shisetu/080/index.html",
+      "title": "スポーツ・レジャー施設 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/408/index.html",
+      "title": "スポーツ関連施設 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/001/150/151/d010795.html",
+      "title": "令和5年度姉妹都市交流(青少年受入)を実施しました",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/shisetu/080/d000564.html",
+      "title": "スポーツ・レジャー施設 | 石川県かほく市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -38,7 +87,57 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第77回石川県民スポーツ大会(夏季大会) グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年6月7日~8月3日まで能美市を主会場として開催",
+      "date_start": "2025-06-07",
+      "date_end": "2025-08-03",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "一般・壮年",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育部 スポーツ文化課",
+      "contact_phone": "076-283-7135",
+      "evidence": "グラウンド・ゴルフ | 一般",
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/409/d011487.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第78回石川県民スポーツ大会(夏季大会) グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "一般・壮年",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育部 スポーツ文化課",
+      "contact_phone": "076-283-7135",
+      "evidence": "グラウンド・ゴルフ | 一般",
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/409/d011813.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/409/d011487.html",
+      "note": "日付は大会全体の期間(6月7日~8月3日)で、グラウンド・ゴルフ個別の日程・会場は本文にない(日程はPDF)。名簿・結果の列はリンクのため本文に出ない"
+    },
+    {
+      "pdf_url": "https://www.city.kahoku.lg.jp/004/407/409/d011813.html",
+      "note": "第78回は開催日が本文になく(更新日2026年6月10日、主会場金沢市)、日付と年度は空にした"
+    }
+  ]
 }

@@ -15,6 +15,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/0000003550.html",
+      "title": "障がい者の公共施設使用料の免除について | 海津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/0000000936.html",
+      "title": "海津市スポーツ協会 | 海津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/category/1-5-1-3-0-0-0-0-0-0.html",
+      "title": "体育施設 | 海津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/category/1-8-4-0-0-0-0-0-0-0.html",
+      "title": "体育施設 | 海津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -43,6 +71,23 @@
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(海津市スポーツ協会 種目団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "市民生活部 文化・スポーツ課",
+      "contact_phone": "0584-53-1536",
+      "evidence": "グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/0000000936.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kaizu.lg.jp/kurashi/0000000936.html",
+      "note": "種目団体の一覧にグラウンド・ゴルフの名前のみ。団体の正式名称・活動場所は本文に無い"
+    }
+  ]
 }

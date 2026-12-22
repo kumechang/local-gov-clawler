@@ -8,9 +8,46 @@
       "relevant": false,
       "skip_reason": "計画。グラウンドゴルフ協会の人数・大会数(令和3年度調査)とGG推進の方針のみで、大会名・日付・会場が無い",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/kanko-bunka-sports/sports/2/3193.html",
+      "title": "広井多目的山村広場/香美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/kanko-bunka-sports/sports/2/3194.html",
+      "title": "香美町小代健康公園/香美町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "広井多目的山村広場",
+      "address": "香美町小代区広井787",
+      "phone": "",
+      "inquiry_dept": "小代区地域連携センター(小代地区公民館)",
+      "inquiry_phone": "0796-97-3966",
+      "usage_note": "利用は事前申し込みが必要。夜間照明なし。使用料 午前(9時から12時)1,000円、午後(13時から17時)1,000円、夜間なし",
+      "gg_evidence": "グラウンドゴルフ 1面",
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/kanko-bunka-sports/sports/2/3193.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "香美町小代健康公園",
+      "address": "香美町小代区忠宮290-1",
+      "phone": "",
+      "inquiry_dept": "小代区地域連携センター(小代地区公民館)",
+      "inquiry_phone": "0796-97-3966",
+      "usage_note": "利用時間 午前8時30分から午後5時まで(芝生公園(忠宮)のみ午後10時まで)。休園日 12月1日から翌年3月31日。利用日の3日前までに申請書を提出。団体利用 芝生公園(忠宮)2,000円(午前・午後・夜間)、個人利用 1人あたり100円",
+      "gg_evidence": "豊かな自然を体いっぱいに感じて、グラウンドゴルフをしてみませんか。",
+      "pdf_url": "https://www.town.mikata-kami.lg.jp/kanko-bunka-sports/sports/2/3194.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

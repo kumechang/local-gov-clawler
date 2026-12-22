@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/sportskenko/21shiminsotai.html",
+      "title": "第21回西条市民総合体育大会を開催します! - 愛媛県西条市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/sportskenko/taiikusisetu.html",
+      "title": "体育施設・料金一覧 - 愛媛県西条市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/sportskenko/sportsivent.html",
+      "title": "西条市のスポーツイベント - 愛媛県西条市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -24,7 +45,33 @@
       "note": "ページの更新は2020年"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第21回西条市民総合体育大会(グラウンドゴルフ)",
+      "event_kind": "大会",
+      "date_text": "令和8年 7月 5日 9時00分~",
+      "date_start": "2026-07-05",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "小松中央公園グラウンドゴルフ場",
+      "organizer": "",
+      "target": "一般",
+      "fee": "",
+      "entry": "参加申込書に必要事項を記入の上、お申込ください(庁舎本館1階スポーツ健康課、各種目協会、各公民館)",
+      "deadline": "申込期限は各種目によって異なります",
+      "contact_dept": "スポーツ健康課スポーツ健康係",
+      "contact_phone": "0897-52-1255",
+      "evidence": "第21回西条市民総合体育大会(グラウンドゴルフ) | 5日 9時00分~ | 小松中央公園グラウンドゴルフ場",
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/sportskenko/sportsivent.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.saijo.ehime.jp/soshiki/sportskenko/21shiminsotai.html",
+      "note": "同じ大会(グラウンド・ゴルフ 一般 7月5日(日曜日))は上の1行にまとめた。対象「一般」・申込方法はこのページから"
+    }
+  ]
 }

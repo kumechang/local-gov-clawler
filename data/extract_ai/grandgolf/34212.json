@@ -42,6 +42,34 @@
       "relevant": false,
       "doc_kind": "広報誌",
       "skip_reason": "体育振興会の事業一覧に競技名が並ぶのみで、場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.higashihiroshima.lg.jp/shisetsu/koen/16057.html",
+      "title": "黒瀬多目的グラウンド/東広島市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashihiroshima.lg.jp/shisetsu/koen/7561.html",
+      "title": "河内発祥園コミュニティスポーツ広場/東広島市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashihiroshima.lg.jp/shisetsu/koen/7541.html",
+      "title": "東広島運動公園(体育館、創建ホーム東広島スポーツパーク(陸上競技場)、多目的広場、テニスコート)/東広島市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://higashihiroshima-sp.com/",
+      "title": "2026 アクアパーク東広島スポーツパートナーズ | 広島県東広島市のスポーツ拠点、東広島運動公園です。",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -54,6 +82,28 @@
       "usage_note": "8ホール×2面。標準コース15m×2、25m×2、30m×2、50m×2。料金は別ページ。2026/12/04の案内で年内の営業は12月27日(日)まで、年始は1月5日(火)から(12月スケジュール表は画像のため日別の営業日は本文なし)",
       "gg_evidence": "グラウンドゴルフ場 【面数】 8ホール×2面",
       "pdf_url": "https://higashihiroshima-sp.com/intro",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "黒瀬多目的グラウンド",
+      "address": "東広島市黒瀬町宗近柳国10160番地7",
+      "phone": "",
+      "inquiry_dept": "予約に関すること(黒瀬屋内プール内)",
+      "inquiry_phone": "0823-82-5827",
+      "usage_note": "開場時間8時から22時まで(夜間照明設備なし)。グラウンド・ゴルフ場(1面)1時間150円。市外在住者等は2倍。使用月の前月1日から予約可能。指定管理者:東広島市教育文化振興事業団",
+      "gg_evidence": "サッカー2面 / ソフトボール2面 / グラウンド・ゴルフ3面",
+      "pdf_url": "https://www.city.higashihiroshima.lg.jp/shisetsu/koen/16057.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "河内発祥園コミュニティスポーツ広場",
+      "address": "東広島市河内町下河内86番地1",
+      "phone": "",
+      "inquiry_dept": "指定管理者 自治組織「you愛sunこうち」",
+      "inquiry_phone": "082‐437-2228",
+      "usage_note": "",
+      "gg_evidence": "多目的広場(グラウンドゴルフなど)",
+      "pdf_url": "https://www.city.higashihiroshima.lg.jp/shisetsu/koen/7561.html",
       "confidence": "high"
     }
   ],
@@ -88,6 +138,10 @@
     {
       "pdf_url": "https://www.city.higashihiroshima.lg.jp/material/files/group/16/higashisaijo81.pdf",
       "note": "年は同じ号の「令和 8 年9月4日(金)」などから2026年と補った(9月27日は日曜で一致)。会場は本文に無く空"
+    },
+    {
+      "pdf_url": "https://higashihiroshima-sp.com/",
+      "note": "新着情報に「グラウンドゴルフ 1月スケジュール」(2026.12.16)の見出しがあるが、本文は見出しだけで日程・内容が無いため行にしていない。施設は東広島運動公園の行と同じ。"
     }
   ]
 }

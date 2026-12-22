@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/20/2451.html",
+      "title": "岩出市スポーツ協会 - 岩出市(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/20/2447.html",
+      "title": "第4回岩出市民総合スポーツ大会 - 岩出市(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1448.html",
+      "title": "桜台わんぱく広場 - 岩出市(保険介護課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1436.html",
+      "title": "水栖大池公園 - 岩出市(保険介護課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -21,9 +49,52 @@
       "gg_evidence": "山崎楽生会グラウンドゴルフ(老人クラブ) 場所 さぎのせ公園 多目的広場",
       "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1446.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "桜台わんぱく広場",
+      "address": "桜台",
+      "phone": "",
+      "inquiry_dept": "保険介護課介護保険係(高齢者福祉担当)",
+      "inquiry_phone": "0736-62-2141",
+      "usage_note": "桜・わんぱく会が毎週火曜日・水曜日に実施(夏時間5月~10月 午前9時~10時30分、冬時間11月~4月 午前9時30分~11時)。年会費500円。個人の連絡先のため問合せ先の個人名・電話は省略",
+      "gg_evidence": "グラウンドゴルフ 「健康寿命の増進を図る」",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1448.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "水栖大池公園 多目的広場",
+      "address": "水栖534",
+      "phone": "",
+      "inquiry_dept": "保険介護課 高齢者福祉担当",
+      "inquiry_phone": "0736-62-2141",
+      "usage_note": "GG上岩出会が毎週月曜日、木曜日に実施(5月~9月 午前9時~、10月~4月 午前9時30分~ ゲームスタート)。年会費500円、初心者には道具の貸出あり。個人の連絡先のため問合せ先の個人名・電話は省略",
+      "gg_evidence": "グラウンドゴルフ\nおしゃべりによる交流 など",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1436.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第4回岩出市民総合スポーツ大会 グラウンドゴルフ",
+      "event_kind": "大会",
+      "date_text": "11月12日(木曜日)【予備11月13日(金曜日)】",
+      "date_start": "2026-11-12",
+      "date_end": "2026-11-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "根来若もの広場",
+      "organizer": "岩出市スポーツ協会(生涯学習課)",
+      "target": "一般の部(18歳以上)",
+      "fee": "",
+      "entry": "参加申込書(Wordファイル)",
+      "deadline": "10月31日(土曜日)まで",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ\n日時:11月12日(木曜日)【予備11月13日(金曜日)】\n場所:根来若もの広場",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/20/2447.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "山崎楽生会グラウンドゴルフ(老人クラブ)",
@@ -35,12 +106,49 @@
       "evidence": "山崎楽生会グラウンドゴルフ(老人クラブ) 場所 さぎのせ公園 多目的広場",
       "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1446.html",
       "confidence": "high"
+    },
+    {
+      "org_name": "グラウンドゴルフ協会(岩出市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "水栖大池公園",
+      "activity_schedule": "月曜日、木曜日 午前9時~午後0時",
+      "contact_dept": "岩出市スポーツ協会事務局(岩出市立市民総合体育館内)",
+      "contact_phone": "0736-62-0370",
+      "evidence": "グラウンドゴルフ協会 | 水栖大池公園 月曜日、木曜日 午前9時~午後0時",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/20/2451.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "桜・わんぱく会",
+      "org_kind": "その他",
+      "activity_place": "桜台わんぱく広場",
+      "activity_schedule": "毎週火曜日・水曜日(夏時間5月~10月 午前9時~10時30分、冬時間11月~4月 午前9時30分~11時)。年2~3回の交流試合計画",
+      "contact_dept": "保険介護課介護保険係(高齢者福祉担当)",
+      "contact_phone": "0736-62-2141",
+      "evidence": "グラウンドゴルフ 「健康寿命の増進を図る」",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1448.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "GG上岩出会",
+      "org_kind": "その他",
+      "activity_place": "水栖大池公園 多目的広場",
+      "activity_schedule": "毎週月曜日、木曜日(5月~9月 午前9時~、10月~4月 午前9時30分~ ゲームスタート)",
+      "contact_dept": "保険介護課 高齢者福祉担当",
+      "contact_phone": "0736-62-2141",
+      "evidence": "グラウンドゴルフ\nおしゃべりによる交流 など",
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1436.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.city.iwade.lg.jp/soshiki/8/1446.html",
       "note": "団体の問合せ先は個人の氏名・携帯電話のため省略(個人の連絡先のため省略)。さぎのせ公園の他の団体(あじさい・日の出会)はGGではない"
+    },
+    {
+      "pdf_url": "https://www.city.iwade.lg.jp/soshiki/20/2447.html",
+      "note": "本文の抜粋では開催年が書かれていない(曜日が2026年と合うため2026年とした)。抜粋は途中から始まるため、冒頭の開催概要・年は確認できない"
     }
   ]
 }

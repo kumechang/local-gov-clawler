@@ -49,6 +49,27 @@
       "title": "倉敷市スポーツ施設整備計画(実施計画)(令和8年度)",
       "relevant": true,
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://k-sports.or.jp/school_page/uncategorized/shimin-sportsfes/",
+      "title": "倉敷市民スポーツフェスティバル | 倉敷市スポーツ情報サイト Kurashiki Sports Navi",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://k-sports.or.jp/facilities/",
+      "title": "施設・公園一覧 | 倉敷市スポーツ情報サイト Kurashiki Sports Navi",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kurashiki.okayama.jp/culture/sports/1005100/index.html",
+      "title": "スポーツ施設|倉敷市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -111,7 +132,28 @@
       "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "倉敷市民スポーツフェスティバル 協会専門部競技会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "10月19日(月)",
+      "date_start": "2026-10-19",
+      "date_end": "2026-10-19",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ | 10月19日(月) | 競技会 | 要 項",
+      "pdf_url": "https://k-sports.or.jp/school_page/uncategorized/shimin-sportsfes/",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
@@ -121,6 +163,10 @@
     {
       "pdf_url": "https://www.city.kurashiki.okayama.jp/_res/projects/default_project/_page_/001/005/084/jisshi8.pdf",
       "note": "施設整備計画の一覧に名称があるのみで、所在地・利用条件は本文から確定できない"
+    },
+    {
+      "pdf_url": "https://k-sports.or.jp/school_page/uncategorized/shimin-sportsfes/",
+      "note": "グラウンド・ゴルフ競技会の会場が本文に書かれていない(年は、ページ日付2026.9.1と曜日の一致から2026年と判断)"
     }
   ]
 }

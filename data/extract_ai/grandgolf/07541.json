@@ -1,0 +1,37 @@
+{
+  "municipality_code": "07541",
+  "municipality_name": "広野町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.hirono.fukushima.jp/kankousports/sports/1001783/1004589.html",
+      "title": "スポーツ教室案内|広野町公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.hirono.fukushima.jp/kankousports/sports/1002963/1004710.html",
+      "title": "令和6年度双葉郡スポーツ交流大会 結果報告|広野町公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ部",
+      "org_kind": "クラブ",
+      "activity_place": "二ツ沼公園",
+      "activity_schedule": "水曜日 8時30分-11時00分",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0240-27-3244",
+      "evidence": "グラウンドゴルフ部 | 水曜日 | 8時30分-11時00分 | 二ツ沼公園 | 社会人",
+      "note": "成人クラブ事業の一覧の1行。ページ更新日は2024年3月18日",
+      "pdf_url": "https://www.town.hirono.fukushima.jp/kankousports/sports/1001783/1004589.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

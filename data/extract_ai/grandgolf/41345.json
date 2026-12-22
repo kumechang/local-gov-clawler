@@ -1,0 +1,29 @@
+{
+  "municipality_code": "41345",
+  "municipality_name": "上峰町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kamimine.lg.jp/kiji00395/index.html",
+      "title": "上峰町中央公園(多目的広場) / 上峰町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "上峰町中央公園(多目的広場)",
+      "address": "佐賀県三養基郡上峰町大字前牟田96番地1",
+      "phone": "0952-52-3833",
+      "inquiry_dept": "上峰町教育委員会生涯学習課生涯スポーツ係",
+      "inquiry_phone": "0952-52-3833",
+      "usage_note": "多目的広場の利用料金は全面1時間につき町内440円・町外1,320円、半面220円・660円。夜間照明施設30分につき町内1,210円・町外3,630円。開園時間は午前9時から午後10時まで。休園日は毎週月曜日及び12月29日から1月3日まで。団体は使用日前月の1日から申請(電話による受付はできません)",
+      "gg_evidence": "利用種目:野球(軟式)・ソフトボール・サッカー・グラウンドゴルフ等",
+      "pdf_url": "https://www.town.kamimine.lg.jp/kiji00395/index.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

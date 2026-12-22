@@ -1,0 +1,29 @@
+{
+  "municipality_code": "47358",
+  "municipality_name": "北大東村",
+  "documents": [
+    {
+      "pdf_url": "https://vill.kitadaito.okinawa.jp/mokuteki/shisetsu/sougoundoukouen.html",
+      "title": "総合運動公園 | 北大東村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "北大東総合運動公園",
+      "address": "〒901-3902 沖縄県島尻郡北大東村中野282",
+      "phone": "",
+      "inquiry_dept": "教育委員会",
+      "inquiry_phone": "09802-3-4138",
+      "usage_note": "利用時間 24時間。駐車場 無料(20台)",
+      "gg_evidence": "施設 | 総合運動場 屋内スポーツセンター テニスコート グラウンドゴルフ場 離島振興総合センター 大神宮の森",
+      "pdf_url": "https://vill.kitadaito.okinawa.jp/mokuteki/shisetsu/sougoundoukouen.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

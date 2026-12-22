@@ -1,0 +1,29 @@
+{
+  "municipality_code": "19212",
+  "municipality_name": "上野原市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.uenohara.yamanashi.jp/site/kyoiku/1071.html",
+      "title": "総合型地域スポーツクラブの会員募集について - 上野原市教育委員会 - 上野原市公式ホームページ(社会教育課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "上野原健友クラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "旧沢松小学校グラウンド・体育館(主会場)",
+      "activity_schedule": "",
+      "contact_dept": "上野原市教育委員会社会教育課社会教育担当",
+      "contact_phone": "0554-62-3409",
+      "evidence": "取扱種目\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.uenohara.yamanashi.jp/site/kyoiku/1071.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

@@ -15,6 +15,20 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画内のアンケート集計表に種目名として出るだけ"
+    },
+    {
+      "pdf_url": "http://www.ukifuneclub.com/facilities/center-athleticfield/",
+      "title": "小高中部運動場 | 指定管理施設 | 浮舟うきうきクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.minamisoma.lg.jp/portal/culture/sports/2/5160.html",
+      "title": "真野交流センター/南相馬市公式ウェブサイト -Minamisoma City-",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -53,6 +67,17 @@
       "pdf_url": "https://www.city.minamisoma.lg.jp/material/files/group/15/itiran.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "真野交流センター(グラウンド)",
+      "address": "南相馬市鹿島区小島田字原畑4番地(真野小学校跡地)",
+      "phone": "",
+      "inquiry_dept": "鹿島区 地域振興課",
+      "inquiry_phone": "0244-46-2110",
+      "usage_note": "グラウンド供用時間 9時から17時まで。グランド全面貸切 非営利目的 市内無料・市外630円(1時間あたり)、営利目的1,470円。申請は利用したい日の3か月前から",
+      "gg_evidence": "野球・サッカー・ソフトボール・グラウンドゴルフなどにご利用ください。",
+      "pdf_url": "https://www.city.minamisoma.lg.jp/portal/culture/sports/2/5160.html",
+      "confidence": "high"
     }
   ],
   "events": [],

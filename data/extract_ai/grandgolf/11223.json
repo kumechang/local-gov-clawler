@@ -8,10 +8,67 @@
       "relevant": false,
       "skip_reason": "会議録",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.warabi.saitama.jp/shogaigakushu/sports/dantai/1002220.html",
+      "title": "スポーツ・レクリエーション団体の紹介|蕨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.warabi.saitama.jp/shisei/soshiki/shisetsu/sports/1003624.html",
+      "title": "施設案内 塚越公園内野球場|蕨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.warabi.saitama.jp/shisei/soshiki/shisetsu/sports/1003620.html",
+      "title": "施設案内 錦町スポーツ広場|蕨市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "塚越公園内野球場(多目的グラウンド)",
+      "address": "蕨市塚越3-19",
+      "phone": "",
+      "inquiry_dept": "生涯学習スポーツ課",
+      "inquiry_phone": "048-433-7730",
+      "usage_note": "使用料 市内登録団体1,030円(2時間)・市外登録団体1,540円(2時間)、夜間照明1時間1,150円。利用期間1月4日~12月28日。蕨市公共スポーツ施設予約システムで事前登録が必要。野球の試合・練習は不可",
+      "gg_evidence": "利用例:ソフトボール、グラウンドゴルフ、キックベース等",
+      "pdf_url": "https://www.city.warabi.saitama.jp/shisei/soshiki/shisetsu/sports/1003624.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "錦町スポーツ広場",
+      "address": "〒335-0005 蕨市錦町2-6",
+      "phone": "048-441-2490",
+      "inquiry_dept": "生涯学習スポーツ課",
+      "inquiry_phone": "048-433-7730",
+      "usage_note": "全天候型人工芝グラウンド(4,685平方メートル)。利用時間 午前9時~午後9時(2時間単位)。使用料 市内登録団体 半面4060円・全面8140円(2時間)。蕨市公共スポーツ施設予約システムで事前登録が必要。電話048-441-2490は富士見公園内管理棟(グラウンド状況の問い合わせ先)。",
+      "gg_evidence": "例 ゲートボール・グラウンドゴルフ",
+      "pdf_url": "https://www.city.warabi.saitama.jp/shisei/soshiki/shisetsu/sports/1003620.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "蕨市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "蕨市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.warabi.saitama.jp/shogaigakushu/sports/dantai/1002220.html",
+      "confidence": "high",
+      "note": "蕨市レクリエーション協会の団体"
+    }
+  ],
   "unsure": []
 }

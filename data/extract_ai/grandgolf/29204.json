@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/index.html",
+      "title": "スポーツ施設/天理市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/toshikouen/1390888487069.html",
+      "title": "都市計画公園 馬田池公園/天理市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -59,6 +73,17 @@
       "gg_evidence": "グラウンド・ゴルフ利用料金",
       "pdf_url": "https://www.city.tenri.nara.jp/material/files/group/72/4894685.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "馬田池公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市整備課",
+      "inquiry_phone": "0743-63-1001",
+      "usage_note": "敷地面積は約1.5ヘクタール",
+      "gg_evidence": "その広さを活かしてグラウンドゴルフやゲートボールなどが行われています。",
+      "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/toshikouen/1390888487069.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -71,6 +96,10 @@
     {
       "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/groundgolfjou/index.html",
       "note": "HTMLページは見出しのみで内容が取れていない"
+    },
+    {
+      "pdf_url": "https://www.city.tenri.nara.jp/shisetsu/sportsshisetsu/index.html",
+      "note": "施設名の一覧のみで、グラウンド・ゴルフ場の所在地・料金は本文にない"
     }
   ]
 }

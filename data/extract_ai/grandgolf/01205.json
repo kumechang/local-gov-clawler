@@ -1,0 +1,29 @@
+{
+  "municipality_code": "01205",
+  "municipality_name": "室蘭市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.muroran.lg.jp/administration/?content=619",
+      "title": "室蘭岳山麓総合公園(だんパラ公園)|公園一覧|室蘭市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "室蘭岳山麓総合公園(だんパラ公園)",
+      "address": "050-0053 室蘭市神代町143番3号",
+      "phone": "",
+      "inquiry_dept": "都市建設部/土木課",
+      "inquiry_phone": "0143-25-2574",
+      "usage_note": "令和9年3月1日から令和9年3月31日は休館(指定管理者変更のため)",
+      "gg_evidence": "体育館のほか、パークゴルフ場、グラウンドゴルフ場なども完備しています。",
+      "pdf_url": "https://www.city.muroran.lg.jp/administration/?content=619",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

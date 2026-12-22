@@ -8,6 +8,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "2021年のパブリックコメント結果。公園の利用実績の言及のみで、施設・大会・団体の行にならない(期間外)"
+    },
+    {
+      "pdf_url": "https://www.city.oamishirasato.lg.jp/0000013983.html",
+      "title": "2024年度「第75回山武郡市民スポーツ大会」について | 大網白里市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],

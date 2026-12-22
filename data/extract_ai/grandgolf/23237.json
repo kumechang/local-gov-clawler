@@ -1,0 +1,49 @@
+{
+  "municipality_code": "23237",
+  "municipality_name": "あま市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ama.aichi.jp/shisetsu/1004201/1004584/1004209.html",
+      "title": "施設案内 森グラウンド|あま市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ama.aichi.jp/kurashi/shogai/sport/1007870.html",
+      "title": "あま市スポーツ協会・あま市スポーツ少年団本部|あま市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "森グラウンド",
+      "address": "あま市森二丁目6番地4",
+      "phone": "",
+      "inquiry_dept": "教育部 スポーツ課(甚目寺総合体育館)",
+      "inquiry_phone": "052-443-8151",
+      "usage_note": "利用時間 午前7時から午後7時まで。使用料 1,860円(全面) 930円(半面)(1区分)。あま市公共施設予約システムにて予約。クラブ登録団体(あま市在住・在勤・在学者10名以上必要)に限る",
+      "gg_evidence": "少年野球 2面\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.ama.aichi.jp/shisetsu/1004201/1004584/1004209.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(あま市スポーツ協会 加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育部 スポーツ課(七宝総合体育館)",
+      "contact_phone": "052-441-5001",
+      "evidence": "弓道クラブ、フルコンタクト空手道、グラウンド・ゴルフとなっております。",
+      "note": "スポーツ協会の加盟団体の種目の一覧にある。団体の個別名称は本文に無い。連絡先はスポーツ協会のページの問い合わせ先",
+      "pdf_url": "https://www.city.ama.aichi.jp/kurashi/shogai/sport/1007870.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

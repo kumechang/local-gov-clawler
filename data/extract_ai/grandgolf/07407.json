@@ -1,0 +1,43 @@
+{
+  "municipality_code": "07407",
+  "municipality_name": "磐梯町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.bandai.fukushima.jp/site/bunka-sports/bandaispofes2026_event.html",
+      "title": "磐梯町スポーツフェスティバル2026を開催します! - 磐梯町ホームページ(文化生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "磐梯町スポーツフェスティバル2026 めざせホールインワン(グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "磐梯町町民運動場",
+      "organizer": "",
+      "target": "磐梯町が好きな人なら誰でもOK(町外在住の方も参加可、子どもから大人まで)",
+      "fee": "無料",
+      "entry": "事前申込不要(当日、会場の受付でリストバンドを受け取る)",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフのホールポストを狙ってナイスショット!ホールインワンを目指そう!",
+      "pdf_url": "https://www.town.bandai.fukushima.jp/site/bunka-sports/bandaispofes2026_event.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.bandai.fukushima.jp/site/bunka-sports/bandaispofes2026_event.html",
+      "note": "本文は途中からの抜粋で、開催日が含まれない(申込締切は8月31日)。date_startは空にした"
+    }
+  ]
+}

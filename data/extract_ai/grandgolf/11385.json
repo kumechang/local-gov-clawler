@@ -1,0 +1,66 @@
+{
+  "municipality_code": "11385",
+  "municipality_name": "上里町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kamisato.saitama.jp/2084.htm",
+      "title": "公園/上里町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kamisato.saitama.jp/1338.htm",
+      "title": "文化・スポーツ施設/上里町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kamisato.saitama.jp/2083.htm",
+      "title": "「公共施設の相互利用」のご案内/上里町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kamisato.saitama.jp/2336.htm",
+      "title": "施設情報/上里町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "忍保パブリック公園(野球場・ソフトボール場・グラウンドゴルフ場)",
+      "address": "児玉郡上里町大字忍保地内烏川右岸",
+      "phone": "",
+      "inquiry_dept": "町民体育館(申込)",
+      "inquiry_phone": "0495-33-7655",
+      "usage_note": "グラウンドゴルフ場17ホール(2083.htmの一覧では16ホール)。休場日 無休、利用時間 規定なし、使用料 無料、申込方法 書面にて町民体育館へ。管理 0495-35-1227(上里町役場まち整備課)",
+      "gg_evidence": "忍保パブリック公園(野球場・ソフトボール場・グラウンドゴルフ場)",
+      "pdf_url": "https://www.town.kamisato.saitama.jp/1338.htm",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "川本グラウンド・ゴルフ場",
+      "address": "深谷市本田501番地先",
+      "phone": "",
+      "inquiry_dept": "川本公民館内",
+      "inquiry_phone": "048-583-3234",
+      "usage_note": "芝コース8面、土コース4面。深谷市の施設(「公共施設の相互利用」の一覧に掲載)",
+      "gg_evidence": "川本グラウンド・ゴルフ場 | 深谷市本田501番地先 | 芝コース8面、土コース4面 | 048-583-3234 (川本公民館内)",
+      "pdf_url": "https://www.town.kamisato.saitama.jp/2083.htm",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kamisato.saitama.jp/2083.htm",
+      "note": "忍保パブリック公園のグラウンドゴルフ場のホール数が、2084.htmは数の記載なし、1338.htm・2336.htmは17ホール、2083.htmの一覧は16ホールと一致しない"
+    }
+  ]
+}

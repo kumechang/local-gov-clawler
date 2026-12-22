@@ -1,0 +1,29 @@
+{
+  "municipality_code": "28220",
+  "municipality_name": "加西市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/1408.html",
+      "title": "多目的グラウンドについて - 加西市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的グラウンド",
+      "address": "〒679-0107 加西市玉野町1126-1",
+      "phone": "0790-47-1420",
+      "inquiry_dept": "勤労者体育センター",
+      "inquiry_phone": "0790-47-1420",
+      "usage_note": "加西球場東隣。人工芝。照明10基、ナイター可。利用時間午前9時00分から午後10時00分。休日は水曜日(祝日の場合は翌日)と年末年始(12月28日から1月4日)。申込は使用希望日の2ヵ月前の月の1日から受付(勤労者体育センター)。駐車場約80台",
+      "gg_evidence": "グラウンドゴルフ2コース(16ホール)とフットサルコート4面があります",
+      "pdf_url": "https://www.city.kasai.hyogo.jp/soshiki/5/1408.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

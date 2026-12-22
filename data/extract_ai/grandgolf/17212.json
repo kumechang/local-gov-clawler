@@ -71,6 +71,13 @@
       "relevant": false,
       "skip_reason": "スポーツ推進計画概要版。ニュースポーツの例示のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/38/1433.html",
+      "title": "野々市市スポーツ協会・野々市市スポーツ少年団 - 野々市市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -173,6 +180,18 @@
       "evidence": "投稿者 協会グラウンドゴルフ",
       "pdf_url": "http://taikyo.nono1.jp/",
       "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンド・ゴルフ協会(野々市市スポーツ協会の加盟協会)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会",
+      "note": "連絡先は個人の携帯電話のため省略",
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/38/1433.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [
@@ -187,6 +206,10 @@
     {
       "pdf_url": "https://www.city.nonoichi.lg.jp/uploaded/attachment/43577.pdf",
       "note": "スポーツ協会一覧にグランドゴルフ協会があるが、代表者の個人名・携帯電話のみで活動場所・日が書かれていない(『詳細は代表者に確認』)ため団体の行にしない。個人の連絡先のため省略"
+    },
+    {
+      "pdf_url": "https://www.city.nonoichi.lg.jp/soshiki/38/1433.html",
+      "note": "本文は途中からの抜粋で、協会一覧の見出し(加盟団体の一覧であること)が本文に含まれない。一覧の並びから協会として記録"
     }
   ]
 }

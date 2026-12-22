@@ -64,6 +64,13 @@
       "relevant": false,
       "skip_reason": "平成28年3月発行の推進委員だより(過去)。縦書きOCR崩れ",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.zushi.kanagawa.jp/shiminkatsudo/sports/1004511/1007165/1007164.html",
+      "title": "逗子市スポーツの祭典2015 内容別・場所別イベント|逗子市公式サイト",
+      "relevant": false,
+      "skip_reason": "2015年のイベント(2024年以前)",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],

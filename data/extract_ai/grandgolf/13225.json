@@ -50,6 +50,48 @@
       "relevant": false,
       "skip_reason": "競技種目の列挙のみ(会場・日付は大会一覧表にあり、行は一覧表に集約)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/kourei/index.html",
+      "title": "高齢福祉(イベント・講座)|稲城市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/sports/index.html",
+      "title": "スポーツ(イベント・講座)|稲城市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/shisetsu/sports/1004857/1004883/1004884.html",
+      "title": "南多摩スポーツ広場(多目的広場)|稲城市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/shisetsu/sports/1004857/1004858/1004863.html",
+      "title": "複合施設ふれんど平尾(体育館・グラウンド)|稲城市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.inaginagamine-sportsfield.jp/classes_events/",
+      "title": "教室・イベント | 稲城長峰ヴェルディフィールド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/kanko/sports/1004125/1004126/1004127.html",
+      "title": "スポーツ推進委員 活動内容|稲城市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(2023年10月)の活動写真の見出しに出るのみ",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -63,6 +105,28 @@
       "gg_evidence": "(グラウンドゴルフ) 稲城長峰ヴェルディフィールド 11/3(月・祝)",
       "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "南多摩スポーツ広場(多目的広場)",
+      "address": "稲城市大丸1452番地の1",
+      "phone": "",
+      "inquiry_dept": "産業文化スポーツ部 スポーツ推進課",
+      "inquiry_phone": "042-378-2111",
+      "usage_note": "利用時間午前8時から午後6時まで、休日12月29日から1月3日まで。全面天然芝。市内(登録)団体は無料、市外(未登録)団体は2時間8,460円。利用者登録団体は事前予約(抽選あり)",
+      "gg_evidence": "グラウンドゴルフ、少年サッカー、ラクロス、アルティメット等、用具がフェンスを飛び出す恐れのない",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/shisetsu/sports/1004857/1004883/1004884.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "複合施設ふれんど平尾(グラウンド)",
+      "address": "稲城市平尾一丁目9番地の1",
+      "phone": "042-350-1131",
+      "inquiry_dept": "産業文化スポーツ部 スポーツ推進課",
+      "inquiry_phone": "042-378-2111",
+      "usage_note": "利用時間午前9時から午後9時まで、休日12月29日から1月3日まで。グラウンドは登録団体無料、未登録団体(市外利用)1時間680円。グラウンドゴルフのボール・ゴールポスト等は各団体で用意",
+      "gg_evidence": "グラウンドゴルフ、ランニングなど",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/shisetsu/sports/1004857/1004858/1004863.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -148,6 +212,66 @@
       "evidence": "(グラウンドゴルフ) 稲城長峰ヴェルディフィールド 11/3(月・祝) スポーツ推進課",
       "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "グラウンドゴルフ講習会",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "参加者募集!グラウンドゴルフ講習会",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/kourei/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第58回稲城市民スポーツ・レクリエーション大会「グラウンドゴルフ大会」",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【結果公表】第58回稲城市民スポーツ・レクリエーション大会「グラウンドゴルフ大会」",
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/sports/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "長峰グラウンドゴルフ交流会",
+      "event_kind": "交流会",
+      "date_text": "令和8年度 スポーツ・レクリエーションプログラム",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "各ページの下段の申込フォーム",
+      "deadline": "",
+      "contact_dept": "稲城長峰ヴェルディフィールド",
+      "contact_phone": "042-401-3960",
+      "evidence": "長峰グラウンドゴルフ交流会",
+      "pdf_url": "https://www.inaginagamine-sportsfield.jp/classes_events/",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -159,6 +283,18 @@
     {
       "pdf_url": "https://www.city.inagi.tokyo.jp/_res/projects/default_project/_page_/001/010/846/58ichiran.pdf",
       "note": "GGの『11/3(月・祝)』は、同じ表の他の日付(9/6(日)など)は2026年と曜日が合うが、11/3は2026年は火曜で月曜と合わない(2025年は月曜)ため、年を補わず date_start は空にした"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/kourei/index.html",
+      "note": "題名の一覧のみで、開催日・場所・申込方法は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.inagi.tokyo.jp/event/sports/index.html",
+      "note": "題名の一覧のみで、第58回大会の開催日・年度は本文に無い(2025年4月以降か不明のため日付不明)"
+    },
+    {
+      "pdf_url": "https://www.inaginagamine-sportsfield.jp/classes_events/",
+      "note": "長峰グラウンドゴルフ交流会は一覧の見出しのみで、日付・会場・対象は書かれていない"
     }
   ]
 }

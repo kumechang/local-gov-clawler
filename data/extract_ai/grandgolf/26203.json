@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.ayabe.lg.jp/0000000879.html",
+      "title": "二王公園 | 綾部市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ayabe.lg.jp/0000000925.html",
+      "title": "丸山スポーツ公園 | 綾部市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +36,28 @@
       "pdf_url": "https://www.ayabeonsen.com/leisure/golf/",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "二王公園",
+      "address": "綾部市睦寄町和上50",
+      "phone": "0773-55-0262",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開園時間 午前9時から日没まで。休園日 月曜日(祝日の場合はその翌日)。冬季は積雪等により休園する場合があります。",
+      "gg_evidence": "電動遊具、グラウンドゴルフ場、ふれあい広場、管理棟など。",
+      "pdf_url": "https://www.city.ayabe.lg.jp/0000000879.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "丸山スポーツ公園",
+      "address": "綾部市多田町丸山49",
+      "phone": "0773-43-1140",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開園時間 午前8時30分から日没。休園日 年末年始。使用料 1人400円(中学生以下200円)。申し込み 丸山スポーツ公園事務所へ",
+      "gg_evidence": "グラウンドゴルフコース(全面芝コース)8ホール、2コース(サザンカコース・クスノキコース)",
+      "pdf_url": "https://www.city.ayabe.lg.jp/0000000925.html",
+      "confidence": "high"
     }
   ],
   "events": [],

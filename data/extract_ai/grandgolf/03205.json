@@ -8,10 +8,60 @@
       "relevant": false,
       "skip_reason": "用具の貸出備品一覧のみ(GGの場所・日時なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://hanamaki-sports.com/facilitys_tag/indoor/",
+      "title": "屋内施設 花巻市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hanamaki.iwate.jp/bunkasports/sports/1019891/shisetsu/1001953.html",
+      "title": "種目別スポーツ施設一覧|花巻市",
+      "relevant": false,
+      "skip_reason": "種目別一覧(Excel)へのリンクのみで、具体的な施設名が本文に無い",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://hanamaki-sports.com/about/",
+      "title": "スポーツ協会について 花巻市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "東和ふれあい施設 (毘沙門ドーム)",
+      "address": "〒028-0116 花巻市東和町北成島5区217-3",
+      "phone": "0198-42-2855",
+      "inquiry_dept": "東和体育館",
+      "inquiry_phone": "0198-42-3616",
+      "usage_note": "開館期間 1月4日~12月28日。利用時間 午前9時~午後9時",
+      "gg_evidence": "施設概要 | グラウンドゴルフ、ゲートボールコート 2面、ステージ、事務室、照明施設",
+      "pdf_url": "https://hanamaki-sports.com/facilitys_tag/indoor/",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(花巻市スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://hanamaki-sports.com/about/",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://hanamaki-sports.com/facilitys_tag/indoor/",
+      "note": "本文は途中からの抜粋。毘沙門ドームの施設概要『グラウンドゴルフ、ゲートボールコート 2面』はグラウンドゴルフ用コートの面数が明記されていないため confidence を medium とした"
+    }
+  ]
 }

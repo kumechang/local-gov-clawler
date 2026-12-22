@@ -1,0 +1,90 @@
+{
+  "municipality_code": "22216",
+  "municipality_name": "袋井市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943555.html",
+      "title": "浅羽東多目的運動広場/袋井市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943488.html",
+      "title": "浅羽西多目的運動広場/袋井市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943620.html",
+      "title": "浅羽北多目的運動広場/袋井市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943241.html",
+      "title": "国道1号(バイパス)高架下多目的広場/袋井市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suishinnshitsu/event/1590034241146.html",
+      "title": "ニュースポーツ用具の貸出/袋井市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名前があるだけで、場所・大会・団体の記述がない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "浅羽東多目的運動広場",
+      "address": "静岡県袋井市松原452",
+      "phone": "",
+      "inquiry_dept": "浅羽東コミュニティセンター",
+      "inquiry_phone": "0538-23-7470",
+      "usage_note": "利用時間 午前8時~午後5時。使用料 無料。予約・申し込みは浅羽東コミュニティセンター",
+      "gg_evidence": "施設内容 | ソフトボール・グラウンドゴルフ",
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943555.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浅羽西多目的運動広場",
+      "address": "静岡県袋井市中410-2",
+      "phone": "",
+      "inquiry_dept": "浅羽西コミュニティセンター",
+      "inquiry_phone": "0538-23-2364",
+      "usage_note": "利用時間 午前8時~午後5時。使用料 無料。予約・申し込みは浅羽西コミュニティセンター",
+      "gg_evidence": "施設内容 | ソフトボール・グラウンドゴルフ",
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943488.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浅羽北多目的運動広場",
+      "address": "静岡県袋井市浅羽2874-1",
+      "phone": "",
+      "inquiry_dept": "浅羽北コミュニティセンター",
+      "inquiry_phone": "0538-23-6099",
+      "usage_note": "利用時間 午前8時~午後5時。使用料 無料。予約・申し込みは浅羽北コミュニティセンター",
+      "gg_evidence": "施設内容 | 野球・ソフトボール・グラウンドゴルフ",
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943620.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "国道1号(バイパス)高架下多目的広場",
+      "address": "袋井市久能地内",
+      "phone": "",
+      "inquiry_dept": "袋井市スポーツ協会事務局(さわやかアリーナ内)",
+      "inquiry_phone": "0538-42-1920",
+      "usage_note": "利用時間 午前9時~午後5時。使用料 無料(専用利用には申し込みが必要です)。指定管理者によって運営",
+      "gg_evidence": "施設内容 | バスケットボール1面・グラウンドゴルフ・ゲートボール",
+      "pdf_url": "https://www.city.fukuroi.shizuoka.jp/kanko_bunka/suportsshinko/suportsshisetsu/sports_shisetsu/1425446943241.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

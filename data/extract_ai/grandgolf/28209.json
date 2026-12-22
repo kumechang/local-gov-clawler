@@ -15,10 +15,69 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "用具の貸出一覧"
+    },
+    {
+      "pdf_url": "https://www.city.toyooka.lg.jp/kurashi/shogaisports/sports/1019458/1027977.html",
+      "title": "玄武洞スポーツ公園開園5周年記念事業記念動画のご紹介|豊岡市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.toyooka.lg.jp/kurashi/shogaisports/sports/1019458/1001370/1001391.html",
+      "title": "施設案内 但東スポーツ公園|豊岡市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyooka.lg.jp/kurashi/shogaisports/sports/1019460/1001401.html",
+      "title": "「スポーツクラブ21ひょうご」事業を紹介します|豊岡市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "但東スポーツ公園 多目的グラウンド",
+      "address": "豊岡市但東町小谷1番地",
+      "phone": "0796-54-0141",
+      "inquiry_dept": "産業経済部 文化・スポーツ振興課 スポーツ係",
+      "inquiry_phone": "0796-21-9023",
+      "usage_note": "オンラインまたは電話で予約。開場午前6時から午後10時まで、休場日12月29日から翌年の1月3日まで。多目的グラウンド全面(2コート)は午前8時30分から正午まで1,100円、半面(1コート)700円(午前6時から8時まで・午後1時から5時まで・午後5時30分から10時までは別料金)",
+      "gg_evidence": "グラウンドゴルフ:2面",
+      "pdf_url": "https://www.city.toyooka.lg.jp/kurashi/shogaisports/sports/1019458/1001370/1001391.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "「スポーツ立県ひょうご」創出プロジェクト ふれあいグラウンド・ゴルフ交流大会",
+      "event_kind": "大会",
+      "date_text": "9月下旬開催",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "「スポーツクラブ21ひょうご」但馬連絡協議会",
+      "target": "豊岡市内スポーツクラブ21会員(毎年6チームが参加)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "「スポーツ立県ひょうご」創出プロジェクト ふれあいグラウンド・ゴルフ交流大会",
+      "pdf_url": "https://www.city.toyooka.lg.jp/kurashi/shogaisports/sports/1019460/1001401.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toyooka.lg.jp/kurashi/shogaisports/sports/1019460/1001401.html",
+      "note": "ふれあいグラウンド・ゴルフ交流大会は「9月下旬開催」とのみあり、年・会場は書かれていない。スポーツクラブ21(市内29クラブ)はグラウンドゴルフ専門の団体ではなく、活動の一例として挙がるだけなので団体の行にしない"
+    }
+  ]
 }

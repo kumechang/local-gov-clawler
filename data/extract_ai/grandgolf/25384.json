@@ -21,6 +21,13 @@
       "title": "竜王町祖父川公園の設置および管理に関する条例",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.ryuoh.shiga.jp/life/sports/shakai_taiiku_bihin.html",
+      "title": "|ご利用ください!社会体育備品を貸し出ししています|竜王町|教育と文化| 対象となる団体および人",
+      "relevant": false,
+      "skip_reason": "備品の貸出一覧にグラウンド・ゴルフ用具があるだけで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

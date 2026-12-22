@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/sports/sportsivent/sportshinkouk330.html",
+      "title": "令和8年度スポーツ大会・イベント等開催状況:東松島市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.higashimatsushima.miyagi.jp/kurashi/manabu-tanoshimu/sports/sportsivent/index.html",
+      "title": "各種スポーツ大会・イベント等:東松島市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],

@@ -15,11 +15,30 @@
       "relevant": false,
       "skip_reason": "制度紹介。全市交流大会にGGを含むが日付・会場の記載なし",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.himeji.lg.jp/kanko/0000003835.html",
+      "title": "姫路市スポーツ協会 | 姫路市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "姫路市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "姫路市スポーツ協会事務局(姫路市スポーツ振興室内)",
+      "contact_phone": "079-221-2796",
+      "evidence": "33 | グラウンド・ゴルフ | 姫路市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.himeji.lg.jp/kanko/0000003835.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.himeji.lg.jp/kanko/0000003809.html",

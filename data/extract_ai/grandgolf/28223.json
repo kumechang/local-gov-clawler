@@ -8,10 +8,96 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "備品の貸出一覧"
+    },
+    {
+      "pdf_url": "https://tamba-spokyo.jp/?page_id=9",
+      "title": "市民スポーツ大会 | 一般社団法人丹波市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tamba.lg.jp/kanko_bunka/supotsu/6664.html",
+      "title": "「スポーツクラブ21ひょうご」丹波市連絡協議会/丹波市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tamba.lg.jp/soshiki/bunkasupotsuka/gyomuannai/1/3316.html",
+      "title": "「スポーツクラブ21ひょうご」丹波市連絡協議会/丹波市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
-  "events": [],
-  "organizations": [],
+  "facilities": [
+    {
+      "facility_name": "青垣総合運動公園多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "丹波市グラウンド・ゴルフ協会の市民スポーツ大会の開催場所",
+      "gg_evidence": "■17 加盟団体名 丹波市グラウンド・ゴルフ協会 ■開催日 及び 開催場所 10月16日(金) 青垣総合運動公園多目的グラウンド",
+      "pdf_url": "https://tamba-spokyo.jp/?page_id=9",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "10月16日(金)",
+      "date_start": "2026-10-16",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "青垣総合運動公園多目的グラウンド",
+      "organizer": "丹波市グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "■17 加盟団体名 丹波市グラウンド・ゴルフ協会 ■開催日 及び 開催場所 10月16日(金) 青垣総合運動公園多目的グラウンド",
+      "pdf_url": "https://tamba-spokyo.jp/?page_id=9",
+      "confidence": "high"
+    },
+    {
+      "event_name": "スポーツクラブ21ひょうご丹波市連絡協議会 グラウンド・ゴルフ大会(交流大会)",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "「スポーツクラブ21ひょうご」丹波市連絡協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化・スポーツ課",
+      "contact_phone": "0795-88-5057",
+      "evidence": "グラウンド・ゴルフ大会やボウリング大会などの交流大会を開催しています。",
+      "pdf_url": "https://www.city.tamba.lg.jp/kanko_bunka/supotsu/6664.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "丹波市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "■17 加盟団体名 丹波市グラウンド・ゴルフ協会",
+      "pdf_url": "https://tamba-spokyo.jp/?page_id=9",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

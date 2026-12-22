@@ -15,6 +15,34 @@
       "relevant": false,
       "skip_reason": "2020年4月1日現在の旧計画の施設一覧。過去の資料(新しい計画に同じ施設の記載あり)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.ageo.lg.jp/site/iinkai/072121070601.html",
+      "title": "平方スポーツ広場 - 上尾市Webサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ageo.lg.jp/page/46-maruyama.html",
+      "title": "上尾丸山公園 - 上尾市Webサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ageo.lg.jp/page/071101091901.html",
+      "title": "上平広場の利用について - 上尾市Webサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://ageoparks.com/asamadai/",
+      "title": "浅間台大公園運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -38,6 +66,39 @@
       "usage_note": "令和7(2025)年4月1日現在のスポーツ施設一覧(計画内)。種別: ゲートボール・グラウンドゴルフ",
       "gg_evidence": "中分スポーツ公園 ゲートボール・グラウンドゴルフ",
       "pdf_url": "https://www.city.ageo.lg.jp/uploaded/life/417435_1191438_misc.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上尾丸山公園 運動広場",
+      "address": "上尾市平方3326",
+      "phone": "",
+      "inquiry_dept": "丸山公園管理事務所",
+      "inquiry_phone": "048-781-0163",
+      "usage_note": "面積約6,200平方メートルの広場。ゲートボールやグラウンドゴルフの使用には許可が必要",
+      "gg_evidence": "ゲートボールやグラウンドゴルフの使用には許可が必要です",
+      "pdf_url": "https://www.city.ageo.lg.jp/page/46-maruyama.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上平広場",
+      "address": "西門前580-1",
+      "phone": "",
+      "inquiry_dept": "上平公園管理事務所(団体利用申込窓口)/みどり公園課",
+      "inquiry_phone": "776-8986(上平公園管理事務所、市外局番なし表記)/048-775-8129(みどり公園課)",
+      "usage_note": "どなたでも無料で利用可。団体利用は申し込みが必要。利用時間 午前9時から午後5時。休場日 12月29日から1月3日。敷地面積約0.7ヘクタール、駐車場59台",
+      "gg_evidence": "上平広場は、グラウンド・ゴルフやゲートボールなどができる多目的広場となっており",
+      "pdf_url": "https://www.city.ageo.lg.jp/page/071101091901.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "浅間台大公園運動広場",
+      "address": "〒362-0011 埼玉県上尾市大字平塚1212",
+      "phone": "",
+      "inquiry_dept": "平塚公園管理事務所",
+      "inquiry_phone": "048-774-2046",
+      "usage_note": "利用料金 無料。利用許可が必要。通年 午前8:00〜午後5:00、休業日は年末年始(12月29日から1月3日)。申込は窓口(平塚公園管理事務所)または公共施設予約システム。面積7,700平方メートル",
+      "gg_evidence": "少年軟式野球、ソフトボール、ゲートボール、グラウンドゴルフ及び市・事務区行事等の他は利用できません。",
+      "pdf_url": "https://ageoparks.com/asamadai/",
       "confidence": "high"
     }
   ],

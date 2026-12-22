@@ -27,6 +27,41 @@
       "title": "清水辻小 第12回辻地区三世代グランドゴルフ大会",
       "relevant": true,
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/shisetsu/s0000097.html",
+      "title": "桜が丘公園庭球場・グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/shisetsu/s0000071.html",
+      "title": "西ケ谷総合運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/shisetsu/s0000073.html",
+      "title": "有度山総合公園運動施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.sanko-shizuoka.jp/facility/",
+      "title": "施設案内 - 有度山総合公園運動施設 城北運動場 清水長崎新田スポーツ広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/p0000022.html",
+      "title": "スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,6 +76,39 @@
       "pdf_url": "https://www.city.shizuoka.lg.jp/shisetsu/s0000157.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "桜が丘公園庭球場・グラウンド(広場)",
+      "address": "清水区桜が丘町300",
+      "phone": "054-221-1071",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンド 6時00分から21時00分、休館日 年末年始(12月29日から翌1月3日)、有料、駐車場8台。電話欄にある携帯番号(080)は個人の連絡先の可能性があるため省略",
+      "gg_evidence": "広場(ソフトボール場2面、グラウンドゴルフ等)",
+      "pdf_url": "https://www.city.shizuoka.lg.jp/shisetsu/s0000097.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西ケ谷総合運動場(グラウンドゴルフ場)",
+      "address": "静岡市葵区西ヶ谷8-1",
+      "phone": "054-296-1900",
+      "inquiry_dept": "管理棟",
+      "inquiry_phone": "054-296-1900",
+      "usage_note": "開館 9時00分から21時00分、休館日 毎月第1月曜日(月曜日が祝日の場合は翌平日)、12月29日から翌1月3日、有料",
+      "gg_evidence": "グラウンドゴルフ場",
+      "pdf_url": "https://www.city.shizuoka.lg.jp/shisetsu/s0000071.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "有度山総合公園運動施設 グラウンドゴルフ場",
+      "address": "静岡市駿河区小鹿1883-4",
+      "phone": "054-264-2722",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "12ホール。TBG・GG 9時00分から17時00分、休館日 12月29日から翌年1月3日、有料",
+      "gg_evidence": "グラウンドゴルフ場(12ホール 設定万能)",
+      "pdf_url": "https://www.city.shizuoka.lg.jp/shisetsu/s0000073.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -90,6 +158,10 @@
     {
       "pdf_url": "https://www.city.shizuoka.lg.jp/documents/5200/15huzimi.pdf",
       "note": "OCR資料。申込先は町内体育会指導部長(個人名の一覧)のため省略"
+    },
+    {
+      "pdf_url": "https://www.city.shizuoka.lg.jp/p0000022.html",
+      "note": "三保真崎グラウンドゴルフ場の直下の「環境創造課(三保貝島)」が問合せ先か別の項目か本文から確定できない。住所・料金は不明"
     }
   ]
 }

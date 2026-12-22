@@ -1,0 +1,29 @@
+{
+  "municipality_code": "43205",
+  "municipality_name": "水俣市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.minamata.lg.jp/sports/list01285.html",
+      "title": "スポーツ施設 / スポーツサイト / 水俣市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "エコパーク水俣",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "水俣市 スポーツ推進課",
+      "inquiry_phone": "0966-83-9700",
+      "usage_note": "",
+      "gg_evidence": "陸上競技場やグランドゴルフ場を豊富に備えた自然に囲まれたオールインワンの野外スポーツパーク。",
+      "pdf_url": "https://www.city.minamata.lg.jp/sports/list01285.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

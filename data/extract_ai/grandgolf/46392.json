@@ -50,6 +50,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.satsuma-net.jp/event_boshu/index.html",
+      "title": "イベント・募集/さつま町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.satsuma-net.jp/soshiki/yakuba/1024/1/event_calendar/index.html",
+      "title": "イベントカレンダー/さつま町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "同じ行事の見出し(代表URLの行にまとめた)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.satsuma-net.jp/event/index.html",
+      "title": "イベント/さつま町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "同じ行事の見出し(代表URLの行にまとめた)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -115,6 +136,26 @@
       "evidence": "令和8年11月28日(土曜日)に開催されました第22回区公民館対抗グラウンド・ゴルフ大会の大会結果を",
       "pdf_url": "https://www.satsuma-net.jp/event_boshu/10329.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "第22回区公民館対抗グラウンド・ゴルフ大会【結果】",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第22回区公民館対抗グラウンド・ゴルフ大会【結果】",
+      "pdf_url": "https://www.satsuma-net.jp/event_boshu/index.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],

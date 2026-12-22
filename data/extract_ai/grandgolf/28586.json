@@ -35,6 +35,41 @@
       "title": "チラシ",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/p/list/C0405/",
+      "title": "ゴルフ場 | 施設案内 | 新温泉町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=page_list&cate_id=C0405",
+      "title": "ゴルフ場 | 施設案内 | 新温泉町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/?mode=detail&page_id=05c7b98fe7e57eaa32d1714319396fba",
+      "title": "町内のスポーツ施設 | スポーツ | 教育・文化 | 新温泉町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/p/list/C0411/",
+      "title": "スポーツ施設・小中学校 屋内運動場等 | 施設案内 | 新温泉町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shinonsen.hyogo.jp/page/index.php?mode=page_list&cate_id=C0411",
+      "title": "スポーツ施設・小中学校 屋内運動場等 | 施設案内 | 新温泉町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

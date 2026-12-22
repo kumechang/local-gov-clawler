@@ -1,0 +1,47 @@
+{
+  "municipality_code": "39212",
+  "municipality_name": "香美市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kami.lg.jp/map/yanagisawaground.html",
+      "title": "物部グラウンド - 香美市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kami.lg.jp/map/kahokugura.html",
+      "title": "香美市香北グラウンド - 香美市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "物部グラウンド",
+      "address": "高知県香美市物部町大栃",
+      "phone": "0887-52-9290",
+      "inquiry_dept": "香美市教育委員会物部分室",
+      "inquiry_phone": "0887-52-9290",
+      "usage_note": "利用時間8時30分から22時。休園・休館日は12月28日から1月4日。使用料はグラウンド全面880円、半面440円、照明880円(1時間当たり)。予約は香美市公共施設予約システム。ソフトボール1面",
+      "gg_evidence": "日ごろはソフトボールやグラウンドゴルフに使用されています。",
+      "pdf_url": "https://www.city.kami.lg.jp/map/yanagisawaground.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "香美市香北グラウンド",
+      "address": "香美市香北町吉野1446番地",
+      "phone": "0887-52-9287",
+      "inquiry_dept": "香北分室",
+      "inquiry_phone": "0887-52-9287",
+      "usage_note": "設備はグラウンドゴルフ18ホール、ペタンク9面、ソフトボール1面、少年野球1面、照明設備。利用時間8時30分から22時00分まで。休日は12月28日から1月4日まで。利用料金はグラウンド880円、照明施設880円(1時間当たり)。駐車場約150台(無料)",
+      "gg_evidence": "グラウンドゴルフ 18ホール",
+      "pdf_url": "https://www.city.kami.lg.jp/map/kahokugura.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -8,6 +8,76 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9697.html",
+      "title": "禿地(かむろうち)グラウンド/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3400.html",
+      "title": "禿地(かむろうち)グラウンド/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/jigyoshamuke/shokogyo/kasukabefilmcommission/1/6/7663.html",
+      "title": "旧倉松公園(ロケ地情報)/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9710.html",
+      "title": "内牧グラウンド/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3413.html",
+      "title": "内牧グラウンド/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9696.html",
+      "title": "首都圏外郭放水路多目的広場/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3399.html",
+      "title": "首都圏外郭放水路多目的広場/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9712.html",
+      "title": "牛島多目的グラウンド/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/soshikikarasagasu/sportssuishinka/gyomuannai/5/1/1/3415.html",
+      "title": "牛島多目的グラウンド/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9698.html",
+      "title": "金崎グラウンド/春日部市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -43,6 +113,61 @@
       "gg_evidence": "《グラウンドゴルフ 《禿地グラウンド10",
       "pdf_url": "https://www.city.kasukabe.lg.jp/material/files/group/67/supokasusaisinn1.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "旧倉松公園",
+      "address": "春日部市八丁目807番地1",
+      "phone": "",
+      "inquiry_dept": "商工観光課 観光振興担当(ロケ地情報)",
+      "inquiry_phone": "048-736-1129",
+      "usage_note": "駐車場有り。撮影可能日時は要相談(ロケ地情報ページ)",
+      "gg_evidence": "野球やグラウンドゴルフなどが楽しめるグラウンドがある公園です。",
+      "pdf_url": "https://www.city.kasukabe.lg.jp/jigyoshamuke/shokogyo/kasukabefilmcommission/1/6/7663.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "内牧グラウンド",
+      "address": "春日部市内牧2910 (内牧公園内)",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課 スポーツ施設担当",
+      "inquiry_phone": "048-739-6812",
+      "usage_note": "利用時間 午前9時~午後5時(2時間単位)。施設使用料 無料。駐車場 50台",
+      "gg_evidence": "少年野球、ソフトボール、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9710.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "首都圏外郭放水路多目的広場",
+      "address": "春日部市上金崎720",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課 スポーツ施設担当",
+      "inquiry_phone": "048-739-6812",
+      "usage_note": "利用時間 午前9時~午後5時(2時間単位)。施設使用料 無料。駐車場 26台。利用当日に庄和体育館で利用許可書を提示して鍵を受け取り、利用後に返却",
+      "gg_evidence": "サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9696.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "牛島多目的グラウンド",
+      "address": "春日部市牛島626 (牛島野球場南側)",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課 スポーツ施設担当",
+      "inquiry_phone": "048-739-6812",
+      "usage_note": "利用時間 午前9時~午後5時(2時間単位)。施設使用料 無料。駐車場 72台",
+      "gg_evidence": "少年野球、少年サッカー、グラウンドゴルフ、ターゲットバードゴルフ、ゲートボールなど",
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9712.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "金崎グラウンド",
+      "address": "春日部市金崎字干上 地内",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課 スポーツ施設担当",
+      "inquiry_phone": "048-739-6812",
+      "usage_note": "利用時間 午前9時~午後5時(2時間単位)。受付場所 庄和体育館受付窓口。施設使用料 無料。駐車場有り",
+      "gg_evidence": "利用種目\n少年サッカー\nフットサル\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.kasukabe.lg.jp/benrinavi/shisetsuannai/categorykarasagasu/6/9698.html",
+      "confidence": "high"
     }
   ],
   "events": [

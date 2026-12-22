@@ -1,0 +1,17 @@
+{
+  "municipality_code": "05215",
+  "municipality_name": "仙北市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.semboku.akita.jp/citizens/12_16.html",
+      "title": "スポーツ用具の貸出 | 仙北市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名があるのみ(施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

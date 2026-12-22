@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2026092800029/",
+      "title": "第79回大分県民スポーツ大会中津市選手団解団式が開催されました。 | 大分県中津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2026090800021/",
+      "title": "第79回大分県民スポーツ大会が行われました。 | 大分県中津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2024103100113/",
+      "title": "中津市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -60,8 +81,46 @@
       "pdf_url": "https://www.city-nakatsu.jp/doc/2026111900037/",
       "confidence": "high",
       "note": "開催報告"
+    },
+    {
+      "event_name": "第79回大分県民スポーツ大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "9月12日~14日を主日程",
+      "date_start": "2026-09-12",
+      "date_end": "2026-09-14",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "体育・給食課",
+      "contact_phone": "0979-62-9013",
+      "evidence": "総合2位 | 卓球、ボウリング、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2026092800029/",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "中津市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "中津市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2024103100113/",
+      "confidence": "high",
+      "note": "中津市スポーツ協会の加盟競技団体一覧に記載"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city-nakatsu.jp/doc/2026092800029/",
+      "note": "県民スポーツ大会の結果報告で、グラウンド・ゴルフの会場・日程は書かれていない(大会全体の日程のみ)"
+    }
+  ]
 }

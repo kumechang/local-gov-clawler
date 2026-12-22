@@ -1,0 +1,36 @@
+{
+  "municipality_code": "03321",
+  "municipality_name": "紫波町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.shiwa.iwate.jp/soshiki/5/2_3/821.html",
+      "title": "紫波町多目的スポーツ施設(サン・ビレッジ紫波)|スポーツ|生涯学習課|組織から探す|紫波町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shiwa.iwate.jp/soshiki/5_1/2_3/821.html/",
+      "title": "紫波町多目的スポーツ施設(サン・ビレッジ紫波)|スポーツ|生涯学習課|組織から探す|紫波町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "紫波町多目的スポーツ施設(サン・ビレッジ紫波) 多目的グラウンド",
+      "address": "岩手県紫波郡紫波町紫波中央駅前二丁目1番地1",
+      "phone": "019-671-2888",
+      "inquiry_dept": "教育部 生涯学習課 生涯学習係",
+      "inquiry_phone": "019-672-5243",
+      "usage_note": "開館時間 原則9時から21時まで。施設使用申込は原則使用したい日の7日前まで。休館日 原則12月28日から翌年1月3日まで",
+      "gg_evidence": "フットサル、テニス、ゲートボール、グラウンドゴルフなど様々なスポーツで使用可能です。",
+      "pdf_url": "https://www.town.shiwa.iwate.jp/soshiki/5/2_3/821.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

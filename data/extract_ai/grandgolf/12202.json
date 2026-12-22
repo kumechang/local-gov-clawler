@@ -1,0 +1,104 @@
+{
+  "municipality_code": "12202",
+  "municipality_name": "銚子市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210006.html",
+      "title": "銚子市スポーツ協会|銚子市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page2101_00087.html",
+      "title": "令和7年度「スポーツの日」市民レクリエーションスポーツ大会|銚子市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page2101_00124.html",
+      "title": "令和8年度「スポーツの日」市民レクリエーションスポーツ大会|銚子市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210016.html",
+      "title": "豊里台多目的スポーツ広場|銚子市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "豊里台多目的スポーツ広場",
+      "address": "銚子市豊里台2丁目1110番地の387",
+      "phone": "",
+      "inquiry_dept": "社会教育課 体育館",
+      "inquiry_phone": "0479-24-9559",
+      "usage_note": "使用料は無料。開場時間 午前9時から午後5時まで。休場日 毎週月曜日、祝日の翌日、年末年始。利用は市内在住、在勤、在学の方に限る。照明設備なし。申込は使用日の7日前までに銚子市体育館の窓口で",
+      "gg_evidence": "グラウンドゴルフ ほか",
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210016.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "令和7年度「スポーツの日」市民レクリエーションスポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年10月15日(水曜日)受付午前8時30分から",
+      "date_start": "2025-10-15",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "銚子市野球場",
+      "organizer": "",
+      "target": "年齢・性別を問わず、市内在住・在勤・在学の方",
+      "fee": "無料",
+      "entry": "令和7年10月5日(日曜日)までにリーフレット掲載の担当者へ",
+      "deadline": "令和7年10月5日(日曜日)",
+      "contact_dept": "社会教育課 スポーツ振興室 スポーツ振興班",
+      "contact_phone": "0479-24-9559",
+      "evidence": "グラウンド・ゴルフ\n日時:令和7年10月15日(水曜日)受付午前8時30分から",
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page2101_00087.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度「スポーツの日」市民レクリエーションスポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月21日(水曜日)受付午前8時30分から",
+      "date_start": "2026-10-21",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "利根かもめ広場",
+      "organizer": "",
+      "target": "年齢・性別を問わず、市内在住・在勤・在学の方",
+      "fee": "無料",
+      "entry": "令和8年10月11日(日曜日)までにリーフレット掲載の担当者へ",
+      "deadline": "令和8年10月11日(日曜日)",
+      "contact_dept": "社会教育課 スポーツ振興室 スポーツ振興班",
+      "contact_phone": "0479-24-9559",
+      "evidence": "グラウンド・ゴルフ\n日時:令和8年10月21日(水曜日)受付午前8時30分から",
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page2101_00124.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ(銚子市スポーツ協会 加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "24 | グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.choshi.chiba.jp/edu/sg-guide/page210006.html",
+      "confidence": "medium",
+      "note": "加盟団体一覧表の種目欄に掲載(団体名は記載なし)"
+    }
+  ],
+  "unsure": []
+}

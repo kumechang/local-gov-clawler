@@ -22,6 +22,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://yosano-kankou.net/event",
+      "title": "与謝野の行事・イベントを見る | 与謝野日々是 与謝野町観光協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/",
+      "title": "レジャー施設|レジャー・観光・宿泊施設|施設案内・予約|与謝野町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/tourist-facility/99818/",
+      "title": "野田川親水公園|観光施設|与謝野町",
+      "relevant": false,
+      "skip_reason": "サイドメニューの別施設のリンク名に出るのみ(この施設自体の記述なし)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/hotel/entry_279/",
+      "title": "京都府野田川ユースセンター|宿泊施設|与謝野町",
+      "relevant": false,
+      "skip_reason": "サイドメニューの別施設のリンク名に出るのみ(この施設自体の記述なし)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/entry_108/",
+      "title": "大内峠一字観公園|レジャー施設|与謝野町",
+      "relevant": false,
+      "skip_reason": "サイドメニューの別施設のリンク名に出るのみ(この施設自体の記述なし)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/443/",
+      "title": "加悦双峰公園|レジャー施設|与謝野町",
+      "relevant": false,
+      "skip_reason": "サイドメニューの別施設のリンク名に出るのみ(この施設自体の記述なし)",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -47,6 +89,17 @@
       "gg_evidence": "天然芝と傾斜があるトリッキーな16ホールのグラウンドゴルフ場が人気です",
       "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/entry_284/",
       "confidence": "high"
+    },
+    {
+      "facility_name": "滝グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "よさの4時間耐久三輪車レース(2026年11月1日)の会場として、駐車場の特設コースが書かれているのみ。利用条件は書かれていない",
+      "gg_evidence": "滝グラウンドゴルフ場駐車場特設コースにおいて4時間での周回数を競う耐久レース。",
+      "pdf_url": "https://yosano-kankou.net/event",
+      "confidence": "low"
     }
   ],
   "events": [
@@ -77,6 +130,10 @@
     {
       "pdf_url": "https://www.town.yosano.lg.jp/facility-info/leisure-sightseeing-hotel/leisure-facilities/entry_284/",
       "note": "関連リンクに『阿蘇シーサイドパークグラウンド・ゴルフ場の使用』の題名のみがあり、内容がないため行にしない"
+    },
+    {
+      "pdf_url": "https://yosano-kankou.net/event",
+      "note": "三輪車レースは別競技の行事で、グラウンドゴルフの行事ではない。「滝グラウンドゴルフ場」の名称のみ施設として記録した"
     }
   ]
 }

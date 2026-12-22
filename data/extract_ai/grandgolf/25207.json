@@ -22,6 +22,48 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "湖南4市のスポーツ施設の予約時期一覧で、野洲市の施設の記載。守山市の施設ではなく表も崩れている"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1002762/1002778/index.html",
+      "title": "スポーツ施設・団体|滋賀県守山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012871.html",
+      "title": "ビッグレイク 令和7年7月度開催イベント|滋賀県守山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012398.html",
+      "title": "ビッグレイク 令和7年4月度開催イベント|滋賀県守山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013229.html",
+      "title": "ビッグレイク 令和7年9月度開催イベント|滋賀県守山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012470.html",
+      "title": "ビッグレイク 令和7年6月度開催イベント|滋賀県守山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012463.html",
+      "title": "ビッグレイク 令和7年5月度開催イベント|滋賀県守山市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -98,6 +140,146 @@
       "evidence": "エンジョイ!グラウンド・ゴルフ(ビッグレイク自由開放)(外部リンク)",
       "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013707.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)",
+      "event_kind": "交流会",
+      "date_text": "2025年4月7日",
+      "date_start": "2025-04-07",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "高齢者、市民、その他",
+      "fee": "不要",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)(外部リンク)\n開催日情報\n2025年4月7日",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012398.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)",
+      "event_kind": "交流会",
+      "date_text": "2025年5月9日",
+      "date_start": "2025-05-09",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "高齢者、市民、その他",
+      "fee": "不要",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)(外部リンク)\n開催日情報\n2025年5月9日",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012463.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "エンジョイ!グラウンド・ゴルフ",
+      "event_kind": "その他",
+      "date_text": "2025年5月19日",
+      "date_start": "2025-05-19",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "高齢者、市民、その他",
+      "fee": "必要",
+      "entry": "必要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "エンジョイ!グラウンド・ゴルフ(外部リンク)\n開催日情報\n2025年5月19日",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012463.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)",
+      "event_kind": "交流会",
+      "date_text": "2025年6月5日",
+      "date_start": "2025-06-05",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "高齢者、市民、その他",
+      "fee": "不要",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)(外部リンク)\n開催日情報\n2025年6月5日",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012470.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "エンジョイ!グラウンド・ゴルフ",
+      "event_kind": "その他",
+      "date_text": "2025年6月27日",
+      "date_start": "2025-06-27",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "高齢者、市民",
+      "fee": "必要",
+      "entry": "必要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "エンジョイ!グラウンド・ゴルフ(外部リンク)\n開催日情報\n2025年6月27日",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012470.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "ふれあいグランドゴルフ(ビッグレイク無料開放)",
+      "event_kind": "交流会",
+      "date_text": "2025年7月9日",
+      "date_start": "2025-07-09",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "",
+      "fee": "不要",
+      "entry": "必要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "ふれあいグランドゴルフ(ビッグレイク無料開放)(外部リンク)\n開催日情報\n2025年7月9日",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012871.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)",
+      "event_kind": "交流会",
+      "date_text": "2025年9月25日",
+      "date_start": "2025-09-25",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "ビッグレイク(野洲川歴史公園サッカー場)",
+      "organizer": "公益財団法人 守山市文化体育振興事業団",
+      "target": "18歳以上、市民",
+      "fee": "不要",
+      "entry": "不要",
+      "deadline": "",
+      "contact_dept": "守山市 総合政策部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "077-582-1169",
+      "evidence": "ふれあいグラウンド・ゴルフ(ビッグレイク無料開放)(外部リンク)\n開催日情報\n2025年9月25日",
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1013229.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -105,6 +287,10 @@
     {
       "pdf_url": "https://www.city.moriyama.lg.jp/_res/projects/default_project/_page_/001/003/605/s.shisetu.r8.pdf",
       "note": "野洲川河川公園(野洲市)に「グランドゴルフ 24ホール」とあるが、守山市の施設ではなく、表が崩れていて運営主体との対応も確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.moriyama.lg.jp/kanko_event_manabi/event_leisure/1007863/1012193/1012871.html",
+      "note": "7月9日のふれあいグランドゴルフには「施設」「対象」の項目が無く、会場・対象を確定できない(会場はイベント名の「ビッグレイク無料開放」からのみ)"
     }
   ]
 }

@@ -1,0 +1,36 @@
+{
+  "municipality_code": "27224",
+  "municipality_name": "摂津市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.settsu.osaka.jp/bunka/shisetsu/undoujou/10146.html",
+      "title": "山田川運動広場/摂津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.settsu.osaka.jp/map/bunnka/suport/undoujyou/10119.html",
+      "title": "山田川運動広場/摂津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "山田川運動広場",
+      "address": "摂津市千里丘7丁目3番",
+      "phone": "06-6388-1771",
+      "inquiry_dept": "摂津市 生活環境部 文化スポーツ課",
+      "inquiry_phone": "06-6383-5790",
+      "usage_note": "使用時間 4月1日から9月30日まで 午前8時から午後6時まで、10月1日から翌年3月31日まで 午前8時から午後5時まで。照明施設なし。グランド1面1時間 平日350円、土曜日・日曜日・祝日500円(市外利用は2倍)。使用日の1カ月前から青少年運動広場管理事務所にて申込(電話受付なし)",
+      "gg_evidence": "軟式野球、ソフトボール、サッカー、ラグビー(ポールなし、練習のみ)、グランドゴルフ",
+      "pdf_url": "https://www.city.settsu.osaka.jp/bunka/shisetsu/undoujou/10146.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

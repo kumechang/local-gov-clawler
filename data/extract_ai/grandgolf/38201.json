@@ -29,6 +29,62 @@
       "relevant": false,
       "skip_reason": "ボール遊びのできる公園づくり事業のガイドライン。グランドゴルフは規制対象外と一言あるだけ(施設・日時の特定なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/houzyoupark.html",
+      "title": "法橋運動広場 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/takusensiminundou.html",
+      "title": "拓川市民運動広場 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/befusiminundouhiroba.html",
+      "title": "別府市民運動広場 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/kounobefupark.html",
+      "title": "河野別府公園(文化の森公園) 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/spocity20261206.html",
+      "title": "第25回松山市民ペタンク大会を延期します 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/iitsubakikukailive.html",
+      "title": "【つばきフェスティバル2025】「いい、つばきの日」記念イベント リモート句会ライブを開催します 松山市公式ホームページ PCサイト",
+      "relevant": false,
+      "skip_reason": "句会イベントで無関係(共通の一覧にグラウンド・ゴルフ大会の見出しが出るのみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/tsubakiremotekukai.html",
+      "title": "【つばきフェスティバル2026】「いい、つばきの日」記念イベント リモート句会ライブを開催します 松山市公式ホームページ PCサイト",
+      "relevant": false,
+      "skip_reason": "句会イベントで無関係(共通の一覧にグラウンド・ゴルフ大会の見出しが出るのみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/tateiwakawa.html",
+      "title": "立岩川水辺公園 松山市公式ホームページ PCサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -240,6 +296,17 @@
       "gg_evidence": "硬式野球、軟式野球、ソフトボール、グラウンド・ゴルフ、ゲートボール、ペタンク、運動会 他",
       "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/hojosportscenter.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "立岩川水辺公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "公園管理課",
+      "inquiry_phone": "089-948-6519",
+      "usage_note": "バットやゴルフクラブを使わないでください。ページは2012年3月更新",
+      "gg_evidence": "グランドゴルフ18コースが整備された芝生広場などがあり",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/syoukai/tateiwakawa.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -263,8 +330,41 @@
       "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/38ggenki.html",
       "confidence": "high",
       "note": "延期の告知ページ。会場は抜粋に無い"
+    },
+    {
+      "event_name": "第38回松山市民グラウンド・ゴルフ大会(延期)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第38回松山市民グラウンド・ゴルフ大会を延期します",
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/spocity20261206.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/kanko/event/bunka/spocity20261206.html",
+      "note": "『第38回松山市民グラウンド・ゴルフ大会を延期します』は他のお知らせ一覧の見出しとして出るだけで、日付・会場の本文が入力に無い(ページ自体は別ページ)。ペタンク大会は対象外"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/befusiminundouhiroba.html",
+      "note": "利用種目はページ全体で1行のみで、第一広場・第二広場のどちらでグラウンド・ゴルフができるかは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.matsuyama.ehime.jp/shisetsu/koen/sportssyoukai/sportsshisetsu/shisetu2/kounobefupark.html",
+      "note": "利用種目はページ全体で1行のみで、市民グランド・サブグランドのどちらでグラウンド・ゴルフができるかは確定できない"
+    }
+  ]
 }

@@ -22,9 +22,89 @@
       "relevant": false,
       "doc_kind": "団体紹介",
       "skip_reason": "表が崩れて、グランドゴルフ同好会と日程の対応が確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000003017.html",
+      "title": "八戸の里老人センター教室・同好会の紹介 | 東大阪市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000015775.html",
+      "title": "池島市民広場 | 東大阪市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000014899.html",
+      "title": "長瀬青少年運動広場 | 東大阪市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000010340.html",
+      "title": "荒本青少年運動広場 | 東大阪市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000003045.html",
+      "title": "八戸の里老人センター館内のご案内 | 東大阪市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "池島市民広場",
+      "address": "東大阪市池島町4-4-10",
+      "phone": "072-988-2666",
+      "inquiry_dept": "東大阪市都市魅力産業スポーツ部スポーツのまち推進室 市民スポーツ支援課",
+      "inquiry_phone": "06-4309-3282",
+      "usage_note": "使用料 平日1時間500円、土曜日・日曜日・祝日1時間600円。事前登録が必要で公共施設予約システムから予約。1月4日から5月31日、9月1日から12月28日は9時から17時、6月1日から8月31日は9時から19時",
+      "gg_evidence": "軟式野球・小学生硬式野球・中学生硬式野球・ソフトボール・サッカー・ラブビー・グラウンドゴルフ・ゲートボール等を楽しめる施設です。",
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000015775.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "長瀬青少年運動広場(野球場)",
+      "address": "東大阪市長瀬町3-1-54",
+      "phone": "06-6720-1329",
+      "inquiry_dept": "東大阪市教育委員会事務局社会教育部 長瀬青少年運動広場",
+      "inquiry_phone": "06-6720-1329",
+      "usage_note": "2026年12月1日以降の使用分から野球場で拡張種目としてグランドゴルフ等が利用可。スポーツ広場の使用料 500円/1時間、9時から17時。令和8年9月から改修工事のため利用停止中",
+      "gg_evidence": "・野球場:グランドゴルフ、ゲートボール、陸上・サッカーの練習、ドッジボール、ダンス等",
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000014899.html",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "荒本青少年運動広場",
+      "address": "東大阪市荒本西2丁目1番11号",
+      "phone": "06-6781-4321",
+      "inquiry_dept": "東大阪市役所 教育委員会事務局社会教育部 荒本青少年運動広場",
+      "inquiry_phone": "06-6781-4321",
+      "usage_note": "使用料 運動場使用料 500円/1時間。4月から10月は9時から21時、11月から3月は9時から17時。2026年12月1日より公共施設予約システム導入。杭の打ち込み・ペイントでのライン描きは不可",
+      "gg_evidence": "グランドゴルフ、ゲートボール、陸上、サッカーの練習、ドッジボール等",
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000010340.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "八戸の里老人センター ゲートボール場",
+      "address": "",
+      "phone": "06-6724-6220",
+      "inquiry_dept": "東大阪市福祉部 八戸の里老人センター",
+      "inquiry_phone": "06-6724-6220",
+      "usage_note": "本館北側のゲートボール場。ゲートボールとグランドゴルフの各同好会が利用",
+      "gg_evidence": "ゲートボールとグランドゴルフの各同好会が利用されています。",
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000003045.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [
     {
@@ -36,6 +116,17 @@
       "contact_phone": "06(6788)2214",
       "evidence": "グラウンドゴルフ | 月曜日(午前) 水曜日(午前) 金曜日(午前)",
       "pdf_url": "https://www.city.higashiosaka.lg.jp/0000013360.html",
+      "confidence": "high"
+    },
+    {
+      "org_name": "グランドゴルフ(八戸の里老人センター同好会)",
+      "org_kind": "同好会",
+      "activity_place": "八戸の里老人センター",
+      "activity_schedule": "月曜日・木曜日・土曜日 13時から15時",
+      "contact_dept": "東大阪市福祉部 八戸の里老人センター",
+      "contact_phone": "06-6724-6220",
+      "evidence": "グランドゴルフ | 月曜日・木曜日・土曜日 | 13時から15時",
+      "pdf_url": "https://www.city.higashiosaka.lg.jp/0000003017.html",
       "confidence": "high"
     }
   ],

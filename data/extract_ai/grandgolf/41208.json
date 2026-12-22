@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ogi.lg.jp/main/5454.html",
+      "title": "小城市:牛津運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,9 +28,32 @@
       "gg_evidence": "グラウンドゴルフ場 | 1時間 | グラウンドゴルフ | 440円 | -",
       "pdf_url": "https://www.city.ogi.lg.jp/main/5456.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "牛津運動公園",
+      "address": "小城市牛津町下砥川659番地2",
+      "phone": "",
+      "inquiry_dept": "小城市スポーツ協会(指定管理者)",
+      "inquiry_phone": "0952-72-1200",
+      "usage_note": "開館時間 8時30分から日没まで。休館日 第3月曜日(祝日の場合はその翌日)、年末年始。使用料の表はソフトボール(市内190円/1時間)のみでグラウンドゴルフの料金の記載なし。野球のできる施設で、現在はソフトボール、少年野球に限定",
+      "gg_evidence": "なお、グラウンドゴルフなどでも利用されています。",
+      "pdf_url": "https://www.city.ogi.lg.jp/main/5454.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "小城グラウンドゴルフ協会 牛津町支部",
+      "org_kind": "協会",
+      "activity_place": "牛津運動公園 牛津総合公園芝コート",
+      "activity_schedule": "定期活動日 月曜日、金曜日:牛津運動公園 水曜日:牛津総合公園芝コート。活動時間 5月から10月まで:9時から11時まで 11月から4月まで:13時から15時まで",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "小城グラウンドゴルフ協会 牛津町支部",
+      "pdf_url": "https://www.city.ogi.lg.jp/main/5454.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

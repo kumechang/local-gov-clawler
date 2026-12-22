@@ -29,6 +29,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/soshiki/61/29102.html",
+      "title": "スポーツ広場(因島・瀬戸田地域) - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/life/sub/10/34/177/",
+      "title": "スポーツ施設 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/list45-178.html",
+      "title": "スポーツ施設 - 教育委員会 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/life/6/34/177/",
+      "title": "スポーツ施設 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3080.html",
+      "title": "河内市民スポーツ広場 - 教育委員会 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/8764.html",
+      "title": "スポーツ施設一覧 - 教育委員会 - 尾道市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -87,6 +129,28 @@
       "gg_evidence": "サッカー、グラウンド・ゴルフ等 | 天然芝グラウンド",
       "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "外梶市民スポーツ広場",
+      "address": "尾道市因島鏡浦町603番地",
+      "phone": "",
+      "inquiry_dept": "因島瀬戸田地域教育課地域教育係",
+      "inquiry_phone": "(0845)26-6204",
+      "usage_note": "グラウンド夜間照明は1時間につき310円",
+      "gg_evidence": "外梶市民スポーツ広場 | グラウンド・ゴルフ場、夜間照明",
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/soshiki/61/29102.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "河内市民スポーツ広場",
+      "address": "尾道市御調町丸門田1484番地",
+      "phone": "",
+      "inquiry_dept": "生涯学習課スポーツ振興係",
+      "inquiry_phone": "(0848)20-7499",
+      "usage_note": "使用料無料。市内の団体のみ、事前に団体登録が必要。開場時間は午前7時から午後5時まで(4月1日から9月30日までは午後6時まで)。照明施設なし。予約・申込は御調支所まちおこし課(電話 0848-76-2111)",
+      "gg_evidence": "※軟式野球(硬式不可)、ソフトボール、グラウンド・ゴルフなどでの使用が可能です。",
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/3080.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -95,6 +159,10 @@
     {
       "pdf_url": "https://www.city.onomichi.hiroshima.jp/site/kyoiku/36633.html",
       "note": "東尾道多目的競技場の行は競技種目が2行に分かれており、どちらの行が同施設か表が崩れて確定できないが、どちらにもグラウンド・ゴルフを含む。因島運動公園の行も同様。大会日程の記載はなくイベント行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.onomichi.hiroshima.jp/soshiki/61/29102.html",
+      "note": "外梶市民スポーツ広場の使用時間・使用申請先は、表の結合セルのため行との対応が確定できない"
     }
   ]
 }

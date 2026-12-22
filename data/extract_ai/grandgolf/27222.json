@@ -511,6 +511,27 @@
       "title": "感染防止策チェックリスト(令和3年度月例大会)",
       "relevant": true,
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/kokyo_sports/10686.html",
+      "title": "羽曳野市立陵南の森運動広場/羽曳野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/kokyo_sports/index.html",
+      "title": "公共スポーツ施設/羽曳野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.habikino.lg.jp/kurashi/shisetsuannai/9626.html",
+      "title": "公共スポーツ施設/羽曳野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -558,6 +579,17 @@
       "usage_note": "",
       "gg_evidence": "開催会場 羽曳野市立健康ふれあいの郷グラウンド・ゴルフ場",
       "pdf_url": "https://www.city.habikino.lg.jp/material/files/group/67/thekkurisutoR3ver3.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "羽曳野市立陵南の森運動広場",
+      "address": "羽曳野市島泉8丁目8-1",
+      "phone": "",
+      "inquiry_dept": "羽曳野市教育委員会事務局 生涯学習部 生涯学習スポーツ課",
+      "inquiry_phone": "072-958-1111(代表)",
+      "usage_note": "利用料は無料。「スポーツ施設予約システム」のご登録をいただき、事前に予約の上、ご利用ください。",
+      "gg_evidence": "ゲートボール、グラウンドゴルフなど、屋外スポーツでご利用いただけるグラウンドです。",
+      "pdf_url": "https://www.city.habikino.lg.jp/soshiki/shougaigakushu/shougaigakushsports/sports_shinko/kokyo_sports/10686.html",
       "confidence": "high"
     }
   ],

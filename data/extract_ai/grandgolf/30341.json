@@ -1,0 +1,34 @@
+{
+  "municipality_code": "30341",
+  "municipality_name": "かつらぎ町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.katsuragi.wakayama.jp/050/120/90/2023-1206-1415-16.html",
+      "title": "「橋本市」との公共施設相互利用について|かつらぎ町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "神野々緑地 芝生広場グラウンドゴルフ",
+      "address": "橋本市神野々1193番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "橋本市の施設。橋本市とかつらぎ町の公共施設相互利用の対象施設(運用開始日 令和6年4月1日)",
+      "gg_evidence": "神野々緑地 芝生広場グラウンドゴルフ | 橋本市神野々1193番地",
+      "pdf_url": "https://www.town.katsuragi.wakayama.jp/050/120/90/2023-1206-1415-16.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.katsuragi.wakayama.jp/050/120/90/2023-1206-1415-16.html",
+      "note": "表の問合せ先番号と施設の対応が崩れており、神野々緑地の問合せ先(電話)は確定できないため空にした。施設は橋本市(別自治体)のもの"
+    }
+  ]
+}

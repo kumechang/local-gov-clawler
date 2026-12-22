@@ -43,6 +43,76 @@
       "relevant": false,
       "skip_reason": "パブリックコメント結果。公園整備への回答で将来の利用に触れるだけ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000002190.html",
+      "title": "岩倉市スポーツレクリエーション協会 | 岩倉市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000006111.html",
+      "title": "いわくらスポーツ体験フェスタ(令和4年10月2日)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/category/3-9-1-10-6-0-0-0-0-0.html",
+      "title": "令和3年のイベント",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/category/3-9-1-8-0-0-0-0-0-0.html",
+      "title": "令和5年のイベント",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年11月19日の市民グラウンドゴルフ大会は一覧の題名のみ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/category/3-9-1-7-0-0-0-0-0-0.html",
+      "title": "令和4年のイベント",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000008190.html",
+      "title": "ふれあい歩け歩け大会(令和8年11月21日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/category/3-9-1-10-4-0-0-0-0-0.html",
+      "title": "令和元年(平成31年)のイベント",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/category/3-9-1-10-0-0-0-0-0-0.html",
+      "title": "過去のイベントアルバム",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/category/3-9-1-0-0-0-0-0-0-0.html",
+      "title": "イベントアルバム",
+      "relevant": false,
+      "skip_reason": "2024年以前のイベント一覧(題名のみ)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000007943.html",
+      "title": "スポーツレクリエーション祭(令和8年6月7日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -67,13 +137,70 @@
       "pdf_url": "https://www.city.iwakura.aichi.jp/0000005301.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "多世代交流事業 ふれあい歩け歩け大会(グラウンドゴルフのホールインワンチャレンジ)",
+      "event_kind": "その他",
+      "date_text": "令和8年11月21日",
+      "date_start": "2026-11-21",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "八剱憩いの広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "長寿介護課長寿福祉グループ",
+      "contact_phone": "0587-38-5811",
+      "evidence": "八剱憩いの広場でのグラウンドゴルフのホールインワンチャレンジや握力測定、八剱中児童遊園での輪投げチャレンジを実施",
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000008190.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "スポーツレクリエーション祭",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年6月7日",
+      "date_start": "2026-06-07",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "野寄スポーツ広場及びアデリア総合体育文化センター",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習課スポーツグループ",
+      "contact_phone": "0587-38-5819",
+      "evidence": "全5種目(ビーチバレーボール、バウンドテニス、インディアカ、ソフトバレーボール、グラウンドゴルフ)の、「スポーツレクリエーション祭」が開催されました",
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000007943.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "市内グラウンド各所",
+      "activity_schedule": "日曜日・火曜日・水曜日・金曜日 午前9時から午前11時",
+      "contact_dept": "岩倉市役所教育部生涯学習課スポーツグループ",
+      "contact_phone": "0587-38-5819",
+      "evidence": "グラウンドゴルフクラブ",
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000002190.html",
+      "confidence": "medium",
+      "note": "会費 月300円、対象 高校生以上、会場で受け付け。代表者は個人のため省略"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.iwakura.aichi.jp/0000006623.html",
       "note": "市民グラウンドゴルフ大会が毎年11月に石仏スポーツ広場で開催されている(2019〜2023年の報告)。2025年度以降の開催案内は入力に無く、行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.iwakura.aichi.jp/0000007943.html",
+      "note": "スポーツレクリエーション祭の会場は2か所が並記され、グラウンドゴルフ種目の会場がどちらかは本文から確定できない(venueは2会場を併記)"
     }
   ]
 }

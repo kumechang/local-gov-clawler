@@ -70,6 +70,97 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006402.html",
+      "title": "施設案内 八橋多目的グラウンド|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1010318.html",
+      "title": "施設案内 北野田公園アリーナ|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006419.html",
+      "title": "施設案内 工藤興業アリーナ(雄和南体育館)|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006418.html",
+      "title": "施設案内 伊藤工業アリーナ(雄和体育館)|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006412.html",
+      "title": "施設案内 足利工務店河辺アリーナ(河辺体育館)|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006407.html",
+      "title": "施設案内 土崎市民グラウンド|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/kyodo-chiiki/1005328/1004620/1020891/1020892.html",
+      "title": "講座・行事・参加者募集の案内|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/shakai-shogai/1008481/1009949/1008633.html",
+      "title": "周辺施設のご案内|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1010291.html",
+      "title": "施設案内 北部市民サービスセンター(体育館)|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006409.html",
+      "title": "施設案内 秋田製錬アリーナ(屋内多目的運動場(光沼アリーナ))|秋田市公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/faq/sports/1013149.html",
+      "title": "健康づくり運動|秋田市公式サイト",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ紹介の一覧にワードが並ぶだけで、場所・大会・団体の記述がない(同内容の別URLあり)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/sports/1008419/1002202.html",
+      "title": "健康づくり運動|秋田市公式サイト",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ紹介の一覧にワードが並ぶだけで、場所・大会・団体の記述がない(同内容の別URLあり)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/doro-koen/1003685/1007183.html",
+      "title": "公園の使用について(行為、占用および施設設置)|秋田市公式サイト",
+      "relevant": false,
+      "skip_reason": "公園内行為許可申請の手続き説明の一例として触れるだけで、場所・大会・団体の記述がない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -140,9 +231,118 @@
       "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/449/gaido.pdf",
       "confidence": "medium",
       "note": "英語版(2018年7月版)。段組みが崩れており、Sakigake Yabase Field(野球場)ではなく Multipurpose Ground の項目と読んだ(『nanshiki baseball・softball・throwing sports』の説明が Multipurpose Ground の説明文と一致するため)。所在地・電話は見出しとの対応が確定できないため空"
+    },
+    {
+      "facility_name": "八橋多目的グラウンド",
+      "address": "秋田市八橋運動公園1-10",
+      "phone": "018-823-1472(八橋運動公園陸上競技場内)",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 4月1日から11月30日まで。利用時間 6時から21時30分。ナイターは団体登録者に限りシステムで予約可。日中分の予約は陸上競技場窓口",
+      "gg_evidence": "軟式野球、ソフトボール、陸上競技(投てき)練習、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006402.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北野田公園アリーナ",
+      "address": "〒019-2625 河辺北野田高屋字小高37-1",
+      "phone": "018-881-1950",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 1月4日から12月28日まで。利用時間 9時から21時まで。靴底の平坦な運動靴以外(スパイクやヒール付等)の使用は禁止",
+      "gg_evidence": "硬式テニス、ソフトテニス、グラウンドゴルフ、その他",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1010318.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "工藤興業アリーナ(雄和南体育館)",
+      "address": "〒010-1342 秋田市雄和神ヶ村字陳笠259番地",
+      "phone": "018-887-2318",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 1月4日から12月28日まで。利用時間 9時から21時まで。グラウンドゴルフで利用する場合は室内用のボールおよび保護シートが必要。利用申込等には団体登録が必要",
+      "gg_evidence": "グラウンドゴルフで利用する場合は、室内用のボールおよび保護シートが必要です。",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006419.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "伊藤工業アリーナ(雄和体育館)",
+      "address": "〒010-1223 秋田市雄和妙法字上大部95番地1",
+      "phone": "018-886-2844",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用期間 1月4日から12月28日まで。利用時間 9時から21時まで。グラウンドゴルフで利用する場合は室内用のボールおよび保護シートが必要。利用申込等には団体登録が必要",
+      "gg_evidence": "グラウンドゴルフで利用する場合は、室内用のボールおよび保護シートが必要です。",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006418.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "足利工務店河辺アリーナ(河辺体育館)",
+      "address": "秋田市河辺和田字上中野186番地",
+      "phone": "018-882-3654",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "利用時間 9時から21時まで。グラウンドゴルフで利用する場合は、室内用のボールおよび保護シートが必要。利用申込等には団体登録が必要",
+      "gg_evidence": "グラウンドゴルフで利用する場合は、室内用のボールおよび保護シートが必要です。",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006412.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "土崎市民グラウンド",
+      "address": "秋田市土崎港西四丁目3-1",
+      "phone": "018-846-1133(北部市民サービスセンター地域活動室内)",
+      "inquiry_dept": "北部市民サービスセンター地域活動室",
+      "inquiry_phone": "018-846-1133",
+      "usage_note": "休場期間 12月から3月まで。利用申込等には団体登録が必要。ナイターは抽選申込",
+      "gg_evidence": "軟式野球、グラウンドゴルフ、ゲートボール、体操・新体操、運動会・記録会",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006407.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "北部市民サービスセンター(体育館)",
+      "address": "秋田県秋田市土崎港西5丁目3−1",
+      "phone": "018-846-1133",
+      "inquiry_dept": "北部市民サービスセンター(キタスカ)",
+      "inquiry_phone": "018-845-2261",
+      "usage_note": "利用申込等には団体登録が必要。月8回まで抽選・利用申込可。ページ更新日は平成30年8月9日",
+      "gg_evidence": "ソフトテニス、ミニテニス、グラウンドゴルフ、ゲートボール、バレーボール、ソフトバレー",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1010291.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "秋田製錬アリーナ(屋内多目的運動場(光沼アリーナ))",
+      "address": "秋田県秋田市土崎港相染町字沼端77",
+      "phone": "018-847-4602",
+      "inquiry_dept": "秋田市観光文化スポーツ部 スポーツ振興課",
+      "inquiry_phone": "018-888-5611",
+      "usage_note": "競技面積はテニスコート1面分。野球、サッカー、ラグビーの試合はできない。利用申込等には団体登録が必要",
+      "gg_evidence": "硬式テニス、ソフトテニス、軟式野球(制限あり)、サッカー、フットサル、ラグビー、グラウンドゴルフ、ハンドボール、",
+      "pdf_url": "https://www.city.akita.lg.jp/shisetsu/sports-koen/1009703/1006409.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "土崎地区老人クラブ連絡協議会(支援・共催事業。内容にグラウンドゴルフ)",
+      "event_kind": "その他",
+      "date_text": "年間",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "土崎地区老人クラブ 連絡協議会",
+      "target": "会員",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "秋田市市民生活部 北部市民サービスセンター 生涯学習・地域福祉担当",
+      "contact_phone": "018-893-5969",
+      "evidence": "土崎地区老人クラブ 連絡協議会 | 年間 | 会員 | グラウンドゴルフ、 リーダー研修会 など",
+      "pdf_url": "https://www.city.akita.lg.jp/kurashi/kyodo-chiiki/1005328/1004620/1020891/1020892.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

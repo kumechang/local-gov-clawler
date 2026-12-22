@@ -7,9 +7,60 @@
       "title": "R7チラシ(町のスポーツ行事)",
       "relevant": true,
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2023082200234/",
+      "title": "ジットスポーツグラウンド(富士川いきいきスポーツ公園内) 料金表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2024011000017/",
+      "title": "富士川町制施行15周年記念事業 第14回富士川町スポーツ・レクリエーション祭について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2025121800016/",
+      "title": "第15回富士川町スポーツ・レクリエーション祭について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2023090500012/",
+      "title": "公園(マップ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ジットスポーツグラウンド サッカー場(富士川いきいきスポーツ公園内)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 社会体育担当",
+      "inquiry_phone": "0556-22-7200",
+      "usage_note": "料金表の区分「陸上競技場 サッカー場」: 午前8時30分~午後7時00分 1,020円/時間、午後7時00分~午後10時00分 2,070円/時間。町外の利用者は規定料金の倍額",
+      "gg_evidence": "グラウンドゴルフ等、サッカー以外の利用も可能です。",
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2023082200234/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "富士川親水公園",
+      "address": "富士川町青柳町地内 (富士川河川敷地)",
+      "phone": "",
+      "inquiry_dept": "都市整備課",
+      "inquiry_phone": "0556-22-7214",
+      "usage_note": "利用時間:いつでも(ただし、スポーツ施設は、午前8時30分~午後10時まで)。河川敷のため川が増水したときは利用できません。駐車場:52台",
+      "gg_evidence": "富士川の自然豊かな水辺を生かした芝生の公園で、グラウンドゴルフやターゲットバードゴルフなど楽しめます。",
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2023090500012/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンドゴルフ 個人戦",
@@ -30,6 +81,46 @@
       "evidence": "クラブおよびボールは、主催者で用意します。(持込可) 富士川いきいきスポーツ公園 サッカー場",
       "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2025121800016/file_contents/R7.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "第14回富士川町スポーツ・レクリエーション祭 グラウンドゴルフ 個人戦",
+      "event_kind": "大会",
+      "date_text": "3月2日(日)午前9時から",
+      "date_start": "2025-03-02",
+      "date_end": "",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "富士川いきいきスポーツ公園 サッカー場",
+      "organizer": "富士川町教育委員会および富士川町スポーツ協会、富士川町スポーツ推進委員協議会",
+      "target": "小学4年生以上(町内在住または在勤の方)",
+      "fee": "無料",
+      "entry": "教育委員会窓口、電話、FAXでお申し込みください。",
+      "deadline": "2月20日(木)",
+      "contact_dept": "生涯学習課 社会体育担当",
+      "contact_phone": "0556-22-7200",
+      "evidence": "グラウンドゴルフ 個人戦\n時間\n午前9時開始\n場所\n富士川いきいきスポーツ公園 サッカー場",
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2024011000017/",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第15回富士川町スポーツ・レクリエーション祭 グラウンドゴルフ 個人戦",
+      "event_kind": "大会",
+      "date_text": "令和8年3月1日(日)午前9時から",
+      "date_start": "2026-03-01",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "富士川いきいきスポーツ公園 サッカー場",
+      "organizer": "富士川町教育委員会および富士川町スポーツ協会、富士川町スポーツ推進委員協議会",
+      "target": "小学4年生以上(町内在住または在勤の方)",
+      "fee": "無料",
+      "entry": "下記 R7参加申込書 に記入のうえ、教育委員会へご持参、もしくはFAXにてお申し込みください。",
+      "deadline": "令和8年2月20日(金)",
+      "contact_dept": "生涯学習課 社会体育担当",
+      "contact_phone": "0556-22-7200",
+      "evidence": "グラウンドゴルフ 個人戦\n時間\n午前9時開始\n場所\n富士川いきいきスポーツ公園 サッカー場",
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2025121800016/",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -37,6 +128,14 @@
     {
       "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2025121800016/file_contents/R7.pdf",
       "note": "チラシの冒頭(行事名・グラウンドゴルフの開催日)が抜粋に含まれず、日付は確定できない(3月1日(日)はボッチャ・モルックの日で、グラウンドゴルフはその前に並ぶ)。会場は種目の説明の直後の記載と読み取った。年度はR7、申込期限2月20日(金)は2026年と曜日が合う"
+    },
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2023082200234/",
+      "note": "料金表は「陸上競技場 サッカー場」が1つの区分にまとまっており、サッカー場だけの料金かは確定できない。住所は問い合わせ先(生涯学習課)のもので施設の所在地ではないため address は空"
+    },
+    {
+      "pdf_url": "https://www.town.fujikawa.yamanashi.jp/docs/2024011000017/",
+      "note": "年は書かれていないが、公開日2025年01月23日と曜日(3月2日=日曜)が2025年と合うため2025-03-02とした。開催日は2025-04-01より前のため period は期間外"
     }
   ]
 }

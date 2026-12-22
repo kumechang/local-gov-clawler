@@ -15,9 +15,28 @@
       "relevant": false,
       "skip_reason": "令和4年発行の過去資料。委員の紹介文中の一言の言及のみ",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://nh-sportsnomori.jp/mishima-sports-center/facilities/conference-room/",
+      "title": "三島体育センター グラウンド - 三島体育センター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "三島体育センター グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "貸出時間 午前8:30 ~ 午後9:00。使用料(1時間・市内)全面1,500円、半面750円、1/4面400円。夜間照明は12月~3月は利用不可",
+      "gg_evidence": "・ソフトボール4面 ・グラウンドゴルフ ・サッカー",
+      "pdf_url": "https://nh-sportsnomori.jp/mishima-sports-center/facilities/conference-room/",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [
     {

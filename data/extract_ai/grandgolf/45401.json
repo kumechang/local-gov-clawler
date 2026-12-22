@@ -78,9 +78,39 @@
       "relevant": false,
       "skip_reason": "過去(2019年以前)の大会結果で、現在の開催案内ではない",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.takanabe.lg.jp/soshiki/shakaikyoiku/4/1/3/2767.html",
+      "title": "高鍋町のスポーツ施設/高鍋町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "小丸河畔運動公園多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "高鍋町役場 社会教育課 社会体育係",
+      "inquiry_phone": "0983-23-3701",
+      "usage_note": "使用料 無料。施設面積28,000平方メートル。駐車場50台",
+      "gg_evidence": "ソフトボール3面、グラウンドゴルフ3面、サッカー2面、ラグビー1面、駐車場50台",
+      "pdf_url": "https://www.town.takanabe.lg.jp/soshiki/shakaikyoiku/4/1/3/2767.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "小丸河川敷広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "高鍋町役場 社会教育課 社会体育係",
+      "inquiry_phone": "0983-23-3701",
+      "usage_note": "使用料 無料。施設面積27,434平方メートル",
+      "gg_evidence": "グラウンドゴルフ2面、サッカー2面",
+      "pdf_url": "https://www.town.takanabe.lg.jp/soshiki/shakaikyoiku/4/1/3/2767.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

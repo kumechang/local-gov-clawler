@@ -1,0 +1,29 @@
+{
+  "municipality_code": "22225",
+  "municipality_name": "伊豆の国市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.izunokuni.shizuoka.jp/sports/manabi/kashidashi/ichiran/007.html",
+      "title": "伊豆の国市/江間グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "江間グラウンド",
+      "address": "静岡県伊豆の国市南江間1837の1",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "055-948-1461",
+      "usage_note": "利用時間 9時から17時、夜間照明なし。休場日 年末年始(12月28日から1月3日)。貸出備品 ベース、ライン引き",
+      "gg_evidence": "軟式野球(両翼約80m)、グラウンドゴルフ、ソフトボール1面、運動会",
+      "pdf_url": "https://www.city.izunokuni.shizuoka.jp/sports/manabi/kashidashi/ichiran/007.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

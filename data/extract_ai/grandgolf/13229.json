@@ -1,0 +1,89 @@
+{
+  "municipality_code": "13229",
+  "municipality_name": "西東京市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "title": "ボール遊びのできる公園(一覧) 西東京市Web",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "西東京いこいの森公園 ボール遊び広場",
+      "address": "緑町三丁目2番地",
+      "phone": "",
+      "inquiry_dept": "みどり公園課(指定管理者 日比谷アメニス・公園とまちづくりグループ)",
+      "inquiry_phone": "042-467-2391",
+      "usage_note": "平日 4月~9月は正午から午後6時まで・10月~3月は正午から午後5時30分。土日祝 4月~9月は午前10時から午後6時まで。休場日 毎月第二火曜日",
+      "gg_evidence": "ボール遊び広場では、ゲートボール、グランドゴルフ、ペタング等のスポーツについては他の公園利用者と譲り合ってご利用いただく事が可能です。",
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "芝久保三丁目ふれあい公園 ボール遊び広場",
+      "address": "芝久保町三丁目19番地",
+      "phone": "",
+      "inquiry_dept": "みどり公園課(指定管理者 日比谷アメニス・公園とまちづくりグループ)",
+      "inquiry_phone": "042-467-2391",
+      "usage_note": "利用時間 制限なし",
+      "gg_evidence": "ボール遊び広場では、ゲートボール、グランドゴルフ、ペタング等のスポーツについては他の公園利用者と譲り合ってご利用いただく事が可能です。",
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "むくのき公園 ボール遊び広場",
+      "address": "柳沢二丁目3番地",
+      "phone": "",
+      "inquiry_dept": "みどり公園課(指定管理者 日比谷アメニス・公園とまちづくりグループ)",
+      "inquiry_phone": "042-467-2391",
+      "usage_note": "午前9時30分から午後6時まで",
+      "gg_evidence": "ボール遊び広場では、ゲートボール、グランドゴルフ、ペタング等のスポーツについては他の公園利用者と譲り合ってご利用いただく事が可能です。",
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "泉小わくわく公園 ボール遊び広場",
+      "address": "泉町三丁目6番地",
+      "phone": "",
+      "inquiry_dept": "みどり公園課(指定管理者 日比谷アメニス・公園とまちづくりグループ)",
+      "inquiry_phone": "042-467-2391",
+      "usage_note": "4月~9月は午前9時から午後6時まで、10月~3月は午後9時から午後5時まで(原文のまま)。休場日 毎月第二火曜日、12月29日から1月3日まで",
+      "gg_evidence": "ボール遊び広場では、ゲートボール、グランドゴルフ、ペタング等のスポーツについては他の公園利用者と譲り合ってご利用いただく事が可能です。",
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "ひばりが丘北わんぱく公園 ボール遊び広場",
+      "address": "ひばりが丘北二丁目2番地",
+      "phone": "",
+      "inquiry_dept": "みどり公園課(指定管理者 日比谷アメニス・公園とまちづくりグループ)",
+      "inquiry_phone": "042-467-2391",
+      "usage_note": "利用時間 制限なし",
+      "gg_evidence": "ボール遊び広場では、ゲートボール、グランドゴルフ、ペタング等のスポーツについては他の公園利用者と譲り合ってご利用いただく事が可能です。",
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "南町遊水池広場 ボール遊び広場",
+      "address": "南町三丁目3番地",
+      "phone": "",
+      "inquiry_dept": "みどり公園課(指定管理者 日比谷アメニス・公園とまちづくりグループ)",
+      "inquiry_phone": "042-467-2391",
+      "usage_note": "4月~9月は午前9時から午後6時まで、10月~3月は午後9時から午後5時まで(原文のまま)。休場日 12月29日から1月3日まで",
+      "gg_evidence": "ボール遊び広場では、ゲートボール、グランドゴルフ、ペタング等のスポーツについては他の公園利用者と譲り合ってご利用いただく事が可能です。",
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "confidence": "low"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nishitokyo.lg.jp/sisetu/koen_ryokuti/ball_list.html",
+      "note": "グランドゴルフの注記は『ボール遊び広場のある公園』の表の下に1つだけあり、各公園の行ではない。6公園の行は注記が表全体にかかるという読みで出した(confidence=low)。えのき児童遊園(その他のボールを使用できる公園)は注記の対象外として出していない"
+    }
+  ]
+}

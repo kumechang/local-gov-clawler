@@ -36,6 +36,13 @@
       "relevant": true,
       "skip_reason": "様式だが、専用施設の名称が本文に出る",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.mima.lg.jp/gyosei/docs/29717.html",
+      "title": "スポーツ・社会体育施設 - 【美馬市】行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -72,6 +79,28 @@
       "gg_evidence": "美馬市穴吹 グラウンド・ゴルフ場を使用するに当たり",
       "confidence": "medium",
       "pdf_url": "https://www.city.mima.lg.jp/fs/1/1/0/5/6/3/_/ggorufusetubishiyou.pdf"
+    },
+    {
+      "facility_name": "脇町(河川敷) グラウンド",
+      "address": "美馬市脇町字中須 584番地~596番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "備考欄: サッカー場 グランドゴルフ場 ラグビー場 ラジコン場",
+      "gg_evidence": "脇町(河川敷) グラウンド | 美馬市脇町字中須 584番地~596番地 | サッカー場 グランドゴルフ場 ラグビー場 ラジコン場",
+      "pdf_url": "https://www.city.mima.lg.jp/gyosei/docs/29717.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "井口谷グラウンド",
+      "address": "美馬市脇町別所5015番地先",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "備考欄: グランドゴルフ",
+      "gg_evidence": "井口谷グラウンド | 美馬市脇町別所5015番地先 | グランドゴルフ",
+      "pdf_url": "https://www.city.mima.lg.jp/gyosei/docs/29717.html",
+      "confidence": "high"
     }
   ],
   "events": [],

@@ -36,6 +36,20 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画。高年者クラブのGG活動支援の一言"
+    },
+    {
+      "pdf_url": "https://www.city.arakawa.tokyo.jp/a017/shisetsuannai/koukyoushisetsu/sports017.html",
+      "title": "東尾久運動場/荒川区公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.arakawa.tokyo.jp/a017/sport/recreation/syuukitaikai.html",
+      "title": "第75回荒川区民スポーツ大会秋季大会/荒川区公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -52,7 +66,33 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第75回荒川区民スポーツ大会秋季大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月22日(木曜) 予備日:10月27日(火曜)",
+      "date_start": "2026-10-22",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "東尾久運動場",
+      "organizer": "荒川区、荒川区教育委員会、(一社)荒川区スポーツ協会",
+      "target": "区内在住・在勤・在学の方",
+      "fee": "",
+      "entry": "申込書を競技要項に記載の方法でご提出ください。申込方法は競技によって異なります。",
+      "deadline": "",
+      "contact_dept": "地域文化スポーツ部スポーツ振興課スポーツ事業係",
+      "contact_phone": "03-3802-3111(内線:3374)",
+      "evidence": "グラウンド・ゴルフ | 東尾久運動場 | 10月22日(木曜) 予備日:10月27日(火曜) | 7月1日(水曜)から9月6日(日曜)",
+      "pdf_url": "https://www.city.arakawa.tokyo.jp/a017/sport/recreation/syuukitaikai.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.arakawa.tokyo.jp/a017/sport/recreation/syuukitaikai.html",
+      "note": "本文の抜粋は表の見出し行が欠けている。年は本文に無く、10月22日(木曜)・10月27日(火曜)の曜日が2026年と合うため2026-10-22とした。表の最後の列(7月1日から9月6日)は見出しが無いため締切・申込期間として記録していない"
+    }
+  ]
 }

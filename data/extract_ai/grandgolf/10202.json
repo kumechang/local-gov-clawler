@@ -36,6 +36,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/2152.html",
+      "title": "下里見スポーツ広場 - 高崎市公式ホームページ(スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/6382.html",
+      "title": "本郷スポーツ広場 - 高崎市公式ホームページ(スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/life/1/6/34/",
+      "title": "公園 - 高崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -107,6 +128,39 @@
       "gg_evidence": "川浦グラウンドゴルフ場",
       "pdf_url": "https://www.city.takasaki.gunma.jp/page/1592.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "下里見スポーツ広場",
+      "address": "高崎市下里見町1488-1",
+      "phone": "",
+      "inquiry_dept": "榛名体育館",
+      "inquiry_phone": "027-360-8111",
+      "usage_note": "開場時間 午前6時から午後9時まで。休館日 毎週火曜日及び年末年始(12月28日~1月5日)。申込は榛名体育館へ直接(電話予約不可)。グラウンドゴルフ場 市民無料、上記以外の者 3時間 3,660円",
+      "gg_evidence": "テニスコート4面(クレイ)、グラウンドゴルフ場2面",
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/2152.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "本郷スポーツ広場",
+      "address": "高崎市町屋町219番地",
+      "phone": "",
+      "inquiry_dept": "榛名体育館",
+      "inquiry_phone": "027-360-8111",
+      "usage_note": "開場時間 午前6時から午後6時まで。休館日 毎週火曜日及び年末年始(12月28日~1月5日)。申込は榛名体育館へ直接(電話予約不可)。グラウンド 市民無料、上記以外の者 3時間 3,660円",
+      "gg_evidence": "野球場 1面、グラウンドゴルフ場、ゲートボール場 1面",
+      "pdf_url": "https://www.city.takasaki.gunma.jp/page/6382.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西国分グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "西国分グラウンドゴルフ場",
+      "pdf_url": "https://www.city.takasaki.gunma.jp/life/1/6/34/",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -160,6 +214,10 @@
     {
       "pdf_url": "https://www.city.takasaki.gunma.jp/page/1592.html",
       "note": "施設一覧のため住所・料金・利用条件は本文になし。名称にグラウンドゴルフ場とある3施設のみ行にした"
+    },
+    {
+      "pdf_url": "https://www.city.takasaki.gunma.jp/life/1/6/34/",
+      "note": "西国分グラウンドゴルフ場は公園ページのリンク題名のみで、所在地・利用方法は本文から分からない"
     }
   ]
 }

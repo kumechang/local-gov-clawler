@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.tamamura.lg.jp/docs/2018052200345/",
+      "title": "玉村町のスポーツ施設 | 玉村町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.tamamura.lg.jp/docs/2014091810682/",
+      "title": "役場関係施設 | 玉村町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

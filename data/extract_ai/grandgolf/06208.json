@@ -36,6 +36,13 @@
       "relevant": false,
       "skip_reason": "村山市民体育館の案内。GGは施設一覧の種目名に出るだけで、この施設自体はGGの会場ではない",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.murayama.lg.jp/kurashi/sports_yoka/sports/sports_shisetsu.html",
+      "title": "村山市スポーツ施設 村山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

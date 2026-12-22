@@ -36,6 +36,13 @@
       "relevant": false,
       "skip_reason": "高齢福祉施設の計画・現状の記述の中の言及",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.nichinan.lg.jp/kanko_bunka_sports/sports/6/2253.html",
+      "title": "日南市スポーツ協会/日南市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -74,7 +81,20 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "日南市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "27 | グラウンド・ゴルフ | 日南市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.nichinan.lg.jp/kanko_bunka_sports/sports/6/2253.html",
+      "confidence": "medium",
+      "note": "日南市スポーツ協会の加盟団体一覧の1行。連絡先はスポーツ協会事務局のもので協会のものではないため空"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.nichinan.lg.jp/material/files/group/86/e879f10afd5f21e76258e43e2aede8e2.pdf",

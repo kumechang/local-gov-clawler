@@ -64,6 +64,34 @@
       "relevant": false,
       "skip_reason": "2014年の記事一覧(見出しのみ・過去)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/",
+      "title": "イベント | 笠松町 笠松町 KASAMATSU",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/2013102800018/",
+      "title": "第13回笠松町スポーツ・レクリエーション祭が開催されました | 笠松町 笠松町 KASAMATSU",
+      "relevant": false,
+      "skip_reason": "2024年以前(2013年のイベント結果報告)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "http://www.town.kasamatsu.gifu.jp/docs/2026082800022/",
+      "title": "笠松町レクリエーションフェスティバル 開催 | 笠松町 笠松町 KASAMATSU",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "http://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/sports_gyouji/",
+      "title": "スポーツ行事 | 笠松町 笠松町 KASAMATSU",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -129,6 +157,46 @@
       "evidence": "令和8年10月25日(日曜日) 予備日 10月26日(月曜日) 開会式 午前9時00分",
       "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/2021081200026/",
       "confidence": "high"
+    },
+    {
+      "event_name": "第44回 町民・交流グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育文化課",
+      "contact_phone": "",
+      "evidence": "第44回 町民・交流グラウンド・ゴルフ大会開催のお知らせ (2026年08月26日 教育文化課)",
+      "pdf_url": "http://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/sports_gyouji/",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "笠松町レクリエーションフェスティバル(グラウンド・ゴルフのブース)",
+      "event_kind": "体験会",
+      "date_text": "令和8年11月28日(土) 10:00~13:00",
+      "date_start": "2026-11-28",
+      "date_end": "2026-11-28",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "笠松町民体育館 2階",
+      "organizer": "笠松町レクリエーション協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "的あて、カローリング、ソフトダーツ、魚釣り、グラウンド・ゴルフ、ダンス・体操、ディスゲッター、マンカラ、けん玉、紙皿フリスビーづくりなど",
+      "pdf_url": "http://www.town.kasamatsu.gifu.jp/docs/2026082800022/",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -136,6 +204,10 @@
     {
       "pdf_url": "https://www.town.kasamatsu.gifu.jp/docs/2021081200026/",
       "note": "申込期限『9月30日(月曜日)』は2026年では水曜日にあたり曜日が合わない(原文のまま記載)"
+    },
+    {
+      "pdf_url": "http://www.town.kasamatsu.gifu.jp/category/bunya/sports_bunka_kanko/event/sports_gyouji/",
+      "note": "第44回町民・交流グラウンド・ゴルフ大会は一覧の題名だけで、開催日・会場は本文に無い(詳細ページは入力に無い)"
     }
   ]
 }

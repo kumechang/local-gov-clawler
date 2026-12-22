@@ -1,0 +1,29 @@
+{
+  "municipality_code": "11343",
+  "municipality_name": "小川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ogawa.saitama.jp/gyosei/kanko_bunka_sports/sports/sisetu/2717.html",
+      "title": "総合運動場のサブグラウンドの利用について/和紙のふるさと 小川町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "総合運動場サブグラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 生涯学習グループ",
+      "inquiry_phone": "0493-72-1221",
+      "usage_note": "使用料は無料。多目的グラウンド、テニスコートと同様の利用申請が必要。敷地が狭く簡易的な整地のため、大会での使用はできない",
+      "gg_evidence": "ウォーミングアップ、キャッチボール、グラウンドゴルフなどの練習にご使用いただけます。",
+      "pdf_url": "https://www.town.ogawa.saitama.jp/gyosei/kanko_bunka_sports/sports/sisetu/2717.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

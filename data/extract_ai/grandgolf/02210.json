@@ -21,6 +21,13 @@
       "title": "競技日程",
       "relevant": true,
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/taikaigaiyou.html",
+      "title": "大会概要 | 平川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -86,6 +93,26 @@
       "evidence": "〔5〕グラウンド・ゴルフ競技",
       "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf",
       "confidence": "low"
+    },
+    {
+      "event_name": "青の煌めきあおもり国スポ 公開競技 グラウンド・ゴルフ(平川市開催)",
+      "event_kind": "大会",
+      "date_text": "令和8年10月10日(土曜日)から10月20日(火曜日)まで",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "国民スポーツ大会準備室",
+      "contact_phone": "0172-26-7427",
+      "evidence": "公開競技\n・グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/taikaigaiyou.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -97,6 +124,10 @@
     {
       "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/files/groundgolf_nittei.pdf",
       "note": "年が書かれておらず date_start は空。開始式・表彰式はひらかわドリームアリーナ。競技会場は縦書き『平川市陸上競技場・平賀多目的広場』を採ったが表が崩れており確定は弱い"
+    },
+    {
+      "pdf_url": "https://www.city.hirakawa.lg.jp/kokuspohirakawa/kokuminsport/taikaigaiyou.html",
+      "note": "記載の会期(令和8年10月10日〜20日)は国スポ全体のもので、グラウンド・ゴルフ自体の日程と会場は本文に無いため date_start と venue は空にした"
     }
   ]
 }

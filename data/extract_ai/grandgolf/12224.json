@@ -1,0 +1,75 @@
+{
+  "municipality_code": "12224",
+  "municipality_name": "鎌ケ谷市",
+  "documents": [
+    {
+      "pdf_url": "http://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/nakazawagr.html",
+      "title": "中沢多目的グラウンド|鎌ケ谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/nakazawagr.html",
+      "title": "中沢多目的グラウンド|鎌ケ谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(代表URLの行にまとめた)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/karuizawagr.html",
+      "title": "軽井沢多目的グラウンド|鎌ケ谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/karuizawagr.html",
+      "title": "軽井沢多目的グラウンド|鎌ケ谷市ホームページ",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(代表URLの行にまとめた)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/yonhonkunugigr.html",
+      "title": "四本椚多目的グラウンド|鎌ケ谷市ホームページ",
+      "relevant": false,
+      "skip_reason": "利用終了(令和8年11月末まで。12月から撤去工事)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/yonhonkunugigr.html",
+      "title": "四本椚多目的グラウンド|鎌ケ谷市ホームページ",
+      "relevant": false,
+      "skip_reason": "利用終了(令和8年11月末まで。12月から撤去工事)。同内容の別URL",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "中沢多目的グラウンド",
+      "address": "中沢849-1",
+      "phone": "",
+      "inquiry_dept": "生涯学習部 文化・スポーツ課 スポーツ係",
+      "inquiry_phone": "047-445-1531",
+      "usage_note": "利用時間 午前9時から午後5時まで。休場日 年末年始・臨時休場日。電話での予約受付はしていない",
+      "gg_evidence": "グラウンド・ゴルフ、ペタンク、軽スポーツ等",
+      "pdf_url": "http://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/nakazawagr.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "軽井沢多目的グラウンド",
+      "address": "軽井沢1987-3",
+      "phone": "",
+      "inquiry_dept": "生涯学習部 文化・スポーツ課 スポーツ係",
+      "inquiry_phone": "047-445-1531",
+      "usage_note": "利用時間 午前9時から午後5時まで。休場日 年末年始・臨時休場日。平日は軽スポーツ等を優先に予約できる。電話での予約受付はしていない",
+      "gg_evidence": "少年野球、ソフトボール、少年サッカー、軽スポーツ(グラウンド・ゴルフ等)等",
+      "pdf_url": "http://www.city.kamagaya.chiba.jp/sisetsu/sports-shisetsu/karuizawagr.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

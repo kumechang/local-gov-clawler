@@ -1,0 +1,50 @@
+{
+  "municipality_code": "43428",
+  "municipality_name": "高森町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kumamoto-takamori.lg.jp/site/kyoiku-blog/5991.html",
+      "title": "多目的広場「つくしまつもと」オープン - 教育委員会ブログ - 高森町ホームページ(教育委員会事務局)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "高森町多目的広場つくしまつもと",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育委員会事務局代表",
+      "inquiry_phone": "0967-62-0227",
+      "usage_note": "通常時は社会体育施設として利用できる",
+      "gg_evidence": "スポーツ交流としてグランドゴルフを行いました。",
+      "pdf_url": "https://www.town.kumamoto-takamori.lg.jp/site/kyoiku-blog/5991.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "高森町多目的広場つくしまつもと オープニングセレモニー(スポーツ交流 グランドゴルフ)",
+      "event_kind": "交流会",
+      "date_text": "18日(土曜日)",
+      "date_start": "2025-01-18",
+      "date_end": "2025-01-18",
+      "fiscal_year": "2024",
+      "period": "期間外",
+      "venue": "高森町多目的広場つくしまつもと",
+      "organizer": "",
+      "target": "事前に申し込んだ小学生から高齢者までの約120名",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会教育委員会事務局代表",
+      "contact_phone": "0967-62-0227",
+      "evidence": "オープニングセレモニーでは、晴天の中、事前に申し込んだ小学生から高齢者までの約120名が、スポーツ交流としてグランドゴルフを行いました。",
+      "pdf_url": "https://www.town.kumamoto-takamori.lg.jp/site/kyoiku-blog/5991.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

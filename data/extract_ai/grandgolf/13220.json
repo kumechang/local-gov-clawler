@@ -1,0 +1,57 @@
+{
+  "municipality_code": "13220",
+  "municipality_name": "東大和市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.higashiyamato.lg.jp/bunkasports/event/1003707/1011070.html",
+      "title": "第57回東大和市民スポーツ大会 参加者募集|東大和市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第57回東大和市民スポーツ大会 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月16日(月曜日)",
+      "date_start": "2026-11-16",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "S&Dフィールド桜が丘",
+      "organizer": "グラウンドゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "10月10日(土曜日)",
+      "contact_dept": "市民生活部スポーツ観光課スポーツ観光係",
+      "contact_phone": "042-563-2111",
+      "evidence": "グラウンドゴルフ大会(グラウンドゴルフ協会)",
+      "note": "申込み・問合せ先は個人の電話・メールのため省略",
+      "pdf_url": "https://www.city.higashiyamato.lg.jp/bunkasports/event/1003707/1011070.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(東大和市)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ大会(グラウンドゴルフ協会)",
+      "note": "連絡先は個人のため省略",
+      "pdf_url": "https://www.city.higashiyamato.lg.jp/bunkasports/event/1003707/1011070.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.higashiyamato.lg.jp/bunkasports/event/1003707/1011070.html",
+      "note": "本文は途中からの抜粋で年の記載がない。年は、同ページの『10月12日(月曜・祝日)』『11月16日(月曜日)』『10月10日(土曜日)』の曜日・祝日が2026年と合うことから2026年とした"
+    }
+  ]
+}

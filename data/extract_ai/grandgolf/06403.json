@@ -1,0 +1,29 @@
+{
+  "municipality_code": "06403",
+  "municipality_name": "飯豊町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.iide.yamagata.jp/007/spocen-annai.html",
+      "title": "山形県飯豊町/町民スポーツセンターのご案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "飯豊町民スポーツセンター(屋内グラウンド)",
+      "address": "飯豊町大字椿1859",
+      "phone": "0238-72-3086",
+      "inquiry_dept": "社会教育課生涯学習振興室",
+      "inquiry_phone": "0238-72-3111",
+      "usage_note": "営業時間 火・水・金・土曜日 午前9時30分から午後9時、日曜日・祝祭日 午前9時30分から午後6時。休館日は毎週月曜日と木曜日ほか。利用前に町民スポーツセンターへ予約の確認。施設使用料は町民スポーツセンターに確認。グラウンドゴルフのクラブやホールの貸出あり",
+      "gg_evidence": "グラウンドゴルフのクラブやホールの貸出も行っています。",
+      "pdf_url": "https://www.town.iide.yamagata.jp/007/spocen-annai.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

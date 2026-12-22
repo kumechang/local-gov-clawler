@@ -1,0 +1,34 @@
+{
+  "municipality_code": "08208",
+  "municipality_name": "龍ケ崎市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/shisetsu/bunka_sports/oshirase/kitamonma-undoukouen.html",
+      "title": "令和3年4月1日に北文間運動広場がオープンしました!|龍ケ崎市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "北文間運動広場(北文間多目的広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "ニューライフアリーナ龍ケ崎(龍ケ崎市総合体育館たつのこアリーナ)",
+      "inquiry_phone": "0297-64-8674",
+      "usage_note": "北文間多目的広場 利用時間 午前6時から午後7時まで、料金 無料。予約は窓口・電話、またはいばらき公共施設予約システム。駐車場42台",
+      "gg_evidence": "多目的広場1面(サッカーの練習やグラウンドゴルフに使用できます)",
+      "pdf_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/shisetsu/bunka_sports/oshirase/kitamonma-undoukouen.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.ryugasaki.ibaraki.jp/kurashi/shisetsu/bunka_sports/oshirase/kitamonma-undoukouen.html",
+      "note": "北文間運動広場そのものの所在地は本文に無い(記載の龍ケ崎市中里3丁目2番地1は予約窓口のたつのこアリーナ)ため住所は空"
+    }
+  ]
+}

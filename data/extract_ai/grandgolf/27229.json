@@ -1,0 +1,43 @@
+{
+  "municipality_code": "27229",
+  "municipality_name": "四條畷市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shijonawate.lg.jp/page/39-52215.html",
+      "title": "なわてスポーツフェスティバル2026 ご参加ありがとうございました! - 四條畷市ホームページ(文化・スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "なわてスポーツフェスティバル2026(グラウンド・ゴルフ体験)",
+      "event_kind": "体験会",
+      "date_text": "10月25日(日曜日)",
+      "date_start": "2026-10-25",
+      "date_end": "2026-10-25",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "市民総合体育館",
+      "organizer": "四條畷市",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【グラウンド・ゴルフ~ホールインワンをめざせ!~】",
+      "pdf_url": "https://www.city.shijonawate.lg.jp/page/39-52215.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shijonawate.lg.jp/page/39-52215.html",
+      "note": "年は題名の『2026』と更新日(2026年11月2日)から補った。グラウンド・ゴルフ体験の内容・時刻は本文に無い"
+    }
+  ]
+}

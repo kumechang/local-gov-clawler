@@ -1,0 +1,34 @@
+{
+  "municipality_code": "07543",
+  "municipality_name": "富岡町",
+  "documents": [
+    {
+      "pdf_url": "https://www.tomioka-town.jp/soshiki/shogaigakushu/10680.html",
+      "title": "総合スポーツセンター施設内トイレの使用について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "グラウンド・ゴルフ場(総合スポーツセンター)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "富岡町役場生涯学習課",
+      "inquiry_phone": "0240-22-2626",
+      "usage_note": "グラウンド・ゴルフ場トイレが使用不可(当面の間)",
+      "gg_evidence": "グラウンド・ゴルフ場トイレ",
+      "pdf_url": "https://www.tomioka-town.jp/soshiki/shogaigakushu/10680.html",
+      "confidence": "low"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.tomioka-town.jp/soshiki/shogaigakushu/10680.html",
+      "note": "トイレ使用不可の告知のみで、グラウンド・ゴルフ場の所在地・利用方法は書かれていない。ページ末尾の住所は課(文化交流センター内)のものなので施設の住所にしていない。"
+    }
+  ]
+}

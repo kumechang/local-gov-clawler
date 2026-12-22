@@ -1,0 +1,125 @@
+{
+  "municipality_code": "31203",
+  "municipality_name": "倉吉市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/3569.htm",
+      "title": "令和5年度倉吉市民体育大会 大会結果/倉吉市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年度・2023年の大会)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/7899.htm",
+      "title": "令和6年度倉吉市民スポーツ大会 大会結果/倉吉市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年度・2024年の大会、結果報告)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/13135.htm",
+      "title": "令和8年度倉吉市民スポーツ大会 大会結果/倉吉市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/10247.htm",
+      "title": "令和7年度倉吉市民スポーツ大会 大会結果/倉吉市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/3578.htm",
+      "title": "倉吉市スポーツ協会/倉吉市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/9205.htm",
+      "title": "ワールドマスターズゲームズ2027関西大会/倉吉市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "令和8年度倉吉市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "倉吉市グラウンド・ゴルフ協会(主管団体)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局 社会教育課",
+      "contact_phone": "0858-22-8167",
+      "evidence": "グラウンド・ゴルフ | 倉吉市グラウンド・ゴルフ協会 | ■ | □ | ☆",
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/13135.htm",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "令和7年度倉吉市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "倉吉市グラウンド・ゴルフ協会(主管団体)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局 社会教育課",
+      "contact_phone": "0858-22-8167",
+      "evidence": "グラウンド・ゴルフ | 倉吉市グラウンド・ゴルフ協会 | ■ | □ | ☆",
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/10247.htm",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "ワールドマスターズゲームズ2027関西 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "5月28日(金曜日)~29日(土曜日)",
+      "date_start": "2027-05-28",
+      "date_end": "2027-05-29",
+      "fiscal_year": "2027",
+      "period": "期間内",
+      "venue": "湯梨浜町",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "湯梨浜町 グラウンド・ゴルフ\n5月28日(金曜日)~29日(土曜日)",
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/9205.htm",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "倉吉市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "倉吉市ゲートボール協会\n倉吉市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.kurayoshi.lg.jp/3578.htm",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

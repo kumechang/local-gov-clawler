@@ -21,6 +21,76 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "ウォーキングイベント。GG場は集合・ゴール地点として出るだけ(GGの行事ではない)"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/2772.htm",
+      "title": "本庄スポーツ施設|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "本庄スポーツ施設の案内でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/item/15358.htm",
+      "title": "野球大会を開催しました|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "野球大会の結果でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/2755.htm",
+      "title": "岩美町民体育館|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "町民体育館の案内でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/2770.htm",
+      "title": "岩美町民総合運動場|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "町民総合運動場の案内でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/item/15396.htm",
+      "title": "テニス大会を開催しました|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "テニス大会の結果でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/item/15448.htm",
+      "title": "駅伝大会を開催しました|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "駅伝大会の結果でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/item/15430.htm",
+      "title": "ソフトバレーボール大会を開催しました|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "ソフトバレーボール大会の結果でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/item/15465.htm",
+      "title": "バドミントン大会を開催しました|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "バドミントン大会の結果でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/3254.htm",
+      "title": "体育施設のご利用について|岩美町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/1149.htm",
+      "title": "浦富海岸健康マラソン大会|岩美町公式サイト",
+      "relevant": false,
+      "skip_reason": "マラソン大会の結果一覧でグラウンドゴルフの記述なし(ナビゲーションの施設名のみ)",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -54,6 +124,10 @@
     {
       "pdf_url": "https://www.iwamikanko.org/news/9986/",
       "note": "ガストロノミーウォーキング(2026年11月7日)のスタート/ゴール受付会場として『岩井温泉グラウンドゴルフ場(鳥取県岩美郡岩美町宇治)』が出る。施設ページの『岩井グラウンドゴルフ場』(宇治)と同じ施設と思われるが、名称が違うため施設行は統合せず、ウォーキングはGGの行事ではないため行にしなかった。"
+    },
+    {
+      "pdf_url": "https://www.iwami.gr.jp/3254.htm",
+      "note": "岩井グラウンドゴルフ場は使用願書の対象施設として名前が出るのみで、所在地・料金・コース等の記述がない"
     }
   ]
 }

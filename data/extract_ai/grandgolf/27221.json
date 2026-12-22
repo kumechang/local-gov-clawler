@@ -1,0 +1,84 @@
+{
+  "municipality_code": "27221",
+  "municipality_name": "柏原市",
+  "documents": [
+    {
+      "pdf_url": "http://www.city.kashiwara.lg.jp/docs/2023060900040/",
+      "title": "片山青少年運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.kashiwara.lg.jp/docs/2014041100030/",
+      "title": "円明運動広場(ナイター利用可能期間 7月1日~11月30日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwara.lg.jp/docs/2024080200011/",
+      "title": "【中止】第14回柏原市民総合フェスティバル",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年11月2日、悪天候で中止)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.kashiwara-lifetime-sports.net/katashimo_north/",
+      "title": "堅下北スポーツ広場 | FUN SPORTS柏原",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kashiwara.lg.jp/docs/2023070400059/",
+      "title": "第13回柏原市民総合フェスティバル",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年11月4日)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "片山青少年運動広場",
+      "address": "柏原市片山町562番地先",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "072-972-1689",
+      "usage_note": "開場時間 午前9時から午後5時まで/使用料 無料(市内・市外ともに)/休場日 12月29日~1月3日/使用前に団体登録が必要、使用申請はスポーツ推進課窓口(1ヶ月前から受付)",
+      "gg_evidence": "ソフトボール・バスケットボール・グラウンドゴルフ・ゲートボール",
+      "pdf_url": "http://www.city.kashiwara.lg.jp/docs/2023060900040/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "円明運動広場",
+      "address": "柏原市円明町1000-170",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "072-972-1689",
+      "usage_note": "休場日 12月29日~1月3日/使用料は市内2時間無料・市外2時間2,200円(午前8時~午後6時)、夜間照明は7月1日~11月30日の午後6時から9時にコイン(400円/枚で30分)/使用前に団体登録が必要",
+      "gg_evidence": "ソフトボール・サッカー・ゲートボール・グランドゴルフ・軟式野球(少年のみ)",
+      "pdf_url": "http://www.city.kashiwara.lg.jp/docs/2014041100030/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "堅下北スポーツ広場(グラウンド)",
+      "address": "〒582-0005 大阪府柏原市法善寺4丁目306番地",
+      "phone": "072-972-0812",
+      "inquiry_dept": "堅下北スポーツ広場 管理事務所(指定管理者)",
+      "inquiry_phone": "072-972-0812",
+      "usage_note": "利用料金 市内1時間550円・市外1時間830円/開場 平日4月~9月 午前9時から午後6時、10月~3月 午前9時から午後5時/休場日 12月28日から1月3日/事前に団体登録が必要",
+      "gg_evidence": "グラウンドゴルフ実施状況",
+      "pdf_url": "https://www.kashiwara-lifetime-sports.net/katashimo_north/",
+      "confidence": "low"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.kashiwara-lifetime-sports.net/katashimo_north/",
+      "note": "グラウンドの項に「グラウンドゴルフ実施状況」(リンク名のみ)があるが、利用可能種目の欄にはグラウンドゴルフが無い(硬式野球・軟式野球・ソフトボール・サッカー など)。グラウンドゴルフができるかは確定できないため low"
+    }
+  ]
+}

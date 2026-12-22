@@ -1,0 +1,36 @@
+{
+  "municipality_code": "47208",
+  "municipality_name": "浦添市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.urasoe.lg.jp/doc/2025030500083/",
+      "title": "浦添ふ頭南緑地(A)多目的広場の優先利用について | 浦添市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.urasoe.lg.jp/doc/609e7c063d59ae2434bfeab7/",
+      "title": "蒲郡市友好交流事業の実績 | 浦添市",
+      "relevant": false,
+      "skip_reason": "2024年以前の交流実績表に団体名が出るのみ(平成20・22年度)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "浦添ふ頭南緑地(A)多目的広場B",
+      "address": "浦添市西洲1丁目3番",
+      "phone": "",
+      "inquiry_dept": "那覇港管理組合 管理課ふ頭係・緑地担当",
+      "inquiry_phone": "098-862-2328",
+      "usage_note": "優先利用日 毎月第1土曜日(市内の団体等は使用日の3か月前の1日から予約可)",
+      "gg_evidence": "【多目的広場B】少年野球、サッカー、ソフトボール、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.urasoe.lg.jp/doc/2025030500083/",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

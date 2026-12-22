@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yaizu.lg.jp/culture-sports/sports/content/sports-club/koki-koryu.html",
+      "title": "後期本交流",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和元年度の交流の報告)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yaizu.lg.jp/culture-sports/sports/content/sports-club/shimaitoshi-koryu.html",
+      "title": "スポーツ姉妹都市本交流",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和元年度の交流の報告)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

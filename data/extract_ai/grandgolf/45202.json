@@ -1,0 +1,173 @@
+{
+  "municipality_code": "45202",
+  "municipality_name": "都城市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9639.html",
+      "title": "下長飯市民広場(下長飯町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9653.html",
+      "title": "大岩田市民広場(大岩田町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9655.html",
+      "title": "西岳市民広場(高野町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9633.html",
+      "title": "鷹尾市民広場(蓑原町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9634.html",
+      "title": "横市市民広場(蓑原町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9637.html",
+      "title": "小松原市民広場(志比田町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9632.html",
+      "title": "姫城公園運動広場(下長飯町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9636.html",
+      "title": "庄内市民広場(庄内町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9638.html",
+      "title": "中郷市民広場(安久町)を紹介します - 宮崎県都城市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "下長飯市民広場",
+      "address": "都城市下長飯町5547番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備なし。前月28日午前8時30分から都城市公共施設予約システム(よやっくん)またはスポーツ政策課窓口で申請",
+      "gg_evidence": "軟式野球1面、ソフトボール1面、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9639.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大岩田市民広場",
+      "address": "都城市大岩田町5466番地1",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。前月28日午前8時30分から都城市公共施設予約システム(よやっくん)またはスポーツ政策課窓口で申請",
+      "gg_evidence": "サッカー1面、グラウンドゴルフ、ターゲットバードゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9653.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西岳市民広場",
+      "address": "都城市高野町2916番地1",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備なし。利用日程は地区体育協会の利用調整会議で決定。調整会議後に地域団体以外は前月28日午前8時30分から申請可能",
+      "gg_evidence": "ソフトボール1面、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9655.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "鷹尾市民広場",
+      "address": "都城市蓑原町3037番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備なし。利用日程は地区体育協会の利用調整会議で決定。調整会議後の地域団体以外は前月28日午前8時30分から申請可能",
+      "gg_evidence": "サッカー1面、グラウンドゴルフ、ターゲットバードゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9633.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "横市市民広場",
+      "address": "都城市蓑原町1624番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備あり(ナイターコインの購入が必要、現金のみ、横市地区公民館で購入可能)。利用日程は地区体育協会の利用調整会議で決定",
+      "gg_evidence": "サッカー1面、グラウンドゴルフ、ターゲットバードゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9634.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "小松原市民広場",
+      "address": "都城市志比田町4483番地1",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備あり(ナイターコインの購入が必要、現金のみ、小松原地区公民館で購入可能)。利用日程は地区スポーツ協会の利用調整会議で決定",
+      "gg_evidence": "サッカー1面、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9637.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "姫城公園運動広場",
+      "address": "都城市下長飯町1989番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備あり(ナイターコインの購入が必要、現金のみ、中央公民館で購入可能)。利用日程は地区体育協会の利用調整会議で決定",
+      "gg_evidence": "サッカー1面、グラウンドゴルフ、ターゲットバードゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9632.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "庄内市民広場",
+      "address": "都城市庄内町8618番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備あり(ナイターコインの購入が必要、現金のみ、庄内地区公民館で購入可能。事前にスポーツ政策課へ相談)。利用日程は地区体育協会の利用調整会議で決定",
+      "gg_evidence": "軟式野球2面、ソフトボール2面、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9636.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "中郷市民広場",
+      "address": "都城市安久町5740番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ政策課",
+      "inquiry_phone": "0986-23-9546",
+      "usage_note": "利用時間午前8時~午後10時。休園日12月29日~1月3日。ナイター設備あり(ナイターコインの購入が必要、現金のみ、中郷地区公民館で購入可能。事前にスポーツ政策課へ相談)。利用日程は地区体育協会の利用調整会議で決定",
+      "gg_evidence": "軟式野球1面、ソフトボール1面、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.miyakonojo.miyazaki.jp/soshiki/57/9638.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

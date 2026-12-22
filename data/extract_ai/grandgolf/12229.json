@@ -1,0 +1,69 @@
+{
+  "municipality_code": "12229",
+  "municipality_name": "袖ケ浦市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/sports/nagauraunndouhiroba.html",
+      "title": "長浦運動広場施設案内 - 袖ケ浦市公式ホームページ(スポーツ振興課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/hiraoka-koryusenta/bunkasports20221030.html",
+      "title": "第15回平岡公民館文化・スポーツまつりを開催しました - 袖ケ浦市公式ホームページ(平岡交流センター)",
+      "relevant": false,
+      "skip_reason": "2024年以前(2022年10月開催の結果報告)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/hiraoka-koryusenta/bunkasports20251101.html",
+      "title": "第18回平岡公民館文化・スポーツまつりを開催しました - 袖ケ浦市公式ホームページ(平岡交流センター)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "長浦運動広場 小多目的広場",
+      "address": "千葉県袖ケ浦市蔵波611番地",
+      "phone": "0438-62-5713(長浦公民館)",
+      "inquiry_dept": "健康こども部スポーツ振興課担当",
+      "inquiry_phone": "0438-62-3791",
+      "usage_note": "団体 150円、個人 100円(1時間あたり)。市民以外は50%増額",
+      "gg_evidence": "小多目的広場 | ペタンク、グランドゴルフに利用 | 団体 150円 個人 100円",
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/sports/nagauraunndouhiroba.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第18回平岡公民館文化・スポーツまつり グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月1日(土曜日)から3日(月曜日・祝日)までの3日間のうち3日目",
+      "date_start": "2025-11-03",
+      "date_end": "2025-11-03",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "平岡交流センター",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民生活部平岡交流センター担当",
+      "contact_phone": "0438-75-6677",
+      "evidence": "さらに、3日目に開催した「グラウンドゴルフ大会」では、秋晴れのもと、ボールを打つ爽やかな音と参加者の皆さんの歓声が響きました。",
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/hiraoka-koryusenta/bunkasports20251101.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sodegaura.lg.jp/soshiki/hiraoka-koryusenta/bunkasports20251101.html",
+      "note": "会場は「平岡交流センターを会場に」まつり全体の記載で、グラウンドゴルフ大会の会場が同じかは確定できない。年は更新日・曜日(11月1日=土曜)から2025年"
+    }
+  ]
+}

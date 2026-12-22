@@ -26,6 +26,48 @@
       "title": "スポーツ施設の利用可能時間等について",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "title": "年間行事予定 - 宮下地区公民館 - 鳥取市公式ウェブサイト(宮下地区公民館)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn",
+      "title": "公園係のおしごと - 鳥取市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "リンク題名に一言あるだけで、グラウンドゴルフの可否や内容が本文から分からない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/",
+      "title": "公園係のおしごと - 鳥取市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/5745.html",
+      "title": "湖山池公園のご案内 - 公園・運動施設について - 鳥取市公式ウェブサイト(河川公園課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/5746.html",
+      "title": "鳥取市殿ダム周辺広場のご案内 - 公園・運動施設について - 鳥取市公式ウェブサイト(河川公園課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/page/20664.html",
+      "title": "第37回鳥取市スポーツ・レクリエーション祭の開催について - 鳥取市公式ウェブサイト(生涯学習・スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -84,6 +126,28 @@
       "gg_evidence": "グラウンドゴルフ場 | 青谷町グラウンドゴルフ場 | 青谷町善田34-1 | 野外施設 | 7時~19時",
       "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "湖山池公園 金沢休養ゾーン(多目的広場)",
+      "address": "鳥取市金沢地内",
+      "phone": "",
+      "inquiry_dept": "株式会社 鳥取グリーン (指定管理者)",
+      "inquiry_phone": "0857-28-5090",
+      "usage_note": "面積42,600平方メートル。主な施設 多目的広場、テニス場(3面)、東屋、水飲み、トイレ、駐車場、照明、植栽等",
+      "gg_evidence": "主な利用 テニス、イベント、ウォーキング、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/5745.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "殿ダム記念広場(多目的広場)",
+      "address": "鳥取市国府町殿ほか地内",
+      "phone": "",
+      "inquiry_dept": "殿ダム交流館",
+      "inquiry_phone": "0857-77-4607",
+      "usage_note": "利用時間 午前8時30分から午後5時まで。休場日 毎週月曜日ほか。多目的広場(全面利用)一般1時間500円、小中学生・高齢者250円、障がい者等無料(独占利用の場合)",
+      "gg_evidence": "※多目的広場は、サッカー、グランドゴルフ等にご利用されています。",
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn/5746.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -126,6 +190,66 @@
       "evidence": "グラウンド・ゴルフ | 白兎グラウンド・ゴルフ場 | 6月22日(日曜日) | 9時00分",
       "pdf_url": "https://www.city.tottori.lg.jp/page/6136.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "さつきまつりグラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "宮下地区公民館",
+      "contact_phone": "0857-26-5925",
+      "evidence": "さつきまつりグラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "校区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "7月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "宮下地区公民館",
+      "contact_phone": "0857-26-5925",
+      "evidence": "校区グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第37回鳥取市スポーツ・レクリエーション祭 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "9月6日(日曜日)(開催期間 令和8年8月30日(日曜日)~10月4日(日曜日))",
+      "date_start": "2026-09-06",
+      "date_end": "2026-09-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "白兎グラウンド・ゴルフ場",
+      "organizer": "",
+      "target": "年齢制限なし、1チーム選手4名(監督含む)",
+      "fee": "",
+      "entry": "事前申込 (申込書)",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "9月6日(日曜日) | グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.tottori.lg.jp/page/20664.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],
@@ -137,6 +261,14 @@
     {
       "pdf_url": "https://www.city.tottori.lg.jp/page/6155.html",
       "note": "施設一覧は本文の抜粋。『運動場』『スポーツ広場』などの表の利用種目欄にGGがあるかは抜粋からは確認できないため、GG専用の表(グラウンドゴルフ場)の4行だけを行にした。"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/miyanoshitak/50035.html",
+      "note": "10月の「地区ゴルフ大会」はグラウンドゴルフかどうか本文から確定できないため行にしない。年間行事予定に年(年度)の記載がなく、5月・7月の大会の年は確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tottori.lg.jp/site/kasenkouen-kouenn",
+      "note": "「湖山池公園(多目的広場)でのグラウンドゴルフ等の使用について」というリンク題名のみ。使用が可能か制限かは本文から分からず、施設の行にできない"
     }
   ]
 }

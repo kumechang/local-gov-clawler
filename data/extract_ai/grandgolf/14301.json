@@ -57,6 +57,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/asobi/sports/supotudantai/10078.html",
+      "title": "葉山町スポーツ協会/葉山町",
+      "relevant": false,
+      "skip_reason": "総合のスポーツ協会の紹介で、グラウンドゴルフは主催事業の種目一覧中の一言(大会・教室・団体の詳細なし)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],

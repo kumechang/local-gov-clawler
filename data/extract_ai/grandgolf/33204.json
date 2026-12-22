@@ -50,6 +50,20 @@
       "relevant": false,
       "skip_reason": "過去(2018年)の大会結果",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/soshiki/list5-1.html",
+      "title": "イベント・講座 - 玉野市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/site/community/list38-122.html",
+      "title": "イベント - 玉野市コミュニティ協議会 - 玉野市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -148,6 +162,26 @@
       "evidence": "玉野市コミュニティ協議会主催の地域交流グラウンドゴルフ大会が開催されました。",
       "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf",
       "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度地域交流グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年11月11日更新",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年11月11日更新令和8年度地域交流グラウンドゴルフ大会を開催しました",
+      "pdf_url": "https://www.city.tamano.lg.jp/site/community/list38-122.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -155,6 +189,10 @@
     {
       "pdf_url": "https://www.city.tamano.lg.jp/uploaded/attachment/37054.pdf",
       "note": "結果発表の資料で、開催済みの大会(2025-11-08)。申込・締切・料金の記載なし。入賞者名は個人名のため載せていない"
+    },
+    {
+      "pdf_url": "https://www.city.tamano.lg.jp/site/community/list38-122.html",
+      "note": "地域交流グラウンドゴルフ大会は開催済みの記事の一覧のみで、開催日・会場が本文にない(同じ行が list5-1.html にもある)"
     }
   ]
 }

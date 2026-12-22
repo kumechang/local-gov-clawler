@@ -1,0 +1,29 @@
+{
+  "municipality_code": "04362",
+  "municipality_name": "山元町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yamamoto.miyagi.jp/soshiki/20/23853.html",
+      "title": "山元町スポーツ協会 - 山元町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会(山元町スポーツ協会加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習課生涯学習班",
+      "contact_phone": "0223-36-8948",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.town.yamamoto.miyagi.jp/soshiki/20/23853.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

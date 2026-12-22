@@ -1,0 +1,29 @@
+{
+  "municipality_code": "27362",
+  "municipality_name": "田尻町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.tajiri.osaka.jp/johowosagasu/shisetsuannai/undousisetu/2494.html",
+      "title": "たじりっち広場/田尻町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "たじりっち広場(多目的広場)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市みどり課",
+      "inquiry_phone": "072-466-5006",
+      "usage_note": "田尻漁港朝市の開催中は駐車場として利用される",
+      "gg_evidence": "土の広場ではサッカーやグランドゴルフで体を動かしてね!",
+      "pdf_url": "https://www.town.tajiri.osaka.jp/johowosagasu/shisetsuannai/undousisetu/2494.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kitahiroshima.lg.jp/site/sports/29648.html",
+      "title": "主なスポーツ施設 - 北広島町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kitahiroshima.lg.jp/site/sports/30777.html",
+      "title": "大朝グラウンド人工芝整備事業 - 北広島町ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前のオープニングイベントの一言(2022年)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -29,6 +43,17 @@
       "pdf_url": "https://www.town.kitahiroshima.lg.jp/uploaded/attachment/20560.pdf",
       "confidence": "medium",
       "note": "地域イベントのチラシの会場として載る"
+    },
+    {
+      "facility_name": "奥原グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "奥原グラウンドゴルフ場",
+      "pdf_url": "https://www.town.kitahiroshima.lg.jp/site/sports/29648.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -55,5 +80,10 @@
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kitahiroshima.lg.jp/site/sports/29648.html",
+      "note": "奥原グラウンドゴルフ場の使用申込・問合せ先が、表のセル結合が崩れていて確定できない"
+    }
+  ]
 }

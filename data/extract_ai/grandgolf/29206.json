@@ -1,0 +1,43 @@
+{
+  "municipality_code": "29206",
+  "municipality_name": "桜井市",
+  "documents": [
+    {
+      "pdf_url": "http://www.net-taikyo.com/taikai.html",
+      "title": "各種大会 | 公益財団法人桜井市体育協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "桜井市民体育大会 市民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "R07年度(2025年)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "市民グラウンドゴルフ大会の結果と様子\nR08年度(2026年)\nR07年度(2025年)",
+      "pdf_url": "http://www.net-taikyo.com/taikai.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "http://www.net-taikyo.com/taikai.html",
+      "note": "年度ごとの結果ページへの見出しのみで、開催日・会場は本文にない。R06年度(2024年)以前とR05年度(2023年)『グラウンド不良の為中止』は2024年以前のため行にしていない"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "municipality_code": "04205",
+  "municipality_name": "気仙沼市",
+  "documents": [
+    {
+      "pdf_url": "https://www.kesennuma.miyagi.jp/edu/s167/020/010/010/040/1162170250246.html",
+      "title": "気仙沼市体育協会加盟団体 - 気仙沼市役所",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "気仙沼市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "気仙沼市体育協会事務局",
+      "contact_phone": "0226-21-3421",
+      "evidence": "気仙沼市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.kesennuma.miyagi.jp/edu/s167/020/010/010/040/1162170250246.html",
+      "confidence": "high",
+      "note": "各団体への連絡は体育協会事務局へ(本文の注)"
+    }
+  ],
+  "unsure": []
+}

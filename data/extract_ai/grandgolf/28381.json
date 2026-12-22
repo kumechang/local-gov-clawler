@@ -22,6 +22,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kakogun-sjc.org/parks/use/",
+      "title": "公園を利用する - 公益社団法人 加古郡広域シルバー人材センター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000002011.html",
+      "title": "大沢池スポーツ公園グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000002491.html",
+      "title": "鳴ヶ岡グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.kakogun-sjc.org/wp/jobs/",
+      "title": "仕事内容 - 公益社団法人 加古郡広域シルバー人材センター",
+      "relevant": false,
+      "skip_reason": "シルバー人材センターの仕事内容の一覧で、グラウンドゴルフ場整備・受付の業務の記述のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.kakogun-sjc.org",
+      "title": "公益社団法人 加古郡広域シルバー人材センター",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -103,14 +138,50 @@
       "gg_evidence": "公園内に万葉森林浴グラウンドゴルフ場があります。",
       "pdf_url": "https://www.town.hyogo-inami.lg.jp/0000000053.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "稲美中央公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "079-492-9006",
+      "inquiry_dept": "稲美町公園管理事務所",
+      "inquiry_phone": "079-492-9006",
+      "usage_note": "利用時間 9時から17時(最終スタート16時)。休場日 毎週月曜日、12月28日から1月4日。利用料金 町内在住の方 2ゲームまで(32ホール)100円、町外在住の方 2ゲームまで(32ホール)300円。受付期間 町内1カ月前から、町外1週間前から。公園管理事務所で受付、当日利用も可(電話で空き状況を確認)",
+      "gg_evidence": "稲美中央公園\nグラウンドゴルフ場",
+      "pdf_url": "https://www.kakogun-sjc.org/parks/use/",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第3回万葉森林グラウンドゴルフフェスタ",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第3回万葉森林グラウンドゴルフフェスタ開催について",
+      "pdf_url": "https://www.kakogun-sjc.org",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.town.hyogo-inami.lg.jp/cmsfiles/contents/0000001/1635/3.siyouryoR8.6.pdf",
       "note": "OCRで施設ごとの段組みが崩れており、グラウンドゴルフの面数と施設の対応は推定(配置順から)。料金も施設との対応が確定できないため空"
+    },
+    {
+      "pdf_url": "https://www.kakogun-sjc.org",
+      "note": "フェスタの開催日・場所・主催は本文に書かれていない(2026年12月01日はお知らせの掲載日)ため空。詳細ページは入力に無い。"
     }
   ]
 }

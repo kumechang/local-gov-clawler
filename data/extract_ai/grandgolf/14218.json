@@ -29,15 +29,46 @@
       "relevant": false,
       "skip_reason": "令和3年9月発行(期間外)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/kanko_bunka_sports/sports/ayaseshisportskyokai/13569.html",
+      "title": "綾瀬市スポーツ協会加盟種目団体紹介コメント/綾瀬市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/kurashi_tetsuzuki/koen/index.html",
+      "title": "公園/綾瀬市",
+      "relevant": false,
+      "skip_reason": "リンク題名のみで、施設名・場所の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "綾瀬市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "週2~3回の午前中が定例のプレー日",
+      "contact_dept": "綾瀬市役所 健康こども部 スポーツ課 スポーツ推進担当(ページ全体の問い合わせ先)",
+      "contact_phone": "0467-70-5656",
+      "evidence": "21 | 綾瀬市グラウンド・ゴルフ協会 | 専用のクラブとボールのみで年齢、体力に関係なく身体への適当な負荷と会話が",
+      "note": "個人の連絡先のため省略(会員募集の連絡先は個人の携帯電話)。年会費は500円",
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/kanko_bunka_sports/sports/ayaseshisportskyokai/13569.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.ayase.kanagawa.jp/material/files/group/26/kyoukaidayorigogou.pdf",
       "note": "綾瀬市スポーツ協会だより第5号(令和8年3月)に「グラウンド・ゴルフ」の項があり「綾瀬市近隣7市4町「533名」参加の交流親睦大会」「研修会」「千葉「ロマンの森」一泊ツアー大会」とあるが、開催日・会場・活動場所・活動日が抜粋内に無く、団体の行にも行事の行にもできない"
+    },
+    {
+      "pdf_url": "https://www.city.ayase.kanagawa.jp/kurashi_tetsuzuki/koen/index.html",
+      "note": "「市内公園におけるグラウンドゴルフ等の利用予定について」というリンク題名のみで、公園名が確定できない"
     }
   ]
 }

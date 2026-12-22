@@ -57,10 +57,88 @@
       "relevant": false,
       "skip_reason": "2023年の市民体育大会日程(過去資料)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/gyouji/simintaiikutaikai/10637.html",
+      "title": "HIKARIスポーツフェスタ2026(競技スポーツの部)の開催について/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/kanko_bunka/sports/12166.html",
+      "title": "スポーツ関係団体の紹介/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/1951.html",
+      "title": "スポーツ関係団体の紹介/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/taiikusisetusyoukai/1953.html",
+      "title": "DS Life Design 大和パーク(大和総合運動公園)/光市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
-  "events": [],
-  "organizations": [],
-  "unsure": []
+  "facilities": [
+    {
+      "facility_name": "DS Life Design 大和パーク(大和総合運動公園)",
+      "address": "光市大字岩田849番地",
+      "phone": "0820-48-5500",
+      "inquiry_dept": "大和スポーツセンター(公益財団法人光市スポーツ振興会)",
+      "inquiry_phone": "0820-48-5500",
+      "usage_note": "開館時間 9時00分~21時30分。休館日 毎月火曜日(祝日の場合翌日)、12月29日~1月3日。専用(予約)使用は2ヶ月前から",
+      "gg_evidence": "テニスコート 4面、グラウンドゴルフ場、屋外バスケットボールコート",
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/taiikusisetusyoukai/1953.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "HIKARIスポーツフェスタ2026(競技スポーツの部) グラウンドゴルフ",
+      "event_kind": "大会",
+      "date_text": "10月12日 (祝日)",
+      "date_start": "2026-10-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "光スポーツ公園",
+      "organizer": "各競技団体の主催による大会",
+      "target": "協会登録不要でフリー参加できます(各競技種目の大会)",
+      "fee": "",
+      "entry": "申込期間や申込方法など、詳しくはスポーツ推進課へ問い合わせください。",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ推進課 スポーツ推進係",
+      "contact_phone": "0833-74-3605",
+      "evidence": "10月12日 (祝日) | グラウンドゴルフ | 光スポーツ公園",
+      "pdf_url": "https://www.city.hikari.lg.jp/soshiki/9/taiiku/gyouji/simintaiikutaikai/10637.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ソシアルダンス連盟\nグラウンドゴルフ協会\n武術太極拳協会",
+      "pdf_url": "https://www.city.hikari.lg.jp/kanko_bunka/sports/12166.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hikari.lg.jp/kanko_bunka/sports/12166.html",
+      "note": "グラウンドゴルフ協会は光市スポーツ協会の加盟団体一覧の一項目のみ。連絡先・活動場所の記述なし。ページの更新日は2020年03月02日と古い"
+    }
+  ]
 }

@@ -70,6 +70,34 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "推進方針の中の一言の言及(スポーツ推進委員の教室)"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/nogikuno.html",
+      "title": "ちば野菊の里スポーツ広場|松戸市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/iryoutoshi/healthcare/kenko_ouendan/katsudo/akinokenkoufesu2022.html",
+      "title": "秋の健康フェスティバル2022を開催しました! 医療都市まつど|松戸市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/index.html",
+      "title": "施設ガイド|松戸市",
+      "relevant": false,
+      "skip_reason": "施設ガイドの目次(分類名に出るだけで具体的な施設なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.matsudo.chiba.jp/shisetsu-guide/setsubi_sport/index.html",
+      "title": "設備から探す(スポーツ関係)|松戸市",
+      "relevant": false,
+      "skip_reason": "分類名の目次のみで具体的な施設なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

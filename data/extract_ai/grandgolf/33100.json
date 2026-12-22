@@ -43,6 +43,90 @@
       "relevant": false,
       "skip_reason": "施設種別のカテゴリ一覧のみで、場所・施設の個別情報なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041453.html",
+      "title": "承芳ふれあい広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/shisei/0000013484.html",
+      "title": "建部町総合スポーツセンター案内 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041458.html",
+      "title": "東岡山スポーツ広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041444.html",
+      "title": "福谷スポーツ広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041448.html",
+      "title": "津島スポーツ広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041408.html",
+      "title": "桑野スポーツ広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041388.html",
+      "title": "牟佐スポーツ広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041426.html",
+      "title": "財田スポーツ広場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000043222.html",
+      "title": "健康みつ21公園 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/0000041418.html",
+      "title": "瀬戸町総合運動公園 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-1-0-0-0-0-0-0.html",
+      "title": "野球場・ソフトボール場 | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.okayama.jp/life/category/18-2-2-5-0-0-0-0-0-0.html",
+      "title": "テニスコート | 岡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -192,6 +276,61 @@
       "usage_note": "",
       "gg_evidence": "百間川緑地グラウンドゴルフ場(グラウンドゴルフ) | 中区米田 | 百間川緑地管理事務所 (操山公園里山センター内) | 086-273-2453",
       "pdf_url": "https://www.city.okayama.jp/shisei/0000013416.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東岡山スポーツ広場",
+      "address": "岡山市東区宍甘354-1",
+      "phone": "086-279-1285",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用料 無料。開館時間 午前8時から午後5時。休館日 日曜日・祝日、年末年始。予約は電話で空き状況確認後、事務所にて申請手続き",
+      "gg_evidence": "軟式野球(1面)、ソフトボール(1面)、グラウンドゴルフ",
+      "pdf_url": "https://www.city.okayama.jp/life/0000041458.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "桑野スポーツ広場",
+      "address": "岡山市中区桑野291-8",
+      "phone": "",
+      "inquiry_dept": "株式会社ファジアーノ岡山スポーツクラブ(本部受付窓口)",
+      "inquiry_phone": "086-230-0533",
+      "usage_note": "開館時間 午前7時から午後7時。休館日 年末年始(12月29日から1月3日)。インターネット予約あり",
+      "gg_evidence": "軟式野球(1面)、少年ソフト(2面可)、サッカー(1面)、グラウンドゴルフ",
+      "pdf_url": "https://www.city.okayama.jp/life/0000041408.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "牟佐スポーツ広場",
+      "address": "岡山市北区牟佐1177-1",
+      "phone": "",
+      "inquiry_dept": "株式会社ファジアーノ岡山スポーツクラブ(本部受付窓口)",
+      "inquiry_phone": "086-230-0533",
+      "usage_note": "開館時間 午前7時から午後7時。休館日 年末年始(12月29日から1月3日)。インターネット予約あり",
+      "gg_evidence": "軟式野球、ソフトボール(1面)、サッカー(ジュニア1面)、グラウンドゴルフ",
+      "pdf_url": "https://www.city.okayama.jp/life/0000041388.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "財田スポーツ広場",
+      "address": "岡山市中区長岡4-101",
+      "phone": "",
+      "inquiry_dept": "株式会社ファジアーノ岡山スポーツクラブ(本部受付窓口)",
+      "inquiry_phone": "086-230-0533",
+      "usage_note": "開館時間 午前7時から午後7時。休館日 年末年始(12月29日から1月3日)。インターネット予約あり",
+      "gg_evidence": "少年ソフト(2面)※野球は不可、グラウンドゴルフ",
+      "pdf_url": "https://www.city.okayama.jp/life/0000041426.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "瀬戸町総合運動公園",
+      "address": "岡山市東区瀬戸町南方1311",
+      "phone": "",
+      "inquiry_dept": "瀬戸町総合運動公園 管理事務所",
+      "inquiry_phone": "086-953-1003",
+      "usage_note": "開館時間 午前9時から午後9時。休館日 毎週月曜日(祝日の場合は翌日)、年末年始。インターネット予約あり",
+      "gg_evidence": "軟式野球、ソフトボール(2面)、サッカー(1面可)、グラウンドゴルフ、夜間照明あり、のびのび広場",
+      "pdf_url": "https://www.city.okayama.jp/life/0000041418.html",
       "confidence": "high"
     }
   ],

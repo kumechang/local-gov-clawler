@@ -43,6 +43,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
+      "title": "菊池市体育施設の設備について|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1248/19826.html",
+      "title": "令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催しました!|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1249/19826.html",
+      "title": "令和8年度菊池市民スポーツフェスティバル(旧:菊池市民体育大会)を開催しました!|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/1200.html",
+      "title": "菊池市営グラウンド|菊池市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -77,6 +105,72 @@
       "usage_note": "菊池公園の利用料金表に「グラウンドゴルフ1面 1時間につき100円」(別途消費税、市外在住者は2倍)。多目的グラウンドの開放時間 8時から22時まで",
       "gg_evidence": "野球場1面 | 1時間につき | 500円 グラウンドゴルフ1面 | 1時間につき | 100円",
       "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1024/1214.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会 社会体育課 社会体育係",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "設備表の「グラウンドゴルフ」の列が〇(列の見出しは別の行にある表の見出し行)",
+      "gg_evidence": "多目的グラウンド | ✕ | 〇 | 〇 | 〇 | 〇",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "戸崎グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会 社会体育課 社会体育係",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "設備表の「グラウンドゴルフ」の列が〇(列の見出しは別の行にある表の見出し行)",
+      "gg_evidence": "戸崎グラウンド | ✕ | 〇 | ✕ | 〇 | 〇",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "七城総合グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会 社会体育課 社会体育係",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "設備表の「グラウンドゴルフ」の列が〇(列の見出しは別の行にある表の見出し行)",
+      "gg_evidence": "七城総合グラウンド | ✕ | 〇 | 〇 | 〇 | 〇",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "旭志グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会 社会体育課 社会体育係",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "設備表の「グラウンドゴルフ」の列が〇(列の見出しは別の行にある表の見出し行)",
+      "gg_evidence": "旭志グラウンド | ✕ | 〇 | 〇 | 〇 | 〇",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "泗水グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊池市教育委員会 社会体育課 社会体育係",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "設備表の「グラウンドゴルフ」の列が〇(列の見出しは別の行にある表の見出し行)",
+      "gg_evidence": "泗水グラウンド | ✕ | 〇 | 〇 | 〇 | 〇",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "菊池市営グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "菊池市役所 教育委員会 社会体育課 社会体育係",
+      "inquiry_phone": "0968-25-7234",
+      "usage_note": "グラウンドゴルフで利用の場合は1コース1時間100円。利用時間は原則として22時まで。利用はあらかじめ教育委員会の許可が必要",
+      "gg_evidence": "グラウンドゴルフで利用の場合は、1コース1時間100円とします。",
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/1200.html",
       "confidence": "medium"
     }
   ],
@@ -147,6 +241,18 @@
     {
       "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1163/15298.html",
       "note": "2件の大会の年は本文に書かれていない。記事の日付(2025年09月25日)と『去る5月23日』『11月28日に…開催され(今後)』から2025年と補った(曜日の記載なし)。"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/16404.html",
+      "note": "行の根拠は設備表の行(〇/✕)で、「グラウンドゴルフ」の語は別の行の見出し(施設名\\競技 | 硬式野球 | 軟式野球 | サッカー | グラウンドゴルフ | ソフトボール)にある。列の対応(左から4番目の〇)で判断した。施設ごとの詳細はPDF資料で、本文にない"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1248/19826.html",
+      "note": "本文は『令和8年10月12日(日)』だが、2026-10-12は月曜日で曜日が合わない。本文のとおり2026-10-12とした"
+    },
+    {
+      "pdf_url": "https://www.city.kikuchi.lg.jp/article/view/1021/1200.html",
+      "note": "グラウンドゴルフの料金の備考がどのグラウンドに当たるか、表からは確定できない(個別のグラウンドの行にはしていない)"
     }
   ]
 }

@@ -91,6 +91,55 @@
       "relevant": false,
       "skip_reason": "日ごとの貸切の予約カレンダー(12月〜2月)。同種の予約状況表は読み済みで、施設の行は既にある",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/soshiki/010/2405/g/shisetsu/index.html",
+      "title": "施設案内/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/shisei/c/s/f/ps/index.html",
+      "title": "公園・スポーツ/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/sc/s/p/s/50872.html",
+      "title": "大津市民体育大会について/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/sc/s/sh/g/67747.html",
+      "title": "和邇市民運動広場(グラウンド・テニスコート)/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/shisei/c/s/f/ps/g/1392869068471.html",
+      "title": "和邇市民運動広場(グラウンド・テニスコート)/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/shisei/c/s/f/ps/g/index.html",
+      "title": "運動広場/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/soshiki/010/2405/g/shisetsu/c/index.html",
+      "title": "スポーツ関連施設/大津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -139,9 +188,46 @@
       "gg_evidence": "大津大石淀グラウンド・ゴルフ場 使用料金",
       "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/ryoukin.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "和邇市民運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "和邇文化センター(和邇市民運動広場の隣)",
+      "inquiry_phone": "077-594-8022",
+      "usage_note": "グラウンド1面 19,830平方メートル、夜間照明有り。グラウンドは5名以上の団体から利用可能。大津市公共施設予約システムで仮予約、または窓口にて申請。",
+      "gg_evidence": "軟式野球、サッカー、ゲートボール、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.otsu.lg.jp/sc/s/sh/g/67747.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "大津市民体育大会(学区対抗の部 グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "通年開催",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "大津市・大津市教育委員会・大津市自治連合会・一般社団法人大津市スポーツ協会",
+      "target": "各学区で編成されたチーム(学区対抗)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民部 スポーツ課",
+      "contact_phone": "077-528-2637",
+      "evidence": "野球、グラウンド・ゴルフ、ボッチャ、卓球、バレーボール、モルック、バドミントン、ソフトボール、インディアカ、サッカー",
+      "pdf_url": "https://www.city.otsu.lg.jp/sc/s/p/s/50872.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/shisei/c/s/f/ps/g/index.html",
+      "note": "大津大石淀グラウンド・ゴルフ場は一覧にある名称のみで、所在地・料金などは本文にない(公園・スポーツ、スポーツ関連施設の一覧にも同名で出る)"
+    }
+  ]
 }

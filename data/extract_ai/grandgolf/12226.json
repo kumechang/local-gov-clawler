@@ -50,6 +50,62 @@
       "relevant": false,
       "skip_reason": "過去(2021〜2022年)の実施報告",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/event2/0next_1.html",
+      "title": "イベント (1月) | 全10件中1から10件目 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000004564.html",
+      "title": "佐貫クラブ(総合型地域スポーツクラブ)に参加してみませんか | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/event2/1next_1.html",
+      "title": "イベント 観光・イベント(1月) | 全4件中1から4件目 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/category/4-3-0-0-0-0-0-0-0-0.html",
+      "title": "スポーツ・公園 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/category/4-3-1-0-0-0-0-0-0-0.html",
+      "title": "スポーツ施設 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000006849.html",
+      "title": "富津市スポーツ協会 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000008431.html",
+      "title": "令和8年度公民館・市民会館の主催教室・講座 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000008154.html",
+      "title": "令和7年度 公民館・市民会館の主催教室・講座 | 富津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -63,6 +119,17 @@
       "gg_evidence": "5 会 場 市民ふれあい公園 多目的広場",
       "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "佐貫運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "富津市役所 教育部(教育委員会) 生涯学習課",
+      "inquiry_phone": "0439-80-1345",
+      "usage_note": "佐貫クラブの定期教室(グラウンドゴルフ)の開催場所。火、土 午後1時から、対象は壮年。ページの日付は2020年10月14日",
+      "gg_evidence": "グラウンドゴルフ | 火、土 | 佐貫運動広場 | 午後1時から | 壮年",
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000004564.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -126,6 +193,26 @@
       "evidence": "グラウンド・ゴルフ | 8時30分から9時00分 | 野球場 | 16ホール(8×2)のコース",
       "pdf_url": "https://www.city.futtsu.lg.jp/0000008549.html",
       "confidence": "medium"
+    },
+    {
+      "event_name": "健康スクール(モルック・ペタンク・グラウンドゴルフなど)",
+      "event_kind": "教室",
+      "date_text": "6月から2月まで 8回(8月休講) | 第3木曜日 午前9時00分から午前11時00分まで",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "だれでも 15名",
+      "fee": "無料 ※館外学習時は有料",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "「モルック」「ペタンク」「グラウンドゴルフ」などのスポーツを通じて",
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000008431.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -139,12 +226,32 @@
       "evidence": "3 主 管 富津市グラウンド・ゴルフ協会",
       "pdf_url": "https://www.city.futtsu.lg.jp/cmsfiles/contents/0000006/6336/sinshunggyoukou.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "佐貫クラブ(総合型地域スポーツクラブ)",
+      "org_kind": "クラブ",
+      "activity_place": "佐貫運動広場(グラウンドゴルフ教室)",
+      "activity_schedule": "グラウンドゴルフ教室: 火、土 午後1時から(対象: 壮年)",
+      "contact_dept": "富津市役所 教育部(教育委員会) 生涯学習課",
+      "contact_phone": "0439-80-1345",
+      "evidence": "グラウンドゴルフ | 火、土 | 佐貫運動広場 | 午後1時から | 壮年",
+      "note": "会長のメールアドレスは個人の連絡先のため省略。ページの日付は2020年10月14日。グラウンドゴルフ専門の団体ではなく、複数種目の総合型クラブ",
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000004564.html",
+      "confidence": "medium"
     }
   ],
   "unsure": [
     {
       "pdf_url": "https://www.city.futtsu.lg.jp/0000008549.html",
       "note": "スポーツフェスタのグラウンド・ゴルフの会場は表で「野球場」とあるのみ。「NIPPON STEEL野球場前」はキッチンカーの場所なので会場名は確定しない。"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/event2/1next_1.html",
+      "note": "一覧は日付行の次にイベント名が並ぶ形で、新春グラウンド・ゴルフ大会は『2027年1月10日から11日』の次の行と解釈した(元旦歩こう大会が1月1日と一致)。会場は本文に無い。スポーツ・公園/スポーツ施設の2ページにも同大会名だけが載る(1行にまとめた)"
+    },
+    {
+      "pdf_url": "https://www.city.futtsu.lg.jp/0000008431.html",
+      "note": "健康スクールの開催会場(どの公民館か)は抜粋の範囲では確定できない。グラウンドゴルフは活動の一例として挙がるだけ"
     }
   ]
 }

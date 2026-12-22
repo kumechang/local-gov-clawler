@@ -8,9 +8,96 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/52309.html",
+      "title": "総合型地域スポーツクラブ - 市川市公式Webサイト(スポーツ推進課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/7913.html",
+      "title": "青葉少年スポーツ広場 - 市川市公式Webサイト(スポーツ施設課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/4169.html",
+      "title": "国分川調節池緑地多目的広場 - 市川市公式Webサイト(スポーツ施設課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/2841.html",
+      "title": "スポーツ施設一覧 - 市川市公式Webサイト(スポーツ施設課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/1322.html",
+      "title": "J:COM北市川スポーツパーク - 市川市公式Webサイト(スポーツ施設課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/1436.html",
+      "title": "(更新)「第9回いちかわスポーツフェスタ」開催決定! - 市川市公式Webサイト(スポーツ推進課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "青葉少年スポーツ広場",
+      "address": "市川市新浜1丁目26",
+      "phone": "",
+      "inquiry_dept": "スポーツ部スポーツ施設課",
+      "inquiry_phone": "047-373-3112",
+      "usage_note": "料金は無料。施設利用時間 午前9時から午後5時まで。閉場日 毎月最終月曜日(祝日の場合は前週の月曜日)、年末年始。貸出区分は2時間単位。施設予約システムで予約し、塩浜体育館窓口で使用申請",
+      "gg_evidence": "ゲートボール、グラウンドゴルフ、フットベースでも使用できます。",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/7913.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "国分川調節池緑地多目的広場",
+      "address": "市川市東国分3丁目1490",
+      "phone": "",
+      "inquiry_dept": "スポーツ部スポーツ施設課",
+      "inquiry_phone": "047-373-3112",
+      "usage_note": "利用料金は無料。施設利用時間 午前9時から午後5時まで(貸切の場合)。道具(ボール・ラインカー・石灰など)の貸出はない。大雨等で洪水が流入する可能性がある場合は閉場",
+      "gg_evidence": "種目:サッカー、ラグビー、グラウンドゴルフ、ゲートボールなど(ゴルフは禁止)",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/4169.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "福栄スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ部スポーツ施設課",
+      "inquiry_phone": "047-373-3112",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフ等\n青葉少年スポーツ広場 | 福栄スポーツ広場",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/2841.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "J:COM北市川スポーツパーク(スポーツフィールド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ部スポーツ施設課",
+      "inquiry_phone": "047-373-3112",
+      "usage_note": "広場は無料。広場は予約なしで利用可(その他の施設は予約なしで利用可の記載)。公園全体や広場は常時開放",
+      "gg_evidence": "土のグラウンドを整備し、フットベースボールやグラウンドゴルフなどの活動の場として使用できる",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/1322.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "8地区 軽スポーツ教室(グラウンドゴルフ他)",
@@ -51,6 +138,46 @@
       "evidence": "毎週金曜日 | 9時~ 12時 | 原木公園ソフトボール場 | グラウンドゴルフ | 一般",
       "pdf_url": "https://www.city.ichikawa.lg.jp/page/4758.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "市川スポーツガーデン塩浜(ISG塩浜) 定期スポーツ教室(グラウンドゴルフ含む)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "市川スポーツガーデン塩浜(ISG塩浜)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "ISG塩浜事務所",
+      "contact_phone": "395-1166",
+      "evidence": "テニス・グラウンドゴルフ・リズムストレッチ・フォークダンス・ヨガ・ピラティス・卓球",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/52309.html",
+      "confidence": "low"
+    },
+    {
+      "event_name": "第9回いちかわスポーツフェスタ 軽スポーツエリア(グラウンドゴルフなど)",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "市川市スポーツ推進委員連絡協議会",
+      "target": "子どもから高齢者まで",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【内容】\nモルック、わなげ、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/1436.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -58,6 +185,22 @@
     {
       "pdf_url": "https://www.city.ichikawa.lg.jp/page/4758.html",
       "note": "8地区の第2土曜日13時~15時の行は日付セルが上の行と共通と読んだ(備考「午後の部は、不定期」)。年が書かれていないため date_start は空。"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/1436.html",
+      "note": "本文は途中からの抜粋で、開催日(年)・会場の見出しが含まれない。荒天時の記述に『前日(10月11日)』とあるが年が分からないため date_start は空。会場は確定できないため空"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/52309.html",
+      "note": "定期スポーツ教室の日程・会場はPDF(スケジュール)で本文に無い。拠点は塩浜市民体育館だが、教室の会場かは確定できないため空"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/2841.html",
+      "note": "福栄スポーツ広場の所在地は本文に無い。国分川調節池緑地多目的広場はこの一覧ではサッカー場等の区分のみ(グラウンドゴルフ等の区分には無い)ため専用ページ側の行を使用"
+    },
+    {
+      "pdf_url": "https://www.city.ichikawa.lg.jp/page/1322.html",
+      "note": "本文は途中からの抜粋で、所在地・料金表の見出しが含まれない。所在地は空にした"
     }
   ]
 }

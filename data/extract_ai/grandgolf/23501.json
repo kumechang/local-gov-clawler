@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.kota.lg.jp/soshiki/24/29020.html",
+      "title": "スポーツ施設の利用について(予約システム) - 幸田町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kota.lg.jp/soshiki/24/812.html",
+      "title": "幸田町スポーツ協会 - 幸田町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kota.lg.jp/soshiki/24/835.html",
+      "title": "体育施設案内 - 幸田町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -25,6 +46,18 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "幸田町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "幸田町スポーツ協会事務局(中央公民館内)",
+      "contact_phone": "(0564)62-1111 内線192",
+      "evidence": "幸田町グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.town.kota.lg.jp/soshiki/24/812.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

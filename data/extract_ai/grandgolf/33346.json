@@ -1,0 +1,47 @@
+{
+  "municipality_code": "33346",
+  "municipality_name": "和気町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.wake.lg.jp/kanko_bunka_sports/wakecho_shisetsu/1267.html",
+      "title": "施設利用案内/和気町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.wake.lg.jp/kanko_bunka_sports/wakecho_shisetsu/1273.html",
+      "title": "和気ドーム(屋根付き多目的グラウンド)/和気町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "グラウンドゴルフ場(和気町)",
+      "address": "岡山県和気郡和気町田原下",
+      "phone": "0869-93-3592",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設一覧ページの記載のみ(住所・電話)",
+      "gg_evidence": "グラウンドゴルフ場\n住所\n〒709-0464 岡山県和気郡和気町田原下",
+      "pdf_url": "https://www.town.wake.lg.jp/kanko_bunka_sports/wakecho_shisetsu/1267.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "和気ドーム(屋根付き多目的グラウンド)",
+      "address": "岡山県和気郡和気町益原681-1(益原多目的公園)",
+      "phone": "0869-93-3481",
+      "inquiry_dept": "産業振興課",
+      "inquiry_phone": "0869-93-1126",
+      "usage_note": "利用時間 9時~22時。グラウンド面は真砂土4,200平米(70メートル×60メートル)。町民・町内事業所勤務者 全面1時間2,000円、1/2面1,000円、1/4面500円、1/6面300円、照明(全点灯)1,000円。町外の方 全面1時間3,000円",
+      "gg_evidence": "フットサル、グラウンドゴルフなら2面確保できます。",
+      "pdf_url": "https://www.town.wake.lg.jp/kanko_bunka_sports/wakecho_shisetsu/1273.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

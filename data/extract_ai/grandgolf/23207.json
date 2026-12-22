@@ -106,6 +106,118 @@
       "relevant": false,
       "skip_reason": "スポーツ振興計画の策定資料。スポーツ協会加盟団体の一覧に豊川市グラウンド・ゴルフ協会の名があるだけ(令和6年度、場所・日なし)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/2/1/11520.html",
+      "title": "豊川市スポーツ協会加盟団体/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/395.html",
+      "title": "桜ヶ丘公園(グラウンド)/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16522.html",
+      "title": "桜ヶ丘公園(グラウンド)/豊川市",
+      "relevant": true,
+      "skip_reason": "同内容(395.htmlと同じ施設)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/2/358.html",
+      "title": "スポーツ公園ソフトボール場/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/2/16518.html",
+      "title": "スポーツ公園ソフトボール場/豊川市",
+      "relevant": true,
+      "skip_reason": "同内容(358.htmlと同じ施設)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/349.html",
+      "title": "かわしんビクトリースタジアム(豊川公園野球場)/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16523.html",
+      "title": "かわしんビクトリースタジアム(豊川公園野球場)/豊川市",
+      "relevant": true,
+      "skip_reason": "同内容(349.htmlと同じ施設)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/2/351.html",
+      "title": "スポーツ公園野球場/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/2/16520.html",
+      "title": "スポーツ公園野球場/豊川市",
+      "relevant": true,
+      "skip_reason": "同内容(351.htmlと同じ施設)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/2/1/346.html",
+      "title": "豊川市スポーツ協会/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/2/1/11521.html",
+      "title": "豊川市スポーツ協会/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/393.html",
+      "title": "OKAKENアスリートフィールド(豊川市陸上競技場)/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16547.html",
+      "title": "OKAKENアスリートフィールド(豊川市陸上競技場)/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/fukushi/kaigokorei/2/2/1/7/727.html",
+      "title": "ゆうあいの里ふれあいセンター/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/394.html",
+      "title": "スポーツ施設利用申込方法/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/2/16534.html",
+      "title": "スポーツ施設利用申込方法/豊川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -207,6 +319,105 @@
       "gg_evidence": "軟式野球、小学生軟式野球、ソフトボール、グラウンド・ゴルフ、サッカー",
       "pdf_url": "https://www.city.toyokawa.lg.jp/shisetsu/sports_sushisetsu/16524.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "桜ヶ丘公園(グラウンド)",
+      "address": "豊川市桜ヶ丘町79-2",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "利用時間 午前6時から午後6時まで/休業日 12月29日から1月3日まで/利用料金 無料",
+      "gg_evidence": "少年軟式野球、ソフトボール、サッカー、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/395.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "スポーツ公園ソフトボール場",
+      "address": "豊川市千両町折橋8-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "利用時間 午前6時から午後5時(5月1日から8月31日までの間にあっては、午後7時)まで/休業日 12月29日から1月3日まで/ソフトボール場 1,150円(早朝)、1,150円(午前)、1,540円(午後)、2,690円(午前・午後)",
+      "gg_evidence": "ソフトボール、少年軟式野球、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/2/358.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "かわしんビクトリースタジアム(豊川公園野球場)",
+      "address": "豊川市諏訪1丁目79番地",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "利用時間 午前6時から午後9時まで/休業日 12月下旬から2月下旬まで(芝生養生のため)/野球場 1,200円(早朝)、1,200円(午前)、1,620円(午後)",
+      "gg_evidence": "一般軟式野球、小学生硬式野球、少年軟式野球、ソフトボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/349.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "スポーツ公園野球場",
+      "address": "豊川市千両町折橋20-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "利用時間 午前6時から午後5時(5月1日から8月31日までの間にあっては、午後7時)まで/休業日 12月29日から1月3日まで/野球場 1,190円(早朝)、1,190円(午前)、1,580円(午後)、2,770円(午前・午後)",
+      "gg_evidence": "一般軟式野球、小学生硬式野球、少年軟式野球、ソフトボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/2/351.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "OKAKENアスリートフィールド(豊川市陸上競技場)",
+      "address": "〒442-0068 豊川市諏訪1丁目80番地",
+      "phone": "0533-55-6152",
+      "inquiry_dept": "教育委員会 スポーツ課",
+      "inquiry_phone": "0533-88-8036",
+      "usage_note": "利用時間 午前9時から午後9時まで。休業日 12月29日から1月3日。専用利用 競技場 午前3,020円・午後4,030円・夜間3,020円・午前午後7,050円。改修工事のため令和8年10月13日から令和9年3月31日まで利用できない",
+      "gg_evidence": "陸上競技、サッカー、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/393.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "ゆうあいの里ふれあいセンター 市民健康広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "市民健康広場利用料金 午前9時~正午 1,130円/午後1時~午後5時 1,530円/午前9時~午後5時 2,660円",
+      "gg_evidence": "運動会やグラウンドゴルフなどのスポーツやイベントに利用できる多目的広場です。",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/fukushi/kaigokorei/2/2/1/7/727.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "東上野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設別利用可能種目一覧(屋外施設)のグラウンド・ゴルフ列が○",
+      "gg_evidence": "東上野球場 | 〇 | ○ | ○ | ○ | ○ | ○ | × | × | ○",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/394.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "足山田野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設別利用可能種目一覧(屋外施設)のグラウンド・ゴルフ列が○",
+      "gg_evidence": "足山田野球場 | × | ○ | ○ | × | ○ | ○ | × | × | ○",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/394.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "三河臨海緑地内臨海球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設別利用可能種目一覧(屋外施設)のグラウンド・ゴルフ列が○",
+      "gg_evidence": "三河臨海緑地内臨海球場 | × | ○ | ○ | ○ | ○ | ○ | × | × | ○",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/394.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -250,9 +461,41 @@
       "evidence": "9月6日 (日曜) | グラウンド・ゴルフ | グラウンド・ゴルフ | かわしんビクトリースタジアム (豊川公園野球場)",
       "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/1/282.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "三世代交流グラウンド・ゴルフ大会(スポーツフェスティバル)",
+      "event_kind": "大会",
+      "date_text": "「スポーツの日」を中心に(スポーツフェスティバルの内容として掲載。具体的な日付の記載なし)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "豊川市スポーツ協会(加盟団体が企画・運営)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会 スポーツ課",
+      "contact_phone": "0533-88-8036",
+      "evidence": "三世代交流グラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/1/1/2/1/346.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "豊川市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "24 | グラウンド・ゴルフ | 豊川市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.toyokawa.lg.jp/kanko_bunka_sports/sports/2/1/11520.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/360.html",
@@ -261,6 +504,10 @@
     {
       "pdf_url": "https://www.city.toyokawa.lg.jp/material/files/group/48/siryou3_2R6.pdf",
       "note": "豊川市グラウンド・ゴルフ協会が令和6年度の豊川市スポーツ協会加盟団体に含まれるが、活動場所・日の記載が無いため団体の行は出さない"
+    },
+    {
+      "pdf_url": "https://www.city.toyokawa.lg.jp/soshiki/kyoikuiinkai/sports/2/1/394.html",
+      "note": "施設別利用可能種目一覧の最終行『音羽運動公園多目…』が本文の抜粋で途切れており、グラウンド・ゴルフ列の記号が確認できない"
     }
   ]
 }

@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.town.tomika.gifu.jp/docs/227.html",
+      "title": "半布ヶ丘グラウンド - 富加町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "半布ヶ丘グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "富加町B&G海洋センター",
+      "inquiry_phone": "0574-54-2886",
+      "usage_note": "午前9時~正午・午後1時~午後5時、全面550円・半面270円、月曜日は使用不可、夜間は使用不可。使用月の前月の10日から15日に海洋センターへ申請(電話受付不可)。富加町教育委員会 0574-54-2177。",
+      "gg_evidence": "野球、ソフトボール、グラウンドゴルフなどができます。",
+      "pdf_url": "https://www.town.tomika.gifu.jp/docs/227.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [
     {

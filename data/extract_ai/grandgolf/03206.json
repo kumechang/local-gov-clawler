@@ -22,6 +22,27 @@
       "relevant": false,
       "skip_reason": "競技カテゴリ名にグラウンドゴルフが出るだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://city-kitakami.sports-town.jp/event",
+      "title": "北上市のランニング、陸上競技、トレイル、・・・のコース一覧 | スポーツタウン北上市 北上市のランニング、陸上競技、トレイル、・・・のイベント一覧",
+      "relevant": false,
+      "skip_reason": "イベント一覧の枠(テンプレート)と競技名の一覧のみで、個別のグラウンドゴルフ行事の記述がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://city-kitakami.sports-town.jp/event?keyword=交流",
+      "title": "北上市のランニング、陸上競技、トレイル、・・・のコース一覧 | スポーツタウン北上市 北上市のランニング、陸上競技、トレイル、・・・のイベント一覧",
+      "relevant": false,
+      "skip_reason": "イベント一覧の枠(テンプレート)と競技名の一覧のみで、個別のグラウンドゴルフ行事の記述がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://city-kitakami.sports-town.jp/event?keyword=健康",
+      "title": "北上市のランニング、陸上競技、トレイル、・・・のコース一覧 | スポーツタウン北上市 北上市のランニング、陸上競技、トレイル、・・・のイベント一覧",
+      "relevant": false,
+      "skip_reason": "イベント一覧の枠(テンプレート)と競技名の一覧のみで、個別のグラウンドゴルフ行事の記述がない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

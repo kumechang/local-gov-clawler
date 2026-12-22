@@ -1,0 +1,29 @@
+{
+  "municipality_code": "09344",
+  "municipality_name": "市貝町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ichikai.tochigi.jp/info/1910",
+      "title": "栃木県市貝町 栃木県市貝町社会体育施設の使用料をお知らせします。",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "城見ヶ丘運動公園(グラウンドゴルフ・ターゲットバードゴルフ)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課文化・生涯学習係(生涯学習)",
+      "inquiry_phone": "0285-68-0020",
+      "usage_note": "1人あたり 1日(午前8時30分~午後5時) 町民無料、町民以外100円",
+      "gg_evidence": "〇城見ヶ丘運動公園(グラウンドゴルフ・ターゲットバードゴルフ)",
+      "pdf_url": "https://www.town.ichikai.tochigi.jp/info/1910",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

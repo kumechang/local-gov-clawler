@@ -36,6 +36,118 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/event.html",
+      "title": "主な主催等イベント/鹿屋市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/sports/riyouseigen.html",
+      "title": "スポーツ施設の利用について/鹿屋市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/ground.html",
+      "title": "多目的グラウンド/鹿屋市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/sport/shisetsu/index.html",
+      "title": "スポーツ施設一覧/鹿屋市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/kouhou/shisetsu/sports/index.html",
+      "title": "スポーツ施設/鹿屋市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/shisetsu/cycling.html",
+      "title": "霧島ヶ丘公園サイクリングロード/鹿屋市",
+      "relevant": false,
+      "skip_reason": "サイクリングロードのページ。グラウンド・ゴルフ場はメニューの一覧に出るだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/shisetsu/mountainbike.html",
+      "title": "霧島ヶ丘公園マウンテンバイクパーク/鹿屋市",
+      "relevant": false,
+      "skip_reason": "マウンテンバイクパークの案内。グラウンドゴルフはサイドメニューの施設名リンク(かのやグラウンド・ゴルフ場)のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/rugby.html",
+      "title": "市民いこいの森運動広場ラグビー等競技場/鹿屋市",
+      "relevant": false,
+      "skip_reason": "ラグビー場の案内。グラウンドゴルフはサイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/budokan.html",
+      "title": "武道館/鹿屋市",
+      "relevant": false,
+      "skip_reason": "武道館の案内。グラウンドゴルフはサイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/cyclingtaikai.html",
+      "title": "ツール・ド・おおすみサイクリング大会/鹿屋市",
+      "relevant": false,
+      "skip_reason": "サイクリング大会のページ。グラウンドゴルフは関連イベントのリンク題名のみ(日付・内容なし)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/yakyu.html",
+      "title": "野球場/鹿屋市",
+      "relevant": false,
+      "skip_reason": "野球場の案内。グラウンドゴルフはサイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/volleyball.html",
+      "title": "父親バレーボール大会・6人制ソフトバレーボール大会/鹿屋市",
+      "relevant": false,
+      "skip_reason": "バレーボール大会の結果。グラウンドゴルフは関連イベントのリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/volleyball3.html",
+      "title": "かごしま国体開催記念バレーボールフレンドリーマッチin鹿屋/鹿屋市",
+      "relevant": false,
+      "skip_reason": "バレーボールのイベント。グラウンドゴルフは関連イベントのリンク題名のみ",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/nozatoundoukouen.html",
+      "title": "野里運動公園/鹿屋市",
+      "relevant": false,
+      "skip_reason": "本文(抜粋)にグラウンドゴルフの記述なし。サイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/rikujo.html",
+      "title": "陸上競技場・運動場/鹿屋市",
+      "relevant": false,
+      "skip_reason": "本文(抜粋)にグラウンドゴルフの記述なし。サイドメニューの施設名リンクのみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/ekidentaikai.html",
+      "title": "小学校区対抗「かのやローズヒル駅伝大会」/鹿屋市",
+      "relevant": false,
+      "skip_reason": "駅伝大会の結果。グラウンドゴルフは関連イベントのリンク題名のみ",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -60,6 +172,17 @@
       "usage_note": "開場8:30〜17:00(4〜9月は18:00まで)、休場日は年末年始(12/29〜1/3)。予約受付9:00〜16:00。1ラウンド大人310円・子供210円、クラブ・ボール貸出110円。クラブハウスあり",
       "gg_evidence": "グラウンド・ゴルフを楽しんだ後は、ゆったりとくつろげるクラブハウスをご利用ください。",
       "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/shisetsu/golf.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "吾平多目的グラウンド",
+      "address": "鹿児島県鹿屋市吾平町麓2493番地1",
+      "phone": "0994-58-6006",
+      "inquiry_dept": "鹿屋市産業交流部スポーツ振興課スポーツ施設係",
+      "inquiry_phone": "0994-31-1139",
+      "usage_note": "申込窓口 吾平運動場内事務所。利用時間 午前8時30分から午後5時まで。閉場日 12月29日から翌年1月3日まで。専用使用(1時間につき) 児童・生徒90円、その他の者180円",
+      "gg_evidence": "用途 | グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.kanoya.lg.jp/undou/bunka/sport/shisetsu/ground.html",
       "confidence": "high"
     }
   ],
@@ -105,6 +228,46 @@
       "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/minaminihon.html",
       "confidence": "high",
       "note": "令和7年度大会結果。生涯スポーツとしてのGGの普及振興が目的"
+    },
+    {
+      "event_name": "かごしま国体開催記念グラウンド・ゴルフ交流鹿屋大会",
+      "event_kind": "大会",
+      "date_text": "5月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "鹿屋市産業交流部スポーツ振興課スポーツ振興係",
+      "contact_phone": "0994-31-1139",
+      "evidence": "かごしま国体開催記念グラウンド・ゴルフ交流鹿屋大会 (5月)",
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/event.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "南日本新聞社杯グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "11月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "鹿屋市産業交流部スポーツ振興課スポーツ振興係",
+      "contact_phone": "0994-31-1139",
+      "evidence": "南日本新聞社杯グラウンド・ゴルフ大会 (11月)",
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/event.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -112,6 +275,14 @@
     {
       "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/gg.html",
       "note": "かごしま国体開催記念グラウンド・ゴルフ交流鹿屋大会(かのやグラウンド・ゴルフ場、172チーム860人)は2024年開催済みで期間外のため行にしていない。ページ内の一覧に『南日本新聞社杯グラウンド・ゴルフ鹿屋大会』の名称があるが日時・会場なし。"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/event.html",
+      "note": "イベント2件は月のみで年の記載がなく(ページ更新日は2026年3月17日)、開催年・会場・主催が確定できないため日付不明とした"
+    },
+    {
+      "pdf_url": "https://www.city.kanoya.lg.jp/shisupo/bunka/sport/event/cyclingtaikai.html",
+      "note": "サイドメニューに「かのやグラウンド・ゴルフ場」(スポーツ施設一覧)、「かごしま国体開催記念(グラウンド・ゴルフ大会)」「南日本新聞社杯グラウンド・ゴルフ鹿屋大会」(主な主催等イベント)のリンク題名のみ。内容・日付は本文に無く、行にできない。リンク先ページの取得が必要"
     }
   ]
 }

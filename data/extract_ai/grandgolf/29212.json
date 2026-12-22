@@ -15,6 +15,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3100.html",
+      "title": "内牧運動場 - 宇陀市公式ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3092.html",
+      "title": "榛原運動場 - 宇陀市公式ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3099.html",
+      "title": "菟田野運動場 - 宇陀市公式ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3097.html",
+      "title": "大宇陀運動場 - 宇陀市公式ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3094.html",
+      "title": "室生運動場・野外ステージ - 宇陀市公式ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -51,6 +86,61 @@
       "usage_note": "利用時間 午前9時~午後5時、休場日 毎月第3木曜日(祝祭日除く)。個人 16歳以上65歳未満1回(16ホールまたは2時間まで)200円、16歳未満または65歳以上100円。団体(大会または30人以上) 16ホール6,280円・8ホール3,140円(午前9時~午後1時/午後1時~午後5時)。用具 クラブ100円/本・ボール50円/個。市外の者は2倍。団体は利用日の3ヵ月前から7日前までに申請書を提出。受付は大宇陀温泉あきののゆ(0745-83-4126)",
       "gg_evidence": "園内を一望できる散策遊歩道や野外ステージ、グラウンド・ゴルフ場が設置されています",
       "pdf_url": "https://www.city.uda.lg.jp/soshiki/30/2069.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "内牧運動場",
+      "address": "榛原高井150番地",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0745-82-3975",
+      "usage_note": "利用時間 午前9時から午後5時。休館日 年末年始(12月29日から翌年1月4日まで)。運動場使用料(市内利用者)午前1,570円、午後2,090円",
+      "gg_evidence": "概要 | 多目的運動場 少年野球(1面)・ソフトボール(1面)・グラウンドゴルフ",
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3100.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "榛原運動場",
+      "address": "榛原比布67番地の2",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0745-82-3975",
+      "usage_note": "利用時間 午前9時から午後5時。休館日 年末年始(12月29日から1月4日)。運動場使用料(市内利用者)午前2,350円、午後3,140円、(市外利用者)午前4,710円、午後6,280円",
+      "gg_evidence": "概要 | 多目的運動場 軟式野球(1面)・ソフトボール(1面)・グラウンドゴルフ",
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3092.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "菟田野運動場",
+      "address": "菟田野古市場62番地の2",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0745-82-3975",
+      "usage_note": "利用時間 午前9時から午後10時まで(ナイター照明あり)。休館日 年末年始(12月29日から翌年1月4日まで)。運動場使用料(市内利用者)午前2,350円、午後3,140円、夜間3,140円。夜間照明使用料 1時間につき1,040円",
+      "gg_evidence": "概要 | 多目的運動場(ナイター照明あり) 少年軟式野球(1面)・ソフトボール(1面)・グラウンドゴルフ",
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3099.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大宇陀運動場",
+      "address": "大宇陀西山509番地の1",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0745-82-3975",
+      "usage_note": "利用時間 午前9時から午後9時まで(ナイター照明あり)。休館日 年末年始(12月29日から翌年1月4日まで)。運動場使用料(市内利用者)午前2,350円、午後3,140円、夜間2,350円",
+      "gg_evidence": "概要 | 多目的運動場(ナイター照明あり) 軟式野球(2面)・ソフトボール(2面)・グラウンドゴルフ",
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3097.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "室生運動場",
+      "address": "室生大野3849",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0745-82-3975",
+      "usage_note": "利用時間 午前9時から午後10時まで(ナイター照明あり)。休館日 年末年始(12月29日から翌年1月4日まで)。運動場使用料(市内利用者)午前2,350円、午後3,140円、夜間3,140円",
+      "gg_evidence": "概要 | 多目的運動場(ナイター照明あり) 軟式野球(2面)・ソフトボール(2面)・グラウンドゴルフ",
+      "pdf_url": "https://www.city.uda.lg.jp/soshiki/40/3094.html",
       "confidence": "high"
     }
   ],

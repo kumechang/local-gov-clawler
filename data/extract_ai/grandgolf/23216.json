@@ -15,9 +15,42 @@
       "relevant": false,
       "skip_reason": "ルール解説のみで、場所・日時・団体の記述が無い(OCR)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.tokoname.aichi.jp/kurashi/sportspark/1001010/1001014.html",
+      "title": "小脇公園|常滑市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://kowaki-park.com",
+      "title": "小脇公園|常滑市の体験型自然公園・海のみえるふるさと体験農園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tokoname.aichi.jp/kurashi/sportspark/1000999/1003952.html",
+      "title": "スポーツ用具の貸し出しについて|常滑市",
+      "relevant": false,
+      "skip_reason": "用具貸出の案内。グラウンドゴルフはルールPDFのリンク題名のみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "小脇公園 芝生広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "面積は8,250平方メートル。バドミントンやキャッチボール、グラウンドゴルフなど多目的に利用(別URL kowaki-park.com にも同様の記述)",
+      "gg_evidence": "バドミントンやキャッチボール、グラウンドゴルフなど多目的に利用できます。",
+      "pdf_url": "https://www.city.tokoname.aichi.jp/kurashi/sportspark/1001010/1001014.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

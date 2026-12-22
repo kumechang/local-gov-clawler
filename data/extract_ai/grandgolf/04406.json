@@ -1,0 +1,17 @@
+{
+  "municipality_code": "04406",
+  "municipality_name": "利府町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.rifu.miyagi.jp/gyosei/machizukuri_sangyo/sports/1366.html",
+      "title": "スポーツ用具を無料でお貸しします/利府町",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧に名があるのみ(施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

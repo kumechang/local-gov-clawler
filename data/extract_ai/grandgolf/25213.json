@@ -8,6 +8,69 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003356.html",
+      "title": "ふれあい運動公園|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004195/1004218.html",
+      "title": "ふれあい運動公園|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003373/1003374.html",
+      "title": "ニュースポーツ用品の貸出しと出前講座|東近江市ホームページ",
+      "relevant": false,
+      "skip_reason": "用品の貸出一覧の中の記載のみで、グラウンドゴルフができる場所・大会・団体の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003336.html",
+      "title": "愛知川河川敷広場|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004195/1004200.html",
+      "title": "愛知川河川敷広場|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003362.html",
+      "title": "東近江市スポーツ協会|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003342.html",
+      "title": "あじさい・さくら公園|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004195/1004206.html",
+      "title": "あじさい・さくら公園|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004222/1004228.html",
+      "title": "五個荘中央公園(ごかしょうちゅうおうこうえん)|東近江市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,9 +84,77 @@
       "gg_evidence": "布引グラウンドゴルフ場(8ホール)",
       "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003331.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "ふれあい運動公園(グラウンドゴルフ場)",
+      "address": "東近江市栗見新田町1224番地",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ部スポーツ課",
+      "inquiry_phone": "0748-24-5674",
+      "usage_note": "利用時間 通年 午前9時~午後4時。休園日 毎週月曜日ほか。市外の方が利用される場合は施設使用料が2.0倍(パターゴルフは除く)。グラウンドゴルフ場 16,180平方メートル",
+      "gg_evidence": "ソフトボール場、サッカーグラウンドをはじめとして、家族で楽しめるパターゴルフ場やグラウンドゴルフ場があります。",
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003356.html",
+      "confidence": "high",
+      "note": "携帯番号のため電話は省略"
+    },
+    {
+      "facility_name": "愛知川河川敷広場",
+      "address": "東近江市今代町118番地",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ部スポーツ課",
+      "inquiry_phone": "0748-24-5674",
+      "usage_note": "グラウンドゴルフ場(常設) A面:2コース(16ホール)、B面:3コース(24ホール)。開園時間 通年 9時00分~18時00分(夏期6月~8月は19時00分まで)。休園日 毎週水曜日ほか。受付は管理棟",
+      "gg_evidence": "グラウンドゴルフ場(常設) A面:2コース(16ホール)、B面:3コース(24ホール)",
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003336.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "五個荘中央公園(芝生広場)",
+      "address": "滋賀県東近江市五個荘小幡町",
+      "phone": "",
+      "inquiry_dept": "都市整備部都市計画課",
+      "inquiry_phone": "0748-24-5655",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフやお弁当を広げるのに最適な「芝生広場」",
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/shisetsu/1004222/1004228.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "東近江市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "文化スポーツ部スポーツ課",
+      "contact_phone": "0748-24-5674",
+      "evidence": "東近江市グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003362.html",
+      "confidence": "high",
+      "note": "東近江市スポーツ協会の加盟団体(競技団体)"
+    },
+    {
+      "org_name": "五個荘グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "あじさい・さくら公園",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "あじさい・さくら公園は平成25年4月1日から五個荘グラウンドゴルフ協会に貸与しています",
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003342.html",
+      "confidence": "medium",
+      "note": "同内容の別URL(shisetsu/1004195/1004206.html)あり。公園の使用は同協会に問い合わせ"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003342.html",
+      "note": "あじさい・さくら公園でグラウンドゴルフができるとは明記されていない(協会への貸与のみ)ため施設の行にしていない"
+    },
+    {
+      "pdf_url": "https://www.city.higashiomi.shiga.jp/bunka_sports_shougaigakushu/sports/1003322/1003336.html",
+      "note": "愛知川河川敷広場の電話欄の090番号は携帯電話のため省略し、スポーツ課の電話を記載"
+    }
+  ]
 }

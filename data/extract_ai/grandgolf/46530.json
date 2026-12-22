@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "http://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9",
+      "title": "イベントカレンダー",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [],
@@ -32,8 +39,33 @@
       "pdf_url": "http://www.tokunoshima-town.org/omotenashikanko/gyoujiyotei/2026guraunndogoruhu.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "どんどん祭りグラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年9月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "どんどん祭りグラウンド・ゴルフ大会",
+      "pdf_url": "http://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "http://www.tokunoshima-town.org/cgi-bin/event_cal_multi/calendar.cgi?type=1&year=2026&month=9",
+      "note": "2026年9月のカレンダーは表が崩れていて、どんどん祭りグラウンド・ゴルフ大会が6日~12日の週の行にあることは分かるが、何日か確定できない。日付は空、period=日付不明にした"
+    }
+  ]
 }

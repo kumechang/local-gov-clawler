@@ -22,9 +22,28 @@
       "relevant": false,
       "skip_reason": "令和3年度(2022年2月20日)の過去の予定",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.hinode.tokyo.jp/0000000146.html",
+      "title": "町民グランド | 日の出町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "町民グランド",
+      "address": "東京都西多摩郡日の出町平井2,777番地",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ課スポーツ振興係",
+      "inquiry_phone": "042-588-5806",
+      "usage_note": "ナイター設備有り。料金は1時間につき町内在住・在勤400円、それ以外1,200円、入場料の類を徴収する者2,400円。夜間照明は町内在住・在勤1,500円。貸出可能時間は午前9時から午後9時30まで。使用は原則1日2時間以内。事前に文化スポーツ課窓口で使用申請",
+      "gg_evidence": "多目的グラウンド(野球・ソフトボール・サッカー・グラウンドゴルフ等)",
+      "pdf_url": "https://www.town.hinode.tokyo.jp/0000000146.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

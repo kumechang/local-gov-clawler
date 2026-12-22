@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shogaisports/2010441",
+      "title": "市内運動施設一覧 / 宇城市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -41,9 +48,25 @@
       "pdf_url": "https://www.city.uki.kumamoto.jp/2008899",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "宇城市松橋グランドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "本庁スポーツ振興課",
+      "inquiry_phone": "0964-32-1111",
+      "usage_note": "",
+      "gg_evidence": "宇城市松橋グランドゴルフ場 | 本庁スポーツ振興課 | 0964-32-1111",
+      "pdf_url": "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shogaisports/2010441",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.uki.kumamoto.jp/gyousei/shisetsu/shogaisports/2010441",
+      "note": "施設一覧のページで、グラウンドゴルフ場の名称が付く2施設のみ行にした。他のグラウンドでの利用可否は本文にない。ページの更新日は2022年03月28日"
+    }
+  ]
 }

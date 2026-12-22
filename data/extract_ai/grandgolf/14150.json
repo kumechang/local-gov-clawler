@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.sagamihara.kanagawa.jp/kurashi/shisetsu/sports/baseball/1003189.html",
+      "title": "施設案内 城山湖野球場|相模原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,6 +28,17 @@
       "gg_evidence": "グラウンド・ゴルフ 一般・シニア 9/12<予備日9/19> 相模原ギオンフィールド",
       "pdf_url": "https://sagamihara-sport.or.jp/tournament",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "城山湖野球場(C面 多目的グラウンド)",
+      "address": "緑区川尻5841",
+      "phone": "042-684-3257(スポーツ施設課津久井地域班)",
+      "inquiry_dept": "スポーツ施設課(津久井地域班)",
+      "inquiry_phone": "042-684-3257",
+      "usage_note": "開館時間 午前8時30分から午後4時30分まで(5月から8月は午後6時30分まで)。使用料 相模原市民 2時間につき1面500円、市民以外 2時間につき1面2,500円。利用日の2カ月前の1日から7日までに「さがみはらネットワークシステム」にて抽選受付。",
+      "gg_evidence": "C面(多目的グラウンド)少年野球、ソフトボール、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.sagamihara.kanagawa.jp/kurashi/shisetsu/sports/baseball/1003189.html",
+      "confidence": "high"
     }
   ],
   "events": [

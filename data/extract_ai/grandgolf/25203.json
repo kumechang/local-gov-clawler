@@ -15,10 +15,84 @@
       "relevant": false,
       "skip_reason": "選手の成績一覧のみで、GGの大会の日付・会場・開催案内が無い",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000014778.html",
+      "title": "令和7年4月から施設使用料が変わります(スポーツ施設) | 長浜市",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ場の料金表PDFへのリンク名のみで、施設名・場所の記述なし",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000002424.html",
+      "title": "レクリエーション・交流施設 | 長浜市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000002398.html",
+      "title": "多目的グラウンド | 長浜市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000016714.html",
+      "title": "総合型地域スポーツクラブ | 長浜市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ウッディパル余呉",
+      "address": "長浜市余呉町中之郷620",
+      "phone": "0749-86-4145",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "施設の概要:コテージ、森林宿泊研修館、バトルアスレチック、テニスコート、パターゴルフ、グラウンドゴルフ、スキー場",
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000002424.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "虎姫運動広場「運動場」",
+      "address": "長浜市宮部町3378‐1",
+      "phone": "0749-73-2273",
+      "inquiry_dept": "虎姫まちづくりセンター",
+      "inquiry_phone": "0749-73-2273",
+      "usage_note": "夜間照明つき",
+      "gg_evidence": "施設の概要:野球1面、ソフト2面、ゲートボール10面、グラウンドゴルフなど(夜間照明つき)",
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000002398.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西浅井運動広場「運動場」",
+      "address": "長浜市西浅井町大浦190‐1",
+      "phone": "0749-89-1125",
+      "inquiry_dept": "西浅井まちづくりセンター",
+      "inquiry_phone": "0749-89-1125",
+      "usage_note": "",
+      "gg_evidence": "施設の概要:野球1面、ソフトボール2面(夜間照明つき)、グラウンドゴルフ場",
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000002398.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "総合型スポーツクラブびわスポーツクラブ(びわ地区)",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "びわまちづくりセンター内",
+      "contact_phone": "0749-72-4300",
+      "evidence": "サークル:グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nagahama.lg.jp/0000016714.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

@@ -15,9 +15,42 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsevent/16389.html",
+      "title": "第75回市民スポーツ大会 結果/大和郡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/9397.html",
+      "title": "大和郡山市西池グラウンド/大和郡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsevent/11455.html",
+      "title": "第75回市民スポーツ大会参加者募集/大和郡山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "大和郡山市西池グラウンド",
+      "address": "大和郡山市北西町48-1",
+      "phone": "0743-57-5344",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "0743-53-1151",
+      "usage_note": "指定管理者: NPO法人大和ふれあいスポーツクラブ。グラウンドゴルフ3面",
+      "gg_evidence": "グラウンドゴルフ(3面)、ゲートボール(7面)、レクリエーション、運動会、軽スポーツなど",
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsshisetsu/9397.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第75回大和郡山市民スポーツ大会 グラウンド・ゴルフの部",
@@ -79,6 +112,27 @@
       "evidence": "事業内容:走り方教室、サッカー教室、卓球教室、グラウンドゴルフ教室",
       "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html",
       "confidence": "low"
+    },
+    {
+      "event_name": "第75回市民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "市内在住、在勤、在学、各協会員",
+      "fee": "",
+      "entry": "持参、郵送、ファックスまたはメール",
+      "deadline": "令和8年4月10日(金曜日)必着",
+      "contact_dept": "スポーツ推進課",
+      "contact_phone": "0743-53-1599",
+      "evidence": "ボウリング、サッカー、グラウンド・ゴルフ、ペタンク",
+      "note": "競技種目の一覧にグラウンド・ゴルフ。総合開会式は令和8年5月10日だが、グラウンド・ゴルフ自体の開催日は本文になし。結果ページ(16389.html)にグラウンドゴルフの部門別優勝者の表あり(同じ第75回)",
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsevent/11455.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -86,6 +140,10 @@
     {
       "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/shogaisports/11723.html",
       "note": "助成事業の報告で、教室の開催日・会場・回数は書かれていない(年度単位の事業期間のみ)ため date_start は空。団体の連絡先は個人名・携帯電話のため省略"
+    },
+    {
+      "pdf_url": "https://www.city.yamatokoriyama.lg.jp/kanko_bunka_sports/sports/sportsevent/16389.html",
+      "note": "結果ページの冒頭が欠けており、第75回のグラウンドゴルフの開催日・会場は本文から確定できない"
     }
   ]
 }

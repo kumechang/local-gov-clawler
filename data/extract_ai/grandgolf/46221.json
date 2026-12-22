@@ -36,6 +36,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/life/sub/11/21/90/",
+      "title": "イベント・アクティビティ",
+      "relevant": false,
+      "skip_reason": "2024年以前(グラウンド・ゴルフ大会は2021年の記事の見出しのみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shibushi.lg.jp/life/3/21/90/",
+      "title": "イベント・アクティビティ",
+      "relevant": false,
+      "skip_reason": "2024年以前(グラウンド・ゴルフ大会は2021年の記事の見出しのみ)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

@@ -50,6 +50,27 @@
       "relevant": true,
       "skip_reason": "同内容(35247と重複)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/index.html",
+      "title": "三田市スポーツ協会/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/soshiki/15/gyomu/sports/3/index.html",
+      "title": "三田市スポーツ協会/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.sanda.lg.jp/kanko_bunka_sports/sports/3/27132.html",
+      "title": "三田市スポーツ協会とは/三田市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],

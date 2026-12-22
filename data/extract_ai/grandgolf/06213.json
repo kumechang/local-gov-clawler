@@ -1,0 +1,47 @@
+{
+  "municipality_code": "06213",
+  "municipality_name": "南陽市",
+  "documents": [
+    {
+      "pdf_url": "http://www.city.nanyo.yamagata.jp/taiikusisetu/716",
+      "title": "南陽市総合公園 南陽市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.nanyo.yamagata.jp/taiikusisetu/409",
+      "title": "南陽市中央花公園 南陽市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "南陽市総合公園(多目的広場)",
+      "address": "南陽市竹原2762-10",
+      "phone": "0238-49-2600",
+      "inquiry_dept": "市民体育館(指定管理者:南陽市スポーツ協会)",
+      "inquiry_phone": "0238-49-2600",
+      "usage_note": "多目的広場は無料。11月~3月まで閉鎖。使用許可が必要。指定管理者へお問合せの上、使用申請書を提出(電話での予約状況確認、仮予約も可能)",
+      "gg_evidence": "多目的広場 | 無料 | ゲートボール、グランドゴルフ等",
+      "pdf_url": "http://www.city.nanyo.yamagata.jp/taiikusisetu/716",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "南陽市中央花公園 グランドゴルフ場",
+      "address": "南陽市三間通1096",
+      "phone": "0238-49-2600",
+      "inquiry_dept": "市民体育館(指定管理者:南陽市スポーツ協会)",
+      "inquiry_phone": "0238-49-2600",
+      "usage_note": "8ホール、2コース、無料、道具貸出し無料。開場時間 4月~11月:午前9時~午後9時30分、12月~3月:午前9時~午後9時。休場日は降雪の状況により12月20日頃から3月31日",
+      "gg_evidence": "グランドゴルフ場 | 8ホール、2コース | 無 料 | 道具貸出し無料",
+      "pdf_url": "http://www.city.nanyo.yamagata.jp/taiikusisetu/409",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

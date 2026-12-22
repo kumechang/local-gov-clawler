@@ -50,6 +50,20 @@
       "relevant": false,
       "skip_reason": "公園づくりワークショップの意見メモ(要望・想定の言及のみ)。施設・大会の確定情報なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.midori.gunma.jp/shisetsu/1001688/1003869.html",
+      "title": "福岡中央グラウンド |群馬県みどり市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.midori.gunma.jp/shisetsu/1001688/1003764.html",
+      "title": "社会体育施設 |群馬県みどり市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -87,6 +101,17 @@
       "gg_evidence": "笠懸グラウンドゴルフ場(あすかホールグラウンドゴルフ場) 利用区分 全面 施設概要 3コース、24ホール",
       "pdf_url": "https://www.city.midori.gunma.jp/shisetsu/1001688/1003758.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "福岡中央グラウンド",
+      "address": "群馬県みどり市大間々町浅原1240",
+      "phone": "0277-46-9068",
+      "inquiry_dept": "保健福祉部健康づくり局 スポーツ振興課",
+      "inquiry_phone": "0277-46-9068",
+      "usage_note": "利用料金 市内・市外とも無料。利用時間 午前8時~午後7時、1回3時間以内。事前予約が必要(窓口・電話・体育施設予約システム)。利用団体登録申請が必要",
+      "gg_evidence": "グラウンドゴルフ等",
+      "pdf_url": "https://www.city.midori.gunma.jp/shisetsu/1001688/1003869.html",
+      "confidence": "medium"
     }
   ],
   "events": [

@@ -15,10 +15,139 @@
       "relevant": false,
       "skip_reason": "過去(令和3年=2021年4月27日開催、終了)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1005198/1005199/1005202.html",
+      "title": "スポーツ施設料金表|岐阜市公式ホームページ-Gifu city",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/info/shisetsu/1009640/1009668/1009673.html",
+      "title": "高桑運動広場 施設案内|岐阜市公式ホームページ-Gifu city",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/info/shisetsu/1009640/1009641/1009645.html",
+      "title": "岐阜市南部スポーツセンター 施設案内|岐阜市公式ホームページ-Gifu city",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005330/1005346/1024600.html",
+      "title": "第45回岐阜市スポーツ・レクリエーション祭|岐阜市公式ホームページ-Gifu city",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005330/1005346/1020376.html",
+      "title": "第44回岐阜市スポーツ・レクリエーション祭|岐阜市公式ホームページ-Gifu city",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005330/1005346/1016034.html",
+      "title": "第43回岐阜市スポーツ・レクリエーション祭|岐阜市公式ホームページ-Gifu city",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/info/shisetsu/1009640/1009703/1009669.html",
+      "title": "Showaスポーツピアザ(北西部運動公園)ABグラウンド 施設案内|岐阜市公式ホームページ-Gifu city",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005330/1005346/1031201.html",
+      "title": "第47回岐阜市スポーツ・レクリエーション祭|岐阜市公式ホームページ-Gifu city",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.gifu.lg.jp/info/shisetsu/1009640/1009668/1009670.html",
+      "title": "島西運動場(Shimanishi sports ground) 施設案内|岐阜市公式ホームページ-Gifu city",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "岐阜市南部スポーツセンター グラウンド・ゴルフ場",
+      "address": "岐阜市南鶉5丁目86",
+      "phone": "058-274-4949",
+      "inquiry_dept": "岐阜市南部スポーツセンター",
+      "inquiry_phone": "058-274-4949",
+      "usage_note": "2時間500円。利用時間 9時00分~17時00分。住所・電話は南部スポーツセンター施設案内ページの記載",
+      "gg_evidence": "グラウンド・ゴルフ場(南部スポーツセンター) ※1 | 2時間 500円",
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/sports/1005198/1005199/1005202.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "高桑運動広場",
+      "address": "岐阜市柳津町高桑堤外3-102",
+      "phone": "058-270-1080",
+      "inquiry_dept": "もえぎの里",
+      "inquiry_phone": "058-270-1080",
+      "usage_note": "使用期間 1月・2月・11月・12月 8時00分~17時00分、3月~10月 7時00分~18時00分。照明設備なし",
+      "gg_evidence": "ソフトボール2面、サッカー1面、野球1面(野球2面は狭い)、グランドゴルフ、ゲートボール",
+      "pdf_url": "https://www.city.gifu.lg.jp/info/shisetsu/1009640/1009668/1009673.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "Showaスポーツピアザ(北西部運動公園)ABグラウンド",
+      "address": "岐阜市曽我屋8丁目地内",
+      "phone": "058-234-3237",
+      "inquiry_dept": "Showaスポーツピアザ(北西部運動公園)",
+      "inquiry_phone": "058-234-3237",
+      "usage_note": "使用期間 4月~8月 7時00分~21時00分ほか(季節・ナイター利用で異なる)。休日は毎週月曜日ほか",
+      "gg_evidence": "グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.gifu.lg.jp/info/shisetsu/1009640/1009703/1009669.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "島西運動場",
+      "address": "岐阜市旦島2丁目5-1",
+      "phone": "058-213-7736",
+      "inquiry_dept": "島西運動場",
+      "inquiry_phone": "058-213-7736",
+      "usage_note": "使用時間 1月・2月・11月・12月 8時00分~17時00分、3月~10月 7時00分~18時00分。ロングパイル人工芝の多目的グラウンド",
+      "gg_evidence": "サッカー・ラクビー・アメリカンフットボール・ソフトボール・グラウンドゴルフ他",
+      "pdf_url": "https://www.city.gifu.lg.jp/info/shisetsu/1009640/1009668/1009670.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第47回岐阜市スポーツ・レクリエーション祭 グラウンド・ゴルフ",
+      "event_kind": "大会",
+      "date_text": "令和8年4月21日(火曜日)",
+      "date_start": "2026-04-21",
+      "date_end": "2026-04-21",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "Showaスポーツピアザ(芝生広場・Bグラウンド)",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "申込書は市民スポーツ課のホームページ(下部PDFデータ)からダウンロード",
+      "deadline": "",
+      "contact_dept": "市民スポーツ課",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ | 令和8年4月21日(火曜日) | Showaスポーツピアザ(芝生広場・Bグラウンド)",
+      "pdf_url": "https://www.city.gifu.lg.jp/kankoubunka/event/1005330/1005346/1031201.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": []
 }

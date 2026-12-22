@@ -1,0 +1,29 @@
+{
+  "municipality_code": "04208",
+  "municipality_name": "角田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/site/kokokakuda/1183.html",
+      "title": "多目的運動場・多目的芝生広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的運動場・多目的芝生広場",
+      "address": "宮城県角田市枝野字青木155-31",
+      "phone": "0224-63-3771",
+      "inquiry_dept": "(公財)角田市地域振興公社",
+      "inquiry_phone": "0224-63-3771",
+      "usage_note": "全日 使用料:無料",
+      "gg_evidence": "野球やソフトボール、サッカー、グラウンド・ゴルフなど様々な屋外競技で利用されています。",
+      "pdf_url": "https://www.city.kakuda.lg.jp/site/kokokakuda/1183.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

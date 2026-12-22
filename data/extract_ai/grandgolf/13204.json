@@ -15,6 +15,34 @@
       "relevant": false,
       "skip_reason": "2023年3月5日の交流会の1行の報告のみ(過去・期間外)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/016/016518.html",
+      "title": "三鷹市 |三鷹市のスポーツ施設で利用可能な種目",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/114/114327.html",
+      "title": "三鷹市 |井口グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_faq/061/061652.html",
+      "title": "三鷹市 |スポーツの団体の紹介 よくある質問と回答:スポーツの団体の紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/073/073894.html",
+      "title": "三鷹市 |地域スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -29,14 +57,52 @@
       "pdf_url": "https://www.city.mitaka.lg.jp/c_service/114/attached/attach_114327_1.pdf",
       "confidence": "medium",
       "note": ""
+    },
+    {
+      "facility_name": "SUBARU総合スポーツセンター(室内グラウンドゴルフ)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツと文化部 スポーツ推進課",
+      "inquiry_phone": "0422-29-9863",
+      "usage_note": "利用可能種目に「室内グラウンドゴルフ」",
+      "gg_evidence": "室内グラウンドゴルフ、フロアボール",
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/016/016518.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "三鷹市グラウンドゴルフ連盟(三鷹市体育協会加盟団体)",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツと文化部 スポーツ推進課",
+      "contact_phone": "0422-29-9863",
+      "evidence": "ゲートボール協会、武術太極拳連盟、トライアスロン連合、グラウンドゴルフ連盟、ゴルフ連盟",
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_faq/061/061652.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "三鷹市ベッセルスポーツクラブ(グラウンド・ゴルフ)",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "毎週木曜日午前9時から11時まで",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ\n活動日\n毎週木曜日午前9時から11時まで",
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/073/073894.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.mitaka.lg.jp/c_service/032/attached/attach_32739_2.pdf",
       "note": "体育協会・スポーツ推進委員協議会交流会(3月5日(日) SUBARU総合スポーツセンター、GGとボッチャ)の報告。令和5年(2023)の過去の行事のため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.mitaka.lg.jp/c_service/073/073894.html",
+      "note": "グラウンド・ゴルフの活動場所は本文に書かれていない。問い合わせ先は個人名のため省略"
     }
   ]
 }

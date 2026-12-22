@@ -15,6 +15,34 @@
       "relevant": true,
       "skip_reason": "同内容の別URL(166.htmlと同一本文)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukuchi.lg.jp/life/shisetsu/kouen/1053.html",
+      "title": "金田ふれあいスポーツ公園(カナダフレアイスポーツコウエン)/福智町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/130.html",
+      "title": "金田ふれあいスポーツ公園(カナダフレアイスポーツコウエン)/福智町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukuchi.lg.jp/life/shisetsu/sport/1075.html",
+      "title": "屋内競技場/福智町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/68.html",
+      "title": "屋内競技場/福智町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -50,6 +78,28 @@
       "gg_evidence": "グラウンドゴルフ、ソフトボール、軟式野球(硬式野球不可)、サッカー、ウォーキングなどで利用されています。",
       "pdf_url": "https://www.town.fukuchi.lg.jp/soshiki/gakushu/syakaitaiiku/shisetsu/166.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "金田ふれあいスポーツ公園",
+      "address": "福智町神崎1098番地1",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 社会体育係",
+      "inquiry_phone": "0947-22-1521",
+      "usage_note": "ナイター設備完備の多目的広場。施設予約システムで予約(詳細は別ページ)。同じ内容の別URLあり(soshiki/gakushu/syakaitaiiku/shisetsu/130.html)",
+      "gg_evidence": "サッカーやグラウンドゴルフなどが楽しめるナイター設備完備の多目的広場です。",
+      "pdf_url": "https://www.town.fukuchi.lg.jp/life/shisetsu/kouen/1053.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "屋内競技場(金田ドーム)",
+      "address": "福智町金田1171番地1",
+      "phone": "0947-75-9995",
+      "inquiry_dept": "生涯学習課 社会体育係",
+      "inquiry_phone": "0947-22-1521",
+      "usage_note": "全天候型の屋内競技場。休館日 12月28日から翌年1月4日まで。開館時間 9時から21時まで(利用申請書の受付は平日の17時まで)。令和8年4月利用分より料金変更。施設予約システムで予約。同じ内容の別URLあり(soshiki/gakushu/syakaitaiiku/shisetsu/68.html)",
+      "gg_evidence": "各種大会やテニス、フットサル、ゲートボール、グラウンドゴルフなど、住民の幅広いスポーツ団体に利用されています。",
+      "pdf_url": "https://www.town.fukuchi.lg.jp/life/shisetsu/sport/1075.html",
+      "confidence": "high"
     }
   ],
   "events": [],

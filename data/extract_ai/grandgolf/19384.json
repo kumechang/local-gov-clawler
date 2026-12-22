@@ -1,0 +1,29 @@
+{
+  "municipality_code": "19384",
+  "municipality_name": "昭和町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.showa.yamanashi.jp/soshiki/17/1799.html",
+      "title": "昭和町スポーツ協会加盟競技団体・専門部一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "055-275-8641",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.town.showa.yamanashi.jp/soshiki/17/1799.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

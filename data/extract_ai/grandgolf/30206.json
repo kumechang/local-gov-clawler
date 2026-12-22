@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://nanki-sp.jp/sports/sportsfacilitylist/",
+      "title": "スポーツ施設一覧 | 和歌山・南紀スポーツ・文化合宿案内",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフの項目は田辺市ではなくすさみ町の見出しの下(unsure参照)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/5/1_1/3/1881.html",
+      "title": "目良多目的グラウンド/和歌山県 田辺市ホームページ|未来へつながる道 田辺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/5/4/1891.html",
+      "title": "第22回市民スポーツレクリエーション祭の開催について/和歌山県 田辺市ホームページ|未来へつながる道 田辺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/5/1_1/3/1883.html",
+      "title": "文里芝グラウンド/和歌山県 田辺市ホームページ|未来へつながる道 田辺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -43,14 +71,62 @@
       "gg_evidence": "文里芝グラウンド | 平成24年 | 競技場3,510平方メートル | グラウンドゴルフ ゲートボール",
       "pdf_url": "https://www.city.tanabe.lg.jp/kanko_bunka_sports/sports/4/5527.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "文里多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ振興課",
+      "inquiry_phone": "0739-25-2531",
+      "usage_note": "第22回市民スポーツレクリエーション祭 グラウンドゴルフの会場(2026年9月27日)",
+      "gg_evidence": "9月27日 (日曜日) | グラウンドゴルフ(PDFファイル:58.7KB) | 文里多目的グラウンド | 田辺市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/5/4/1891.html",
+      "confidence": "medium"
     }
   ],
-  "events": [],
-  "organizations": [],
+  "events": [
+    {
+      "event_name": "第22回市民スポーツレクリエーション祭 グラウンドゴルフ",
+      "event_kind": "大会",
+      "date_text": "9月27日 (日曜日)(開催期間 令和8年9月27日(日曜日)から令和8年12月27日(日曜日)まで)",
+      "date_start": "2026-09-27",
+      "date_end": "2026-09-27",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "文里多目的グラウンド",
+      "organizer": "田辺市グラウンド・ゴルフ協会",
+      "target": "",
+      "fee": "",
+      "entry": "各競技(種目)への参加のお問合せ等は、直接、競技団体へ",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0739-25-2531",
+      "evidence": "9月27日 (日曜日) | グラウンドゴルフ(PDFファイル:58.7KB) | 文里多目的グラウンド | 田辺市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/5/4/1891.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "田辺市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "文里多目的グラウンド | 田辺市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.tanabe.lg.jp/soshiki/kyoikuiinkai/5/4/1891.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.tanabe.lg.jp/kanko_bunka_sports/sports/4/5527.html",
       "note": "施設の所在地・料金は本文に無い。問合せ先はページ全体のスポーツ振興課(田辺スポーツパーク内)"
+    },
+    {
+      "pdf_url": "https://nanki-sp.jp/sports/sportsfacilitylist/",
+      "note": "『すさみ町総合運動公園 グラウンド・ゴルフ場』は見出し『すさみ町』の下の項目で、田辺市の施設かどうか本文から確定できない(田辺市の見出しの下にはGG施設なし)"
     }
   ]
 }

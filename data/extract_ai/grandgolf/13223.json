@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011915/1012612.html",
+      "title": "一般社団法人武蔵村山市体育協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -275,11 +282,27 @@
       "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "バウンドテニス協会 | ハンドボール協会 | グラウンド・ゴルフ協会 | ターゲットバードゴルフ協会",
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011915/1012612.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011913/1001764.html",
       "note": "各回の内容は「グラウンド・ゴルフ、ボッチャ等」で、回ごとにGGを行うかは本文から確定できない。年のない日付は令和8年度(令和8年4月~令和9年3月)の表から補い、曜日が土曜で合うことを確認した"
+    },
+    {
+      "pdf_url": "https://www.city.musashimurayama.lg.jp/kurashi/taiiku/1011915/1012612.html",
+      "note": "体育協会加盟団体(令和8年4月1日現在)の一覧に「グラウンド・ゴルフ協会」と載るのみ。協会自体の連絡先・活動場所は不明(体育協会の連絡先 042-516-8501 は協会全体のもので、GG協会のものとは確定できないため入れていない)"
     }
   ]
 }

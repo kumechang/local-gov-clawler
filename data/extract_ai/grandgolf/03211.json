@@ -63,6 +63,13 @@
       "title": "令和8年1月(甲子地区公民館だより)",
       "relevant": true,
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2026051400048/",
+      "title": "釜石市スポーツ推進委員を募集しています | 釜石市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -277,6 +284,26 @@
       "contact_phone": "52-0074",
       "evidence": "1室内グラウンドゴルフ5人、2ボッチャ6人、3スカットボール5人、お試し:卓球バレー6人 計22人",
       "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2020022800226/file_contents/202611.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "公民館対抗ニュースポーツ大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "釜石市スポーツ推進委員(自主事業)",
+      "target": "市内8地区の公民館対抗",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民生活部 文化スポーツ課",
+      "contact_phone": "0193-52-0079",
+      "evidence": "市内8地区の公民館対抗でニュースポーツ(グラウンドゴルフやボッチャ等)大会を実施し、地域・世代間交流を図ります。",
+      "pdf_url": "https://www.city.kamaishi.iwate.jp/docs/2026051400048/",
       "confidence": "medium"
     }
   ],

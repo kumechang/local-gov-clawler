@@ -1,0 +1,29 @@
+{
+  "municipality_code": "03461",
+  "municipality_name": "大槌町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.otsuchi.iwate.jp/gyosei/docs/444912.html",
+      "title": "大槌町体育施設一覧 - 大槌町行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大槌町営多目的グラウンド",
+      "address": "大槌町栄町地内",
+      "phone": "",
+      "inquiry_dept": "大槌町教育委員会生涯学習課",
+      "inquiry_phone": "0193-42-2300",
+      "usage_note": "利用には事前に申請書の提出及び使用料支払いが必要。施設の予約申請は大槌町中央公民館(TEL 0193-42-3030)",
+      "gg_evidence": "大槌町営多目的グラウンド | 大槌町栄町地内 | 少年野球、ソフトボール、サッカー、 グラウンドゴルフ、ラグビー等",
+      "pdf_url": "https://www.town.otsuchi.iwate.jp/gyosei/docs/444912.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

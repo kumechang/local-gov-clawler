@@ -1,0 +1,41 @@
+{
+  "municipality_code": "08202",
+  "municipality_name": "日立市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.hitachi.lg.jp/shisetsu/sports/1003934/1003937.html",
+      "title": "浜の宮広場|日立市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.hasa.or.jp/viewer/genre.html?id=7",
+      "title": "スポーツ施設 | 公益財団法人 日立市スポーツ協会 ぷら・スポひたち",
+      "relevant": false,
+      "skip_reason": "種目別逆引きの見出しに「グラウンドゴルフ」があるだけで、対応する施設名が本文にない",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "浜の宮広場(ソフトボール場)",
+      "address": "茨城県日立市東町3丁目167番地1",
+      "phone": "0294-22-3111(内線636)",
+      "inquiry_dept": "日立市教育委員会スポーツ振興課",
+      "inquiry_phone": "0294-22-3111",
+      "usage_note": "対象者:市内の団体。利用を希望する団体は、日立市教育委員会で事前に団体登録。使用料 無料。使用時間 9時から17時まで",
+      "gg_evidence": "利用種目等:ソフトボール、少年野球、グラウンドゴルフ等 (原則として、中学生以上の野球では利用できません。)",
+      "pdf_url": "https://www.city.hitachi.lg.jp/shisetsu/sports/1003934/1003937.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.hasa.or.jp/viewer/genre.html?id=7",
+      "note": "「種目別で逆引き」の末尾に「グラウンドゴルフ」の見出しがあるが、どの施設が対応するか本文から確定できない"
+    }
+  ]
+}

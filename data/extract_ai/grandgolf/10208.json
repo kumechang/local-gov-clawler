@@ -22,6 +22,20 @@
       "relevant": false,
       "skip_reason": "国スポのデモンストレーション競技の一覧に大会名が並ぶだけで、日付・会場が確定できない",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/kankou-site/machidukuri/000197/000198/p000229.html",
+      "title": "坂東橋緑地公園 | 渋川市観光情報",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shibukawa.lg.jp/shisetsu/000350/p000229.html",
+      "title": "坂東橋緑地公園 | 渋川市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "28301",
+  "municipality_name": "猪名川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.inagawa.lg.jp/kanko_bunka_sports/shizenkoenseibutsu/1/4399.html",
+      "title": "公園利用の申込みについて/猪名川町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "猪名川町の公園(町内の公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "まちづくり部 建設課",
+      "inquiry_phone": "072-766-8705",
+      "usage_note": "団体利用予定状況の確認・申し出は建設課窓口で公園団体使用確認申請書を提出。特定の目的で利用する場合は許可が必要(使用の2週間前までに使用許可申請書)。特定の公園名は本文にない",
+      "gg_evidence": "軟式野球やグランドゴルフなどで利用する場合は、混雑を避けるために他の団体の利用予定状況を確認し",
+      "pdf_url": "https://www.town.inagawa.lg.jp/kanko_bunka_sports/shizenkoenseibutsu/1/4399.html",
+      "confidence": "low"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

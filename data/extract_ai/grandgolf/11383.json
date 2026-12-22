@@ -1,0 +1,59 @@
+{
+  "municipality_code": "11383",
+  "municipality_name": "神川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/kanko_bunka_sports/sports/1082.html",
+      "title": "スポーツ協会活動/埼玉県神川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/shisetsuannai/5509.html",
+      "title": "公共施設の相互利用/埼玉県神川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "川本グラウンド・ゴルフ場",
+      "address": "深谷市本田501番地先",
+      "phone": "",
+      "inquiry_dept": "川本公民館内",
+      "inquiry_phone": "048-583-3234",
+      "usage_note": "芝コース8面、土コース4面。深谷市の施設(神川町ページ『公共施設の相互利用』に掲載)",
+      "gg_evidence": "川本グラウンド・ゴルフ場 | 深谷市本田501番地先 | 芝コース8面、土コース4面",
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/shisetsuannai/5509.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "忍保パブリック公園",
+      "address": "上里町大字忍保地内烏川右岸",
+      "phone": "",
+      "inquiry_dept": "上里町民体育館内",
+      "inquiry_phone": "0495-33-7655",
+      "usage_note": "グラウンドゴルフ場(16ホール)。上里町の施設(神川町ページ『公共施設の相互利用』に掲載)",
+      "gg_evidence": "グラウンドゴルフ場(16ホール)",
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/shisetsuannai/5509.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ愛好会",
+      "org_kind": "同好会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習課生涯スポーツ担当(スポーツ協会事務局)",
+      "contact_phone": "0495-77-4651",
+      "evidence": "グラウンドゴルフ愛好会",
+      "pdf_url": "https://www.town.kamikawa.saitama.jp/kanko_bunka_sports/sports/1082.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

@@ -36,9 +36,95 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/sport/jigyo/taikai/shimintaiikutaikaisyuukitaikai.html",
+      "title": "【府中市平和都市宣言40周年】第67回府中市民スポーツ大会秋季大会 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/sport/nenrin/nenrin.html",
+      "title": "第39回全国健康福祉祭(ねんりんピック)が東京で開催! 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/yotuya/yotsuyagyoujiyotei.html",
+      "title": "令和8年度四谷文化センターの行事予定 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/nishifu/nisibunngyouji.html",
+      "title": "令和8年度西府文化センターの行事予定 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/koremasa/heisei30nenndogyouji.html",
+      "title": "令和8年度是政文化センター行事予定 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/shiraitodai/shiraito-yotei.html",
+      "title": "令和8年度白糸台文化センターの行事予定 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/sport/dantai/taiku.html",
+      "title": "体育協会など 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/musashidai-gyojiyotei.html",
+      "title": "令和8年度武蔵台文化センターの行事予定 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/oshitatebunnkasennta-gilyoujiyot.html",
+      "title": "令和8年度押立文化センターの行事予定 東京都府中市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "押立公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "押立文化センターのグラウンドゴルフ大会の会場(令和8年10月17日)",
+      "gg_evidence": "10月17日(土曜日) | グラウンドゴルフ大会 | 押立公園",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/oshitate/oshitatebunnkasennta-gilyoujiyot.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "武蔵台少年野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "武蔵台文化センターの軽スポーツの集い(グラウンドゴルフ)の会場(令和8年5月23日)",
+      "gg_evidence": "5月23日(土曜日) | 軽スポーツの集い (グラウンドゴルフ) | 武蔵台少年野球場",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/musashidai-gyojiyotei.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンドゴルフの集い(中央文化センター)",
@@ -162,9 +248,144 @@
       "evidence": "グラウンドゴルフの集い(中央文化センター)",
       "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "第67回府中市民スポーツ大会秋季大会 グラウンドゴルフ競技",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年10月4日(日曜日)から11月8日(日曜日)まで(大会全体の開催期間。グラウンドゴルフ競技の日は本文になし)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "市民、市内在勤・在学の方",
+      "fee": "無料",
+      "entry": "申込書(PDF)またはオンライン申込み",
+      "deadline": "",
+      "contact_dept": "文化スポーツ部 スポーツタウン推進課",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ競技 | 申込書(PDF:99KB) オンライン申込み(外部サイト)",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/sport/jigyo/taikai/shimintaiikutaikaisyuukitaikai.html",
+      "confidence": "medium",
+      "note": "競技ごとの実施日・会場は各要項にあり本文になし。費用は『無料(軟式野球競技(一般対抗)、乗馬競技、ゴルフ競技を除く)』"
+    },
+    {
+      "event_name": "第39回全国健康福祉祭(ねんりんピック)東京大会 グラウンド・ゴルフ競技",
+      "event_kind": "大会",
+      "date_text": "令和10年度",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2028",
+      "period": "日付不明",
+      "venue": "府中市",
+      "organizer": "東京都",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化スポーツ部 スポーツタウン推進課",
+      "contact_phone": "",
+      "evidence": "本市はグラウンド・ゴルフの競技会場として位置付けられています",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/sport/nenrin/nenrin.html",
+      "confidence": "medium",
+      "note": "基本構想(素案)の段階。具体的な会場施設・日付は本文になし"
+    },
+    {
+      "event_name": "グラウンドゴルフ大会(西府文化センター)",
+      "event_kind": "大会",
+      "date_text": "6月20日(土曜日)",
+      "date_start": "2026-06-20",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "西府文化センター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "西府文化センター",
+      "contact_phone": "042-364-0811",
+      "evidence": "6月20日(土曜日) | グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/nishifu/nisibunngyouji.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフの集い(是政文化センター)",
+      "event_kind": "交流会",
+      "date_text": "令和8年5月9日(土曜日)",
+      "date_start": "2026-05-09",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "是政文化センター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "是政文化センター",
+      "contact_phone": "",
+      "evidence": "令和8年5月9日(土曜日) | グラウンドゴルフの集い",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/koremasa/heisei30nenndogyouji.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフの集い(白糸台文化センター)",
+      "event_kind": "交流会",
+      "date_text": "5月23日(土曜日)予備日24日(日曜日)",
+      "date_start": "2026-05-23",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "押立公園",
+      "organizer": "白糸台文化センター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "白糸台文化センター",
+      "contact_phone": "042‐363‐6208",
+      "evidence": "5月23日(土曜日)予備日24日(日曜日) | グラウンドゴルフの集い | 押立公園",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/shiraitodai/shiraito-yotei.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "軽スポーツの集い (グラウンドゴルフ)(武蔵台文化センター)",
+      "event_kind": "交流会",
+      "date_text": "5月23日(土曜日)",
+      "date_start": "2026-05-23",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "武蔵台少年野球場",
+      "organizer": "武蔵台文化センター",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "武蔵台文化センター",
+      "contact_phone": "042-576-3231",
+      "evidence": "5月23日(土曜日) | 軽スポーツの集い (グラウンドゴルフ) | 武蔵台少年野球場",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/bunkacenter/musashidai/musashidai-gyojiyotei.html",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(府中市体育協会加盟)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.fuchu.tokyo.jp/bunka/sport/dantai/taiku.html",
+      "confidence": "medium",
+      "note": "府中市体育協会の加盟団体一覧の1行(ページ更新日 2024年3月1日)。連絡先は本文になし"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.fuchu.tokyo.jp/event/suport/calendar/list_calendar.html",

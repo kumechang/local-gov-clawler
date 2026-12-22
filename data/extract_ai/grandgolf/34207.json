@@ -57,6 +57,34 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "附属設備の貸出品(グラウンドゴルフセット)に名前があるだけ"
+    },
+    {
+      "pdf_url": "https://fukuyama.payhub.jp/?type%5B%5D=1&type%5B%5D=5&type%5B%5D=2&type%5B%5D=3&free_word=%E7%AC%AC3%E6%9C%9F&condition_type=2&venue%5B%5D=%E6%96%B0%E5%B8%82%E3%82%B9%E3%83%9D%E3%83%BC%E3%83%84%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC&limit=30",
+      "title": "教室一覧 | 福山市スポーツ協会 教室・大会一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://fukuyama.payhub.jp/",
+      "title": "教室一覧 | 福山市スポーツ協会 教室・大会一覧",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/310312.html",
+      "title": "第75回ふくやまスポーツ祭 各種目結果 - 福山市ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/400127.html",
+      "title": "第78回ふくやまスポーツ祭 各競技の対戦表/結果/開催状況について - 福山市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -152,6 +180,17 @@
       "gg_evidence": "日頃より沼隈グラウンド・ゴルフ場をご利用いただき誠にありがとうございます。",
       "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/408865.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "福山グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "福山市スポーツ協会 教室・大会一覧の会場リストに記載(同内容が別URLにもある)",
+      "gg_evidence": "福山グラウンド・ゴルフ場",
+      "pdf_url": "https://fukuyama.payhub.jp/",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -196,6 +235,26 @@
       "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/415922.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "第78回ふくやまスポーツ祭 グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "公益財団法人福山市スポーツ協会 スポーツ推進課",
+      "contact_phone": "084-927-9912",
+      "evidence": "グラウンド・ゴルフ大会\n申込書",
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/400127.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -203,6 +262,10 @@
     {
       "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/5944.html",
       "note": "3つのグラウンド・ゴルフ場は施設一覧の項目名のみ。所在地・料金・時間は本文にない"
+    },
+    {
+      "pdf_url": "https://www.city.fukuyama.hiroshima.jp/site/sports/400127.html",
+      "note": "グラウンド・ゴルフ大会の開催日・会場が本文に書かれていない(他競技の日付のみ)"
     }
   ]
 }

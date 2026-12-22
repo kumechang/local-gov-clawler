@@ -15,6 +15,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://city-komatsushima.sports-town.jp/event",
+      "title": "小松島市のランニング、陸上競技、トレイル・・・のコース一覧 | スポーツタウンこまつしま イベント一覧",
+      "relevant": false,
+      "skip_reason": "競技名の一覧(検索条件)にグラウンドゴルフが並ぶだけで、具体的な施設・イベント・団体の記述がない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

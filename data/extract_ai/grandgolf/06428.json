@@ -8,6 +8,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://wakucome.com/",
+      "title": "一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ | 庄内町体育館は子どもから大人、障がいの有無を問わず、誰もがスポーツや文化活動を通じて健康づくり、福祉、子育て支援、地域交流に参加できる施設です",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.shonai.lg.jp/sportskouen/shisetsu/park.html",
+      "title": "八幡スポーツ公園:庄内町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shonai.lg.jp/sportskouen/shisetsu/ichiran.html",
+      "title": "町内体育施設一覧:庄内町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.shonai.lg.jp/kurashi/shisetsu/undou/siteikannritaiikukann.html",
+      "title": "社会体育施設指定管理者の指定について:庄内町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.shonai.lg.jp/kurashi/shisetsu/kanko/tateyamapark.html",
+      "title": "楯山公園周辺情報:庄内町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.wagounosato.jp/kouen",
+      "title": "前田野目農村運動公園 令和8年4月11日オープンします | 和合の里を創る会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -22,9 +64,65 @@
       "pdf_url": "https://www.town.shonai.lg.jp/kurashi/shisetsu/undou/siteikannritaiikukann.files/210302_kome_sitei.pdf",
       "confidence": "high",
       "note": "指定管理の経過の資料"
+    },
+    {
+      "facility_name": "グラウンドゴルフ笠山コース・楯山コース",
+      "address": "庄内町狩川字笠山356番地",
+      "phone": "",
+      "inquiry_dept": "体育センター",
+      "inquiry_phone": "0234-25-5369",
+      "usage_note": "利用できる時間:午前5時から午後7時30分まで。利用申し込み(平日午前8時30分から午後5時15分まで):体育センター",
+      "gg_evidence": "グラウンドゴルフ笠山コース・楯山コース\n所在地:庄内町狩川字笠山356番地",
+      "pdf_url": "https://www.town.shonai.lg.jp/kurashi/shisetsu/kanko/tateyamapark.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "前田野目農村運動公園グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "和合の里を創る会事務局",
+      "inquiry_phone": "0234-44-2162",
+      "usage_note": "2026年4月11日(土)オープン。占用使用料(1コース1時間当たり) 町民600円、町民以外900円。申込方法:利用団体名、予約者氏名、連絡先、利用日時、占用コース等をお知らせください。",
+      "gg_evidence": "・前田野目農村運動公園グラウンドゴルフ場占用利用許可申請書(PDF)",
+      "pdf_url": "https://www.wagounosato.jp/kouen",
+      "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ(コメっちわくわくクラブ教室)",
+      "event_kind": "教室",
+      "date_text": "第1・3・5木曜日(月2~3回)10:00~11:00",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "ほたるドーム他",
+      "organizer": "一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ",
+      "target": "大人",
+      "fee": "500円/月・300円/回",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "4グラウンドゴルフ\n専用用具を使って、ゴルフのようにボールをクラブで打ちホールポストに入れるまでの打数を競います。",
+      "pdf_url": "https://wakucome.com/",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://wakucome.com/",
+      "note": "本文は途中(「導が受けられ…」)から始まる抜粋で、主催クラブ名はページの題名から。対象の「大人」は項目の直前に並ぶ区分表示。毎週の定例活動で年・具体日付は本文にない"
+    },
+    {
+      "pdf_url": "https://www.town.shonai.lg.jp/kurashi/shisetsu/kanko/tateyamapark.html",
+      "note": "「グラウンドゴルフ笠山コース・楯山コース」と、一覧ページの「庄内町笠山グラウンドゴルフ場」は所在地(狩川字笠山356番地)が同じ。同一施設の可能性があるが、本文には同一と明記されていないため2行のままにした。"
+    },
+    {
+      "pdf_url": "https://www.town.shonai.lg.jp/kurashi/shisetsu/undou/siteikannritaiikukann.html",
+      "note": "指定管理の対象施設として「庄内町笠山グラウンドゴルフ場」が並ぶだけ。一覧ページと同じ施設のため新しい行にしなかった。"
+    }
+  ]
 }

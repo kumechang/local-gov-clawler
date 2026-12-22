@@ -29,6 +29,62 @@
       "relevant": false,
       "skip_reason": "2021年10月の結果報告(過去)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=01053&wcid=j00003",
+      "title": "第33回有川地区球技大会 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 2014年(平成26年)の結果報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=05791&wcid=j00003",
+      "title": "第41回有川地区球技大会が行われました | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 2022年(令和4年)の結果報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=02284&wcid=j00003",
+      "title": "第35回有川地区球技大会が開催されました。 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 2016年(平成28年)の結果報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=06331&wcid=j00003",
+      "title": "第42回有川地区球技大会が開催されました。 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 2023年(令和5年)の結果報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=06928&wcid=j00003",
+      "title": "第43回 有川地区球技大会が開催されました | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 2024年(令和6年)の結果報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=02882&wcid=j00003",
+      "title": "第36回有川地区球技大会が行われました。 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 2017年(平成29年)の結果報告",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture.php?wcid=j00001x1",
+      "title": "イベント情報 | 観光 | 観光・文化 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 一覧中の「第14回町長杯グラウンド・ゴルフ大会」は令和3年(2021年)で2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://official.shinkamigoto.net/goto_culture_full.php?eid=00402&wcid=j00003",
+      "title": "第9回新上五島町民スポーツ祭り及び第9回町内こども相撲大会 | 新上五島町公式サイト | 長崎県 五島列島 しんかみごとうちょう",
+      "relevant": false,
+      "skip_reason": "2024年以前: 2013年(平成25年)の結果報告",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

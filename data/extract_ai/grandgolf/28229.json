@@ -1,0 +1,109 @@
+{
+  "municipality_code": "28229",
+  "municipality_name": "たつの市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/supotsu/1/tatsunotaiikukan/5637.html",
+      "title": "龍野体育館(中川原グラウンド・テニスコート等)/たつの市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/supotsu/1/mitsutaiikukan/5455.html",
+      "title": "教育事業部 御津体育館/たつの市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/soshiki/1040/gyomu/1/1/sportsshikokamitsutaiikukan/2672.html",
+      "title": "教育事業部 御津体育館/たつの市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/shizen-koen/8/5244.html",
+      "title": "龍野公園:グラウンド/たつの市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/soshiki/1026/gyomu/2/1/2450.html",
+      "title": "祇園公園/たつの市ホームページ",
+      "relevant": false,
+      "skip_reason": "禁止事項の例外として『グラウンドゴルフを除く』とあるのみで、GGができる施設とは書かれていない",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/shizen-koen/8/4943.html",
+      "title": "龍野公園/たつの市ホームページ",
+      "relevant": false,
+      "skip_reason": "禁止事項の例外として『グラウンドゴルフを除く』とあるのみで、GGができる施設とは書かれていない",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "龍野体育館(中川原グラウンド・テニスコート等)",
+      "address": "",
+      "phone": "0791-63-2261",
+      "inquiry_dept": "たつの市教育委員会スポーツ振興課",
+      "inquiry_phone": "0791-63-2261",
+      "usage_note": "使用申込みは毎月1日から翌月末日までの分を受付。電話での予約はできない。中川原グラウンド(夜間照明有)の使用料なし、夜間照明使用料は1時間あたり3,000円",
+      "gg_evidence": "早朝から夜間まで、野球・ソフトボール・サッカー・テニス・グラウンドゴルフ等各種スポーツにご利用ください。",
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/supotsu/1/tatsunotaiikukan/5637.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "龍野公園グラウンド",
+      "address": "",
+      "phone": "0791-64-3164",
+      "inquiry_dept": "都市計画課 都市整備係",
+      "inquiry_phone": "0791-64-3164",
+      "usage_note": "グラウンドを独占して使用する場合は事前にたつの市都市計画課へ許可申請が必要",
+      "gg_evidence": "野球・サッカー等の球技(グラウンドゴルフを除く)での使用は禁止です。",
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/shizen-koen/8/5244.html",
+      "confidence": "low"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ソフトテニス大会、グラウンドゴルフ大会、ペタンク大会",
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/supotsu/1/mitsutaiikukan/5455.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/supotsu/1/tatsunotaiikukan/5637.html",
+      "note": "『グラウンドゴルフ等各種スポーツにご利用ください』は施設群全体の説明で、詳細一覧のどの施設でできるかは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/supotsu/1/mitsutaiikukan/5455.html",
+      "note": "『主な年間行事』の一覧に『グラウンドゴルフ大会』とあるのみで、日付・会場は書かれていない(同内容の別URL 2672.html も記録)"
+    },
+    {
+      "pdf_url": "https://www.city.tatsuno.lg.jp/kanko-bunka-sports/shizen-koen/8/5244.html",
+      "note": "龍野公園グラウンドは禁止事項の例外としてグラウンドゴルフが書かれているのみ。GGができる場所かは確定できない(confidence low)"
+    }
+  ]
+}

@@ -8,10 +8,38 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/e028/sports/sports/jigyoshokai/kyoushitsu/koza/index.html",
+      "title": "地域スポーツ講座 江戸川区ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "小松川地区 地域スポーツ講座「ボッチャ」",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "江戸川区",
+      "target": "初心者・未経験者",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "江戸川区文化共育部スポーツ振興課スポーツ係",
+      "contact_phone": "03-5662-1636",
+      "evidence": "主な内容 | ドッヂビー ・ グラウンドゴルフ ・ ネオホッケー ・ボッチャなど",
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/e028/sports/sports/jigyoshokai/kyoushitsu/koza/index.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [
     {
       "org_name": "鹿骨1丁目リバーズ",
@@ -26,5 +54,10 @@
       "note": "年会費7,000円。江戸川区グラウンドゴルフ協会加盟団体。江戸川大会(春・夏・秋)3回。申込・問合せは個人名のため省略"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.edogawa.tokyo.jp/e028/sports/sports/jigyoshokai/kyoushitsu/koza/index.html",
+      "note": "開催日・会場が本文にない。見出しは「ボッチャ」で、グラウンドゴルフが実際に行われる回かは確定できない"
+    }
+  ]
 }

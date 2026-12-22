@@ -1,0 +1,52 @@
+{
+  "municipality_code": "35343",
+  "municipality_name": "田布施町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.tabuse.lg.jp/soshiki/25/2211.html",
+      "title": "田布施体育協会 - 田布施町役場(スポーツセンター)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.tabuse.lg.jp/soshiki/7/8273.html",
+      "title": "たぶせ敬老イベントのご案内 - 田布施町役場(健康保険課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(田布施体育協会の加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://www.town.tabuse.lg.jp/soshiki/25/2211.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "田布施グラウンドゴルフ長寿の会",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "11月18日 | TAIKOスポーツセンター | 田布施グラウンドゴルフ長寿の会",
+      "pdf_url": "https://www.town.tabuse.lg.jp/soshiki/7/8273.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.tabuse.lg.jp/soshiki/7/8273.html",
+      "note": "11月18日のTAIKOスポーツセンターの敬老イベントは実施団体が田布施グラウンドゴルフ長寿の会だが、イベントの内容(グラウンドゴルフを行うか)は本文に書かれていないため、イベント行にはしない。"
+    }
+  ]
+}

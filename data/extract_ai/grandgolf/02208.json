@@ -43,6 +43,48 @@
       "relevant": false,
       "doc_kind": "年間予定",
       "skip_reason": "令和5年度(2023年度)の過去資料(GG大会2件: 第7回青森県グラウンド・ゴルフ交歓むつ大会=しもきた克雪ドーム、第5回むつ市長杯グラウンド・ゴルフ交歓大会=大畑あさひな丘陸上競技場)"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/event/2023-0911-1157-43.html",
+      "title": "(令和5年度)むつ市民体育大会|観光・文化・スポーツ|むつ市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/kashidashi/sports_kashidashi.html",
+      "title": "レクリエーション備品の貸出について|観光・文化・スポーツ|むつ市",
+      "relevant": false,
+      "skip_reason": "用具の貸出のみ(施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/kashidashi/recreation_bihin_kashidashi.html",
+      "title": "レクリエーション備品の貸出について|観光・文化・スポーツ|むつ市",
+      "relevant": false,
+      "skip_reason": "用具の貸出のみ(施設・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/event/aomorikentaiikukourousya.html",
+      "title": "青森県体育功労者等表彰|観光・文化・スポーツ|むつ市",
+      "relevant": false,
+      "skip_reason": "表彰の受賞者一覧のみ(令和6年度以前)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.mutsu.lg.jp/bunka/sports/shidousha/sports_shidousha.html",
+      "title": "むつ市スポーツ指導者バンク|観光・文化・スポーツ|むつ市",
+      "relevant": false,
+      "skip_reason": "指導者登録の競技名の一言のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://mutsu-taikyo.jp",
+      "title": "トップページ - むつ市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

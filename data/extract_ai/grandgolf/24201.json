@@ -15,9 +15,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004418.html",
+      "title": "津市スポーツ協会|津市公式ウェブサイト-Official Website of Tsu City",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.info.city.tsu.mie.jp/shisetsu/community/1004951/1002266.html",
+      "title": "雲出市民センター|津市公式ウェブサイト-Official Website of Tsu City",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "雲出市民センター 運動広場",
+      "address": "津市雲出本郷町1389番地",
+      "phone": "本館059-235-0390、別館059-235-1973",
+      "inquiry_dept": "市民部 市民交流課 管理担当",
+      "inquiry_phone": "059-229-3252",
+      "usage_note": "別館の運動広場。休館日 月曜日、12月29日から1月3日まで。使用申し込みは1カ月前から当日までに事務室で所定の手続き。",
+      "gg_evidence": "運動広場 | テニス、グラウンド・ゴルフ等",
+      "pdf_url": "https://www.info.city.tsu.mie.jp/shisetsu/community/1004951/1002266.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンドゴルフ津市民スポーツ教室",
@@ -85,6 +111,18 @@
       "evidence": "バレーボール、バドミントン、ユニカール、グラウンドゴルフ、ペタンク、シャフルボード など",
       "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004421.html",
       "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンドゴルフ(津市スポーツ協会加盟の競技団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "津市スポーツ協会事務局",
+      "contact_phone": "059-273-5522",
+      "note": "津市スポーツ協会に加盟する42種目の競技団体の一覧に掲載。個別の団体名・活動場所は記載なし",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.info.city.tsu.mie.jp/kankou_bunka_sports/sports_shinkou/1004414/1004418.html",
+      "confidence": "low"
     }
   ],
   "unsure": [

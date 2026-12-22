@@ -22,6 +22,20 @@
       "relevant": false,
       "skip_reason": "中郷スポーツ協会・老人会の行事一覧にGG大会の名が出るだけで、日時・会場が無い",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/4134.html",
+      "title": "粟野スポーツフェスタ2024を開催しました",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/1099.html",
+      "title": "敦賀市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -38,7 +52,19 @@
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0770-22-8155",
+      "evidence": "・グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.tsuruga.lg.jp/page/1099.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.tsuruga.lg.jp/page/1543.html",

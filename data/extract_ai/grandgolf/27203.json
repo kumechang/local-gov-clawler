@@ -8,10 +8,118 @@
       "relevant": false,
       "skip_reason": "「現在、お知らせはありません」。体育施設ページへの案内のみで大会・施設の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/hiroba.html",
+      "title": "ニノ切少年球技場(旧青少年運動広場) 豊中市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/yakyuuzyou.html",
+      "title": "マリンフード豊中少年野球場(ふれあい緑地少年野球場) 豊中市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/play_sports/event/index.html",
+      "title": "大会・イベント・講習会など 豊中市",
+      "relevant": false,
+      "skip_reason": "グラウンド・ゴルフは「現在、お知らせはありません」の一覧項目のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/sports_topics/demaesports.html",
+      "title": "軽スポーツ教室の参加者を募集 豊中市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/kouminbunkangyoji.html",
+      "title": "公民分館や地域自治組織の行事(まつり・体育祭・文化祭など) 豊中市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "ニノ切少年球技場(旧青少年運動広場)",
+      "address": "〒560-0003 東豊中町5丁目2154番他",
+      "phone": "",
+      "inquiry_dept": "マリンフード豊中テニスコート(ふれあい緑地テニスコート)",
+      "inquiry_phone": "06-4866-1717",
+      "usage_note": "開場時間 9月から4月は午前9時から午後5時、5月から8月は午前9時から午後7時。料金 無料(1区分2時間)。運動広場6000平方メートル。利用はマリンフード豊中テニスコート窓口またはオーパス・スポーツ施設情報システムで申込み",
+      "gg_evidence": "高齢者団体のゲートボール、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/hiroba.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "マリンフード豊中少年野球場(ふれあい緑地少年野球場)",
+      "address": "〒561-0857 服部寿町4丁目272番1",
+      "phone": "",
+      "inquiry_dept": "マリンフード豊中テニスコート(ふれあい緑地テニスコート)",
+      "inquiry_phone": "06-4866-1717",
+      "usage_note": "利用種目は少年野球(軟式・硬式)で、空き区分のみグラウンドゴルフ等も利用可。グラウンド使用料金 平日・土曜 1区分 2時間3,000円、日曜・祝日 1区分 2時間3,600円。高齢者(65歳以上)の団体は半額。市外者団体は2倍。開場時間 9月~4月は午前9時~午後5時、5月~8月は午前9時~午後7時",
+      "gg_evidence": "※ただし空き区分は女性ソフトボール、グラウンドゴルフ等の利用も可能です。",
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/sports/yakyuuzyou.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "軽スポーツ教室(北緑丘小学校グラウンド)グラウンドゴルフ",
+      "event_kind": "教室",
+      "date_text": "(前期)4月から7月までの第3日曜日 (後期)9月から3月までの第3日曜日 午前9時から午前11時",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "北緑丘小学校グラウンド",
+      "organizer": "豊中市スポーツ振興課(指導者: スポーツ推進委員)",
+      "target": "市内在住・在勤・在学の人",
+      "fee": "",
+      "entry": "実施日当日、会場にて受付",
+      "deadline": "",
+      "contact_dept": "都市活力部 スポーツ振興課",
+      "contact_phone": "06-6858-2751",
+      "evidence": "午前9時から午前11時\n内容\nグラウンドゴルフ",
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/sports_topics/demaesports.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "文化祭(東丘公民分館)のグランドゴルフ",
+      "event_kind": "その他",
+      "date_text": "11月7日(土曜)14時から17時、8日(日曜)10時から15時 ※8日のグランドゴルフは雨天中止",
+      "date_start": "2026-11-08",
+      "date_end": "2026-11-08",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "東丘公民分館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "※雨天決行、ただし、8日のグランドゴルフは雨天中止",
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/kouminbunkangyoji.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/shisetsu/koumin_library/kouminbunkangyoji.html",
+      "note": "東丘公民分館の文化祭の会場は『わかば学園東丘小学校 体育館』だが、グラウンドゴルフをどこで行うかは本文に書かれていないため venue は空。年は記載が無く、同ページの『2026』と11月8日=日曜の曜日から2026年と判断。本文は抜粋(途中で切れている)。"
+    },
+    {
+      "pdf_url": "https://www.city.toyonaka.osaka.jp/jinken_gakushu/sports/sports_topics/demaesports.html",
+      "note": "北緑丘小学校グラウンドの項に『内容 グラウンドゴルフ』とある(次の会場の項の前までが同じ項)。具体的な開催日の一覧は本文に無く、『令和8年度軽スポーツ教室チラシ(PDF)』を参照とある。"
+    }
+  ]
 }

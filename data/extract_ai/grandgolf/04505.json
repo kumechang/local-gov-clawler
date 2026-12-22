@@ -8,10 +8,38 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://misato-sf.com/",
+      "title": "美里町スポーツ施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第14回美里町長杯行政区対抗グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026.09.14",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第14回美里町長杯行政区対抗グラウンドゴルフ大会開催について",
+      "pdf_url": "https://misato-sf.com/",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "松ヶ崎グラウンドゴルフ会",
@@ -50,5 +78,10 @@
       "note": "活動日は表の崩れで確定できない"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://misato-sf.com/",
+      "note": "大会の見出しの前の2026.09.14は記事の掲載日で、大会の開催日は本文に書かれていないため date_start は空。"
+    }
+  ]
 }

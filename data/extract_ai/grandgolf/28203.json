@@ -8,6 +8,76 @@
       "relevant": false,
       "skip_reason": "公園利用のQ&A(場所・日時なし、特定の公園・専用コースの記載なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/kouen01.html",
+      "title": "公園利用についてのルールを知りたい/明石市",
+      "relevant": false,
+      "skip_reason": "質問一覧の見出しにグラウンドゴルフの語があるだけで、回答の本文が無い",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q3.html",
+      "title": "公園の中で自転車に乗っていいですか/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "自転車の回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q03.html",
+      "title": "公園の木の枝を切ってほしいのですが/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "木の剪定の回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q02.html",
+      "title": "公園の清掃、草刈をしてほしいのですが/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "清掃・草刈の回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/kouen02.html",
+      "title": "公園の維持管理について知りたい/明石市",
+      "relevant": false,
+      "skip_reason": "維持管理の質問一覧のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q9.html",
+      "title": "公園でスラックラインをしていいですか/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "スラックラインの回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q4.html",
+      "title": "公園で犬を散歩させていいですか /明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "犬の散歩の回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q8.html",
+      "title": "公園で無人航空機(ドローン)を使用していいですか/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "ドローンの回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/h30q5.html",
+      "title": "公園で花火をしていいですか/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "花火の回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.akashi.lg.jp/tosei/kouen_ka/machizukuri/koen/shinokoen/yokutazunerarerushitumon.html",
+      "title": "公園で野球・ソフトボールやサッカーの練習をしていいですか/明石市 よく尋ねられる質問Q&A",
+      "relevant": false,
+      "skip_reason": "野球・サッカー練習の回答のみ。グラウンドゴルフの語は質問一覧の見出しだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

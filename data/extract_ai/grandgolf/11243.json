@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,190,143,774,html",
+      "title": "吉川市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,118418,143,771,html",
+      "title": "GO!スポーツ(イベント開催情報)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -126,9 +140,101 @@
       "evidence": "シルバー人材センター グラウンドゴルフ大会 ~11月18日 シルバー人材センター 048-982-7720",
       "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261117-165930.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "GO!スポーツ",
+      "event_kind": "体験会",
+      "date_text": "令和8年9月5日(土曜日) 北谷小学校 / 時間は午前9時から午前11時まで(受付は午前8時45分から)",
+      "date_start": "2026-09-05",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "北谷小学校",
+      "organizer": "",
+      "target": "市内在住、在勤、在学の方",
+      "fee": "無料",
+      "entry": "総合体育館窓口に申請、電子申請、またはファクス(申込用紙)",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課 スポーツ推進係",
+      "contact_phone": "048-982-6800",
+      "evidence": "グラウンドゴルフ、ストラックアウト、卓球、卓球バレー、ボッチャ、ノルディックウォーキング、バドミントンの7種目を種目を体験できます。",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,118418,143,771,html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "GO!スポーツ",
+      "event_kind": "体験会",
+      "date_text": "令和8年11月21日(土曜日) 北谷小学校 / 時間は午前9時から午前11時まで(受付は午前8時45分から)",
+      "date_start": "2026-11-21",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "北谷小学校",
+      "organizer": "",
+      "target": "市内在住、在勤、在学の方",
+      "fee": "無料",
+      "entry": "総合体育館窓口に申請、電子申請、またはファクス(申込用紙)",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課 スポーツ推進係",
+      "contact_phone": "048-982-6800",
+      "evidence": "グラウンドゴルフ、ストラックアウト、卓球、卓球バレー、ボッチャ、ノルディックウォーキング、バドミントンの7種目を種目を体験できます。",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,118418,143,771,html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "GO!スポーツ",
+      "event_kind": "体験会",
+      "date_text": "令和8年12月12日(土曜日) 吉川市総合体育館 / 時間は午前9時から午前11時まで(受付は午前8時45分から)",
+      "date_start": "2026-12-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "吉川市総合体育館",
+      "organizer": "",
+      "target": "市内在住、在勤、在学の方",
+      "fee": "無料",
+      "entry": "総合体育館窓口に申請、電子申請、またはファクス(申込用紙)",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課 スポーツ推進係",
+      "contact_phone": "048-982-6800",
+      "evidence": "グラウンドゴルフ、ストラックアウト、卓球、卓球バレー、ボッチャ、ノルディックウォーキング、バドミントンの7種目を種目を体験できます。",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,118418,143,771,html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "GO!スポーツ",
+      "event_kind": "体験会",
+      "date_text": "令和8年1月16日(土曜日) 吉川市総合体育館 / 時間は午前9時から午前11時まで(受付は午前8時45分から)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "吉川市総合体育館",
+      "organizer": "",
+      "target": "市内在住、在勤、在学の方",
+      "fee": "無料",
+      "entry": "総合体育館窓口に申請、電子申請、またはファクス(申込用紙)",
+      "deadline": "",
+      "contact_dept": "スポーツ推進課 スポーツ推進係",
+      "contact_phone": "048-982-6800",
+      "evidence": "グラウンドゴルフ、ストラックアウト、卓球、卓球バレー、ボッチャ、ノルディックウォーキング、バドミントンの7種目を種目を体験できます。",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,118418,143,771,html",
+      "confidence": "low"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "吉川市グラウンドゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ推進課 スポーツ推進係",
+      "contact_phone": "048-982-6800",
+      "evidence": "グラウンドゴルフ連盟",
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,190,143,774,html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,120614,c,html/120614/20261102-114024.pdf",
@@ -137,6 +243,10 @@
     {
       "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,951,c,html/951/20261201-103233.pdf",
       "note": "北谷小学校 校庭 利用予定表(令和9年1〜4月)に「グラウンド・ゴルフ教室」の語が並ぶが、表が崩れていて日付・時間帯との対応が確定できない。教室の主催・対象も不明のため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.yoshikawa.saitama.jp/index.cfm/26,118418,143,771,html",
+      "note": "4件目の日程は『令和8年1月16日(土曜日)』と書かれているが、2026-01-16は金曜日で、前後の日程(令和8年12月12日)より前になるため年が確定できない。date_startは空。また各日程でグラウンドゴルフが実施されるか(7種目のうち)は本文から確定できない。"
     }
   ]
 }

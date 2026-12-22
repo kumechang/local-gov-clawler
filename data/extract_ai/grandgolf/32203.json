@@ -22,6 +22,62 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "平成30年度の事業実績。過去資料で施設数の言及のみ"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1343095177141/index.html",
+      "title": "田儀農村広場 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1342164157894/index.html",
+      "title": "シーサイド運動公園 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1611797362784/index.html",
+      "title": "多伎多目的運動場 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1477396200404/index.html",
+      "title": "稗原運動広場 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1610599724522/index.html",
+      "title": "大社健康スポーツ公園 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1405995615725/index.html",
+      "title": "上塩冶スポーツセンター | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1115027917001/index.html",
+      "title": "スポーツ施設一覧 | 出雲市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://sports21.jp/pages/125/",
+      "title": "多目的運動場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -35,6 +91,127 @@
       "gg_evidence": "グラウンドゴルフ場は、日本グラウンドゴルフ協会の認定コースとなっています。",
       "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1607076886764/index.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "田儀農村広場",
+      "address": "出雲市多伎町口田儀728-1",
+      "phone": "",
+      "inquiry_dept": "農林水産部 農業振興課",
+      "inquiry_phone": "0853-21-6582",
+      "usage_note": "使用料は無料。貸切で使用する場合は事前に利用申請が必要。空き状況は多伎行政センター(86-3111)に平日8:30~17:15に確認。多目的広場 5,740平方メートル",
+      "gg_evidence": "グランドゴルフ、各種軽スポーツ",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1343095177141/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "シーサイド運動公園",
+      "address": "出雲市多伎町小田500-12 外",
+      "phone": "",
+      "inquiry_dept": "市民文化部 文化スポーツ課",
+      "inquiry_phone": "0853-21-6514",
+      "usage_note": "使用料は無料。貸切で使用する場合は事前に利用申請が必要。一般利用の申込受付は使用日の属する月の前月から。大会利用の申込受付は開催日が属する月の1年前から。多目的広場 8,250m2。禁煙。受付窓口 平日・日中は「スポーツクラブ多伎」、平日・夜間と土日・終日は「多伎行政センター・宿直窓口」(0853-86-3111)",
+      "gg_evidence": "グランドゴルフ、各種軽スポーツ",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1342164157894/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "多伎多目的運動場",
+      "address": "出雲市多伎町久村1643番地2外",
+      "phone": "",
+      "inquiry_dept": "市民文化部 文化スポーツ課",
+      "inquiry_phone": "0853-21-6347",
+      "usage_note": "運動広場(9,625m2)。利用時間 9:00~22:00(ナイター照明は設置されていません)。使用料は無料。受付窓口 平日・日中は【スポーツクラブ多伎】、土日祝日・終日は【多伎行政センター宿直窓口】(0853-86-3111)で当日予約のみ",
+      "gg_evidence": "現在、グラウンドゴルフや野球の練習会場として利用されています。",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1611797362784/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "稗原運動広場",
+      "address": "出雲市稗原町4446-13",
+      "phone": "",
+      "inquiry_dept": "市民文化部 文化スポーツ課(予約連絡先:稗原コミュニティセンター)",
+      "inquiry_phone": "0853-21-6347(予約連絡先:0853-48-0001)",
+      "usage_note": "運動広場(12,100m2)。利用時間 9:00~22:00。使用料(1時間あたり) 一般1,220円、中学生以下810円、照明使用料4,580円。夜間照明あり。予約受付 使用日の前月1日~使用日当日、8:30~17:15(月曜日~金曜日・祝日除く)。ページの更新日は2019年10月1日",
+      "gg_evidence": "運動広場は、野球やゲートボール・グラウンドゴルフ等ができる広さがあり、夜間照明も設置されています。",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1477396200404/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大社健康スポーツ公園(多目的グラウンド)",
+      "address": "出雲市大社町杵築南1051-1",
+      "phone": "",
+      "inquiry_dept": "市民文化部 文化スポーツ課(予約連絡先:大社健康スポーツ公園)",
+      "inquiry_phone": "0853-21-6347(予約連絡先:0853-53-6011)",
+      "usage_note": "多目的グラウンド(6,035m2)。利用時間 9:00~22:00。使用料は無料。予約受付 一般使用は使用日の前月1日~使用日まで、大会等は使用日の月の初日の1年前~使用日まで。受付時間 9:00~21:00",
+      "gg_evidence": "☆野球、グラウンドゴルフ、ゲートボール、ペタンクの競技が可能",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1610599724522/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上塩冶スポーツセンター(運動広場)",
+      "address": "出雲市上塩冶町2055-2",
+      "phone": "",
+      "inquiry_dept": "市民文化部 文化スポーツ課(予約連絡先:上塩冶スポーツセンター)",
+      "inquiry_phone": "0853-21-6347(予約連絡先:0853-24-7744)",
+      "usage_note": "運動広場(850m2)。利用時間 9:00~22:00(運動広場は日没まで)。予約受付 使用日の前月1日~使用日当日まで(電話での予約可)、9:00~22:00",
+      "gg_evidence": "ゲートボール、グラウンドゴルフ、ペタンク等",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1405995615725/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "南部ふるさと広場",
+      "address": "野尻町1373-6",
+      "phone": "48-0001",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ニュースポーツ競技場一覧(グラウンドゴルフ・ターゲットバードゴルフなど)",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1115027917001/index.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "斐伊川河川敷公園",
+      "address": "武志町1566",
+      "phone": "21-0694",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ニュースポーツ競技場一覧(グラウンドゴルフ・ターゲットバードゴルフなど)",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1115027917001/index.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "真幸ヶ丘公園",
+      "address": "知井宮町1327-1",
+      "phone": "24-3230",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ニュースポーツ競技場一覧(グラウンドゴルフ・ターゲットバードゴルフなど)",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1115027917001/index.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "多伎ふれあい広場",
+      "address": "多伎町久村654",
+      "phone": "86-2600",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ニュースポーツ競技場一覧(グラウンドゴルフ・ターゲットバードゴルフなど)",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1115027917001/index.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "湖陵運動広場",
+      "address": "湖陵町三部1389-3",
+      "phone": "43-3434",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "ニュースポーツ競技場一覧(グラウンドゴルフ・ターゲットバードゴルフなど)",
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1115027917001/index.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -43,6 +220,18 @@
     {
       "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1763452399665/index.html",
       "note": "出雲総合体育館・平田スポーツ公園・大社健康スポーツ公園でGG用具(クラブ・ホール)を無料貸出。貸出施設でのGGプレー可否は本文に書かれていないため施設行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1115027917001/index.html",
+      "note": "スポーツ施設一覧はページ途中からの抜粋。『ニュースポーツ競技場一覧(グラウンドゴルフ・ターゲットバードゴルフなど)』の見出し下の表の施設のみを行にした。電話番号は市外局番なしの表記のまま。シーサイド運動公園は専用ページ側の行にまとめた"
+    },
+    {
+      "pdf_url": "https://sports21.jp/pages/125/",
+      "note": "多目的運動場の所在地は本文に明記がなく(関連マップの下にNPO法人の住所のみ)、空にした"
+    },
+    {
+      "pdf_url": "https://www.city.izumo.shimane.jp/www/contents/1405995615725/index.html",
+      "note": "使用料の表が崩れており、運動広場の料金が確定できないため空にした"
     }
   ]
 }

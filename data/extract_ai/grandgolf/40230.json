@@ -43,6 +43,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "ニュースポーツ貸出用具の一覧(用具名のみ。施設・日時なし)"
+    },
+    {
+      "pdf_url": "https://itoshimashisportspark.jp/facility/",
+      "title": "スポーツ施設 – 糸島市運動公園 人とまちを豊かにする運動施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -77,6 +84,17 @@
       "usage_note": "利用時間 8時から日没まで。屋外施設の休館日 12月29日から翌年1月3日まで",
       "gg_evidence": "福吉しおさい運動場 (糸島市二丈吉井4232番地20) | 8時から日没まで | 軟式野球・ソフトボール・サッカー グラウンドゴルフなど",
       "pdf_url": "https://www.city.itoshima.lg.jp/s032/020/010/20230206171156.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "糸島市運動公園 運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "土のグラウンド舗装、競技面 7,500m2(104m×72m)、外周に高さ5mの防球ネット",
+      "gg_evidence": "競技面 | 7,500m2(104m×72m) 少年サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://itoshimashisportspark.jp/facility/",
       "confidence": "high"
     }
   ],

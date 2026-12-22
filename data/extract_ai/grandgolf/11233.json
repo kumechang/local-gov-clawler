@@ -15,6 +15,20 @@
       "relevant": true,
       "doc_kind": "団体紹介",
       "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.kitamoto.lg.jp/kenko/iryo/3/18199.html",
+      "title": "北本市スポーツ協会/北本市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kitamoto.lg.jp/kenko/kenkoukyousitu/18223.html",
+      "title": "北本市スポーツ協会/北本市",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(代表は18199.html)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [

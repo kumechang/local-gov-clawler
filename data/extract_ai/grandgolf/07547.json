@@ -1,0 +1,29 @@
+{
+  "municipality_code": "07547",
+  "municipality_name": "浪江町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.namie.fukushima.jp/soshiki/35/44673.html",
+      "title": "【ソシオグリーンパーク請戸】パークゴルフをはじめ、スポーツやレクリエーションを楽しめます! - 浪江町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "浪江町復興海浜緑地(多目的広場) ソシオグリーンパーク請戸 ふれあい広場",
+      "address": "福島県双葉郡浪江町大字請戸字持平6-1",
+      "phone": "0240-25-8100",
+      "inquiry_dept": "生涯学習課 社会体育係",
+      "inquiry_phone": "0240-23-5041",
+      "usage_note": "開館時間 4月から9月 9時~17時、10月から3月 9時~16時。休館日 年末年始。使用日の1週間前までに申請書を提出。当月を含む3か月前から予約可。料金は施設使用料金一覧(PDF)",
+      "gg_evidence": "ふれあい広場 | 4,831 平方メートル グラウンドゴルフ 1コース",
+      "pdf_url": "https://www.town.namie.fukushima.jp/soshiki/35/44673.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

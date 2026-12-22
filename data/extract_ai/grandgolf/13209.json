@@ -15,6 +15,69 @@
       "relevant": false,
       "skip_reason": "計画(2013-2018年度の用具貸与事業の一言の言及のみ)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/tokiwa.html",
+      "title": "常盤公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/tsurumakouenundouhiroba.html",
+      "title": "鶴間公園運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/serigaya.html",
+      "title": "芹ヶ谷公園グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/chiikisportclub/chiiki-sportsclub.html",
+      "title": "地域スポーツクラブのご案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/narusekurakake.html",
+      "title": "成瀬鞍掛グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/ushiroda.html",
+      "title": "本町田後田グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/oyamakaminuma.html",
+      "title": "小山上沼グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/park/shisetu/serigaya/park02.html",
+      "title": "芹ヶ谷公園の基本情報(芹ヶ谷公園グラウンドと同じ施設)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.machida-taikyo.com/pages/20/",
+      "title": "大会・イベント予定|一般財団法人町田市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "競技種目メニューに名前があるだけで、グラウンドゴルフの大会・団体の記述がない",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -53,9 +116,103 @@
       "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/sportshiroba.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "常盤公園",
+      "address": "東京都町田市常盤町3553-1",
+      "phone": "042-792-1326",
+      "inquiry_dept": "忠生公園管理事務所",
+      "inquiry_phone": "042-792-1326",
+      "usage_note": "利用時間 平日午前8時から正午まで(2時間単位)、利用料金 無料、予約はまちだ施設案内予約システム、駐車場なし",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/tokiwa.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "鶴間公園運動広場",
+      "address": "町田市鶴間3-1-1",
+      "phone": "042-850-6630",
+      "inquiry_dept": "TSURUMAパークライフパートナーズ(鶴間公園指定管理者)",
+      "inquiry_phone": "042-850-6630",
+      "usage_note": "利用時間 午前9時から午後5時まで(2時間単位)、利用料金(2時間あたり) 市内(平日)無料・(土日祝)8000円、市外(平日)12000円・(土日祝)16000円",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/tsurumakouenundouhiroba.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "芹ヶ谷公園グラウンド",
+      "address": "東京都町田市高ケ坂1-1716-2",
+      "phone": "042-724-1654",
+      "inquiry_dept": "公園緑地課(利用ルール)・芹ヶ谷公園管理事務所(キャンセル)",
+      "inquiry_phone": "042-724-4399",
+      "usage_note": "利用時間 午前9時から午後5時まで(2時間単位)、閉鎖日 年末年始(12月29日から1月3日まで)、利用料金 1単位(2時間)1050円、予約はまちだ施設案内予約システム",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/serigaya.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "成瀬鞍掛グラウンド",
+      "address": "東京都町田市西成瀬1-7",
+      "phone": "042-720-0611",
+      "inquiry_dept": "サン町田旭体育館",
+      "inquiry_phone": "042-720-0611",
+      "usage_note": "利用時間 午前9時から午後5時まで(2時間単位)、閉鎖日 年末年始(12月29日から1月3日まで)、利用料金 1単位(2時間)2090円、大会利用はできません",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/narusekurakake.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "本町田後田グラウンド",
+      "address": "東京都町田市本町田2339-1",
+      "phone": "042-720-0611",
+      "inquiry_dept": "サン町田旭体育館",
+      "inquiry_phone": "042-720-0611",
+      "usage_note": "利用時間 午前9時から午後9時まで(2時間単位)、閉鎖日 年末年始(12月29日から1月3日まで)、施設利用料 2090円(1単位2時間)、夜間照明 1460円(1単位30分)",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/ushiroda.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "小山上沼グラウンド",
+      "address": "東京都町田市小山ヶ丘3-1-1",
+      "phone": "042-792-1326",
+      "inquiry_dept": "忠生公園管理事務所",
+      "inquiry_phone": "042-792-1326",
+      "usage_note": "平日午前9時から午後5時まで無料(午後5時から午後9時まで有料)、土日祝は午前9時から午後9時まで(2時間単位・有料)、施設利用料金 1050円(1単位2時間)、一般開放あり(予約不要・パットやゴルフクラブなどの道具の使用は禁止)",
+      "gg_evidence": "グラウンドゴルフ",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/sport/yakyujo/oyamakaminuma.html",
+      "confidence": "high"
     }
   ],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "一般社団法人町田スポーツ文化ネットワーク",
+      "org_kind": "クラブ",
+      "activity_place": "本町田、中町 図師、藤の台、木曽東、山崎町",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "042-794-9616",
+      "evidence": "サッカー/グラウンドゴルフ/バスケットボール/ターゲット・バードゴルフ",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/chiikisportclub/chiiki-sportsclub.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "おやまスポーツ・文化倶楽部",
+      "org_kind": "クラブ",
+      "activity_place": "小山",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "042-797-2095",
+      "evidence": "サッカー/ウォーキング/グラウンドゴルフ/スポーツ吹矢等",
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/chiikisportclub/chiiki-sportsclub.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.machida.tokyo.jp/bunka/sport/chiikisportclub/chiiki-sportsclub.html",
+      "note": "総合型の地域スポーツクラブで、グラウンドゴルフは活動種目の一つ。「主な活動場所」が複数の地名で区切りが確定できない(町田スポーツ文化ネットワークの活動場所は本文のまま)"
+    }
+  ]
 }

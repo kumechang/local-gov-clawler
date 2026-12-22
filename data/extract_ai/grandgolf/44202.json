@@ -29,6 +29,27 @@
       "relevant": false,
       "skip_reason": "同じ施設の過去年度(令和3年度)の調査票。令和6年度版と同内容",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/sisetu/supootu/02sports_02-03jissouji.html",
+      "title": "実相寺多目的グラウンド・実相寺中央公園管理棟|別府市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/kosodate/kouza_event_saakuru/hokubu_gyouji.html",
+      "title": "北部児童館 行事予定|別府市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/kosodate/kouza_event_saakuru/nanbu_gyouji.html",
+      "title": "南部地域交流センター・南部児童館 行事予定|別府市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
   "facilities": [
@@ -56,7 +77,57 @@
       "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "三世代交流グランドゴルフ",
+      "event_kind": "交流会",
+      "date_text": "9月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "子育て支援課 北部児童館",
+      "contact_phone": "0977-27-6050",
+      "evidence": "9月 三世代交流グランドゴルフ",
+      "pdf_url": "https://www.city.beppu.oita.jp/kosodate/kouza_event_saakuru/hokubu_gyouji.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "南町老人クラブ「南遊会」との交流(グラウンドゴルフ・行事への招待 等)",
+      "event_kind": "交流会",
+      "date_text": "通年行事",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "南部地域交流センター・南部児童館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "子育て支援課 南部地域交流センター・南部児童館",
+      "contact_phone": "0977-26-3355",
+      "evidence": "南町老人クラブ「南遊会」との交流(グラウンドゴルフ・行事への招待 等)",
+      "pdf_url": "https://www.city.beppu.oita.jp/kosodate/kouza_event_saakuru/nanbu_gyouji.html",
+      "confidence": "low"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/kosodate/kouza_event_saakuru/hokubu_gyouji.html",
+      "note": "「行事の様子」の月別一覧で、年・会場・主催が書かれていないため日付と場所は空にした"
+    },
+    {
+      "pdf_url": "https://www.city.beppu.oita.jp/kosodate/kouza_event_saakuru/nanbu_gyouji.html",
+      "note": "年間行事予定の「通年行事」の一項目で、日付・会場・グラウンドゴルフの実施頻度は書かれていない"
+    }
+  ]
 }
