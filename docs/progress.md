@@ -325,3 +325,7 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
+
+- [x] 12/18(金)の週次バッチの差分一覧(D-203、`docs/reports/weekly-compare-2026-12-18.md`、`data/summary/weekly_compare/2026-12-18/`)。8県(秋田・岡山・徳島・鳥取・長崎・熊本・山口・高知)は16ジョブが `actions/checkout` で失敗して一部の段階が12/12のまま=別扱い。アルティメットは初回で差分なし(12/25から)
+- [ ] 12/25の実行で確認: 8県の未更新分が埋まるか、取りこぼしの疑いの4自治体(遠野市・南魚沼市・皆野町・上勝町)が戻るか、新たに届かない4自治体(中頓別町・岩手町・仙北市・玉城町)が続くか、アルティメットの初めての差分(`scripts/weekly_compare.py` で出せる)
+- [ ] 今後: 週次の最後の差分(`weekly_diff.py`)に、失敗した県・段階の注記を足すか(ユーザーの判断待ち)
