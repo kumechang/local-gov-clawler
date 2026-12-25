@@ -1,0 +1,30 @@
+{
+ "municipality_code": "23202",
+ "municipality_name": "岡崎市",
+ "documents": [
+  {
+   "pdf_url": "https://www.ryuhoku-sf.jp/shisetsu/multipurpose.html",
+   "title": "多目的運動場| 岡崎市龍北総合運動場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "岡崎市龍北総合運動場 多目的運動場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "クレー舗装。主な実施競技: 少年サッカー・フットサル・グラウンドゴルフ・ゲートボール。利用時間 9:00〜18:00",
+   "gg_evidence": "クレー | サッカー(少年) フットサル グラウンドゴルフ ゲートボール | サッカー(68m×50m)1面 フットサル(40m×20m)2面",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.ryuhoku-sf.jp/shisetsu/multipurpose.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

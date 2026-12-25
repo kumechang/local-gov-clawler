@@ -1,0 +1,49 @@
+{
+ "municipality_code": "25213",
+ "municipality_name": "東近江市",
+ "documents": [
+  {
+   "pdf_url": "https://higashiomi-j.com/hibari/about/",
+   "title": "施設概要 | 東近江市地域振興事業団 ひばり公園",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://higashiomi-j.com/nunobiki/about/",
+   "title": "施設概要 | 東近江市地域振興事業団 布引陸上競技場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "ひばり公園 ひばりグラウンド",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "東近江市地域振興事業団",
+   "inquiry_phone": "",
+   "usage_note": "面積100,000m2・照明付の多目的グラウンド。軟式野球、サッカー、ソフトボール、ゲートボール、グラウンドゴルフ等に利用",
+   "gg_evidence": "格的野球場(硬式、軟式可)で、全国規模の大会や高校野球の会場として、また、対外試合や練習にもよく利用されています。 2 ひばりグラウンド(面積100,000m2、照明付) 多目的なグラウンドで軟式野球、サッカー、ソフトボール、ゲートボール、グラウンドゴルフ等に利用されています。 3 ひばりドーム(照明付) 砂入り人工芝の屋内テニスコート2面を備え、屋外コートを含めた6面利用の大",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://higashiomi-j.com/hibari/about/"
+  },
+  {
+   "facility_name": "布引陸上競技場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "東近江市地域振興事業団",
+   "inquiry_phone": "",
+   "usage_note": "陸上競技場はサッカー・ラグビー・アメリカンフットボール・グラウンドゴルフ等は貸切利用のみ(団体が競技会・事業等で使用する場合。一カ月前の予約・大会要項・打合せが必要)。グラウンドゴルフは許可証が必要",
+   "gg_evidence": "、大会打合せが必要です。 (2)投擲種目は日没後の利用は不可。個人利用の場合は砲丸・円盤・やり投げのみは利用可。 (3)グラウンドゴルフ・トレーニング室は許可証が必要です。トレーニング室は初回利用者説明会を受講していただかないと、ご利用はできません。 (4)トレーニング室は必ず室内用シューズを履いてご利用ください。1回2時間以上はご利用いただけません。 (5)園内でのキックボード・自転車",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://higashiomi-j.com/nunobiki/about/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

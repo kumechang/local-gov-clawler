@@ -1,0 +1,51 @@
+{
+ "municipality_code": "06428",
+ "municipality_name": "庄内町",
+ "documents": [
+  {
+   "pdf_url": "https://wakucome.com/guide/jikan.html",
+   "title": "各施設の利用期間、利用時間及び休館日 | 一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ 各施設の利用",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://wakucome.com/guide/kyotsu.html",
+   "title": "利用方法(共通)令和3年4月1日から一部変更 | 一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ",
+   "relevant": false,
+   "skip_reason": "k=113と同じ庄内町の施設(利用方法の共通ページ)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://wakucome.com/ichiran.html",
+   "title": "町内体育施設一覧 | 一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ",
+   "relevant": false,
+   "skip_reason": "町内体育施設一覧(k=113で住所を使った)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://wakucome.com/guide/usage-fee.html",
+   "title": "使用料 | 一般社団法人 庄内町総合型スポーツクラブ コメっちわくわくクラブ",
+   "relevant": false,
+   "skip_reason": "使用料のページ(k=113の料金の出典)",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "庄内町笠山グラウンドゴルフ場",
+   "address": "庄内町狩川字笠山356番地",
+   "phone": "0234-25-5369",
+   "inquiry_dept": "体育センター(指定管理者: コメっちわくわくクラブ)",
+   "inquiry_phone": "0234-25-5369",
+   "usage_note": "利用期間 4月から11月、午前5時〜午後7時30分。占用利用のみ有料(1コース当たり 町民600円・町民以外900円)",
+   "gg_evidence": "庄内町笠山グラウンドゴルフ場 | 4月から11月 | 午前5時から午後7時30分",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://wakucome.com/guide/jikan.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

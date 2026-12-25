@@ -1,0 +1,17 @@
+{
+ "municipality_code": "07201",
+ "municipality_name": "福島市",
+ "documents": [
+  {
+   "pdf_url": "https://www.sportspc.jp/?page_id=9",
+   "title": "福島市民スポーツ大会(旧:福島市民体育祭) – 福島市スポーツ振興公社",
+   "relevant": false,
+   "skip_reason": "市民スポーツ大会の一般的な参加資格の説明(GGの語は重複参加できる種目の列挙のみ)",
+   "doc_kind": "イベント"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

@@ -1,0 +1,30 @@
+{
+ "municipality_code": "40203",
+ "municipality_name": "久留米市",
+ "documents": [
+  {
+   "pdf_url": "https://sports-manabi.jp/kameiichiran/",
+   "title": "公益財団法人久留米市スポーツと学びの財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "その他"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "久留米市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "久留米市グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "久留米市スポーツと学びの財団の加盟団体一覧。代表者名・電話(個人の連絡先の可能性)は省略",
+   "pdf_url": "https://sports-manabi.jp/kameiichiran/"
+  }
+ ],
+ "unsure": []
+}

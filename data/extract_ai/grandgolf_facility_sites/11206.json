@@ -1,0 +1,30 @@
+{
+ "municipality_code": "11206",
+ "municipality_name": "行田市",
+ "documents": [
+  {
+   "pdf_url": "https://www.ikiiki-zaidan.or.jp/greenarena/facility/shimosudo/index.html",
+   "title": "下須戸運動場(行田市スポーツ施設) 行田市下須戸運動場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "行田市下須戸運動場",
+   "address": "行田市大字下須戸637および638番地",
+   "phone": "048-553-3377",
+   "inquiry_dept": "行田グリーンアリーナ窓口(総合体育館)",
+   "inquiry_phone": "048-553-3377",
+   "usage_note": "グラウンドゴルフ、ゲートボール等。利用時間 9:00〜日没(季節により変更)。第2・4月曜休。利用料金無料(申込手続きが必要)",
+   "gg_evidence": "行田市下須戸運動場(グラウンドゴルフ、ゲートボール等)",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.ikiiki-zaidan.or.jp/greenarena/facility/shimosudo/index.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

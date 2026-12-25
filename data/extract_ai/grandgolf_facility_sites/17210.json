@@ -1,0 +1,17 @@
+{
+ "municipality_code": "17210",
+ "municipality_name": "白山市",
+ "documents": [
+  {
+   "pdf_url": "https://city-hakusan.com/sports/wakamiya_park/wakamiya_park_arena/",
+   "title": "若宮公園スポーツ施設 - 体育館|PLAYはくさん 白山市地域振興公社 一般財団法人 白山市地域振興公社",
+   "relevant": false,
+   "skip_reason": "体育館のニュースポーツ貸出用具の一覧にGG用具が出るだけ(施設・イベントの行にならない)",
+   "doc_kind": "貸出用具"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

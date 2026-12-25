@@ -1,0 +1,51 @@
+{
+ "municipality_code": "23222",
+ "municipality_name": "東海市",
+ "documents": [
+  {
+   "pdf_url": "https://tokaishishisetsukanrikyokai.jp/park/activity04/",
+   "title": "荒尾スポーツ広場 | 東海市施設管理協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://tokaishishisetsukanrikyokai.jp/facility-fee/",
+   "title": "施設一覧・料金表 | 東海市施設管理協会",
+   "relevant": false,
+   "skip_reason": "施設一覧・料金表(荒尾グラウンド・ゴルフ場の名前が出るだけ。k=105で行にした)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://tokaishishisetsukanrikyokai.jp/activity04/",
+   "title": "荒尾スポーツ広場 | 東海市施設管理協会",
+   "relevant": false,
+   "skip_reason": "k=105と同じ荒尾スポーツ広場のページ(重複)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://tokaishishisetsukanrikyokai.jp/facility-fee/groundgolf/",
+   "title": "グラウンド・ゴルフ場 | 東海市施設管理協会",
+   "relevant": false,
+   "skip_reason": "k=105と同じ荒尾グラウンド・ゴルフ場の料金・利用案内(k=105で行にした)",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "荒尾スポーツ広場 グラウンドゴルフ場(荒尾グラウンド・ゴルフ場)",
+   "address": "愛知県東海市荒尾町大狭間23-1",
+   "phone": "052-603-4155",
+   "inquiry_dept": "東海市施設管理協会",
+   "inquiry_phone": "052-603-4155",
+   "usage_note": "2面(16ホール)。予約不要(管理事務所の受付台帳に記入)。対象は東海市・半田市・常滑市・大府市・知多市・阿久比町・東浦町・南知多町・美浜町・武豊町の在住・在勤・在学者。開場日 1/4〜12/28、通常7:00〜17:00。受付8:30〜17:00",
+   "gg_evidence": "グラウンドゴルフ場が2面(16ホール)あり、毎日多くの方々にご利用いただいています。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://tokaishishisetsukanrikyokai.jp/park/activity04/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

@@ -1,0 +1,22 @@
+{
+ "municipality_code": "12238",
+ "municipality_name": "いすみ市",
+ "documents": [
+  {
+   "pdf_url": "https://chiba-taikyo.jp/casa/kamei.html",
+   "title": "加盟団体|千葉県スポーツ協会について|公益財団法人 千葉県スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": [
+  {
+   "pdf_url": "https://chiba-taikyo.jp/casa/kamei.html",
+   "note": "千葉県スポーツ協会の加盟団体一覧。千葉県グラウンド・ゴルフ協会(事務局 大網白里市)は県の団体で、いすみ市の団体ではないため行にしない"
+  }
+ ]
+}

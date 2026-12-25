@@ -1,0 +1,68 @@
+{
+ "municipality_code": "17211",
+ "municipality_name": "能美市",
+ "documents": [
+  {
+   "pdf_url": "http://nomi-furusato-kousha.jp/facilities/tatunokuti.html",
+   "title": "辰口地区 物見山総合体育館",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "http://nomi-furusato-kousha.jp/facilities/terai.html",
+   "title": "寺井地区 寺井体育館",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "http://nomi-furusato-kousha.jp/facilities/neagari.html",
+   "title": "根上地区 根上体育館",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "物見山グラウンドゴルフ場",
+   "address": "能美市来丸町ワ40番地",
+   "phone": "0761-51-6460",
+   "inquiry_dept": "物見山総合体育館",
+   "inquiry_phone": "0761-51-6460",
+   "usage_note": "グラウンドは8:30〜21:30、夜間照明は日没〜21:30。4月1日〜3月31日(年末年始除く)",
+   "gg_evidence": "物見山グラウンドゴルフ場",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "http://nomi-furusato-kousha.jp/facilities/tatunokuti.html"
+  },
+  {
+   "facility_name": "寺井グラウンドゴルフ場",
+   "address": "能美市泉台町東10番地",
+   "phone": "0761-58-5973",
+   "inquiry_dept": "寺井体育館",
+   "inquiry_phone": "0761-58-5973",
+   "usage_note": "協会認定24ホール(白山コース・手取コース・九谷コース)、クラブハウス。8:30〜日没まで",
+   "gg_evidence": "寺井グラウンドゴルフ場",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "http://nomi-furusato-kousha.jp/facilities/terai.html"
+  },
+  {
+   "facility_name": "根上翠ヶ丘公園グランドゴルフ場",
+   "address": "能美市山口町リ37番地12",
+   "phone": "0761-55-2896",
+   "inquiry_dept": "根上体育館",
+   "inquiry_phone": "0761-55-2896",
+   "usage_note": "グランドゴルフ24ホール。8:30〜17:00",
+   "gg_evidence": "根上翠ヶ丘公園グランドゴルフ場",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "http://nomi-furusato-kousha.jp/facilities/neagari.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

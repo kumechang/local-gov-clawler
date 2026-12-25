@@ -1,0 +1,97 @@
+{
+ "municipality_code": "09211",
+ "municipality_name": "矢板市",
+ "documents": [
+  {
+   "pdf_url": "https://sports-spot-yaita.com/shumoku.php",
+   "title": "種目別情報|矢板スポーツコミッション",
+   "relevant": false,
+   "skip_reason": "種目別情報の一覧(種目名のみ)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://sports-spot-yaita.com/sport/GroundGolf.html",
+   "title": "グラウンド・ゴルフ|矢板スポーツコミッション種目別情報",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "矢板運動公園 サッカー場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "矢板スポーツコミッション",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "天然芝のサッカー場。グラウンド・ゴルフにも人気。",
+   "confidence": "high",
+   "note": "「グラウンド・ゴルフにも人気」と記載。(矢板スポーツコミッション「グラウンド・ゴルフ」種目別情報のページ)",
+   "pdf_url": "https://sports-spot-yaita.com/sport/GroundGolf.html"
+  },
+  {
+   "facility_name": "緑新スタジアムYAITA(矢板運動公園 陸上競技場)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "矢板スポーツコミッション",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "グラウンド・ゴルフの大会・合宿ができる矢板市内の施設一覧",
+   "confidence": "medium",
+   "note": "「グラウンド・ゴルフの大会・合宿ができる矢板市内の施設一覧」に掲載。個別のGG利用の記載は無い(矢板スポーツコミッション「グラウンド・ゴルフ」種目別情報のページ)",
+   "pdf_url": "https://sports-spot-yaita.com/sport/GroundGolf.html"
+  },
+  {
+   "facility_name": "大進電気グラウンド(矢板運動公園 多目的グランド)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "矢板スポーツコミッション",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "グラウンド・ゴルフの大会・合宿ができる矢板市内の施設一覧",
+   "confidence": "medium",
+   "note": "同上(一覧に掲載)。野球・ソフトボール兼用2面、ナイター照明あり(矢板スポーツコミッション「グラウンド・ゴルフ」種目別情報のページ)",
+   "pdf_url": "https://sports-spot-yaita.com/sport/GroundGolf.html"
+  },
+  {
+   "facility_name": "片岡運動場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "矢板スポーツコミッション",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "グラウンド・ゴルフの大会・合宿ができる矢板市内の施設一覧",
+   "confidence": "medium",
+   "note": "同上(一覧に掲載)。ナイター照明付きの土のグランド(矢板スポーツコミッション「グラウンド・ゴルフ」種目別情報のページ)",
+   "pdf_url": "https://sports-spot-yaita.com/sport/GroundGolf.html"
+  },
+  {
+   "facility_name": "日新多目的グランド",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "矢板スポーツコミッション",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "グラウンド・ゴルフの大会・合宿ができる矢板市内の施設一覧",
+   "confidence": "medium",
+   "note": "同上(一覧に掲載)(矢板スポーツコミッション「グラウンド・ゴルフ」種目別情報のページ)",
+   "pdf_url": "https://sports-spot-yaita.com/sport/GroundGolf.html"
+  },
+  {
+   "facility_name": "泉グラウンド(旧泉中学校)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "矢板スポーツコミッション",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "グラウンド・ゴルフの大会・合宿ができる矢板市内の施設一覧",
+   "confidence": "medium",
+   "note": "同上(一覧に掲載)(矢板スポーツコミッション「グラウンド・ゴルフ」種目別情報のページ)",
+   "pdf_url": "https://sports-spot-yaita.com/sport/GroundGolf.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

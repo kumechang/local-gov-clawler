@@ -1,0 +1,30 @@
+{
+ "municipality_code": "06202",
+ "municipality_name": "米沢市",
+ "documents": [
+  {
+   "pdf_url": "http://sports-yonezawa.com/tamoku/price",
+   "title": "米沢市営多目的屋内運動場 料金 | 米沢市体育施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "米沢市営多目的屋内運動場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "ゲートボール・グランドゴルフコート1面(1時間) 高校生以下260円・一般520円",
+   "gg_evidence": "ゲートボール・グランドゴルフコート1面 | 高校生以下 | 260円",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "http://sports-yonezawa.com/tamoku/price"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

@@ -1,0 +1,37 @@
+{
+ "municipality_code": "07211",
+ "municipality_name": "田村市",
+ "documents": [
+  {
+   "pdf_url": "https://tamura-sportspark.com/facility/gym",
+   "title": "施設案内 - 田村市運動公園内体育施設等",
+   "relevant": false,
+   "skip_reason": "k=104と同じ施設案内(重複)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://tamura-sportspark.com/facility/ground",
+   "title": "施設案内 - 田村市運動公園内体育施設等",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "田村市運動公園 多目的運動広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "全面クレイの広場。サッカー、ソフトボール、ゲートボール、グラウンドゴルフなど多種目に使用可。夜間照明設備なし",
+   "gg_evidence": "全面クレイの広場で、サッカー、ソフトボール、ゲートボール、グラウンドゴルフなど多種目に使用できます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://tamura-sportspark.com/facility/ground"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

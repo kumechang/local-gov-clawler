@@ -1,0 +1,80 @@
+{
+ "municipality_code": "41205",
+ "municipality_name": "伊万里市",
+ "documents": [
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000126.php",
+   "title": "「みんなでグラウンド・ゴルフ」 成績表|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ協会の公式サイト",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000069.php",
+   "title": "「第28回佐賀県グラウンド・ゴルフ交歓大会」のお知らせ|お知らせ|佐賀県グラウンド・ゴルフ協会 佐賀県グラウンド・ゴルフ",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "伊万里市松浦グラウンド・ゴルフ場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "佐賀県グラウンド・ゴルフ協会",
+   "inquiry_phone": "",
+   "usage_note": "「みんなでグラウンド・ゴルフ」(2025年5月29日)の会場の1つ。この会場の参加100人",
+   "gg_evidence": "大会会場 | 佐賀市民運動広場 伊万里市松浦グラウンド・ゴルフ場 上峰町中央公園 白石総合運動場",
+   "confidence": "high",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。名称からGG専用のコース。住所は本文に無い",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000126.php"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "みんなでグラウンド・ゴルフ ~県下一斉グラウンド・ゴルフ大会~",
+   "event_kind": "大会",
+   "date_text": "2025.5.29",
+   "date_start": "2025-05-29",
+   "date_end": "",
+   "venue": "伊万里市松浦グラウンド・ゴルフ場",
+   "organizer": "佐賀県グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "大会会場 | 佐賀市民運動広場 伊万里市松浦グラウンド・ゴルフ場 上峰町中央公園 白石総合運動場",
+   "confidence": "high",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。県下一斉・4会場で同日開催。この会場の参加100人(参加人数の表は会場の並びと同順)。",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000126.php",
+   "period": "期間内",
+   "fiscal_year": 2025
+  },
+  {
+   "event_name": "第28回佐賀県グラウンド・ゴルフ交歓大会",
+   "event_kind": "大会",
+   "date_text": "平成30年11月10日(土)",
+   "date_start": "2018-11-10",
+   "date_end": "",
+   "venue": "松浦河畔公園ラグビー・サッカー場",
+   "organizer": "佐賀県グラウンド・ゴルフ協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "平成30年11月10日(土)に「第28回佐賀県グラウンド・ゴルフ交歓大会」が開催されます。",
+   "confidence": "medium",
+   "note": "佐賀県グラウンド・ゴルフ協会のサイト。台帳では鹿島市に紐づくが、自治体は会場の所在地で記録。雨天中止の場合は11月13日(火)。会場の松浦河畔公園は伊万里市と推定(本文に市名なし)。期間外",
+   "pdf_url": "https://www.saga-groundgolf.jp/news/000069.php",
+   "period": "期間外",
+   "fiscal_year": 2018
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

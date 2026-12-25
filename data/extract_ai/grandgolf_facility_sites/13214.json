@@ -1,0 +1,30 @@
+{
+ "municipality_code": "13214",
+ "municipality_name": "国分寺市",
+ "documents": [
+  {
+   "pdf_url": "https://www.kokubunji-sports.net/other_04",
+   "title": "けやき運動場 | 国分寺市体育施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "けやき運動場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "野球場1面(軟式野球・ソフトボール・ターゲットバードゴルフ・グラウンドゴルフ)。午前9時〜午後5時。休場日 毎月第3月曜・年末年始。事前申込が必要",
+   "gg_evidence": "野球場1面(軟式野球・ソフトボール・ターゲットバードゴルフ・グラウンドゴルフ)",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.kokubunji-sports.net/other_04"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

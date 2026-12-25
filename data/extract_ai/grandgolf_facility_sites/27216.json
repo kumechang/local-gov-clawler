@@ -1,0 +1,56 @@
+{
+ "municipality_code": "27216",
+ "municipality_name": "河内長野市",
+ "documents": [
+  {
+   "pdf_url": "https://www.ssksports.com/shisetsu/kawachinagano/guide",
+   "title": "ご利用料金 - 河内長野市立スポーツ施設",
+   "relevant": false,
+   "skip_reason": "k=209と同じ河内長野市立スポーツ施設の利用料金(木戸東運動場を施設の行にした)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "http://www.ssksports.com/shisetsu/kawachinagano/guide",
+   "title": "ご利用料金 - 河内長野市立スポーツ施設",
+   "relevant": false,
+   "skip_reason": "k=207と同じ(http版)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "http://www.ssksports.com/shisetsu/kawachinagano/about",
+   "title": "施設情報 - 河内長野市立スポーツ施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "木戸東運動場",
+   "address": "河内長野市木戸東町3-1",
+   "phone": "0721-65-0121",
+   "inquiry_dept": "河内長野市民総合体育館",
+   "inquiry_phone": "0721-65-0121",
+   "usage_note": "運動場(軟式野球・ソフトボール・サッカー・グラウンドゴルフ等)。9:00〜17:00。利用料金2時間1,000円。市内・市外利用可",
+   "gg_evidence": "施設概要 | 運動場 (利用可能種目:軟式野球・ソフトボール・サッカー(1面) グラウンドゴルフ等) ※市内・市外利用可",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "http://www.ssksports.com/shisetsu/kawachinagano/about"
+  },
+  {
+   "facility_name": "コノミヤ・スペランツァ球技場(下里運動公園人工芝球技場)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "河内長野市民総合体育館",
+   "inquiry_phone": "",
+   "usage_note": "人工芝球技場。利用種目: サッカー・ラグビー・グラウンドゴルフ・その他人工芝上でできる競技。大人用サッカー1面・少年サッカー2面・ラグビー1面、スタンド280席",
+   "gg_evidence": "施設概要 | 人工芝球技場 大人用サッカー(1面)・少年サッカー(2面)・ラグビー(1面) →スタンド(280席) (利用種目:サッカー・ラグビー・グラウンドゴルフ・その他人工芝上で出来る競技) 管理棟 (ロッカールーム2室・シャワー室2室・トイレ・コミュニティルーム・管理室※放送室と救護室兼ねる) 憩いの広場 (アズマヤ(3箇所)・遊具 駐車場 (有料になります) 料金体系については、下記になります。 開場時",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "http://www.ssksports.com/shisetsu/kawachinagano/about"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

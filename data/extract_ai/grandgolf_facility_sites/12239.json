@@ -1,0 +1,108 @@
+{
+ "municipality_code": "12239",
+ "municipality_name": "大網白里市",
+ "documents": [
+  {
+   "pdf_url": "https://www.oamishirasato-taikyo.net/sportsevent.html",
+   "title": "市民スポーツ大会 - 大網白里市スポーツ協会",
+   "relevant": false,
+   "skip_reason": "市民スポーツ大会の過去の実施競技・要項へのリンク一覧(日付・会場なし)",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.oamishirasato-taikyo.net/athleticmeet.html",
+   "title": "郡市民スポーツ大会 - 大網白里市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.oamishirasato-taikyo.net/specializedunit.html",
+   "title": "専門部の大会/教室/講習会 - 大網白里市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "第108回秋季市長杯グラウンド・ゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "(年度不明。2023年度の欄とみられる)",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "大網白里市スポーツ協会 グラウンド・ゴルフ部",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンド・ゴルフ部 第108回秋季市長杯グラウンド・ゴルフ大会",
+   "confidence": "low",
+   "note": "結果PDFへのリンクのみ。日付・会場は本文に無い。年度の見出しの並びから2023年度前後と推定。期間外",
+   "pdf_url": "https://www.oamishirasato-taikyo.net/specializedunit.html",
+   "period": "日付不明",
+   "fiscal_year": ""
+  },
+  {
+   "event_name": "第104回秋季市長杯グラウンド・ゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "(年度不明。2022年度の欄とみられる)",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "大網白里市スポーツ協会 グラウンド・ゴルフ部",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンド・ゴルフ部 第104回秋季市長杯グラウンド・ゴルフ大会",
+   "confidence": "low",
+   "note": "結果PDFへのリンクのみ。日付・会場は本文に無い。年度の見出しの並びから2022年度前後と推定。期間外",
+   "pdf_url": "https://www.oamishirasato-taikyo.net/specializedunit.html",
+   "period": "日付不明",
+   "fiscal_year": ""
+  },
+  {
+   "event_name": "郡市民スポーツ大会 第77回大会(グラウンドゴルフを含む)",
+   "event_kind": "複数競技の大会",
+   "date_text": "2026年度",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "大網白里市スポーツ協会(郡市民スポーツ大会)",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "2026年度「第77回大会」の予定および結果",
+   "confidence": "medium",
+   "note": "17競技(グラウンドゴルフを含む)。結果は総合成績の表示のみで、日付・会場は本文に無い。優勝 大網白里市(2連覇)",
+   "pdf_url": "https://www.oamishirasato-taikyo.net/athleticmeet.html",
+   "period": "日付不明",
+   "fiscal_year": ""
+  }
+ ],
+ "organizations": [
+  {
+   "org_name": "大網白里市スポーツ協会 グラウンド・ゴルフ部",
+   "org_kind": "その他",
+   "activity_place": "",
+   "activity_schedule": "春季・秋季の市長杯グラウンド・ゴルフ大会(第100回〜第108回)ほか冬季大会",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンド・ゴルフ部 第108回秋季市長杯グラウンド・ゴルフ大会",
+   "confidence": "medium",
+   "note": "専門部の大会一覧(結果PDFへのリンク中心)。過去の年度ごとの記録",
+   "pdf_url": "https://www.oamishirasato-taikyo.net/specializedunit.html"
+  }
+ ],
+ "unsure": []
+}

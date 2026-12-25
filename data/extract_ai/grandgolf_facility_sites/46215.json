@@ -1,0 +1,110 @@
+{
+ "municipality_code": "46215",
+ "municipality_name": "薩摩川内市",
+ "documents": [
+  {
+   "pdf_url": "http://ichihino.com/blog/tourism/yosakoi/mov",
+   "title": "市比野温泉よさこい祭り紹介動画 | 鹿児島県薩摩川内市 市比野温泉ガイド",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "その他"
+  },
+  {
+   "pdf_url": "https://satsumasendai.or.jp/pages/7/",
+   "title": "12月イベント案内|公益財団法人 薩摩川内市民まちづくり公社 公益財団法人薩摩川内市民まちづくり公社│文化施設、社会体育",
+   "relevant": false,
+   "skip_reason": "k=86と同じ12月イベント案内(重複)",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://satsumasendai.or.jp/pages/352/",
+   "title": "12月イベント案内|公益財団法人 薩摩川内市民まちづくり公社 公益財団法人薩摩川内市民まちづくり公社│文化施設、社会体育",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://satsumasendai.or.jp/publics/index/76/",
+   "title": "御陵下公園|公益財団法人 薩摩川内市民まちづくり公社 公益財団法人薩摩川内市民まちづくり公社│文化施設、社会体育施設、公",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "樋脇グラウンド・ゴルフ場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "",
+   "gg_evidence": "← 薩摩川内市 樋脇 グラウンド・ゴルフ場のご案内",
+   "confidence": "low",
+   "note": "2018年の別ブログ記事へのリンクの題名のみ(「薩摩川内市 樋脇 グラウンド・ゴルフ場のご案内」)。住所・利用内容は本文に無い。市比野温泉のサイト",
+   "pdf_url": "http://ichihino.com/blog/tourism/yosakoi/mov"
+  },
+  {
+   "facility_name": "サンドームせんだい",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "いきいきふれあいグラウンドゴルフ大会(2026年12月12日)の会場",
+   "gg_evidence": "いきいきふれあい グラウンドゴルフ大会 | サンドームせんだい | 国府グラウンドゴルフ同好会 西山さん 070-5496-6898",
+   "confidence": "medium",
+   "note": "屋内競技施設とみられる。専用のGG場かは不明",
+   "pdf_url": "https://satsumasendai.or.jp/pages/352/"
+  },
+  {
+   "facility_name": "御陵下公園 野球場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "薩摩川内市民まちづくり公社",
+   "inquiry_phone": "",
+   "usage_note": "昭和29年整備の野球場(両翼93m・中堅121m)。現在はグラウンドゴルフを楽しむ方や少年野球・ソフトボールの練習場として利用。少年以外の硬式野球は不可",
+   "gg_evidence": "御陵下公園併設の野球場は、昭和29年に整備され、現在はグラウンドゴルフを楽しむ方や、地元の少年野球、またソフトボールなどの練習場として、にぎやかな声が聞こえています。",
+   "confidence": "high",
+   "note": "施設案内の説明に「グラウンドゴルフを楽しむ方」とある",
+   "pdf_url": "https://satsumasendai.or.jp/publics/index/76/"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "いきいきふれあい グラウンドゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "12月12日(土)",
+   "date_start": "2026-12-12",
+   "date_end": "",
+   "venue": "サンドームせんだい",
+   "organizer": "国府グラウンドゴルフ同好会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "いきいきふれあい グラウンドゴルフ大会 | サンドームせんだい | 国府グラウンドゴルフ同好会 西山さん 070-5496-6898",
+   "confidence": "high",
+   "note": "12月イベント案内の表(12日 土)。問い合わせ先の個人名・携帯電話は省略",
+   "pdf_url": "https://satsumasendai.or.jp/pages/352/",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [
+  {
+   "org_name": "国府グラウンドゴルフ同好会",
+   "org_kind": "同好会",
+   "activity_place": "サンドームせんだい(大会の会場)",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "国府グラウンドゴルフ同好会",
+   "confidence": "medium",
+   "note": "12月イベント案内の主催欄から。活動場所は大会の会場のみ",
+   "pdf_url": "https://satsumasendai.or.jp/pages/352/"
+  }
+ ],
+ "unsure": []
+}

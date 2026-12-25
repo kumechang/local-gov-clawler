@@ -1,0 +1,30 @@
+{
+ "municipality_code": "12227",
+ "municipality_name": "浦安市",
+ "documents": [
+  {
+   "pdf_url": "https://www.urayasu-zaidan.or.jp/undo/1004218.html",
+   "title": "グラウンドゴルフ場|浦安市運動公園",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "浦安市運動公園 グラウンドゴルフ場",
+   "address": "",
+   "phone": "047-355-1110",
+   "inquiry_dept": "浦安市運動公園総合体育館",
+   "inquiry_phone": "047-355-1110",
+   "usage_note": "1〜12ホール(1〜6ホール×2)。プレー無料。用具レンタル 1セット100円/1回(体育館1階窓口)。貸出時間10:00〜17:00(16:30受付終了)。小学生以下は18歳以上の保護者同伴",
+   "gg_evidence": "運動公園内・スケートボード場隣にグラウンドゴルフ場がオープンしました。",
+   "confidence": "high",
+   "note": "令和6年11月1日更新のページ。住所は本文に無い(運動公園総合体育館は千葉県浦安市舞浜2番地27)",
+   "pdf_url": "https://www.urayasu-zaidan.or.jp/undo/1004218.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}
