@@ -796,21 +796,37 @@ def test_ultimate_keyword_hits_the_sport_in_real_page_wording():
 
 
 def test_ultimate_keyword_does_not_hit_other_meanings():
-    """格闘技(UFC)・商品名・ソフトのエディション名・別の競技(ディスクゴルフ・ドッヂビー)・貸出用具の『フライングディスク』単独は拾わない。"""
+    """格闘技(UFC)・商品名・ソフトのエディション名・犬のフリスビーは拾わない。『ultimate』単独も拾わない(D-188・D-199)。"""
     spec = sv.KeywordSpec.load(ULT)
     for text in ["アルティメット・ファイティング・チャンピオンシップ", "アルティメットファイト", "UFC アルティメット", "ＵＦＣ・アルティメット", "総合格闘技MMAのアルティメットボクシング",
                  "アルティメットエディション", "アルティメットコース(ランチ)", "Windows 7 Ultimate", "Microsoft Office Ultimate", "Ultimate Fighting", "ultimate", "究極のスポーツ",
-                 "フライングディスクゴルフ", "ディスクゴルフ・ドッヂビー・ドッジビー", "フライングディスク | 70 | 枚", "貸出用具 フライングディスク、輪投げ", "ドッグフリスビー", "フリスビー"]:
+                 "ドッグフリスビー", "ドッグ・ディスク競技会", "dog frisbee", "ガッツ", "パークゴルフ・グラウンドゴルフ"]:
         assert not spec.in_text(text), text
     # 競技の一覧にある『格闘技』『ボクシング』のような広い語は、除外に使っていない(一覧のアルティメットを捨てない)
     assert spec.in_text("柔道、格闘技、ボクシング、アルティメット、空手")
 
 
-def test_ultimate_keyword_tiers_are_distinguishable_by_matched_key():
-    """『アルティメット』そのものの一致と、協会・競技の形の『フライングディスク』の一致は、一致した語(keys)で見分けられる。"""
+def _cats(spec, text):
+    return spec.categories_in(spec.find(text))
+
+
+def test_ultimate_keyword_has_two_categories():
+    """区分は アルティメット(ultimate)/アルティメット以外のディスク競技(other_disc)の2つ(D-199)。ユーザーが確認した15行の言い回しで確かめる。"""
     spec = sv.KeywordSpec.load(ULT)
-    keys = [m.group(0) for m in spec.find("アルティメット体験会。主催: 愛知県フライングディスク協会")]
-    assert keys == ["アルティメット", "フライングディスク協会"]
+    assert [(n, l) for n, l, _ in spec.categories] == [("ultimate", "アルティメット"), ("other_disc", "アルティメット以外のディスク競技")]
+    for text in ["グビー、フラッグフットボール、アルティメット等", "ディスクゴルフ・アルティメット・ガッツなど様々な", "Ultimate Frisbee 大会", "ビーチアルティメット(Beach Ultimate)", "ウルティメット大会", "アルチメット"]:
+        assert "ultimate" in _cats(spec, text), text
+    # ユーザーが『アルティメットではない』と判定した行は、other_disc になる(アルティメットの語が無い)
+    for text in ["〇協力:岐阜県フライングディスク協会", "フライングディスク競技(ディスタンス・アキュラシー)", "ディスクゴルフ教室に来てみませんか?", "日本障害者フライングディスク連盟のファーストバックモデル",
+                 "埼玉県障害者フライングディスク協会主催による", "ドッヂビー・ドッジビー", "ディズゲッター9", "ダブルディスクコートルール", "紙皿フリスビーづくり", "フライングディスク大会"]:
+        assert _cats(spec, text) == ["other_disc"], text
+    # 両方あるページは、両方の区分
+    assert _cats(spec, "チームで楽しめるアルティメットやドッヂビー") == ["ultimate", "other_disc"]
+    # 『ultimate frisbee』は長い方(ultimate)だけ。同じ語がother_discにも数えられない
+    assert _cats(spec, "Ultimate Frisbee") == ["ultimate"] and len(spec.find("Ultimate Frisbee")) == 1
+    # 区分の無いワード(グラウンドゴルフ)は区分を付けない
+    gg = sv.KeywordSpec.load(Path(__file__).parent.parent / "config/keywords/grandgolf.json")
+    assert gg.categories == [] and gg.categories_in(gg.find("グラウンドゴルフ")) == [] and gg.category_of("グラウンドゴルフ") == ""
 
 
 def test_ultimate_ocr_patterns_tolerate_one_wrong_char():
@@ -823,25 +839,33 @@ def test_ultimate_ocr_patterns_tolerate_one_wrong_char():
 
 def test_ultimate_keyword_file_is_loadable_and_named_like_the_file():
     d = json.loads(ULT.read_text(encoding="utf-8"))
-    assert d["name"] == ULT.stem == "ultimate" and d["patterns"] and d["exclude_patterns"]
+    assert d["name"] == ULT.stem == "ultimate" and d["categories"] and d["exclude_patterns"] and "patterns" not in d
 
 
-def test_survey_with_ultimate_spec_finds_sport_and_ignores_other_meanings():
-    """アルティメットの設定で、モックのサイトを実際にたどる。体育施設の『使用可能な競技』の行は拾い、格闘技・商品名のページ・ナビだけの語・貸出用具の『フライングディスク』は拾わない。"""
+def test_survey_with_ultimate_spec_records_categories_and_ignores_other_meanings():
+    """アルティメットの設定で、モックのサイトを実際にたどる。体育施設の『使用可能な競技』の行は ultimate、ディスクゴルフ教室は other_disc、格闘技・商品名・ナビだけの語は拾わない。
+    区分はページの記録(categories)に残り、survey-export のCSVに category 列が出る。グラウンドゴルフの出力には区分の項目が出ない(D-199)。"""
     spec = sv.KeywordSpec.load(ULT)
     nav_html = '<nav><a href="/event/">スポーツ大会</a> アルティメット</nav>'
     routes = {
         "/robots.txt": (404, "text/plain", ""),
-        "/sports/": page("スポーツ施設", '<a href="/f/1">福生運動広場</a><a href="/f/2">市民体育館</a><a href="/f/3">格闘技体育館</a><a href="/f/4">用具貸出センター</a>', nav_html),
+        "/sports/": page("スポーツ施設", '<a href="/f/1">福生運動広場</a><a href="/f/2">市民体育館</a><a href="/f/3">格闘技体育館</a><a href="/f/4">多目的広場</a>', nav_html),
         "/f/1": page("福生運動広場", "<p>使用可能な競技 サッカー、アルティメット、ソフトボール</p>", nav_html),
         "/f/2": page("市民体育館", "<p>バスケットボール</p>", nav_html),
-        "/f/3": page("格闘技道場", "<p>アルティメット・ファイティング・チャンピオンシップ(UFC)の観戦会。アルティメットコースの受付。</p>"),
-        "/f/4": page("用具の貸出", "<p>フライングディスク 70枚、ディスクゴルフ、ドッヂビー</p>"),
+        "/f/3": page("格闘技体育館", "<p>アルティメット・ファイティング・チャンピオンシップ(UFC)の観戦会。アルティメットコースの受付。</p>"),
+        "/f/4": page("多目的広場", "<p>ディスクゴルフ教室。主催: 愛知県フライングディスク協会</p>"),
     }
     r = result(cands=[("スポーツ施設", "https://www.city.example.jp/sports/")], nav=[("スポーツ大会", "https://www.city.example.jp/event/")])
     out = sv.survey_municipality(M, r, make_fetcher(routes), spec, sv.SurveyConfig(route="t", retry_wait=0))
     by = {p["url"].rsplit("/", 1)[-1]: p for p in out["pages"]}
     assert out["keyword"] == "ultimate" and out["found"]
-    assert by["1"]["hit"] and "アルティメット" in by["1"]["snippets"][0]
     assert {"1", "2", "3", "4"} <= set(by)  # 4ページとも取得して調べた(取れていないために当たらなかったのではない)
-    assert not by["2"]["hit"] and not by["3"]["hit"] and not by["4"]["hit"]
+    assert by["1"]["hit"] and by["1"]["categories"] == ["ultimate"] and "アルティメット" in by["1"]["snippets"][0]
+    assert by["4"]["hit"] and by["4"]["categories"] == ["other_disc"]
+    assert not by["2"]["hit"] and not by["3"]["hit"] and "categories" not in by["2"]
+    rows = sv.export_rows(out)
+    assert {r_["page_url"].rsplit("/", 1)[-1]: r_["category"] for r_ in rows} == {"1": "ultimate", "4": "other_disc"}
+    # 区分の無いワード(グラウンドゴルフ)は、ページの記録にもCSVの行にも区分が出ない
+    routes_gg = {"/robots.txt": (404, "text/plain", ""), "/sports/": page("スポーツ", '<a href="/f/1">運動場</a>', nav_html), "/f/1": page("運動場", "<p>グラウンド・ゴルフができます。</p>")}
+    gg = sv.survey_municipality(M, result(cands=[("スポーツ", "https://www.city.example.jp/sports/")]), make_fetcher(routes_gg), SPEC, sv.SurveyConfig(route="t", retry_wait=0))
+    assert all("categories" not in p for p in gg["pages"]) and all("category" not in r_ for r_ in sv.export_rows(gg))
