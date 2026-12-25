@@ -4,14 +4,14 @@
 05203,横手市,秋田県,surveyed,True,False,21,event|facility|organization,facility|listing|pdf,200,max_pages,0,0,https://www.city.yokote.lg.jp/shisetsu/1001526/index.html,listing,facility,屋外スポーツ施設|横手市公式サイト,赤坂総合公園野球場、運動広場、グラウンド・ゴルフ場(施設情報)
 05204,大館市,秋田県,surveyed,False,False,0,,,32,exhausted,0,0,,,,,
 05206,男鹿市,秋田県,no_seed,False,False,0,,,0,,0,0,,,,,
-05207,湯沢市,秋田県,surveyed,True,False,5,facility|other,facility|listing,106,exhausted,0,0,https://www.city-yuzawa.jp/soshiki/85/481.html,listing,facility,湯沢市総合体育館 - 湯沢市ホームページ,キンボールセット、グラウンドゴルフ、フライングディスク、バウンドテニス、トレーニング用具
+05207,湯沢市,秋田県,surveyed,True,False,5,facility|other,facility|listing,102,exhausted,0,0,https://www.city-yuzawa.jp/soshiki/85/481.html,listing,facility,湯沢市総合体育館 - 湯沢市ホームページ,キンボールセット、グラウンドゴルフ、フライングディスク、バウンドテニス、トレーニング用具
 05209,鹿角市,秋田県,fetch_failed,False,False,0,,,0,,0,0,,,,,
 05210,由利本荘市,秋田県,surveyed,True,False,14,facility|organization|other,facility|listing|pdf,200,max_pages,0,0,https://www.city.yurihonjo.lg.jp/shisetsu/1002011/index.html,listing,facility,スポーツ施設|由利本荘市公式ウェブサイト,パークゴルフ場・グランドゴルフ場
 05211,潟上市,秋田県,surveyed,True,False,12,event|facility|organization|other,event|facility|pdf,31,exhausted,0,0,https://www.city.katagami.lg.jp/soshiki/kyoikuiinkai_kyoiku/bunkasport/sportsshinkou/sportsshisetu/6123.html,facility,facility,潟上市天王屋内運動場(すぱーく天王)/潟上市,グラウンドゴルフ
 05212,大仙市,秋田県,surveyed,True,False,10,event|facility|organization|other,event|facility|listing|pdf,153,exhausted,0,0,https://www.city.daisen.lg.jp/genre/facilities,listing,facility,施設案内 | 大仙市,グラウンドゴルフ
 05213,北秋田市,秋田県,fetch_failed,False,False,0,,,0,,0,0,,,,,
 05214,にかほ市,秋田県,surveyed,True,False,4,facility|organization,event|facility|pdf,31,exhausted,0,0,https://www.city.nikaho.akita.jp/gyosei/kanko_bunka_sports/sports/sportsshisetsu/4674.html,facility,facility,スポーツ用具の貸出/にかほ市公式サイト,モルック、ラダーゲッター、グランドゴルフ、ドッチビー、ペタンク、フライングディスク、キンボール、スマ
-05215,仙北市,秋田県,fetch_failed,False,False,0,,,0,,0,0,,,,,
+05215,仙北市,秋田県,surveyed,True,False,1,other,facility,110,exhausted,0,0,https://www.city.semboku.akita.jp/citizens/12_16.html,facility,other,スポーツ用具の貸出 | 仙北市,グラウンドゴルフ
 05303,小坂町,秋田県,surveyed,False,False,0,,,14,exhausted,0,0,,,,,
 05327,上小阿仁村,秋田県,surveyed,False,False,0,,,18,exhausted,0,0,,,,,
 05346,藤里町,秋田県,surveyed,False,False,0,,,40,exhausted,0,0,,,,,
