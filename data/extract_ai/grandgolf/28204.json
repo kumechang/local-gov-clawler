@@ -21,6 +21,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "再整備計画の一言の言及(令和9年以降の新陸上競技場の予定)"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/R8muryoannai.pdf",
+      "title": "公園施設(無料多目的広場)ご利用案内(令和8年度)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -80,6 +87,10 @@
     {
       "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/20250328sportsnetriyouannai.pdf",
       "note": "『施設/利用可能種目』の表は3施設と種目一覧がまとめて並ぶ(結合セル)。3施設とも種目にグラウンド・ゴルフを含むと読んだが、施設ごとの対応は表の崩れから確実ではない"
+    },
+    {
+      "pdf_url": "https://www.nishi.or.jp/access/sports/tamokuteki/index.files/R8muryoannai.pdf",
+      "note": "『施設/利用可能種目』の表は3施設と種目の一覧が結合セルのまま並び、施設ごとのグラウンド・ゴルフ可否が確定できない。読み済みの令和7年版(20250328)と同じ3施設の表のため、行は増やさない"
     }
   ]
 }

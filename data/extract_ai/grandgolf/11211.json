@@ -106,6 +106,13 @@
       "relevant": false,
       "skip_reason": "広報紙バックナンバー(2023年3月号以前・過去)でOCRが崩れており、GG協会の紹介も古い。2024年以前の資料",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.honjo.lg.jp/material/files/group/53/rec10.pdf",
+      "title": "レクリエーション本庄第10号(平成27年3月15日発行)",
+      "relevant": false,
+      "skip_reason": "OCRが文字化けして本文が読めない。2015年3月の発行で過去の資料",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

@@ -36,6 +36,27 @@
       "relevant": false,
       "skip_reason": "令和元年度の審議会議事録(過去)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/0901Hashou.pdf",
+      "title": "【1月分】葉山小学校1215現在",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/0901nagaeshou.pdf",
+      "title": "【1月分】長柄小学校1215現在",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/0901ground.pdf",
+      "title": "グラウンド利用団体(令和9年1月分グラウンドお知らせ)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],
@@ -83,6 +104,30 @@
       "evidence": "グラウンド 10:00~12:00 グラウンドゴルフ・フレンズ長柄 301001908 レクリエーション活動 20 人",
       "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812nagaeshou.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "グラウンド・ゴルフフレンド葉山",
+      "org_kind": "クラブ",
+      "activity_place": "葉山小学校 グラウンド",
+      "activity_schedule": "令和9年(2027)1月: 7日(木)・11日(月)・16日(土)・17日(日)・23日(土)・24日(日)・30日(土) 10:00~12:00(予約一覧表より)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド 10:00~12:00 グラウンド・ゴルフフレンド葉山 301001951 レクリエーション活動 20 人",
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/0901Hashou.pdf",
+      "confidence": "medium",
+      "note": "令和09年=2027年。予約一覧表(令和8年12月13日時点)の1月分。既存の行(12月分)の更新分"
+    },
+    {
+      "org_name": "グラウンドゴルフ・フレンズ長柄",
+      "org_kind": "クラブ",
+      "activity_place": "長柄小学校 グラウンド",
+      "activity_schedule": "令和9年(2027)1月: 9日(土)・16日(土)・23日(土)・30日(土) 8:00~12:00、10日(日)・17日(日)・24日(日) 10:00~12:00(予約一覧表より)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド 10:00~12:00 グラウンドゴルフ・フレンズ長柄 301001908 レクリエーション活動 20 人",
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/0901nagaeshou.pdf",
+      "confidence": "medium",
+      "note": "令和09年=2027年。予約一覧表(令和8年12月13日時点)の1月分。既存の行(12月分)の更新分"
     }
   ],
   "unsure": [
@@ -97,6 +142,10 @@
     {
       "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/R0812ground.pdf",
       "note": "12月5日の行は「グラウンドフレンドゴルフ葉山」と表記が揺れており、12月12日の予備日の行は「グラウンドゴルフフレンド葉山(予備日)」。同一行事と読んだが、日付は表の「葉山小」の行との対応から。団体名か行事名かも本文からは確定できない"
+    },
+    {
+      "pdf_url": "https://www.town.hayama.lg.jp/material/files/group/23/0901ground.pdf",
+      "note": "令和9年1月分・令和8年12月分のグラウンドお知らせ。12月5日・12日のGGの行は読み済みの別URL(R0812ground.pdf)と同じ内容のため行を増やさない。1月分にGGの行事は無い"
     }
   ]
 }

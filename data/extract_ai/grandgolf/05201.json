@@ -63,6 +63,13 @@
       "title": "河辺ブロック(ウオーキングマップ)",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/449/gaido.pdf",
+      "title": "秋田市内体育施設ガイドブック(英語版)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -121,6 +128,18 @@
       "gg_evidence": "スポパークかわべ グラウンドゴルフを 楽しむことができます。",
       "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/202/kawabe.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "Yabase Sports Park Multipurpose Ground",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "英語版ガイドブックの『Supported Activities』に ground golf がある(夜間照明あり、Oil sands の軟式野球・ソフトボール場2面)",
+      "gg_evidence": "Nanshiki baseball, softball, throwing sports, gateball, ground golf",
+      "pdf_url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/002/449/gaido.pdf",
+      "confidence": "medium",
+      "note": "英語版(2018年7月版)。段組みが崩れており、Sakigake Yabase Field(野球場)ではなく Multipurpose Ground の項目と読んだ(『nanshiki baseball・softball・throwing sports』の説明が Multipurpose Ground の説明文と一致するため)。所在地・電話は見出しとの対応が確定できないため空"
     }
   ],
   "events": [],

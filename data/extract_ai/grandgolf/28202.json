@@ -64,6 +64,13 @@
       "relevant": false,
       "doc_kind": "様式",
       "skip_reason": "借用申請書の様式"
+    },
+    {
+      "pdf_url": "https://www.city.amagasaki.hyogo.jp/_res/projects/default_project/_page_/001/024/962/odaminami_goiken.pdf",
+      "title": "(別紙2)阪神タイガースファーム施設の誘致に関するご意見を踏まえた検討状況",
+      "relevant": false,
+      "skip_reason": "施設誘致への意見と市の回答。多目的広場の活動例としてグラウンドゴルフが挙がるだけ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

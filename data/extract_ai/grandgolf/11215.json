@@ -22,6 +22,13 @@
       "relevant": false,
       "skip_reason": "活動コード表にGGのコード番号があるだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.sayama.saitama.jp/shisei/shisetsu/sports/okugaiundoshisetsu/campsite/00_0101_2.files/2022.2.pdf",
+      "title": "屋外運動施設利用の手引き(令和4年2月版)",
+      "relevant": false,
+      "skip_reason": "令和4年2月の旧版。現行の令和8年10月版(R8.10.1.pdf)は読み済みで、そちらの行がある",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

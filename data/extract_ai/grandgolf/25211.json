@@ -8,6 +8,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出用具の一覧で場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.shiga-konan.lg.jp/material/files/group/47/sisupo-tubihinnitirannhyou.pdf",
+      "title": "スポーツ備品一覧表",
+      "relevant": false,
+      "skip_reason": "貸出用具の一覧(グラウンドゴルフ用具1セットの記載のみ)。施設・行事・団体の情報なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

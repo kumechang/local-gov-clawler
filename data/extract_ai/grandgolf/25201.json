@@ -84,6 +84,13 @@
       "title": "使用料金",
       "relevant": true,
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.otsu.lg.jp/material/files/group/126/kashikiri20261208.pdf",
+      "title": "専用使用(貸切)の予約状況表(令和8年12月8日現在)",
+      "relevant": false,
+      "skip_reason": "日ごとの貸切の予約カレンダー(12月〜2月)。同種の予約状況表は読み済みで、施設の行は既にある",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

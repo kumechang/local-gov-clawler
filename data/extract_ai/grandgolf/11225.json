@@ -15,6 +15,13 @@
       "relevant": true,
       "doc_kind": "施設案内",
       "skip_reason": ""
+    },
+    {
+      "pdf_url": "https://www.city.iruma.saitama.jp/material/files/group/39/toyooka01.pdf",
+      "title": "(12月16日時点)豊岡地区日程表",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [],
@@ -42,6 +49,18 @@
       "evidence": "2026年12月5日 9:00〜12:30 高倉グラウンドゴルフ愛好会",
       "pdf_url": "https://www.city.iruma.saitama.jp/material/files/group/39/toyookaaaa.pdf",
       "confidence": "medium"
+    },
+    {
+      "org_name": "高倉グラウンドゴルフ愛好会",
+      "org_kind": "同好会",
+      "activity_place": "高倉小学校 校庭(奥)・校庭(手前)",
+      "activity_schedule": "2026年12月19日・26日、2027年1月9日・16日・30日(いずれも土曜) 9:00〜12:30(学校開放の利用枠。12月16日時点)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "高倉小学校 校庭(奥) 2026年12月26日 9:00〜12:30 高倉グラウンドゴルフ愛好会",
+      "pdf_url": "https://www.city.iruma.saitama.jp/material/files/group/39/toyooka01.pdf",
+      "confidence": "medium",
+      "note": "学校開放の予約枠の表。既存の行(11月30日時点の日程表)の更新分。施設の行は、GGができる施設としての記載が無いため出さない"
     }
   ],
   "unsure": [

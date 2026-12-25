@@ -48,6 +48,27 @@
       "title": "屋外体育施設.pdf",
       "relevant": true,
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/files/10-2.pdf",
+      "title": "西城地域(ニュースポーツ等用具の貸出)",
+      "relevant": false,
+      "skip_reason": "貸出用具のリスト(GG用具の数と貸出窓口)。施設・行事・団体の情報なし。同種の用具リスト(庄原地域1・2)は読み済みで relevant=false",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/files/10-3.pdf",
+      "title": "東城地域(ニュースポーツ等用具の貸出)",
+      "relevant": false,
+      "skip_reason": "貸出用具のリスト(GG用具の数と貸出窓口)。施設・行事・団体の情報なし。同種の用具リスト(庄原地域1・2)は読み済みで relevant=false",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shobara.hiroshima.jp/main/files/10-4.pdf",
+      "title": "口和地域(ニュースポーツ等用具の貸出)",
+      "relevant": false,
+      "skip_reason": "貸出用具のリスト(GG用具の数と貸出窓口)。施設・行事・団体の情報なし。同種の用具リスト(庄原地域1・2)は読み済みで relevant=false",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
