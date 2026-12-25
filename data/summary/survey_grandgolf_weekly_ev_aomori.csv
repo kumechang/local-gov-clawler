@@ -1,10 +1,10 @@
 ﻿municipality_code,municipality_name,prefecture,outcome,found,pdf_link_found,hit_pages,hit_kinds,hit_roles,pages_fetched,stopped,nav_hits,pdf_link_hits,first_hit_url,first_hit_role,first_hit_kind,first_hit_title,first_hit_snippet
-02201,青森市,青森県,surveyed,False,False,0,,,273,exhausted,0,0,,,,,
-02202,弘前市,青森県,surveyed,False,False,0,,,88,exhausted,0,0,,,,,
-02203,八戸市,青森県,surveyed,True,False,4,event|organization,event|facility,372,exhausted,0,0,https://www.city.hachinohe.aomori.jp/bunka_sports/sports/oshirase/20637.html,event,event,八戸市総合スポーツ大会の開催について/八戸市,10.ソフトボール(女) 11.サッカー 12.水泳 13.グラウンド・ゴルフ 14.パークゴルフ
+02201,青森市,青森県,surveyed,False,False,0,,,282,exhausted,0,0,,,,,
+02202,弘前市,青森県,surveyed,False,False,0,,,91,exhausted,0,0,,,,,
+02203,八戸市,青森県,surveyed,True,False,4,event|organization,event|facility,365,exhausted,0,0,https://www.city.hachinohe.aomori.jp/bunka_sports/sports/oshirase/20637.html,event,event,八戸市総合スポーツ大会の開催について/八戸市,10.ソフトボール(女) 11.サッカー 12.水泳 13.グラウンド・ゴルフ 14.パークゴルフ
 02204,黒石市,青森県,surveyed,True,False,1,facility,event,65,exhausted,0,0,https://www.city.kuroishi.aomori.jp/shisei/facility/facility/sports-park.html,event,facility,黒石運動公園 - 黒石市,教室のほか、各スポーツ団体による大会を開催しています。また、グランドゴルフ、ペタンク、ターゲットバードゴルフなど軽スポーツの大会も定期
-02205,五所川原市,青森県,surveyed,False,False,0,,,65,exhausted,0,0,,,,,
-02206,十和田市,青森県,surveyed,True,False,1,facility,listing,100,exhausted,0,0,https://www.city.towada.lg.jp/shisei/shisetsu/okunai.html,listing,facility,十和田市屋内グラウンド|青森県十和田市 十和田市屋内グラウンド「こまかいどーむ」,サッカー、フットサル、野球、ソフトボール、ゲートボール、グランドゴルフ、体操、ジョギング、軽スポーツなど(人工芝を傷めないスポーツ
+02205,五所川原市,青森県,surveyed,False,False,0,,,66,exhausted,0,0,,,,,
+02206,十和田市,青森県,surveyed,True,False,1,facility,listing,101,exhausted,0,0,https://www.city.towada.lg.jp/shisei/shisetsu/okunai.html,listing,facility,十和田市屋内グラウンド|青森県十和田市 十和田市屋内グラウンド「こまかいどーむ」,サッカー、フットサル、野球、ソフトボール、ゲートボール、グランドゴルフ、体操、ジョギング、軽スポーツなど(人工芝を傷めないスポーツ
 02207,三沢市,青森県,surveyed,False,False,0,,,12,exhausted,0,0,,,,,
 02208,むつ市,青森県,surveyed,True,False,5,event|organization|other,event,241,exhausted,0,0,https://www.city.mutsu.lg.jp/bunka/sports/event/aomorikentaiikukourousya.html,event,organization,青森県体育功労者等表彰|観光・文化・スポーツ|むつ市,【青森県スポーツ・レクリエーション奨励賞】 藤田 英征(むつグラウンド・ゴルフ協会)
 02209,つがる市,青森県,surveyed,False,False,0,,,111,exhausted,0,0,,,,,
@@ -24,7 +24,7 @@
 02387,中泊町,青森県,surveyed,True,False,11,event|facility,event|facility,108,exhausted,0,0,https://www.town.nakadomari.lg.jp/kanko_bunka_sports/shogaigakushu/4878.html,event,event,第2回「なかどまりスポーツフェスティバル」/青森県中泊町,体験型の競技では、モルック、グラウンドゴルフ、ディスゲッターなど、多彩なスポーツを楽しみました。
 02401,野辺地町,青森県,surveyed,False,False,0,,,30,exhausted,0,0,,,,,
 02402,七戸町,青森県,surveyed,False,False,0,,,10,exhausted,0,0,,,,,
-02405,六戸町,青森県,surveyed,True,False,1,organization,event,52,exhausted,0,0,https://www.town.rokunohe.aomori.jp/docs/2023080800001/,event,organization,六戸町スポーツ協会 | 六戸町,グラウンド・ゴルフ協会
+02405,六戸町,青森県,surveyed,True,False,1,organization,event,53,exhausted,0,0,https://www.town.rokunohe.aomori.jp/docs/2023080800001/,event,organization,六戸町スポーツ協会 | 六戸町,グラウンド・ゴルフ協会
 02406,横浜町,青森県,surveyed,False,False,0,,,23,exhausted,0,0,,,,,
 02408,東北町,青森県,surveyed,False,False,0,,,37,exhausted,0,0,,,,,
 02411,六ヶ所村,青森県,surveyed,False,False,0,,,59,exhausted,0,0,,,,,
@@ -36,6 +36,6 @@
 02441,三戸町,青森県,surveyed,False,False,0,,,31,exhausted,0,0,,,,,
 02442,五戸町,青森県,surveyed,False,False,0,,,1,exhausted,0,0,,,,,
 02443,田子町,青森県,surveyed,False,False,0,,,26,exhausted,0,0,,,,,
-02445,南部町,青森県,surveyed,False,False,0,,,66,exhausted,0,0,,,,,
+02445,南部町,青森県,surveyed,False,False,0,,,67,exhausted,0,0,,,,,
 02446,階上町,青森県,surveyed,True,False,4,facility,facility|listing,54,exhausted,0,0,"https://www.town.hashikami.lg.jp/index.cfm/10,0,55,143,html",listing,facility,町民体育館 - 階上町 Official Web Site,グラウンドゴルフ、インディアカ、ユニホック他
-02450,新郷村,青森県,surveyed,False,False,0,,,14,exhausted,0,0,,,,,
+02450,新郷村,青森県,surveyed,False,False,0,,,13,exhausted,0,0,,,,,
