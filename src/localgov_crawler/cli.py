@@ -331,7 +331,10 @@ def cmd_facility_survey(args) -> int:
     counter = [0]
 
     def work(site):
-        res = fv.survey_site(site, fetcher, specs, cfg)
+        try:
+            res = fv.survey_site(site, fetcher, specs, cfg)
+        except Exception as exc:  # 1ホストの失敗でシャード全体を落とさない(D-196)。原因を記録して先へ進む
+            res = fv.failed_site(site, specs, cfg, exc)
         fv.write_site(Path(args.out), res)
         with lock:
             counter[0] += 1

@@ -271,8 +271,8 @@
     }
   ],
   "facility_sites": {
-    "enabled": false,
-    "note": "体育施設の公式サイト(指定管理者のサイトを含む)の巡回(D-186〜D-194)。県ごとの調査・詳細の取り出しがすべて終わったあとに、台帳を保存済みの調査から作り直して、全国を12シャード(ホスト名のハッシュ)で巡回する。D-195までは enabled=false(12/18の週次の後に台帳を作り直して取り直し、結果を見てからtrueにする)。keywords は config/keywords/<名前>.json。",
+    "enabled": true,
+    "note": "体育施設の公式サイト(指定管理者のサイトを含む)の巡回(D-186〜D-194)。県ごとの調査・詳細の取り出しがすべて終わったあとに、台帳を保存済みの調査から作り直して、全国を12シャード(ホスト名のハッシュ)で巡回する。D-196で enabled=true(12/18の週次の後に台帳を作り直して全国を取り直し、取得ルールの基準を確認した)。keywords は config/keywords/<名前>.json。",
     "route": "weekly_facility_sites",
     "keywords": [
       "grandgolf"
