@@ -1,0 +1,2 @@
+﻿prefecture,municipality_code,municipality_name,pdf_url,title,kind,found_on,pdf_pages,ocr,text_len,truncated,sha256,fetched_at,text_file
+東京都,13114,中野区,https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.files/riyouannnai.pdf,利用案内(PDF形式:685KB),facility,https://www.city.tokyo-nakano.lg.jp/machizukuri/kouen/kouensiyou/tamokuteki-riyou.html,6,,4859,,e19600f97b9514cd1368b566cab290c868f56b1f3744b14c0c5118352fb9f4af,2026-12-18T19:53:34Z,data/survey/ultimate/weekly_ult_tokyo/_pdftext/13/13114.json
