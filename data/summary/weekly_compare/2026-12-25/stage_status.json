@@ -1,0 +1,290 @@
+{
+ "run_id": "51825139946",
+ "repo": "kumechang/local-gov-clawler",
+ "note": "県×段階の成否。ok=段階のジョブがすべて success、ng=失敗またはスキップ(古いデータが残る)。survey_extra(追加のワード)は対象外",
+ "stages": {
+  "滋賀県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "石川県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "静岡県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "愛知県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "兵庫県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "岐阜県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "富山県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "京都府": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "福井県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "三重県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "奈良県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "大阪府": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "和歌山県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "茨城県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "栃木県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "群馬県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "埼玉県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "千葉県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "東京都": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "神奈川県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "北海道": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "青森県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "岩手県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "宮城県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "秋田県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "山形県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "福島県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "山梨県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "長野県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "新潟県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "鳥取県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "島根県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "岡山県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "広島県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "山口県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "徳島県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "香川県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "愛媛県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "高知県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "福岡県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "佐賀県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "長崎県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "熊本県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "大分県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "宮崎県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "鹿児島県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  },
+  "沖縄県": {
+   "survey_facility": "ok",
+   "survey_event": "ok",
+   "extract": "ok",
+   "events": "ok"
+  }
+ },
+ "not_ok_jobs": []
+}

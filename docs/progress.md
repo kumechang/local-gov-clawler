@@ -325,3 +325,5 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
+- [x] 12/25週次バッチの差分CSV(前回12/18との比較、D-208): `data/summary/weekly_compare/2026-12-25/`。47県すべて成功、自治体の増減は新しく3・無くなった2(御殿場市・鶴ヶ島市は取り損ないの可能性)
+- [ ] 次回(1/1)の週次で、御殿場市・鶴ヶ島市のページが戻るかを確かめる
