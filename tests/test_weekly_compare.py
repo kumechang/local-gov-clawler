@@ -116,6 +116,7 @@ def test_compare_pages_municipalities_words_robots(tmp_path):
     # 追加のワード: 前回なし=全件『初回(比較なし)』
     u = list(csv.DictReader(open(out / "ultimate_pages.csv", encoding="utf-8-sig")))
     assert u and all(r["区分"] == "初回(比較なし)" for r in u)
-    assert "アルティメット" in u[0]["ワードの表記"] and "フライングディスク協会" in u[0]["ワードの表記"]
+    # D-199(アルティメットを2区分で取る)で「フライングディスク」単独の語も拾うようになったので、表記は協会名ではなく語そのもの
+    assert "アルティメット" in u[0]["ワードの表記"] and "フライングディスク" in u[0]["ワードの表記"]
     if importlib.util.find_spec("openpyxl"):  # 無い環境では、Excelは作らずCSVだけ
         assert (out / "weekly_compare_x.xlsx").exists()
