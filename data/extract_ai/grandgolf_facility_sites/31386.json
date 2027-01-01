@@ -1,0 +1,30 @@
+{
+ "municipality_code": "31386",
+ "municipality_name": "大山町",
+ "documents": [
+  {
+   "pdf_url": "http://daisen-sportsland.com/2026/11/14/%e5%90%8d%e5%92%8c%e9%99%b8%e4%b8%8a%e7%ab%b6%e6%8a%80%e5%a0%b4%e3%80%80%e8%b2%b8%e5%88%87%e3%82%8a%e5%88%a9%e7%94%a8%e3%80%81%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89%e5%88%a9%e7%94%a8%e3%81%ae/",
+   "title": "名和陸上競技場 貸切り利用、フィールド利用のお知らせ | 大山スポーツランド",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "名和農業者トレーニングセンター 陸上競技場(名和陸上競技場)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "5月までの毎週 火・木・土曜日 13:00〜16:00 グランドゴルフ利用(貸切り)。12月から5月末まで芝生養生期間でフィールドは利用不可(グランドゴルフは制限付きで可能)",
+   "gg_evidence": "5月までの 毎週 火、木、土曜日 13:00~16:00 グランドゴルフ利用",
+   "confidence": "high",
+   "note": "大山スポーツランドのお知らせ(2026年11月14日)",
+   "pdf_url": "http://daisen-sportsland.com/2026/11/14/%e5%90%8d%e5%92%8c%e9%99%b8%e4%b8%8a%e7%ab%b6%e6%8a%80%e5%a0%b4%e3%80%80%e8%b2%b8%e5%88%87%e3%82%8a%e5%88%a9%e7%94%a8%e3%80%81%e3%83%95%e3%82%a3%e3%83%bc%e3%83%ab%e3%83%89%e5%88%a9%e7%94%a8%e3%81%ae/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

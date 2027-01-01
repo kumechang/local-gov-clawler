@@ -1,0 +1,22 @@
+{
+  "municipality_code": "23201",
+  "municipality_name": "豊橋市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toyohashi.lg.jp/5012.htm",
+      "title": "老人福祉センター等/豊橋市",
+      "relevant": false,
+      "skip_reason": "主な設備に「グラウンド・ゴルフ 等 (施設により異なります)」とあるだけで、どの施設でできるか確定できない",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.toyohashi.lg.jp/5012.htm",
+      "note": "老人福祉センター等の主な設備に「グラウンド・ゴルフ 等 (施設により異なります)」とあるが、どの施設(仁連木・高師・下地・石巻・大岩の各老人福祉センター、老人憩の家等)で使えるか本文から確定できない"
+    }
+  ]
+}

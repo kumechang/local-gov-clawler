@@ -57,6 +57,13 @@
       "relevant": false,
       "skip_reason": "2024年の広報誌(過去の資料)。大会結果のみ",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/park/parkguide.html",
+      "title": "公園ガイド:三川町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -70,6 +77,17 @@
       "gg_evidence": "6月6日(土)かっぱつ広場を会場に、三川町 第30回記念スポーツ協会会長杯グラウンド・ ゴルフ交歓大会が行われました",
       "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2026.7.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "パルク赤川(赤川河川緑地ふれあい広場)",
+      "address": "",
+      "phone": "0235-35-7035",
+      "inquiry_dept": "建設環境課 建設係",
+      "inquiry_phone": "0235-35-7035",
+      "usage_note": "",
+      "gg_evidence": "主にグラウンドゴルフなどのスポーツやレクリエーション、文化活動などの活動の場として利用してきました。",
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/park/parkguide.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -168,6 +186,10 @@
     {
       "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/sport/mikawa.files/supomika2025.5.pdf",
       "note": "日時・会場・参加料の囲みと大会名の見出しが離れて並ぶ。見出し「三川町スポーツ協会長杯グラウンド・ゴルフ交歓大会」は、6月8日・かっぱつ広場の囲みの直後に置かれていると読んで対応させた(隣のソフトボール大会は6月22日・町民グラウンドで別の囲み)。年は6月8日が日曜であることから2025年とした"
+    },
+    {
+      "pdf_url": "https://www.town.mikawa.yamagata.jp/kurashi/park/parkguide.html",
+      "note": "所在地は地図のマーカー表示のみで文字の住所が本文にないため、address は空"
     }
   ]
 }

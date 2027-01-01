@@ -1,0 +1,80 @@
+{
+  "municipality_code": "09206",
+  "municipality_name": "日光市",
+  "documents": [
+    {
+      "pdf_url": "https://www.nikko-sports.org/sports/sports.html?0:22",
+      "title": "サッカー|専門部|日光市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "サッカー部の紹介。グラウンドゴルフは競技名のナビゲーション一覧にあるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nikko-sports.org/sports/sports.html?0:21",
+      "title": "バスケットボール|専門部|日光市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "バスケットボール部の紹介。グラウンドゴルフは競技名のナビゲーション一覧にあるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nikko-sports.org/sports/sports.html?0:23",
+      "title": "ソフトテニス|専門部|日光市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "ソフトテニス部の紹介。グラウンドゴルフは競技名のナビゲーション一覧にあるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.nikko-sports.org/index.html",
+      "title": "日光市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "トップページ。グラウンドゴルフは専門部名の一覧にあるだけで内容の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.nikko-sports.org/sports/sports.html?0:24",
+      "title": "卓球|専門部|日光市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "卓球部の紹介。グラウンドゴルフは競技名のナビゲーション一覧にあるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nikko.lg.jp/kanko_bunka_sports/sports/9309.html",
+      "title": "総合型地域スポーツクラブ/日光市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "スポーツクラブ YOU GO!",
+      "org_kind": "クラブ",
+      "activity_place": "今市運動公園 (今市1659)",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局スポーツ振興課振興係",
+      "contact_phone": "0288-21-5183",
+      "evidence": "わくわくスポーツ教室 ユニカール スポーツ吹き矢 グラウンドゴルフ バドミントン 卓球など",
+      "pdf_url": "https://www.city.nikko.lg.jp/kanko_bunka_sports/sports/9309.html",
+      "confidence": "medium"
+    },
+    {
+      "org_name": "NPO法人 SCおおさわ",
+      "org_kind": "クラブ",
+      "activity_place": "大沢体育館 (大沢町809-1)",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会事務局スポーツ振興課振興係",
+      "contact_phone": "0288-21-5183",
+      "evidence": "子どもスポーツ教室 健康ヨガ ゴルフ グラウンドゴルフ ラージボール卓球 ボッチャ教室 など",
+      "pdf_url": "https://www.city.nikko.lg.jp/kanko_bunka_sports/sports/9309.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.nikko.lg.jp/kanko_bunka_sports/sports/9309.html",
+      "note": "総合型地域スポーツクラブ2団体は、表の4列(クラブ名・主な種目・拠点施設)の列の位置で対応づけた。グラウンドゴルフ専門の団体ではなく、主な種目の一つとして書かれている。"
+    }
+  ]
+}

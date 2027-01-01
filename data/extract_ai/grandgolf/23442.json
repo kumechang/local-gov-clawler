@@ -15,6 +15,20 @@
       "relevant": false,
       "skip_reason": "使用料減免団体の一覧。団体名のみで活動場所・日が無い",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-higashiura.lg.jp/kanko_bunka/sports/shinko/1454930915157.html",
+      "title": "東浦町スポーツ協会/東浦町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.aichi-higashiura.lg.jp/soshiki/manabi/sports_1/gyomu/1452567102837.html",
+      "title": "東浦町スポーツ協会/東浦町",
+      "relevant": true,
+      "skip_reason": "同内容の別URL(行は代表URLの1行に集約)",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],

@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "同内容の別URL(行はu1に集約)",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chofu.lg.jp/040070/p026080.html",
+      "title": "調布基地跡地運動広場 | 調布市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chofu.lg.jp/040070/p026095.html",
+      "title": "調布市スポーツ施設で実施可能な種目 | 調布市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -28,9 +42,36 @@
       "gg_evidence": "用途/ソフトボール ・グラウンドゴルフ ・ゲートボールなど",
       "pdf_url": "https://www.city.chofu.lg.jp/documents/2479/guidebook.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "調布基地跡地運動広場",
+      "address": "調布市西町290-3ほか",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "団体での使用に限る。開門 3月15日から11月15日まで午前5時45分、11月16日から3月14日まで午前8時。閉門 午後6時。実施可能なグラウンドゴルフの面は A6、D1、D2、E3。電話は携帯番号のため省略",
+      "gg_evidence": "少年軟式・硬式野球、ソフトボール、サッカー、ラクロス、ラグビー、グラウンドゴルフの練習・試合などで使用できます。団体での使用に限ります。",
+      "pdf_url": "https://www.city.chofu.lg.jp/040070/p026080.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "多摩川児童公園内運動施設(6面、7面)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グラウンドゴルフは(注)ゴール等無し",
+      "gg_evidence": "グラウンドゴルフ (注)ゴール等無し | 調布基地跡地運動広場(A6、D1、D2、E3) 多摩川児童公園内運動施設(6面、7面)",
+      "pdf_url": "https://www.city.chofu.lg.jp/040070/p026095.html",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.chofu.lg.jp/040070/p026095.html",
+      "note": "グラウンドゴルフの行の末尾に『西町サッカー場』も並ぶが、行の主語と合わせた引用が80字に収まらないため行にしていない"
+    }
+  ]
 }

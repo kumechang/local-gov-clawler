@@ -34,6 +34,34 @@
       "title": "さんわ総合センター利用(変更・取消)許可申請書",
       "relevant": true,
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://www.jinsekigun.jp/town/formation/mirai/g376/main-sisetu/",
+      "title": "主な施設の使用申込・お問い合わせ先 | 神石高原町行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.jinsekigun.jp/town/formation/mirai/g376/main-sisetu/",
+      "title": "主な施設の使用申込・お問い合わせ先 | 神石高原町行政サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://jkougen.jp/kankou/spot-info/sanwa-sogo-center/",
+      "title": "さんわ総合センター - 神石高原町 観光ナビ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.arugi-village.com/jichi.html",
+      "title": "有木自治振興会ofビレッジハウス仁吾川",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -116,7 +144,33 @@
       "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ大会(有木自治振興会の年間行事)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "有木自治振興会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "有木自治振興会",
+      "contact_phone": "(0847)84-2145",
+      "evidence": "●グラウンドゴルフ大会 ●あるぎ倶楽部活動",
+      "pdf_url": "https://www.arugi-village.com/jichi.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.arugi-village.com/jichi.html",
+      "note": "年間行事は月の見出しが無く、グラウンドゴルフ大会の月・年が確定できない。『一人暮らし世帯訪問・グラウンドゴルフ大会』は2つの行事か1つか不明"
+    }
+  ]
 }

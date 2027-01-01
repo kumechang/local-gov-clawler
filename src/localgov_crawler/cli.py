@@ -400,9 +400,10 @@ def cmd_survey_export(args) -> int:
             groups[{"facility": "places", "event": "events"}.get(row["page_kind"], "others")].append(row)
     out = Path(args.out)
     out.mkdir(parents=True, exist_ok=True)
+    with_cat = any("category" in r for rows in groups.values() for r in rows)  # 区分のあるワード(D-199)だけ、列を足す
     for name, rows in groups.items():
         with open(out / f"{args.keyword}_{name}.csv", "w", encoding="utf-8-sig", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=sv.EXPORT_COLUMNS)
+            w = csv.DictWriter(f, fieldnames=sv.EXPORT_COLUMNS + (["category"] if with_cat else []), restval="")
             w.writeheader()
             w.writerows(rows)
         print(f"{args.keyword}_{name}.csv: {len(rows)}行({len({r['municipality_code'] for r in rows})}自治体)")
@@ -677,7 +678,7 @@ def main(argv: list[str] | None = None) -> int:
         sp.add_argument("--prefecture", help="都道府県名または2桁コード")
         sp.add_argument("--code", action="append", help="自治体コード(複数指定可)")
         sp.add_argument("--shard", help="i/n 形式(例: 0/4)")
-        sp.add_argument("--scope", choices=["municipality", "designated_city_ward"], help="municipality=区を除く / designated_city_ward=政令市の区のみ")
+        sp.add_argument("--scope", choices=["municipality", "designated_city_ward", "prefecture"], help="municipality=区を除く / designated_city_ward=政令市の区のみ / prefecture=都道府県(--master data/input/prefectures_master.csv と組み合わせる。D-201)")
 
     sp = sub.add_parser("list"); add_select(sp); sp.set_defaults(fn=cmd_list)
     sp = sub.add_parser("run"); add_select(sp)

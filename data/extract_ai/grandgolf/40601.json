@@ -1,0 +1,30 @@
+{
+  "municipality_code": "40601",
+  "municipality_name": "香春町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kawara.fukuoka.jp/s032/030/020/030/20190619164924.html",
+      "title": "スポーツクラブかわら|福岡県香春町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "スポーツクラブかわら",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツクラブかわら事務局(町民センター1階)",
+      "contact_phone": "",
+      "evidence": "居合道・卓球・野球・グラウンドゴルフ・サッカー・インディアカ・ニュースポーツ",
+      "note": "総合型地域スポーツクラブで、できるスポーツの一覧にグラウンドゴルフがある。事務局の電話は携帯電話番号のため省略",
+      "pdf_url": "https://www.town.kawara.fukuoka.jp/s032/030/020/030/20190619164924.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

@@ -1,0 +1,190 @@
+{
+  "municipality_code": "44208",
+  "municipality_name": "竹田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/11381.html",
+      "title": "第21回市民球技大会の結果について/竹田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/12706.html",
+      "title": "第22回市民球技大会の結果について/竹田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/supo-tsushinkou/supo-tdukyoukai/ooitakennminnsupo-tsutaikai/10188.html",
+      "title": "第77回大分県民スポーツ大会 竹田市選手団結団式/竹田市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/11225.html",
+      "title": "第21回市民球技大会の開催について/竹田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=s",
+      "title": "スポーツ施設一覧(サッカー)|竹田でとことん、スポーツ合宿 TAKETA SPORTS Training Camp",
+      "relevant": false,
+      "skip_reason": "サッカー対応施設の一覧。グラウンドゴルフは種目メニューの名前のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=t",
+      "title": "スポーツ施設一覧(テニス)|竹田でとことん、スポーツ合宿 TAKETA SPORTS Training Camp",
+      "relevant": false,
+      "skip_reason": "テニス対応施設の一覧。グラウンドゴルフは種目メニューの名前のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=so",
+      "title": "スポーツ施設一覧(ソフトボール)|竹田でとことん、スポーツ合宿 TAKETA SPORTS Training Camp",
+      "relevant": false,
+      "skip_reason": "ソフトボール対応施設の一覧。グラウンドゴルフは種目メニューの名前のみ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "title": "スポーツ施設一覧(グランドゴルフ・ゲートボール)|竹田でとことん、スポーツ合宿 TAKETA SPORTS Training Camp",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.taketa-sports.jp/sports",
+      "title": "スポーツ施設一覧(全施設)|竹田でとことん、スポーツ合宿 TAKETA SPORTS Training Camp",
+      "relevant": false,
+      "skip_reason": "全施設の一覧で種目ごとの対応が分からない(グラウンドゴルフ対応の施設は ?cat=gg のページで行にした)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "竹田市直入総合運動公園多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "第21回市民球技大会(令和7年6月15日)のグラウンドゴルフ会場",
+      "gg_evidence": "8.グラウンドゴルフ(竹田市直入総合運動公園多目的広場)",
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/11225.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "竹田市総合運動公園 竹田丸福陸上競技場",
+      "address": "竹田市大字竹田1320番地",
+      "phone": "0974-63-4980",
+      "inquiry_dept": "竹田市総合運動公園",
+      "inquiry_phone": "0974-63-4980",
+      "usage_note": "営業時間 8:30~22:00",
+      "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "竹田市総合運動公園 竹田丸福多目的広場",
+      "address": "竹田市大字竹田1320番地",
+      "phone": "0974-63-4980",
+      "inquiry_dept": "竹田市総合運動公園",
+      "inquiry_phone": "0974-63-4980",
+      "usage_note": "営業時間 8:30~22:00",
+      "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "竹田市飛田川野球場",
+      "address": "竹田市大字飛田川2239番地2",
+      "phone": "0974-63-4980",
+      "inquiry_dept": "竹田市総合運動公園",
+      "inquiry_phone": "0974-63-4980",
+      "usage_note": "営業時間 8:30~22:00",
+      "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "竹田市久住総合運動公園 陸上競技場",
+      "address": "竹田市久住町大字久住2704番地2",
+      "phone": "0974-76-0717",
+      "inquiry_dept": "竹田市久住公民館",
+      "inquiry_phone": "0974-76-0717",
+      "usage_note": "営業時間 8:30~22:00",
+      "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "竹田市久住総合運動公園 屋内ゲートボール場",
+      "address": "竹田市久住町大字久住2704番地2",
+      "phone": "0974-76-0717",
+      "inquiry_dept": "竹田市久住公民館",
+      "inquiry_phone": "0974-76-0717",
+      "usage_note": "営業時間 8:30~22:00",
+      "gg_evidence": "グランドゴルフ・ゲートボールが対応可能な施設一覧",
+      "pdf_url": "https://www.taketa-sports.jp/sports?cat=gg",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第21回市民球技大会(グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年6月15日(日曜日)",
+      "date_start": "2025-06-15",
+      "date_end": "2025-06-15",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "竹田市直入総合運動公園多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "所定の申込書により各地域・各地区体協(スポ協)で取りまとめの上、生涯学習課へ提出",
+      "deadline": "令和7年5月27日(火曜日)17:00締切",
+      "contact_dept": "竹田市教育委員会社会教育課",
+      "contact_phone": "0974-63-1111(内線342・343)",
+      "evidence": "8.グラウンドゴルフ(竹田市直入総合運動公園多目的広場)",
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/11225.html",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第22回市民球技大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年6月14日(日曜日)",
+      "date_start": "2026-06-14",
+      "date_end": "2026-06-14",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "竹田市スポーツ協会事務局",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "竹田市スポーツ協会事務局(竹田市教育委員会社会教育課 スポーツ振興係)",
+      "contact_phone": "0974-63-1111(内線344)",
+      "evidence": "バドミントン / グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/12706.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/12706.html",
+      "note": "第22回の会場は書かれていないためグラウンド・ゴルフの会場は空にした。主催者欄は問い合わせ先の記載から事務局名を入れたが、主催と明記されてはいない"
+    },
+    {
+      "pdf_url": "https://www.city.taketa.oita.jp/manabi_sports/2/shiminnkyuugitaikai/11381.html",
+      "note": "第21回の結果ページは開催ページ(11225.html)と同じ大会のため1行にまとめた"
+    }
+  ]
+}

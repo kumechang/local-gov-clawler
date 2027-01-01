@@ -22,15 +22,47 @@
       "relevant": false,
       "skip_reason": "アンケート票の選択肢のみ(過去)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.koganei.lg.jp/kurashi/455/kyositu/57sityouson.html",
+      "title": "第57回東京都市町村総合スポーツ大会:小金井市公式WEBへようこそ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "第57回東京都市町村総合スポーツ大会 グラウンド・ゴルフ競技",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "申込書(エクセル)・原本1部、コピー2部及びエクセルデータを提出",
+      "deadline": "",
+      "contact_dept": "生涯学習課スポーツ振興係",
+      "contact_phone": "042-386-2462",
+      "evidence": "15グラウンド・ゴルフ競技プログラム(PDF:1,079KB)",
+      "pdf_url": "https://www.city.koganei.lg.jp/kurashi/455/kyositu/57sityouson.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.koganei.lg.jp/kurashi/455/040420sportkaigi.files/040214zenpen.pdf",
       "note": "過去(2018〜2019年度)の市民体育祭等の実績表に「グラウンドゴルフ大会」と上水公園運動施設グラウンドが並ぶが、行と会場の対応が崩れていて確定できず、期間外でもあるため行にしない"
+    },
+    {
+      "pdf_url": "https://www.city.koganei.lg.jp/kurashi/455/kyositu/57sityouson.html",
+      "note": "グラウンド・ゴルフ競技の開催日・会場はプログラムPDFにあり、本文にはない"
     }
   ]
 }

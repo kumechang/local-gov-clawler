@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yuzawa.lg.jp/kurashinojoho/kyoiku_bunka_sports/1/3471.html",
+      "title": "湯沢中央公園/湯沢町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://yuzawa-culture.com/?page_id=101",
+      "title": "湯沢中央公園:使用料金 | 湯沢中央公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [

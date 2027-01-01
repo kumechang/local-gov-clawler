@@ -1,0 +1,29 @@
+{
+  "municipality_code": "02204",
+  "municipality_name": "黒石市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kuroishi.aomori.jp/shisei/facility/facility/sports-park.html",
+      "title": "黒石運動公園 - 黒石市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "黒石運動公園",
+      "address": "青森県黒石市緑ヶ丘182",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用案内・行事予定は黒石市スポーツ協会ホームページ(外部リンク)から選択",
+      "gg_evidence": "グランドゴルフ、ペタンク、ターゲットバードゴルフなど軽スポーツの大会も定期的に開催し利用者の増加を図っています。",
+      "pdf_url": "https://www.city.kuroishi.aomori.jp/shisei/facility/facility/sports-park.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -50,6 +50,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/kanko_bunka/sports/2/5853.html",
+      "title": "地区体育施設の開放/小松市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.komatsu.lg.jp/kanko_bunka/sports/7256.html",
+      "title": "スポーツの大会・合宿等の誘致(コンベンション開催補助金制度)について/小松市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://komatsu-ccf.com/sports/",
+      "title": "スポーツ施設一覧|小松市まちづくり市民財団",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://komatsu-ccf.com/class/index.php",
+      "title": "スポーツ・文化教室|小松市まちづくり市民財団",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -75,14 +103,50 @@
       "gg_evidence": "グラウンドゴルフ場(32ホール) 平成24年4月オープン予定",
       "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/56/skypark.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "鶴ケ島グラウンドゴルフ場",
+      "address": "石川県小松市鶴ケ島町甲47番地1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "0761-23-5961",
+      "usage_note": "開館時間は日没まで(地区体育施設の使用調整は管理指導員が行う)。問い合わせ先は小松市まちづくり市民財団のスポーツ施設一覧ページに掲載(当施設管理人の連絡先をご案内します)",
+      "gg_evidence": "鶴ケ島グラウンドゴルフ場 | 石川県小松市鶴ケ島町甲47番地1",
+      "pdf_url": "https://www.city.komatsu.lg.jp/kanko_bunka/sports/2/5853.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ(スポーツ・文化教室)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "小松市民センター",
+      "organizer": "小松市まちづくり市民財団",
+      "target": "",
+      "fee": "",
+      "entry": "教室情報の詳細ページで確認",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "スポーツグラウンドゴルフ",
+      "pdf_url": "https://komatsu-ccf.com/class/index.php",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.komatsu.lg.jp/material/files/group/56/skypark.pdf",
       "note": "オープン予定時点(平成23年ごろ)の古い施設紹介。現在の利用状況は資料から確認できない"
+    },
+    {
+      "pdf_url": "https://komatsu-ccf.com/class/index.php",
+      "note": "教室一覧は施設名の見出しの下に教室名が並ぶ形式。グラウンドゴルフ教室の開催日・時間は本文になく、小松市民センターの下にある項目と読めるが確定は中程度"
     }
   ]
 }

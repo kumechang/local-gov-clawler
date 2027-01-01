@@ -1,0 +1,48 @@
+{
+  "municipality_code": "13121",
+  "municipality_name": "足立区",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.adachi.tokyo.jp/sports/chiikibunka/sports/taikukyokai.html",
+      "title": "(公財)足立区スポーツ協会|足立区 公益財団法人足立区スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.adachi.tokyo.jp/sports/kouyaaishou.html",
+      "title": "高野スポーツパーク(高野小学校跡地スポーツ施設)がオープンしました!|足立区",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "高野スポーツパーク 多目的広場",
+      "address": "足立区江北五丁目4番1号",
+      "phone": "",
+      "inquiry_dept": "生涯学習支援室スポーツ振興課スポーツ施設支援係",
+      "inquiry_phone": "03-3880-5989",
+      "usage_note": "97m×68mの全面人工芝。毎月1日から8日まで翌月利用分の抽選予約(事前登録が必要)、毎月24日から翌月利用分の一般予約(先着順)。開設日 令和8年4月26日。",
+      "gg_evidence": "サッカーやフットサルのほか、グラウンドゴルフや健康体操など、人工芝で行えるスポーツで利用可能です。",
+      "pdf_url": "https://www.city.adachi.tokyo.jp/sports/kouyaaishou.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "足立区グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "足立区グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.adachi.tokyo.jp/sports/chiikibunka/sports/taikukyokai.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

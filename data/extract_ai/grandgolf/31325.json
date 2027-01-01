@@ -14,6 +14,13 @@
       "title": "各種施設/若桜町",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.wakasa.tottori.jp/kanko_bunka_sports/machishuhen_shisetsu/627.html",
+      "title": "施設使用許可書/若桜町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/sports_facilities/others/1622.html",
+      "title": "名神高速道路高架下多目的広場が利用できます/大山崎町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -22,6 +29,17 @@
       "pdf_url": "https://www.town.oyamazaki.kyoto.jp/material/files/group/49/41872433.pdf",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "名神高速道路高架下多目的広場",
+      "address": "大山崎町字円明寺小字井尻18の2他",
+      "phone": "",
+      "inquiry_dept": "大山崎町体育館(生涯学習課生涯学習・スポーツ振興係)",
+      "inquiry_phone": "(075)956-0567",
+      "usage_note": "利用時間 午前9時~午後5時。利用対象 町内に在住または在勤の方。町体育館に申請(使用日の2ヶ月前から3日前までの間)。使用は無料です。多目的広場A(約6570平方メートル 駐車場含む)、多目的広場B(約2730平方メートル)",
+      "gg_evidence": "グランドゴルフやゲートボールなどの軽スポーツ、町内会・自治会などの催し、町主催の事業などにご利用いただけます。",
+      "pdf_url": "http://www.town.oyamazaki.kyoto.jp/annai/kyoikuiinkai/sports_facilities/others/1622.html",
+      "confidence": "high"
     }
   ],
   "events": [],

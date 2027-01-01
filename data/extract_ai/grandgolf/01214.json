@@ -15,6 +15,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "ニュースポーツ目次に名称が出るだけで場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.wakkanai.hokkaido.jp/kyoiku/supotsushogaigakushu/sports/machizukuri/newsports_syokai.html",
+      "title": "ニュースポーツ | 北海道稚内市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツ紹介冊子の競技一覧。グラウンドゴルフは競技の説明のみで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

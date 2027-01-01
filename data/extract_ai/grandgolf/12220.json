@@ -8,6 +8,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出用具の別表に「グランドゴルフ類」とあるのみ"
+    },
+    {
+      "pdf_url": "https://www.city.nagareyama.chiba.jp/life/1001505/1001626/1030696.html",
+      "title": "軽スポーツ(ユニバーサルスポーツ)用具の貸出し|流山市",
+      "relevant": false,
+      "skip_reason": "用具の貸出し一覧に種目名があるだけで、グラウンドゴルフができる場所・大会・団体の記述ではない",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

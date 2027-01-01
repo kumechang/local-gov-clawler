@@ -1,0 +1,29 @@
+{
+  "municipality_code": "40231",
+  "municipality_name": "那珂川市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nakagawa.lg.jp/soshiki/39/taikyou.html",
+      "title": "那珂川市体育協会 - 那珂川市ホームページ(スポーツ課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グランドゴルフ(那珂川市体育協会 加盟競技団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育委員会教育部スポーツ課スポーツ推進担当",
+      "contact_phone": "092-953-2112",
+      "evidence": "サッカー、グランドゴルフ、サイクルスポーツ、ボウリングの19加盟競技団体で構成されています。",
+      "pdf_url": "https://www.city.nakagawa.lg.jp/soshiki/39/taikyou.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

@@ -1,0 +1,41 @@
+{
+  "municipality_code": "35201",
+  "municipality_name": "下関市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shimonoseki.lg.jp/soshiki/76/162744.html",
+      "title": "乃木浜総合公園(第1期整備エリア)の再整備について - 下関市",
+      "relevant": false,
+      "skip_reason": "再整備計画の説明で、グラウンド・ゴルフ場は公園の整備済み施設として一言触れるのみ",
+      "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.shimonoseki.lg.jp/soshiki/66/3725.html",
+      "title": "スポーツ施設一覧 - 下関市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "彦島地区公園多目的広場",
+      "address": "彦島迫町四丁目",
+      "phone": "",
+      "inquiry_dept": "下関市彦島体育館",
+      "inquiry_phone": "083-266-2226",
+      "usage_note": "月曜日~土曜日:9時~22時、日曜日・祝日:9時~17時。休場日 12月28日~翌年1月4日。夜間照明設備あり",
+      "gg_evidence": "施設内容 夜間照明設備、軟式野球/ソフトボール/サッカー/グラウンドゴルフ",
+      "pdf_url": "https://www.city.shimonoseki.lg.jp/soshiki/66/3725.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.shimonoseki.lg.jp/soshiki/76/162744.html",
+      "note": "乃木浜総合公園にグラウンド・ゴルフ場があると読めるが、再整備計画のページで所在地・利用方法の記載が無いため行にしない"
+    }
+  ]
+}

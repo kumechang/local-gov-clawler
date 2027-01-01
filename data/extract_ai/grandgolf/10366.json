@@ -1,0 +1,22 @@
+{
+  "municipality_code": "10366",
+  "municipality_name": "上野村",
+  "documents": [
+    {
+      "pdf_url": "https://www.uenomura.jp/admin/education/kyoiku/syougai/riyou.html",
+      "title": "生涯スポーツ施設・物品利用案内 | 上野村",
+      "relevant": false,
+      "skip_reason": "物品(用具)貸出の種目紹介のみで、グラウンドゴルフができる場所・大会・団体の記載なし",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.uenomura.jp/admin/education/kyoiku/syougai/riyou.html",
+      "note": "「教育委員会」の下にグラウンドゴルフ用具の貸出が載るが、実施できる施設名は書かれていないため行にしない"
+    }
+  ]
+}

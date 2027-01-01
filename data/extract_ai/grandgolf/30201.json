@@ -8,10 +8,49 @@
       "relevant": false,
       "skip_reason": "計画書。GGは障害者スポーツ教室の実施種目(令和2~3年度)と生涯スポーツ交流大会の種目一覧に出るのみで、日付・会場なし",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.wakayama.wakayama.jp/shisetsu/kouen_sp_shisetsu/1006086/1060590.html",
+      "title": "施設案内 和歌山市つつじが丘総合公園中央公園ゾーン(多目的球技場他)|和歌山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.wakayama.wakayama.jp/kurashi/bunka_sports/1001120/1061490/index.html",
+      "title": "総合型地域スポーツクラブ|和歌山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "中央公園東広場(つつじが丘総合公園中央公園ゾーン)",
+      "address": "和歌山市つつじが丘4丁目5番",
+      "phone": "073-488-5702",
+      "inquiry_dept": "つつじが丘総合公園事務所",
+      "inquiry_phone": "073-488-5702",
+      "usage_note": "営業時間 一般開放。早朝および夜間のご利用はお控えください。公園内の電灯は午後9時を目安に消灯。予約はインターネット(仮予約)または窓口・電話",
+      "gg_evidence": "グラウンドゴルフやバスケットボール、キャッチボールができたりと軽い運動にもぴったり。",
+      "pdf_url": "https://www.city.wakayama.wakayama.jp/shisetsu/kouen_sp_shisetsu/1006086/1060590.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "NPO法人紀三井寺スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "実施種目:サッカー・フットサル・ダンス・書道・グラウンドゴルフ",
+      "note": "総合型地域スポーツクラブ。実施種目の1つとしてグラウンドゴルフ。電話は携帯番号(070)のため省略",
+      "pdf_url": "https://www.city.wakayama.wakayama.jp/kurashi/bunka_sports/1001120/1061490/index.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": []
 }

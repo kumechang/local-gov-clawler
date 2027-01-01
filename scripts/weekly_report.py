@@ -12,7 +12,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
-LEDGER = "data/summary/weekly/unreachable.json"  # 届かない自治体の台帳(D-209)。週次バッチが更新してコミットする
+LEDGER = "data/summary/weekly/unreachable.json"  # 届かない自治体の台帳(D-212)。週次バッチが更新してコミットする
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -33,7 +33,7 @@ def extra_routes(cfg: dict, ex: dict) -> list[str]:
     return [ex["route_prefix"] + slug for slug in extra_slugs(cfg, ex)]
 
 
-# 別扱いにする自治体(D-209): ロボットファイルに届かず、調べた全部のroute(施設側・イベント探索側)で1ページも調べられなかった自治体。除外はせず、毎週また試す
+# 別扱いにする自治体(D-212): ロボットファイルに届かず、調べた全部のroute(施設側・イベント探索側)で1ページも調べられなかった自治体。除外はせず、毎週また試す
 UNREACHABLE_CLASS = "robots_unreachable"
 UNREACHABLE_HINTS = {
     "dns": "名前が引けない。自治体マスターの official_url が古い(ドメイン変更)可能性。ネットワークに出られる環境で確認して直す",
@@ -196,13 +196,23 @@ def extra_section(cfg: dict, ex: dict, items: list, root: Path, unreachable: dic
     lines += survey_section("ワード調査", surveys, kw, n_target, unreachable)
     rows = sv.survey_rows(surveys)
     by_pref = Counter(r["prefecture"] for r in rows if r["found"])
-    keys = Counter(k for s_ in surveys for p in s_["pages"] if p.get("hit") for k in (p.get("keys") or []))
     lines += [f"- ワードがあった自治体の県別: " + ("、".join(f"{k} {v}" for k, v in sorted(by_pref.items())) if by_pref else "なし")]
-    if keys:
-        lines.append("- 一致した語(上位): " + "、".join(f"{k} {v}" for k, v in keys.most_common(10)))
+    cats = load_categories(kw)  # 区分(D-199)。区分のあるワードだけ
+    if cats:
+        per = {name: {s_["municipality"]["code"] for s_ in surveys for p in s_["pages"] if name in (p.get("categories") or [])} for name, _ in cats}
+        pages_n = {name: sum(1 for s_ in surveys for p in s_["pages"] if name in (p.get("categories") or [])) for name, _ in cats}
+        both = set.intersection(*per.values()) if per else set()
+        lines += ["- 区分ごとの自治体(ページ・PDF数): " + "、".join(f"{label} {len(per[name])}自治体({pages_n[name]})" for name, label in cats) + f"。両方 {len(both)}自治体"]
+        lines.append("- 区分ごとの県別(上位): " + " / ".join(f"{label}: " + ("、".join(f"{k} {v}" for k, v in Counter(m["prefecture"] for m in (x["municipality"] for x in surveys) if m["code"] in per[name]).most_common(8)) or "なし") for name, label in cats))
     lines.append("")
     lines += compliance_section(*load_compliance(root, kw, rts, surveys))
     return lines
+
+
+def load_categories(keyword: str) -> list[tuple[str, str]]:
+    """ワード設定の区分(名前, 表示名)。区分が無いワードは空。"""
+    d = json.loads((ROOT / "config/keywords" / f"{keyword}.json").read_text(encoding="utf-8"))
+    return [(c["name"], c.get("label", c["name"])) for c in d.get("categories", [])]
 
 
 def extra_slugs_of(cfg: dict, ex: dict) -> list[str]:

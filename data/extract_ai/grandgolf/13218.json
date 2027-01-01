@@ -8,6 +8,34 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.fussa.tokyo.jp/map/sports/1001667.html",
+      "title": "施設案内 福東総合グランド グランド|東京都福生市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fussa.tokyo.jp/map/sports/1001671.html",
+      "title": "施設案内 南公園グランド|東京都福生市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fussa.tokyo.jp/map/sports/1001673.html",
+      "title": "施設案内 福生野球場|東京都福生市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fussa.tokyo.jp/education/sports/1002683.html",
+      "title": "屋外体育施設のご案内|東京都福生市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -54,6 +82,17 @@
       "gg_evidence": "南公園グランド 南田園1-1-1 グランド 1面 軟式野球、ソフトボール、 少年サッカー、グラウンドゴルフ",
       "pdf_url": "https://www.city.fussa.tokyo.jp/_res/projects/default_project/_page_/001/014/758/2syou.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "福東総合グランド グランド",
+      "address": "福生市熊川1608",
+      "phone": "",
+      "inquiry_dept": "中央体育館内スポーツ推進課",
+      "inquiry_phone": "042-552-5511",
+      "usage_note": "使用料 1時間450円(市外1350円)。利用時間 開始 午前8時30分から、終了 午後4時30分から午後6時まで(季節により異なります)。予約は予約システムまたは中央体育館",
+      "gg_evidence": "少年軟式野球、ソフトボール、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.fussa.tokyo.jp/map/sports/1001667.html",
+      "confidence": "high"
     }
   ],
   "events": [],

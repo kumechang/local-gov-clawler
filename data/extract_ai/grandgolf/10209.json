@@ -85,6 +85,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/3/index.html",
+      "title": "教室/藤岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujioka.gunma.jp/kanko_bunka_sports/sports/3/3/index.html",
+      "title": "教室/藤岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -295,6 +309,27 @@
       "evidence": "グラウンドゴルフ 日時 令和8年9月6日(日曜日)",
       "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/1/3/9561.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度藤岡市民初心者グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "初心者",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【終了しました】令和8年度藤岡市民初心者グラウンドゴルフ教室",
+      "pdf_url": "https://www.city.fujioka.gunma.jp/soshiki/kyoikuiinkai/sports/4/3/index.html",
+      "confidence": "medium",
+      "note": "年度は令和の年度表記のみ(日付なし)"
     }
   ],
   "organizations": [],

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "38215",
+  "municipality_name": "東温市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toon.ehime.jp/soshiki/23/26996.html",
+      "title": "令和8年度教室(講座)のご案内 - 東温市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グランドゴルフ振興会(東温市スポーツ協会の加盟団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "剣道会/バスケットボール協会/グランドゴルフ振興会",
+      "pdf_url": "https://www.city.toon.ehime.jp/soshiki/23/26996.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

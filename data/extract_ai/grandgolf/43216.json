@@ -1,0 +1,29 @@
+{
+  "municipality_code": "43216",
+  "municipality_name": "合志市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.koshi.lg.jp/kiji00322775/index.html",
+      "title": "須屋浄化センター跡地が利用できます / 合志市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "須屋多目的広場(須屋浄化センター跡地の東側スペース)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "都市計画課",
+      "inquiry_phone": "",
+      "usage_note": "事前の申し込みが必要。貸し出し時間は午前9時から午後4時まで。利用できる人は合志市内に住民票がある方、市内の地域コミュニティ、各種団体など。一時的な利活用のため中止する場合がある。2023年9月21日更新の案内",
+      "gg_evidence": "【利用できる内容】 地域イベント、グラウンドゴルフ、ゲートボールなど",
+      "pdf_url": "https://www.city.koshi.lg.jp/kiji00322775/index.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

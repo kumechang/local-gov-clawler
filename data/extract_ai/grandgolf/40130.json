@@ -22,6 +22,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/koenkensetsu/midori/inclusive/inclusive_park_in_FukuokaCity.html",
+      "title": "福岡市 インクルーシブな子ども広場 インクルーシブな子ども広場について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/kankyo/k-seisaku/genre/07.html",
+      "title": "福岡市 環境局の施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -179,6 +193,17 @@
       "gg_evidence": "ラウンドゴルフやサッカーなどが楽しめる。散歩をするのに最適な古墳が",
       "pdf_url": "https://www.city.fukuoka.lg.jp/shimin/s-sinkou/life/documents/201207undo.pdf",
       "confidence": "low"
+    },
+    {
+      "facility_name": "球技場(インクルーシブな子ども広場のページの施設案内)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "球技場 11,781平方メートル 1面。ご利用には予約が必要(福岡市公共施設案内・予約システム)",
+      "gg_evidence": "1面:軟式野球、ソフトボール、サッカー、グランドゴルフ等に使用可能です ご利用には予約が必要です。",
+      "pdf_url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/koenkensetsu/midori/inclusive/inclusive_park_in_FukuokaCity.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
@@ -195,6 +220,10 @@
     {
       "pdf_url": "https://www.city.fukuoka.lg.jp/kankyo/cleanpark-e/hp/hisayamaguraundogoruhuzyou.html",
       "note": "久山グラウンドゴルフ場は福岡市が設置した久山町(糟屋郡)にある施設。ページ更新日2024年9月2日"
+    },
+    {
+      "pdf_url": "https://www.city.fukuoka.lg.jp/jutaku-toshi/koenkensetsu/midori/inclusive/inclusive_park_in_FukuokaCity.html",
+      "note": "球技場がどの公園(百道中央公園など)の施設か、本文の抜粋からは確定できないため、公園名・問合せ先は空にした"
     }
   ]
 }

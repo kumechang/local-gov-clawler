@@ -1,0 +1,29 @@
+{
+  "municipality_code": "27219",
+  "municipality_name": "和泉市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/hokuburegioncenter/1427347136272.html",
+      "title": "和泉市北部リージョンセンター/和泉市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "和泉市北部リージョンセンター 多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "市長公室 広報・協働推進室 公民協働推進担当",
+      "inquiry_phone": "0725-99-8103",
+      "usage_note": "開館時間は9時から22時まで。休館日は年末年始(12月29日から1月3日まで)。貸室は北部リージョンセンターにて直接又は電話で申込。",
+      "gg_evidence": "グラウンドゴルフなどのスポーツ及びレクリエーションの活動の場としてご利用できるグラウンドです。",
+      "pdf_url": "https://www.city.osaka-izumi.lg.jp/kakukano/kousitu/kyoudou/gyoumu/hokuburegioncenter/1427347136272.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

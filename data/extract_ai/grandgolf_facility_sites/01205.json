@@ -1,0 +1,30 @@
+{
+ "municipality_code": "01205",
+ "municipality_name": "室蘭市",
+ "documents": [
+  {
+   "pdf_url": "https://www.murospo.net/加盟団体",
+   "title": "加盟団体 | My Site 1 一般財団法人 室蘭市スポーツ協会 ​加盟団体 一覧 2025年4月1日現在",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "室蘭グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "31.室蘭グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "室蘭市スポーツ協会の加盟団体一覧(2025年4月1日現在)",
+   "pdf_url": "https://www.murospo.net/加盟団体"
+  }
+ ],
+ "unsure": []
+}

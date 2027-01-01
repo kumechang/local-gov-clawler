@@ -1,0 +1,63 @@
+{
+ "municipality_code": "05202",
+ "municipality_name": "能代市",
+ "documents": [
+  {
+   "pdf_url": "https://www.noshiro-sports.info/facilities_cat/gg/",
+   "title": "グラウンド・ゴルフ施設 | 施設カテゴリ | NPO法人能代市スポーツ協会",
+   "relevant": false,
+   "skip_reason": "k=170と同じ能代市グラウンド・ゴルフ場のカテゴリ一覧(重複)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://www.noshiro-sports.info/facilities/%e8%83%bd%e4%bb%a3%e5%b8%82%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%e3%83%bb%e3%82%b4%e3%83%ab%e3%83%95%e5%a0%b4/",
+   "title": "能代市グラウンド・ゴルフ場 | NPO法人能代市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://www.noshiro-sports.info/download/",
+   "title": "施設利用申請書 | NPO法人能代市スポーツ協会",
+   "relevant": false,
+   "skip_reason": "施設利用申請書のダウンロード一覧(能代市グラウンド・ゴルフ場の名称が出るだけ。k=170で行にした)",
+   "doc_kind": "様式"
+  },
+  {
+   "pdf_url": "https://www.noshiro-sports.info/facilities/%e8%83%bd%e4%bb%a3%e5%b8%82%e5%9c%9f%e5%ba%8a%e4%bd%93%e8%82%b2%e9%a4%a8/",
+   "title": "能代市土床体育館 | NPO法人能代市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "能代市グラウンド・ゴルフ場",
+   "address": "秋田県能代市落合下台3番地",
+   "phone": "",
+   "inquiry_dept": "能代市グラウンド・ゴルフ場(NPO法人能代市スポーツ協会)",
+   "inquiry_phone": "",
+   "usage_note": "専用のGG場(令和4年設置)。敷地30,000m2・グラウンド12,150m2。開館4月1日〜11月30日、月曜休館、8:30〜16:00(6〜10月は17:00)。利用料 一般200円・高校生140円",
+   "gg_evidence": "能代市グラウンド・ゴルフ場",
+   "confidence": "high",
+   "note": "電話番号が携帯電話番号(090)のため省略",
+   "pdf_url": "https://www.noshiro-sports.info/facilities/%e8%83%bd%e4%bb%a3%e5%b8%82%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%e3%83%bb%e3%82%b4%e3%83%ab%e3%83%95%e5%a0%b4/"
+  },
+  {
+   "facility_name": "能代市土床体育館",
+   "address": "能代市落合字亀谷地1番地65",
+   "phone": "0185-54-4419",
+   "inquiry_dept": "能代市B&G海洋センター",
+   "inquiry_phone": "0185-54-4419",
+   "usage_note": "運動場。野球・ソフトボール・サッカー・ソフトテニスのほか、ターゲットバードゴルフ・グラウンドゴルフ等にも利用。9:00〜21:30",
+   "gg_evidence": "野球、ソフトボール、サッカー、ソフトテニスのほか、ターゲットバードゴルフ、グラウンドゴルフ等の生涯スポーツにも利用されています。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.noshiro-sports.info/facilities/%e8%83%bd%e4%bb%a3%e5%b8%82%e5%9c%9f%e5%ba%8a%e4%bd%93%e8%82%b2%e9%a4%a8/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

@@ -1,0 +1,65 @@
+{
+  "municipality_code": "40344",
+  "municipality_name": "須恵町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.sue.fukuoka.jp/kanko_bunka_sports/shisetsu/4/2532.html",
+      "title": "旅石広場(町民向け施設)/須恵町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sue.fukuoka.jp/kanko_bunka_sports/shisetsu/4/2568.html",
+      "title": "健康広場(町民向け施設)/須恵町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sue.fukuoka.jp/kanko_bunka_sports/shisetsu/4/2529.html",
+      "title": "須恵町運動公園若杉の森(多目的グラウンド)/須恵町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "旅石広場",
+      "address": "須恵町大字旅石516-1",
+      "phone": "",
+      "inquiry_dept": "社会教育課",
+      "inquiry_phone": "092-934-0030",
+      "usage_note": "使用対象は町内在住者(町内に事務所を有する企業)。使用料金 1時間あたり400円。使用時間 午前7時 ~ 午後9時。休園日 12月28日 ~ 1月3日。仮予約(予約システム)後、アザレアホール須恵(社会教育課)の窓口で使用申請書の記入と料金の支払い。キャンセル料なし(利用前日まで)。ベース・石灰貸出可",
+      "gg_evidence": "使用用途 | ソフトボール、グラウンドゴルフなど",
+      "pdf_url": "https://www.town.sue.fukuoka.jp/kanko_bunka_sports/shisetsu/4/2532.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "健康広場",
+      "address": "須恵町大字上須恵1167-3",
+      "phone": "",
+      "inquiry_dept": "社会教育課",
+      "inquiry_phone": "092-934-0030",
+      "usage_note": "使用対象は町内在住者(町内に住所を有する企業)。使用料金 1時間あたり400円、夜間照明使用料 1時間あたり2,300円。使用時間 午前6時 ~ 午後10時。休園日 12月28日 ~ 1月3日。夜間照明完備。仮予約(予約システム)後、アザレアホール須恵(社会教育課)の窓口で使用申請書の記入と料金の支払い。ベース・石灰貸出可",
+      "gg_evidence": "使用用途 | サッカー、ソフトボール、グラウンドゴルフなど",
+      "pdf_url": "https://www.town.sue.fukuoka.jp/kanko_bunka_sports/shisetsu/4/2568.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "須恵町運動公園若杉の森(多目的グラウンド)",
+      "address": "須恵町大字佐谷515‐1",
+      "phone": "092-934-3030",
+      "inquiry_dept": "須恵町運動公園",
+      "inquiry_phone": "092-934-3030",
+      "usage_note": "105メートル×68メートルの天然芝のグラウンド、照明設備あり。使用対象は町外者の利用可。使用料金 町内使用 1時間あたり2,400円、町外使用 1時間あたり3,400円、照明設備使用料 1時間あたり2,000円。使用時間 午前6時 ~ 午後10時。休園日 12月28日 ~ 1月4日まで。利用日の1週間前までに仮予約(予約システム)、当日に社会教育課の窓口で使用申請と料金の支払い。ペットの同伴は遠慮。石灰貸出可",
+      "gg_evidence": "使用用途 | サッカー、グラウンドゴルフ、その他レクリエーション",
+      "pdf_url": "https://www.town.sue.fukuoka.jp/kanko_bunka_sports/shisetsu/4/2529.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

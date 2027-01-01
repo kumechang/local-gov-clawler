@@ -1,0 +1,30 @@
+{
+ "municipality_code": "46225",
+ "municipality_name": "姶良市",
+ "documents": [
+  {
+   "pdf_url": "https://ppp.seika-spc.co.jp/aira-undo/athletic/",
+   "title": "陸上競技場 | ビーラインスポーツパーク姶良(姶良市総合運動公園)",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "ビーラインスポーツパーク姶良(姶良市総合運動公園) 陸上競技場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "可能種目: 陸上競技・サッカー・グラウンドゴルフ。利用料(芝利用・1時間) 一般 半面1,000円・全面2,000円",
+   "gg_evidence": "可能種目 陸上競技 サッカー グラウンドゴルフ",
+   "confidence": "high",
+   "note": "サイト(ppp.seika-spc.co.jp)は和光市・姶良市の共有。このページは姶良市の施設",
+   "pdf_url": "https://ppp.seika-spc.co.jp/aira-undo/athletic/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

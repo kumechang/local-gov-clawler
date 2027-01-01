@@ -15,6 +15,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akishima.lg.jp/bunka/sports/1004555/1004563.html",
+      "title": "市民スポーツ・レクリエーションフェスティバル2026|昭島市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.akishima.lg.jp/bunka/sports/1004555/1008047.html",
+      "title": "親子ふれあいスポーツデー|昭島市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -51,6 +65,46 @@
       "pdf_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/012/223/homepages.pdf",
       "confidence": "medium",
       "note": "年は書かれていない。9月30日が水曜日になる2026年とした。申込先の担当者の携帯電話は個人の連絡先のため省略"
+    },
+    {
+      "event_name": "市民スポーツ・レクリエーションフェスティバル2026(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "2026年10月12日(月曜日)",
+      "date_start": "2026-10-12",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "屋外(昭和公園) 陸上競技場",
+      "organizer": "",
+      "target": "どなたでも",
+      "fee": "無料",
+      "entry": "申込み不要",
+      "deadline": "",
+      "contact_dept": "生涯学習部 スポーツ振興課 スポーツ振興係",
+      "contact_phone": "042-544-4152",
+      "evidence": "グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.akishima.lg.jp/bunka/sports/1004555/1004563.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "親子ふれあいスポーツデー・集まれ!チャレンジャー(グラウンド・ゴルフ)",
+      "event_kind": "体験会",
+      "date_text": "2026年12月5日(土曜日) 午前9時30分から午前11時30分まで",
+      "date_start": "2026-12-05",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "成隣小学校庭・体育館",
+      "organizer": "",
+      "target": "小学生と保護者(小学生のみの参加も可能)",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習部 スポーツ振興課",
+      "contact_phone": "042-544-4152",
+      "evidence": "新体力テスト、ストラックアウト(ボール・フライングディスク)、グラウンド・ゴルフ、ボッチャ、モルック",
+      "pdf_url": "https://www.city.akishima.lg.jp/bunka/sports/1004555/1008047.html",
+      "confidence": "high"
     }
   ],
   "organizations": [
@@ -74,6 +128,10 @@
     {
       "pdf_url": "https://www.city.akishima.lg.jp/_res/projects/default_project/_page_/001/004/557/r8rikujyou.pdf",
       "note": "月・日・曜日の列が崩れており、GG大会(月例大会・ペアーマッチ・老人クラブ東部ブロックのグラウンドゴルフ大会・昭島くじらスポーツクラブのグラウンドゴルフ大会など)の日付が確定できないため、イベント行にしない。施設名は表題の「陸上競技場」のみで正式名称・住所は本文に無い"
+    },
+    {
+      "pdf_url": "https://www.city.akishima.lg.jp/bunka/sports/1004555/1004563.html",
+      "note": "グラウンド・ゴルフは『屋外/陸上競技場』の種目リストにあるが、昭和公園のどの場所かの対応は種目リストの並びのみで、会場は陸上競技場として記載(medium)"
     }
   ]
 }

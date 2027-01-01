@@ -1,0 +1,36 @@
+{
+  "municipality_code": "46206",
+  "municipality_name": "阿久根市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.akune.lg.jp/kurashi_tetsuzuki/shinoshisetsu_koen/koen/1257.html",
+      "title": "総合運動公園 多目的運動広場/阿久根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.akune.lg.jp/soshikikarasagasu/sportssuishinka/sportsgakari/2/1/539.html",
+      "title": "総合運動公園 多目的運動広場/阿久根市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "総合運動公園 多目的運動広場",
+      "address": "鹿児島県阿久根市赤瀬川2486番地1",
+      "phone": "0996‐73‐4649",
+      "inquiry_dept": "スポーツ推進課 スポーツ係",
+      "inquiry_phone": "0996‐73‐4649",
+      "usage_note": "開館時間 午前8時30分~午後10時(小・中・高校生は午後7時以降は使用できません)。休館日 月曜日(月曜日が祝日の場合は、次の平日)、12月28日~1月4日。利用料金(1時間当たり、入場料を徴収しない場合) 体育スポーツ(全面)130円、(半面)60円、市外在住者は2倍。申込は使用日の1カ月前から当日までに総合体育館へ、電話予約も可",
+      "gg_evidence": "ソフトボール2面(サッカー、ラグビー、グラウンドゴルフ兼用)",
+      "pdf_url": "https://www.city.akune.lg.jp/kurashi_tetsuzuki/shinoshisetsu_koen/koen/1257.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

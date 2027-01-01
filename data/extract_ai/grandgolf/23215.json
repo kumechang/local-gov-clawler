@@ -50,6 +50,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/index.html",
+      "title": "施設案内 文化・スポーツ|犬山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001561.html",
+      "title": "施設案内 山の田公園(野球場/テニスコート)|犬山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/hinanjyo/1008517.html",
+      "title": "施設案内 青塚古墳史跡公園|犬山市",
+      "relevant": false,
+      "skip_reason": "禁止事項の中でゴルフクラブ使用の例外としてグランドゴルフに触れるだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001564.html",
+      "title": "施設案内 青塚古墳史跡公園|犬山市",
+      "relevant": false,
+      "skip_reason": "禁止事項の中でゴルフクラブ使用の例外としてグランドゴルフに触れるだけ(1008517.htmlと同内容)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/bunka/1001052/1003569/1001059.html",
+      "title": "青塚古墳史跡公園|犬山市",
+      "relevant": false,
+      "skip_reason": "禁止事項の中でゴルフクラブ使用の例外としてグランドゴルフに触れるだけ",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/sports/1000791/1004678.html",
+      "title": "体育施設利用案内|犬山市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -109,6 +151,17 @@
       "gg_evidence": "グラウンドゴルフ場 1人",
       "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf",
       "confidence": "low"
+    },
+    {
+      "facility_name": "山の田公園野球場",
+      "address": "犬山市大字羽黒新田字高見地内",
+      "phone": "0568-67-3772",
+      "inquiry_dept": "教育部 スポーツ交流課",
+      "inquiry_phone": "0568-44-0353",
+      "usage_note": "野球場 午前8時30分~午後9時。受付は犬山市勤労青少年ホームへ直接(電話、ファクス不可)。利用者は市内在住、在勤の10名以上で団体登録が必要",
+      "gg_evidence": "野球以外に、ソフトボール、グラウンド・ゴルフなども利用可能です。",
+      "pdf_url": "https://www.city.inuyama.aichi.jp/shisetsu/koukyoshisetsu/1001550/1001561.html",
+      "confidence": "high"
     }
   ],
   "events": [],
@@ -121,6 +174,10 @@
     {
       "pdf_url": "https://www.city.inuyama.aichi.jp/_res/projects/default_project/_page_/001/005/849/usage13.pdf",
       "note": "表が崩れており、グラウンドゴルフ場の料金額・単位と野外活動センターの見出しとの対応は確定できない。用具貸出(1式200)は数値の対応から推定のため行にしない。"
+    },
+    {
+      "pdf_url": "https://www.city.inuyama.aichi.jp/kurashi/bunka/1001052/1003569/1001059.html",
+      "note": "青塚古墳史跡公園の禁止事項に『硬球、金属バット、ゴルフクラブの使用(グランドゴルフを除く)』とあり、グランドゴルフは例外として使えると読めるが、専用の記述・利用種目の一覧は無いため施設の行にはしていない(同内容の施設案内2URLも同様)"
     }
   ]
 }

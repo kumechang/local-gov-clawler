@@ -15,6 +15,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "表彰目安表の生涯スポーツの種目例にあるだけ"
+    },
+    {
+      "pdf_url": "https://www.town.oirase.aomori.jp/soshiki/2220/supokyou.html",
+      "title": "おいらせ町スポーツ協会加盟協会 - おいらせ町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -32,5 +39,10 @@
       "confidence": "high"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.oirase.aomori.jp/soshiki/2220/supokyou.html",
+      "note": "グラウンド・ゴルフ協会の活動場所・日程は添付PDFにあり、本文にはない"
+    }
+  ]
 }

@@ -1,0 +1,30 @@
+{
+ "municipality_code": "13204",
+ "municipality_name": "三鷹市",
+ "documents": [
+  {
+   "pdf_url": "https://mitaka-sportsandculture.or.jp/zaidan/other/ground/iguchi.html",
+   "title": "井口グラウンド | 公益財団法人 三鷹市スポーツと文化財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "井口グラウンド",
+   "address": "東京都三鷹市井口一丁目6番1号",
+   "phone": "0422-34-6339",
+   "inquiry_dept": "三鷹市スポーツと文化財団",
+   "inquiry_phone": "0422-34-6339",
+   "usage_note": "使用可能種目: 小学生サッカー・小学生軟式野球・小学生ソフトボール・小学生ラグビー・グラウンドゴルフ。団体使用のみ(市内の団体登録団体)",
+   "gg_evidence": "グラウンドゴルフ",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://mitaka-sportsandculture.or.jp/zaidan/other/ground/iguchi.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

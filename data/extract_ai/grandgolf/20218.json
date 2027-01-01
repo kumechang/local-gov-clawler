@@ -1,0 +1,17 @@
+{
+  "municipality_code": "20218",
+  "municipality_name": "千曲市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.chikuma.lg.jp/kanko_bunka_sports/sports/8621.html",
+      "title": "ニュースポーツ用具貸し出しします。/千曲市",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧の一項目(場所・大会・団体の記載なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

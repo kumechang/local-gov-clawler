@@ -99,6 +99,83 @@
       "relevant": false,
       "skip_reason": "同内容の別URL(行は先頭のURLに代表させた)",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003941.html",
+      "title": "施設案内 西尾東インターチェンジ高架下スポーツ施設|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/sportskanko/sports/1001479/1002637.html",
+      "title": "西尾市スポーツ協会|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003948.html",
+      "title": "施設案内 西尾市緑ヶ崎野球場|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003949.html",
+      "title": "施設案内 西尾市寺部ソフトボール場|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003947.html",
+      "title": "施設案内 西尾市寺部野球場|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003952.html",
+      "title": "施設案内 西尾市浜ノ山グラウンドA|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003953.html",
+      "title": "施設案内 西尾市浜ノ山グラウンドB|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003936.html",
+      "title": "施設案内 西尾市ふるさと公園グラウンド|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003963.html",
+      "title": "施設案内 コミュニティ公園|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003935.html",
+      "title": "施設案内 横須賀公園|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/index.html",
+      "title": "屋外スポーツ施設|西尾市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -148,9 +225,120 @@
       "gg_evidence": "西尾市松原グラウンド・ゴルフ場 全面 1時間 100円",
       "pdf_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/003/936/shiyouryou2.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "西尾東インターチェンジ高架下スポーツ施設",
+      "address": "西尾市岡島町郷東6番1地先~郷西44番地先",
+      "phone": "0563-54-7761",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "グラウンドゴルフ場 2コース(16ホール)/利用時間 日の出から日没まで/休場日 12月29日から1月3日/使用料 無料/利用日の3ヶ月前の初日から7日前までに申請(許可書の提示が必要)。施設の利用がない場合は現地にて個人利用で利用可能",
+      "gg_evidence": "グラウンドゴルフ場 2コース(16ホール)",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003941.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西尾市緑ヶ崎野球場",
+      "address": "西尾市東幡豆町緑ヶ崎10",
+      "phone": "0563-63-0130",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 午前6時から午後7時まで/休館日 月曜日、年末年始(12月29日~1月3日)/利用日の3ヶ月前の初日から受付、事前予約/使用料は屋外体育施設使用料(PDF)",
+      "gg_evidence": "軟式野球、少年野球、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003948.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西尾市寺部ソフトボール場",
+      "address": "西尾市寺部町小浜1-3",
+      "phone": "0563-63-0130",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 午前6時から午後7時まで/休館日 月曜日、年末年始(12月29日~1月3日)/利用日の3ヶ月前の初日から受付、事前予約/使用料は屋外体育施設使用料(PDF)",
+      "gg_evidence": "少年野球、ソフトボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003949.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西尾市寺部野球場",
+      "address": "西尾市寺部町小浜1-3",
+      "phone": "0563-63-0130",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 午前6時から午後7時まで/休館日 月曜日、年末年始(12月29日~1月3日)/駐車台数 84台(寺部ソフトボール場と共用)/利用日の3ヶ月前の初日から受付、事前予約/使用料は屋外体育施設使用料(PDF)",
+      "gg_evidence": "軟式野球、少年野球、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003947.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西尾市浜ノ山グラウンドA",
+      "address": "西尾市東幡豆町浜ノ山4-23",
+      "phone": "0563-63-0130",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 午前6時から午後7時まで/休館日 月曜日、年末年始(12月29日~1月3日)/利用日の3ヶ月前の初日から受付、事前予約/使用料は屋外体育施設使用料(PDF)",
+      "gg_evidence": "少年野球、ソフトボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003952.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西尾市浜ノ山グラウンドB",
+      "address": "西尾市東幡豆町浜ノ山4-23",
+      "phone": "0563-63-0130",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 午前6時から午後7時まで/休館日 月曜日、年末年始(12月29日~1月3日)/利用日の3ヶ月前の初日から受付、事前予約/使用料は屋外体育施設使用料(PDF)",
+      "gg_evidence": "少年野球、ソフトボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003953.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西尾市ふるさと公園グラウンド",
+      "address": "西尾市鳥羽町大谷35-10",
+      "phone": "0563-63-0130",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 午前6時から午後7時まで/休館日 月曜日、年末年始(12月29日~1月3日)/利用日の3ヶ月前の初日から受付、事前予約/使用料は屋外体育施設使用料(PDF)",
+      "gg_evidence": "少年野球:1面、ソフトボール:1面、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003936.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "コミュニティ公園",
+      "address": "西尾市吉良町上横須賀杉ノ木30",
+      "phone": "0563-32-1602",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 多目的広場:午前6時から午後7時まで/休館日 月曜日、年末年始(12月29日~1月3日)/駐車台数 63台/利用日の3ヶ月前の初日から受付、事前予約/使用料は都市公園内体育施設使用料(PDF)",
+      "gg_evidence": "ソフトボール、サッカー、少年サッカー、テニス、ゲートボール、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003963.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "横須賀公園",
+      "address": "西尾市吉良町中野瀬田65",
+      "phone": "0563-32-1602",
+      "inquiry_dept": "交流共創部 スポーツ振興課",
+      "inquiry_phone": "0563-54-0002",
+      "usage_note": "利用時間 運動場:午前6時から午後9時まで(11月1日から翌年4月30日までの期間は午前6時から午後7時まで)/休館日 月曜日、年末年始(12月29日~1月3日)/駐車台数 61台/利用日の3ヶ月前の初日から抽選受付、事前予約/使用料は都市公園内体育施設使用料(PDF)",
+      "gg_evidence": "少年サッカー:2面、テニス:ハードコート2面、グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.nishio.aichi.jp/shisetsu/sports/1001573/1003935.html",
+      "confidence": "high"
     }
   ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "西尾市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "西尾市グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.nishio.aichi.jp/sportskanko/sports/1001479/1002637.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

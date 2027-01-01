@@ -1,0 +1,47 @@
+{
+  "municipality_code": "12410",
+  "municipality_name": "横芝光町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/14/1059.html",
+      "title": "ふれあい坂田池公園 - 横芝光町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/14/1064.html",
+      "title": "光文化の森公園 - 横芝光町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "ふれあい坂田池公園 運動広場",
+      "address": "横芝光町坂田池1-1",
+      "phone": "0479-82-7256",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "グランドゴルフ等で独占的に使用する場合は利用日の1ヶ月前より公園内行為申請書を窓口で先着順に受け付け(郵送・FAX・電話不可)",
+      "gg_evidence": "スポーツ(グランドゴルフ、ゲートボール等)、学校行事(遠足等)、その他で独占的に使用する場合は",
+      "pdf_url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/14/1059.html",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "光文化の森公園 芝生広場",
+      "address": "横芝光町宮川11931",
+      "phone": "",
+      "inquiry_dept": "横芝光町教育委員会 社会文化課(横芝光町町民会館内)",
+      "inquiry_phone": "0479-84-1358",
+      "usage_note": "予約が必要(窓口・電話・公共施設予約システム)。使用時間 9時00分~19時00分。休園日 毎週月曜日、祝日及び振替休日の翌日、年末年始。料金 一般(入場料等を徴収しない場合)1時間 町内1,200円・町外2,400円、中学生以下 町内600円・町外1,200円",
+      "gg_evidence": "グランドゴルフなど軽スポーツも楽しめ、リフレッシュ広場として幅広く利用されています。",
+      "pdf_url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/14/1064.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

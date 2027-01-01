@@ -1,0 +1,39 @@
+{
+ "municipality_code": "21203",
+ "municipality_name": "高山市",
+ "documents": [
+  {
+   "pdf_url": "https://www.takayama-taikyou.jp/hida-sports/index.html",
+   "title": "岐阜県飛騨高山市『一般財団法人高山市スポーツ協会』|飛騨地区スポーツ大会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "飛騨地区スポーツ大会 グラウンドゴルフ",
+   "event_kind": "大会",
+   "date_text": "7月14日(火)、予備日15日(水)",
+   "date_start": "2026-07-14",
+   "date_end": "",
+   "venue": "飛騨市森林公園陸上競技場",
+   "organizer": "高山市スポーツ協会(飛騨地区スポーツ大会)",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンドゴルフ | 7月14日(火)、予備日15日(水)、飛騨市森林公園陸上競技場",
+   "confidence": "high",
+   "note": "飛騨地区(高山市・飛騨市・下呂市・白川村)の大会。会場は飛騨市。年は曜日(7/14=火)から2026年と判断",
+   "pdf_url": "https://www.takayama-taikyou.jp/hida-sports/index.html",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

@@ -1,0 +1,56 @@
+{
+ "municipality_code": "10201",
+ "municipality_name": "前橋市",
+ "documents": [
+  {
+   "pdf_url": "https://shimintaiiku.maebashi-cc.or.jp/%e7%a8%ae%e7%9b%ae%e5%88%a5%e6%96%bd%e8%a8%ad%e6%a4%9c%e7%b4%a2%ef%bc%88%e5%88%a9%e7%94%a8%e3%81%ae%e8%a9%b3%e7%b4%b0%e3%81%af%e5%90%84%e6%96%bd%e8%a8%ad%e3%81%b8%e3%81%8a%e5%95%8f%e3%81%84%e5%90%88",
+   "title": "種目別施設検索(利用の詳細は各施設へお問い合わせ下さい)|ヤマト市民体育館前橋",
+   "relevant": false,
+   "skip_reason": "種目別施設検索の種目名のみ",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://shimintaiiku.maebashi-cc.or.jp/hokubuundojo",
+   "title": "ベースボールパークファースト北部運動場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://shimintaiiku.maebashi-cc.or.jp/fujimi",
+   "title": "tonan富士見総合グランド",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "富士見総合グランド",
+   "address": "",
+   "phone": "027-265-0900",
+   "inquiry_dept": "ヤマト市民体育館前橋",
+   "inquiry_phone": "027-265-0900",
+   "usage_note": "野球・サッカー・陸上競技のほかグラウンドゴルフでの利用可。6:00〜18:00。冬季は積雪・霜で利用できない場合あり",
+   "gg_evidence": "市北部に位置するグラウンドで、野球、サッカーのほかグラウンドゴルフでの利用もできます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://shimintaiiku.maebashi-cc.or.jp/fujimi"
+  },
+  {
+   "facility_name": "ベースボールパークファースト北部運動場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "ヤマト市民体育館前橋",
+   "inquiry_phone": "",
+   "usage_note": "軟式野球3面・ソフトボール1面。グラウンドゴルフや運動会は一定の条件を満たせば利用可",
+   "gg_evidence": "ベースボールパークファースト北部運動場は、県前橋合同庁舎と鎌倉中学校に隣接するグラウンドです。グラウンドゴルフや運動会のご利用でも、一定の条件を満たせば、ご利用いただけます。",
+   "confidence": "medium",
+   "note": "条件の内容は本文に無い",
+   "pdf_url": "https://shimintaiiku.maebashi-cc.or.jp/hokubuundojo"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

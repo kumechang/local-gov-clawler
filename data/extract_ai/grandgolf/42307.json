@@ -1,0 +1,47 @@
+{
+  "municipality_code": "42307",
+  "municipality_name": "長与町",
+  "documents": [
+    {
+      "pdf_url": "https://webtown.nagayo.jp/dynamic/info/pub/detail.aspx?c_id=29&id=40",
+      "title": "施設情報 / 長与町ホームページ(長与シーサイドパークイベント広場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://webtown.nagayo.jp/dynamic/info/pub/detail.aspx?c_id=29&id=42&scfm1=2",
+      "title": "施設情報 / 長与町ホームページ(長与シーサイドパーク多目的広場)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "長与シーサイドパークイベント広場",
+      "address": "長崎県西彼杵郡長与町岡郷614-10",
+      "phone": "095-801-5683",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "095-801-5683",
+      "usage_note": "利用方法:生涯学習課スポーツ振興班窓口に申請。利用時間 4月~9月 9時~19時、10月~2月 9時~17時、3月 9時~18時。使用休止日:8月14日~15日、12月28日~1月4日",
+      "gg_evidence": "・利用目的:グラウンドゴルフ 他",
+      "pdf_url": "https://webtown.nagayo.jp/dynamic/info/pub/detail.aspx?c_id=29&id=40",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "長与シーサイドパーク多目的広場",
+      "address": "長崎県西彼杵郡長与町斉藤郷841-5",
+      "phone": "095-801-5683",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "095-801-5683",
+      "usage_note": "利用方法:生涯学習課スポーツ振興班窓口に申請。利用時間 4月~9月 9時~19時、10月~2月 9時~17時、3月 9時~18時。使用休止日:8月14日~15日、12月28日~1月4日。※高校生以上のラグビー・サッカーでの利用はできません",
+      "gg_evidence": "・利用目的:ターゲットバードゴルフ・グラウンドゴルフ 他",
+      "pdf_url": "https://webtown.nagayo.jp/dynamic/info/pub/detail.aspx?c_id=29&id=42&scfm1=2",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

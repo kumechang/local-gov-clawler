@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kitakyushu.lg.jp/contents/924_01667.html",
+      "title": "北九州市民スポーツ大会 - 北九州市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "東谷興農会運動場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "北九州市民スポーツ大会のグラウンドゴルフ大会の会場",
+      "gg_evidence": "グラウンドゴルフ大会 | 10月21日(水曜日) | 東谷興農会運動場 | グラウンドゴルフ大会(PDF形式:30KB)",
+      "pdf_url": "https://www.city.kitakyushu.lg.jp/contents/924_01667.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "三世代グラウンドゴルフ大会",
@@ -31,6 +50,26 @@
       "evidence": "子どもから高齢者まで、三世代が気軽に参加できるグラウンドゴルフ大会です。",
       "pdf_url": "https://www.city.kitakyushu.lg.jp/kokuraminami/w3100238.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "北九州市民スポーツ大会 グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "10月21日(水曜日)",
+      "date_start": "2026-10-21",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "東谷興農会運動場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ大会 | 10月21日(水曜日) | 東谷興農会運動場 | グラウンドゴルフ大会(PDF形式:30KB)",
+      "pdf_url": "https://www.city.kitakyushu.lg.jp/contents/924_01667.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -38,6 +77,10 @@
     {
       "pdf_url": "https://www.city.kitakyushu.lg.jp/kokuraminami/w3100238.html",
       "note": "問い合わせ先093-951-0231は、項の末尾のリンク名から城野市民センターと推定されるが本文に明記なし。contact_deptは空"
+    },
+    {
+      "pdf_url": "https://www.city.kitakyushu.lg.jp/contents/924_01667.html",
+      "note": "年が本文に書かれていない。曜日(10月21日=水曜日)が2026年と合うため2026年とした"
     }
   ]
 }

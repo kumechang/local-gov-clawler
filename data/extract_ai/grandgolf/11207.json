@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chichibu.lg.jp/dd.aspx?menuid=2259",
+      "title": "秩父市スポーツ推進委員会/秩父市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -24,7 +31,33 @@
       "note": ""
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "よいとこ祭り(グランドゴルフ大会・体力測定)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "市民部 市民スポーツ課",
+      "contact_phone": "0494-25-5230",
+      "evidence": "よいとこ祭り(グランドゴルフ大会・体力測定)",
+      "pdf_url": "https://www.city.chichibu.lg.jp/dd.aspx?menuid=2259",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.chichibu.lg.jp/dd.aspx?menuid=2259",
+      "note": "よいとこ祭りは『スポーツ行事等の協力』の項目で、実施日・会場・主催が本文に無い"
+    }
+  ]
 }

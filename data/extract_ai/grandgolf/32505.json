@@ -35,6 +35,13 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "施設名の記載のみ(同じ蔵木グラウンドゴルフ場は総合管理計画の行で採用)"
+    },
+    {
+      "pdf_url": "https://www.town.yoshika.lg.jp/about/zaiseijohou/shisetsumanejimento.data/20260331.pdf",
+      "title": "吉賀町個別施設計画",
+      "relevant": false,
+      "skip_reason": "施設の維持管理計画の一覧表(面積・建築年・方針)。GGの利用情報なし。蔵木グラウンドゴルフ場の行は既にある",
+      "doc_kind": "計画"
     }
   ],
   "facilities": [

@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=587",
+      "title": "イベント情報 / 津奈木町",
+      "relevant": false,
+      "skip_reason": "2024年以前(2023年3月の南興 K.K 杯グランドゴルフ大会の記事見出しのみ)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.tsunagi.lg.jp/hpkiji/pub/list.aspx?c_id=3&class_set_id=1&class_id=587",
+      "title": "イベント情報 / 津奈木町",
+      "relevant": false,
+      "skip_reason": "2024年以前(上のURLと同じ内容、2023年3月の記事見出しのみ)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

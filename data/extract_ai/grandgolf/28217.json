@@ -1,0 +1,50 @@
+{
+  "municipality_code": "28217",
+  "municipality_name": "川西市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/fukushi_kaigo/syougai/1001038/1001047.html",
+      "title": "障がい者スポーツ教室|川西市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/shimin/sports/1023197.html",
+      "title": "川西市スポーツ振興事業補助金(文化・スポーツ課)|川西市",
+      "relevant": false,
+      "skip_reason": "補助金の採択団体一覧(開催日・会場の記述なし)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "障がい者スポーツ教室(障がい者テニス・グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "身体障がい 1~6級",
+      "fee": "",
+      "entry": "申請書(所定の様式が障害福祉課にあります)、障害者手帳。申請先は市役所1階 福祉部 障害福祉課",
+      "deadline": "",
+      "contact_dept": "福祉部 障害福祉課",
+      "contact_phone": "072-740-1178",
+      "evidence": "身体障がい | 1~6級 | 障がい者テニス・グラウンドゴルフ",
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/fukushi_kaigo/syougai/1001038/1001047.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kawanishi.hyogo.jp/kurashi/shimin/sports/1023197.html",
+      "note": "採択団体に川西市グラウンド・ゴルフ協会(春季・新緑・秋季・設立記念・早春オープン大会)があるが、補助金一覧で日付・会場が無いため行にしていない"
+    }
+  ]
+}

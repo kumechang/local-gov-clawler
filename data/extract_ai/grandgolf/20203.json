@@ -1,0 +1,29 @@
+{
+  "municipality_code": "20203",
+  "municipality_name": "上田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ueda.nagano.jp/soshiki/sports/5474.html",
+      "title": "上田市上田城跡公園陸上競技場 - 上田市ホームページ(スポーツ推進課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "上田市上田城跡公園陸上競技場",
+      "address": "上田市二の丸4番地58号",
+      "phone": "0268-22-8699",
+      "inquiry_dept": "文化スポーツ観光部スポーツ推進課 上田城跡公園体育館管理事務所",
+      "inquiry_phone": "0268-22-8699",
+      "usage_note": "開場時間 午前9時から午後9時まで。休場日 木曜日(祝日は開場)、12月1日から翌年1月3日まで。専用しない個人使用は1時間50円、予約は不要",
+      "gg_evidence": "フィールド:走り幅跳び、投てき競技(やり投げ、砲丸投げなど)など陸上競技のほかグラウンドゴルフ、ラグビー",
+      "pdf_url": "https://www.city.ueda.nagano.jp/soshiki/sports/5474.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,50 @@
+{
+  "municipality_code": "28501",
+  "municipality_name": "佐用町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.sayo.lg.jp/cms-sypher/www/section/detail.jsp?id=10144",
+      "title": "南光スポーツ公園 (若あゆランド)|各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sayo.lg.jp/cms-sypher/www/section/detail.jsp?id=10144",
+      "title": "南光スポーツ公園 (若あゆランド)|各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.town.sayo.lg.jp/cms-sypher/www/section/index.jsp",
+      "title": "各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.sayo.lg.jp/cms-sypher/www/section/index.jsp",
+      "title": "各課・施設情報|佐用町 公式ホームページ|絆できらめく ひと・まち・自然 未来へつなぐ 共生の郷 佐用",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "南光スポーツ公園 (若あゆランド) 多目的グラウンド(第2グラウンド)",
+      "address": "679-5212 兵庫県佐用郡佐用町林崎839番地ほか",
+      "phone": "0790-82-3336",
+      "inquiry_dept": "佐用町役場 生涯学習課 生涯学習推進室",
+      "inquiry_phone": "0790-82-3336",
+      "usage_note": "多目的グラウンド(第2G) 300円/時間。業務時間 午前8時から午後10時。使用日の60日前から2日前までに申請・使用料納付",
+      "gg_evidence": "ソフトボール・サッカー・グラウンドゴルフなどに使用できる多目的グラウンド",
+      "pdf_url": "http://www.town.sayo.lg.jp/cms-sypher/www/section/detail.jsp?id=10144",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

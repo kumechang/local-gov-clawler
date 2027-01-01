@@ -1,0 +1,17 @@
+{
+  "municipality_code": "40646",
+  "municipality_name": "上毛町",
+  "documents": [
+    {
+      "pdf_url": "https://recreation.or.jp/activities/event/",
+      "title": "全国レクリエーション大会 | 公益財団法人日本レクリエーション協会",
+      "relevant": false,
+      "skip_reason": "2024年以前(2004年の全国大会の記述)。上毛町の施設・大会・団体ではない",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

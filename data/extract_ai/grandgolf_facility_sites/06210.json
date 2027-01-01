@@ -1,0 +1,53 @@
+{
+ "municipality_code": "06210",
+ "municipality_name": "天童市",
+ "documents": [
+  {
+   "pdf_url": "https://www.tendocity-sports.or.jp/guidance/",
+   "title": "天童市スポーツセンター",
+   "relevant": false,
+   "skip_reason": "軽スポーツの一般的な紹介(屋外の軽スポーツにGGが挙がるだけ)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://www.tendocity-sports.or.jp/news-list/",
+   "title": "天童市スポーツセンター",
+   "relevant": false,
+   "skip_reason": "お知らせ一覧(k=218の見出しと同じ)",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.tendocity-sports.or.jp/news/%e2%91%a0sv%e5%a4%a7%e4%bc%9a%e2%91%a1gg%e5%a4%a7%e4%bc%9a/",
+   "title": "天童市スポーツセンター",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "天童市スポーツセンター杯 第24回グラウンド・ゴルフ大会(屋内)",
+   "event_kind": "大会",
+   "date_text": "(日付は本文に無い。開催要項はPDF)",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "天童市スポーツセンター",
+   "target": "",
+   "fee": "",
+   "entry": "受付開始日 11月1日(日)から",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "〇2天童市スポーツセンター杯 第24回グラウンド・ゴルフ大会(屋内) 開催要項・申込み",
+   "confidence": "medium",
+   "note": "2026年11月3日掲載の参加者募集。屋内開催。日付・会場・参加費は開催要項(PDF)にあり本文に無い",
+   "pdf_url": "https://www.tendocity-sports.or.jp/news/%e2%91%a0sv%e5%a4%a7%e4%bc%9a%e2%91%a1gg%e5%a4%a7%e4%bc%9a/",
+   "period": "日付不明",
+   "fiscal_year": ""
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "43514",
+  "municipality_name": "あさぎり町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.asagiri.lg.jp/kiji003160/index.html",
+      "title": "免田地区体育施設(あさぎり町生涯学習センター内) / 熊本県あさぎり町公式サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "免田地区体育施設 多目的グラウンド(あさぎり町生涯学習センター内)",
+      "address": "あさぎり町免田東1774番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "料金(令和元年10月1日〜): 町内者は無料、町外者は午前・午後1,050円、全日2,100円。夜間照明施設なし。最終更新日2019年9月29日",
+      "gg_evidence": "サッカーやグラウンドゴルフなどの利用が可能です。",
+      "pdf_url": "https://www.town.asagiri.lg.jp/kiji003160/index.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,69 @@
+{
+  "municipality_code": "22208",
+  "municipality_name": "伊東市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ito.shizuoka.jp/gyosei/bunka_sports/sports/sportsshisetsu/5365.html",
+      "title": "伊東市民運動場/伊東市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/cn5/unndoujyou.html",
+      "title": "伊東市民運動場|(公財)伊東市振興公社",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/class.html",
+      "title": "教室|(公財)伊東市振興公社",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "伊東市民運動場",
+      "address": "静岡県伊東市玖須美元和田716-115",
+      "phone": "0557-36-1178",
+      "inquiry_dept": "伊東市民体育センター内(問い合わせ・申し込み)/生涯学習課 文化・スポーツ係",
+      "inquiry_phone": "0557-36-1178",
+      "usage_note": "使用料 市民 午前4,000円・午後4,000円・夜間3,000円(市民以外は3倍)。利用したい日の2か月前の1日から受付、受付時間 午前9時~午後4時。休場日 年末年始(12月28日~1月4日)",
+      "gg_evidence": "サッカーやグラウンドゴルフ、少年野球など様々な競技が利用できます。",
+      "pdf_url": "https://www.city.ito.shizuoka.jp/gyosei/bunka_sports/sports/sportsshisetsu/5365.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ(令和8年度の教室名の一覧に掲載)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "(公財)伊東市振興公社",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ",
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/class.html",
+      "confidence": "low"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "http://itokousya.sun.bindcloud.jp/class.html",
+      "note": "『グラウンドゴルフ』は教室名の並び(ウェルネス教室・ボッチャ・ラケットテニス教室・グラウンドゴルフ・レクリエーションスポーツ教室…)に1語出るだけで、日程・会場・参加費などの詳細が本文にない。実施の有無・年度も確定できない"
+    }
+  ]
+}

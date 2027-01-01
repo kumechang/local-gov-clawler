@@ -8,10 +8,39 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.toyoyama.lg.jp/eventlist/1008014/index.html",
+      "title": "2026年10月のイベント|豊山町公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "町民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年10月のイベント(一覧に日付の記載なし)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "町民グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.toyoyama.lg.jp/eventlist/1008014/index.html",
+      "confidence": "medium",
+      "note": "2026年10月のイベント一覧に載っているが、具体的な日付は本文にない"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

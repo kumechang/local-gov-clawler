@@ -1,0 +1,17 @@
+{
+  "municipality_code": "27100",
+  "municipality_name": "大阪市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.osaka.lg.jp/kensetsu/page/0000010427.html",
+      "title": "大阪市:住之江抽水所多目的グラウンド(休止中)",
+      "relevant": false,
+      "skip_reason": "施設が休止中(2019年の資料)で現在は使えない",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

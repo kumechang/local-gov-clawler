@@ -1,0 +1,82 @@
+{
+  "municipality_code": "10525",
+  "municipality_name": "邑楽町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ora.gunma.jp/s047/040/080/030/sports2.html",
+      "title": "各種大会・スポーツ行事の一覧|群馬県邑楽町",
+      "relevant": false,
+      "skip_reason": "2024年以前(2023年更新の一覧で日付なし。令和8年度の予定は別ページに記載)",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.ora.gunma.jp/s047/040/080/050/sports1.html",
+      "title": "社会体育施設のご案内|群馬県邑楽町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.ora.gunma.jp/s047/040/080/020/sports3.html",
+      "title": "スポーツ教室、大会・行事の開催情報|群馬県邑楽町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.ora.gunma.jp/s033/020/koen/matikoen.html",
+      "title": "町内の公園について|群馬県邑楽町",
+      "relevant": false,
+      "skip_reason": "公園での行為許可の中で『グラウンドゴルフはご相談ください』と一言触れるのみ(施設・大会・団体の記載なし)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "鞍掛中央公園",
+      "address": "邑楽町赤堀4117",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 町民体育館",
+      "inquiry_phone": "0276-88-5355",
+      "usage_note": "定期的な町内体育施設の団体利用は町民体育館への団体登録が必要",
+      "gg_evidence": "鞍掛中央公園(JPG:4.99MB) (邑楽町赤堀4117) | グラウンド・ゴルフ",
+      "pdf_url": "https://www.town.ora.gunma.jp/s047/040/080/050/sports1.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "鶉農村広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度の体協長杯グラウンド・ゴルフ大会の会場",
+      "gg_evidence": "5月7日(木曜日) | 第20回体協長杯グラウンド・ゴルフ大会 | 鶉農村広場",
+      "pdf_url": "https://www.town.ora.gunma.jp/s047/040/080/020/sports3.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第20回体協長杯グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "5月7日(木曜日)",
+      "date_start": "2026-05-07",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "鶉農村広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "5月7日(木曜日) | 第20回体協長杯グラウンド・ゴルフ大会 | 鶉農村広場",
+      "pdf_url": "https://www.town.ora.gunma.jp/s047/040/080/020/sports3.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

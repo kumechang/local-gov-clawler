@@ -1,0 +1,30 @@
+{
+ "municipality_code": "13109",
+ "municipality_name": "品川区",
+ "documents": [
+  {
+   "pdf_url": "https://ssa.or.jp/kyokai/dantai/index.html",
+   "title": "加盟団体 - 公益財団法人 品川区スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "品川区グラウンドゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "品川区グラウンドゴルフ協会",
+   "confidence": "high",
+   "note": "品川区スポーツ協会の加盟団体の一覧",
+   "pdf_url": "https://ssa.or.jp/kyokai/dantai/index.html"
+  }
+ ],
+ "unsure": []
+}

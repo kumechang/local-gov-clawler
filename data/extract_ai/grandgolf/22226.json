@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.makinohara.shizuoka.jp/soshiki/26/2001.html",
+      "title": "小堤山公園 - 牧之原市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -20,6 +27,17 @@
       "usage_note": "グランドゴルフは事前予約が必要(相良油田資料館、または公共施設予約システム)。4月中は芝生養生期間のためグラウンドゴルフはできない",
       "gg_evidence": "バーベキューやグラウンドゴルフなど大自然の中でアウトドアを楽しめます。",
       "pdf_url": "https://www.city.makinohara.shizuoka.jp/soshiki/26/2005.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "小堤山公園",
+      "address": "牧之原市波津632-6",
+      "phone": "",
+      "inquiry_dept": "公園公共建築課公園緑化係",
+      "inquiry_phone": "0548-53-2629",
+      "usage_note": "夜間照明あり(夜間:午後5時から午後9時30分まで、1時間あたり330円(税込))。行事利用・夜間照明使用は事前に使用申請が必要(受付は平日の午前8時15分から午後5時まで)。駐車場40台(無料)",
+      "gg_evidence": "グラウンドではグラウンドゴルフ他、ボール遊びも可能です。",
+      "pdf_url": "https://www.city.makinohara.shizuoka.jp/soshiki/26/2001.html",
       "confidence": "high"
     }
   ],

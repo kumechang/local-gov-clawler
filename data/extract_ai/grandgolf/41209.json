@@ -28,6 +28,69 @@
       "title": "パンフレット(裏面) みゆき公園",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://ureshino-sports.com/",
+      "title": "一般社団法人 嬉野市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "実施競技の一覧に競技名として並ぶだけ(グラウンドゴルフの団体・場所・大会の記述なし)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://ureshino-sports.com/facility-menu",
+      "title": "施設紹介 | 一般社団法人 嬉野市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?mode=0&calendarMode=article&blockId=1030314&calendarFrom=0",
+      "title": "嬉野市|地域コミュニティ行事(2026年12月20日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?mode=0&calendarMode=article&blockId=1023348&calendarFrom=20261101",
+      "title": "嬉野市|地域コミュニティ行事(2026年11月23日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?calendarFrom=20261001",
+      "title": "嬉野市|地域コミュニティ行事(2026年10月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?calendarFrom=20261101",
+      "title": "嬉野市|地域コミュニティ行事(2026年11月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html",
+      "title": "嬉野市|地域コミュニティ行事(2026年12月)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?calendarFrom=20261201",
+      "title": "嬉野市|地域コミュニティ行事(2026年12月・同内容)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?mode=0&calendarMode=article&blockId=1023338&calendarFrom=20261101",
+      "title": "嬉野市|地域コミュニティ行事(2026年11月15日)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -77,7 +140,88 @@
       "confidence": "medium"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "【吉田】グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年10月 31 | 土",
+      "date_start": "2026-10-31",
+      "date_end": "2026-10-31",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "31 | 土 | 【吉田】グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?calendarFrom=20261001",
+      "confidence": "high"
+    },
+    {
+      "event_name": "【久間】3世代交流グラウンドゴルフ大会",
+      "event_kind": "交流会",
+      "date_text": "2026年11月15日(日)",
+      "date_start": "2026-11-15",
+      "date_end": "2026-11-15",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "久間小学校",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【久間】3世代交流グラウンドゴルフ大会 【大草野】子ども文化祭 久間地区 8:00〜 久間小学校",
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?mode=0&calendarMode=article&blockId=1023338&calendarFrom=20261101",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "【塩田】グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年11月23日(月)",
+      "date_start": "2026-11-23",
+      "date_end": "2026-11-23",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【塩田】グラウンドゴルフ大会 塩田地区 8:00〜 多目的広場",
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?mode=0&calendarMode=article&blockId=1023348&calendarFrom=20261101",
+      "confidence": "high"
+    },
+    {
+      "event_name": "【大草野】グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "2026年12月20日(日)",
+      "date_start": "2026-12-20",
+      "date_end": "2026-12-20",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年12月20日(日) | 【大草野】グラウンドゴルフ大会 大草野地区 南上区",
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?mode=0&calendarMode=article&blockId=1030314&calendarFrom=0",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
@@ -91,6 +235,14 @@
     {
       "pdf_url": "https://www.city.ureshino.lg.jp/var/rev0/0040/1493/miyuki_pamphlet_201211_b.pdf",
       "note": "OCRで行の順が崩れており、コース説明の行が『みゆきグラウンド・ゴルフ場』の項目のものか語順から判断した(面積などの数値はOCR誤りで採用しない)。住所・料金は抜粋に無い"
+    },
+    {
+      "pdf_url": "https://www.city.ureshino.lg.jp/kurashi/calendar/_26985.html?mode=0&calendarMode=article&blockId=1030314&calendarFrom=0",
+      "note": "大草野のグラウンドゴルフ大会の末尾の「南上区」が会場か地区名か確定できないため、場所は空にした。"
+    },
+    {
+      "pdf_url": "https://ureshino-sports.com/facility-menu",
+      "note": "みゆきグラウンドゴルフ場の住所は、直前の見出し『嬉野総合運動公園(みゆき公園)』に並ぶ住所(施設一覧の階層から読み取り)。"
     }
   ]
 }

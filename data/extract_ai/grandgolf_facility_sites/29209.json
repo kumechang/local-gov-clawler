@@ -1,0 +1,50 @@
+{
+ "municipality_code": "29209",
+ "municipality_name": "生駒市",
+ "documents": [
+  {
+   "pdf_url": "http://iasa-jimukyoku.com/assosiate/",
+   "title": "加盟団体 – 一般財団法人 生駒市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "http://iasa-jimukyoku.com/facility/kobiraominami/",
+   "title": "小平尾南体育施設 – 一般財団法人 生駒市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "小平尾南体育施設 グラウンド",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "一般財団法人 生駒市スポーツ協会",
+   "inquiry_phone": "",
+   "usage_note": "グラウンド4,620m2(夜間照明あり)。グラウンドゴルフ・サッカー・ソフトボールなどに利用(硬式・軟式野球は不可)",
+   "gg_evidence": "・グラウンドゴルフ",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "http://iasa-jimukyoku.com/facility/kobiraominami/"
+  }
+ ],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "生駒市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "生駒市グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "生駒市スポーツ協会の加盟団体一覧に掲載",
+   "pdf_url": "http://iasa-jimukyoku.com/assosiate/"
+  }
+ ],
+ "unsure": []
+}

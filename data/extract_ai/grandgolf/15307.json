@@ -1,0 +1,17 @@
+{
+  "municipality_code": "15307",
+  "municipality_name": "聖籠町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.seiro.niigata.jp/1/8/3/kenkou/kenkou21/4215.html",
+      "title": "高齢者の健康/聖籠町",
+      "relevant": false,
+      "skip_reason": "高齢者の個人談話の中の一言(グランドゴルフもやってる)のみ",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -1,0 +1,34 @@
+{
+  "municipality_code": "46501",
+  "municipality_name": "中種子町",
+  "documents": [
+    {
+      "pdf_url": "http://town.nakatane.kagoshima.jp/taiku/kyoiku-bunka/sports/shisetsu/yakyujo.html",
+      "title": "野球場|鹿児島県中種子町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "野球場(スタンド後部の芝生のグラウンドゴルフコース)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "社会教育課社会体育係(種子島中央体育館)",
+      "inquiry_phone": "0997-24-2226",
+      "usage_note": "野球場の使用料(税抜・1時間ごと)は一般 2時間以内1,000円、2時間を超え4時間以内1,200円、4時間を超え8時間以内1,600円。町外の使用者は1.5倍",
+      "gg_evidence": "スタンド後部は芝生で、グラウンドゴルフコースになっています。",
+      "pdf_url": "http://town.nakatane.kagoshima.jp/taiku/kyoiku-bunka/sports/shisetsu/yakyujo.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "http://town.nakatane.kagoshima.jp/taiku/kyoiku-bunka/sports/shisetsu/yakyujo.html",
+      "note": "グラウンドゴルフコースだけの料金が書かれていない(表は野球場の使用料)。野球場の所在地の記載もない(本文の住所は問い合わせ先の体育館)"
+    }
+  ]
+}

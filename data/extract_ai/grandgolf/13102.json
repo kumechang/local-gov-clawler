@@ -8,6 +8,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.chuo.lg.jp/bunkakankou/sports/jigyou/taikai/shunkitaiikutaikai/index.html",
+      "title": "中央区ホームページ/春季区民体育大会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.chuo.lg.jp/bunkakankou/sports/jigyou/taikai/index.html",
+      "title": "中央区ホームページ/スポーツ大会等",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.chuo.lg.jp/bunkakankou/sports/jigyou/taikai/taiikutaikai/index.html",
+      "title": "中央区ホームページ/区民体育大会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.chuo.lg.jp/a0015/bunkakankou/sports/jigyou/taikai/taiikukyoukai_sportstaikai.html",
+      "title": "中央区ホームページ/スポーツ大会",
+      "relevant": false,
+      "skip_reason": "本文にグラウンドゴルフの記述なし(ナビのリンク名のみ。内容は東京都スポーツ大会と少年少女バドミントン大会)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.chuo.lg.jp/a0015/bunkakankou/sports/jigyou/taikai/sportsfestival.html",
+      "title": "中央区ホームページ/少年少女スポーツフェスティバル",
+      "relevant": false,
+      "skip_reason": "体験種目にグラウンドゴルフなし(ナビのリンク名のみ)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.chuo.lg.jp/a0015/bunkakankou/sports/jigyou/taikai/syonensyojyo_badminton.html",
+      "title": "中央区ホームページ/第48回少年少女バドミントン大会",
+      "relevant": false,
+      "skip_reason": "バドミントン大会のみ(ナビのリンク名のみ)",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -32,8 +74,33 @@
       "pdf_url": "https://www.city.chuo.lg.jp/a0015/bunkakankou/sports/jigyou/taikai/golfkousyukai.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "グラウンドゴルフ(春季区民体育大会)",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ(春季区民体育大会)",
+      "pdf_url": "https://www.city.chuo.lg.jp/bunkakankou/sports/jigyou/taikai/shunkitaiikutaikai/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.chuo.lg.jp/bunkakankou/sports/jigyou/taikai/index.html",
+      "note": "講習会は子ページへのリンク名のみで、日時・場所・主催が本文から分からない(同じリンク名は他のページのナビにも並ぶ)。"
+    }
+  ]
 }

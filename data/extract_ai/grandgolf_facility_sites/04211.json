@@ -1,0 +1,30 @@
+{
+ "municipality_code": "04211",
+ "municipality_name": "岩沼市",
+ "documents": [
+  {
+   "pdf_url": "https://iwaspo.com/facility/kaji",
+   "title": "鍜冶スポーツ公園 - 岩沼市体育施設(ビッグアリーナ)",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "鍜冶スポーツ公園",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "岩沼市体育施設(ビッグアリーナ)",
+   "inquiry_phone": "",
+   "usage_note": "敷地面積14,219.94m2(ソフトボール1面、グラウンドゴルフ。ナイター設備なし)。営業時間8:30〜17:00。ドクターヘリの離着陸場でもある",
+   "gg_evidence": "14219.94m2(ソフトボール1面、グラウンドゴルフ、ナイター設備なし)",
+   "confidence": "high",
+   "note": "岩沼市は今の週次で見つかっていなかった自治体",
+   "pdf_url": "https://iwaspo.com/facility/kaji"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

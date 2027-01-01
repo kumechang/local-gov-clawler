@@ -1,0 +1,43 @@
+{
+  "municipality_code": "46490",
+  "municipality_name": "錦江町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.kinko.lg.jp/syogai-h/sports_festa.html",
+      "title": "錦江町/錦江町スポーツフェスタ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "錦江町スポーツフェスタ 競技別大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "錦江町役場教育委員会教育課生涯学習チーム",
+      "contact_phone": "0994-22-0517",
+      "evidence": "グラウンド・ゴルフ、バトミントン、ソフトテニス、バレーボール、卓球、ソフトボールなど、様々な競技の大会を開かれています。",
+      "pdf_url": "http://www.town.kinko.lg.jp/syogai-h/sports_festa.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "http://www.town.kinko.lg.jp/syogai-h/sports_festa.html",
+      "note": "競技別大会の開催日・会場が本文に無い(運動会の会場・時期のみ記載)"
+    }
+  ]
+}

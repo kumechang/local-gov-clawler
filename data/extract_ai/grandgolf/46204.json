@@ -1,0 +1,29 @@
+{
+  "municipality_code": "46204",
+  "municipality_name": "枕崎市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.makurazaki.lg.jp/soshiki/bunka/26609.html",
+      "title": "枕崎市スポーツ協会 - 枕崎市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(枕崎市スポーツ協会の加盟団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ・文化振興課 スポーツ振興係(市スポーツ協会の提出先)",
+      "contact_phone": "0993-76-1348",
+      "evidence": "グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.makurazaki.lg.jp/soshiki/bunka/26609.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

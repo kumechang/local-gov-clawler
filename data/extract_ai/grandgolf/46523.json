@@ -1,0 +1,22 @@
+{
+  "municipality_code": "46523",
+  "municipality_name": "大和村",
+  "documents": [
+    {
+      "pdf_url": "http://www.vill.yamato.lg.jp/eventcalendar/mahorobayamatowalking.html",
+      "title": "第22回まほろば大和ウォーキング大会|鹿児島県大和村",
+      "relevant": false,
+      "skip_reason": "ウォーキング大会の告知で、グラウンドゴルフ場は受付場所の目印として出るだけ",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "http://www.vill.yamato.lg.jp/eventcalendar/mahorobayamatowalking.html",
+      "note": "奄美フォレストポリス内に『グラウンドゴルフ場』があると読めるが、本文はウォーキング大会の受付場所の記述のみで、施設の名称・利用方法は不明"
+    }
+  ]
+}

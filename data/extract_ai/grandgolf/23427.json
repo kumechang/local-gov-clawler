@@ -29,6 +29,13 @@
       "relevant": false,
       "skip_reason": "運動広場使用申請書(様式)で、登録種目の選択肢に出るだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.vill.tobishima.aichi.jp/bunkasports/sports/1002030/index.html",
+      "title": "スポーツ協会|飛島村公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],

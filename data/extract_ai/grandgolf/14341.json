@@ -1,0 +1,29 @@
+{
+  "municipality_code": "14341",
+  "municipality_name": "大磯町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.oiso.kanagawa.jp/bunka_sports/sports/sports_jyouhou/12498.html",
+      "title": "総合型地域スポーツクラブ/大磯町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "星槎湘南大磯総合スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "星槎グループの学校施設",
+      "activity_schedule": "",
+      "contact_dept": "町民福祉部 スポーツ健康課 スポーツ推進係",
+      "contact_phone": "0463-61-4100",
+      "evidence": "サッカーやグラウンドゴルフ、体操、ヨガなど地域の方々の健康増進と青少年の健全な育成に寄与する為に星槎グループの学校施設を活動拠点とするクラブです。",
+      "pdf_url": "http://www.town.oiso.kanagawa.jp/bunka_sports/sports/sports_jyouhou/12498.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

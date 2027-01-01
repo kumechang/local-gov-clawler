@@ -1,0 +1,30 @@
+{
+ "municipality_code": "19205",
+ "municipality_name": "山梨市",
+ "documents": [
+  {
+   "pdf_url": "https://www.fitz-sc.com/shop/yamanashi/yamanashi.html",
+   "title": "山梨のスイミング・フィットネスの【フィッツスポーツクラブ】 店舗のご案内<山梨校(山梨市屋内温水プール/指定管理施設)>",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "山梨市民総合体育館 軽スポーツ広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "フィッツスポーツクラブ 山梨校(山梨市屋内温水プール/指定管理施設)",
+   "inquiry_phone": "",
+   "usage_note": "軽スポーツ広場: テニス・グランドゴルフ・ゲートボール・フットサルなどに利用可。料金は区画・時間帯別(1/2以下 午前・午後300円ほか)",
+   "gg_evidence": "軽スポーツ広場 テニス/グランドゴルフ/ゲートボール/フットサル/キャッチボール/軽運動/体力づくり/ウォーキング/フィットネス などに利用できます。 時 間 | コート | 午前・午後 | 夜間 | 備考(目安) 8時〜12時 13時〜17時 | 18時〜22時 料 金 | 1/2以下 | 300円 | 670円 | テニス2面 1 | 600円 | 1,350円",
+   "confidence": "medium",
+   "note": "台帳では甲州市に紐づくページだが、本文は山梨市の施設(山梨市屋内温水プール・山梨市民総合体育館)。自治体は山梨市として記録(要確認)",
+   "pdf_url": "https://www.fitz-sc.com/shop/yamanashi/yamanashi.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

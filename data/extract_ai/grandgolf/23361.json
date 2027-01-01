@@ -8,9 +8,28 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.oguchi.lg.jp/2698.htm",
+      "title": "多目的広場/大口町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "多目的広場",
+      "address": "大口町下小口六丁目150番地",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "0587-95-3155",
+      "usage_note": "使用料 無料。利用時間 4月~10月:7時30分~19時30分 11月~3月:7時30分~17時30分。休場日 12月28日~1月4日 雨や雪でグランドが不良の時。利用申込場所 ウィル大口スポーツクラブ(オークマグラウンド(総合運動場)管理棟) TEL0587- 95-9033",
+      "gg_evidence": "グラウンドゴルフやレクレーション、軽スポーツなどにご利用いただけます。",
+      "pdf_url": "https://www.town.oguchi.lg.jp/2698.htm",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "地区別グラウンドゴルフ大会",

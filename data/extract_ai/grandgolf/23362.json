@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.fuso.lg.jp/sports/1001972/1003962.html",
+      "title": "扶桑町スポーツ協会|扶桑町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -26,5 +33,10 @@
       "note": "会長・副会長は個人名のため省略。電話は市外局番が本文に無い"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.fuso.lg.jp/sports/1001972/1003962.html",
+      "note": "活動日・活動場所は別添PDF(スポーツ協会 活動日・活動場所一覧表)にあり、本文には無いため空にした。"
+    }
+  ]
 }

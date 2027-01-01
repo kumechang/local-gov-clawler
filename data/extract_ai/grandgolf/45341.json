@@ -1,0 +1,22 @@
+{
+  "municipality_code": "45341",
+  "municipality_name": "三股町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.mimata.lg.jp/contents/1301.html",
+      "title": "申請書 ̳公園施設の使用申請 - 三股町公式ホームページ",
+      "relevant": false,
+      "skip_reason": "特定の施設名がなく、公園使用届出の一般的な案内の中の言及のみ",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mimata.lg.jp/contents/1301.html",
+      "note": "『グラウンドゴルフなどで旭ヶ丘運動公園以外の公園(河川敷を含む)を利用する場合』と書かれているが、具体的な施設名が確定できないため行にしない"
+    }
+  ]
+}

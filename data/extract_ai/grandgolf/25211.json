@@ -8,6 +8,20 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "貸出用具の一覧で場所・日時なし"
+    },
+    {
+      "pdf_url": "https://www.city.shiga-konan.lg.jp/material/files/group/47/sisupo-tubihinnitirannhyou.pdf",
+      "title": "スポーツ備品一覧表",
+      "relevant": false,
+      "skip_reason": "貸出用具の一覧(グラウンドゴルフ用具1セットの記載のみ)。施設・行事・団体の情報なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shiga-konan.lg.jp/kanko/supotsu/konansportssuishin/40340.html",
+      "title": "第7回湖南市スポーツフェスティバルを開催しました!/湖南市",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和5年9月24日開催のイベント結果報告)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],

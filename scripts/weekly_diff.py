@@ -114,7 +114,7 @@ def consolidate(rows_by_target: list[tuple[str, str, list[dict], list[dict]]], o
         for kind, rs in (("新しい", added), ("無くなった", removed)):
             for r in rs:
                 if kind == "無くなった" and r.get("municipality_code") in (unreachable or ()):
-                    kind_r = "届かず確認できない"  # 自治体のサイトに届かなかった週(D-209)。ページが消えたとは言えない
+                    kind_r = "届かず確認できない"  # 自治体のサイトに届かなかった週(D-212)。ページが消えたとは言えない
                 else:
                     kind_r = kind
                 first = lambda keys: next((r[k] for k in keys if r.get(k)), "")
@@ -129,7 +129,7 @@ def consolidate(rows_by_target: list[tuple[str, str, list[dict], list[dict]]], o
 
 
 def load_unreachable(path: str) -> set[str]:
-    """別扱いの台帳(data/summary/weekly/unreachable.json、D-209)から、今届かない自治体のコードを読む。無ければ空。"""
+    """別扱いの台帳(data/summary/weekly/unreachable.json、D-212)から、今届かない自治体のコードを読む。無ければ空。"""
     if not path or not Path(path).exists():
         return set()
     import json
@@ -137,7 +137,7 @@ def load_unreachable(path: str) -> set[str]:
 
 
 def build(prev_dir: Path, new_dir: Path, out_dir: Path, keyword: str = "grandgolf", unreachable: set[str] | None = None) -> str:
-    """unreachable: 今週届かなかった自治体(D-209)。その行が『無くなった』のは、ページが消えたのではなく調べられなかったため。『無くなった』の数から分ける。"""
+    """unreachable: 今週届かなかった自治体(D-212)。その行が『無くなった』のは、ページが消えたのではなく調べられなかったため。『無くなった』の数から分ける。"""
     unreachable = unreachable or set()
     targets = TARGETS if keyword == "grandgolf" else survey_targets(keyword)
     lines = ["## 前週との差分" + ("" if keyword == "grandgolf" else f"({keyword})"), ""]
@@ -194,7 +194,7 @@ def main() -> int:
     ap.add_argument("--new", required=True)
     ap.add_argument("--out", required=True)
     ap.add_argument("--md", default="")
-    ap.add_argument("--unreachable", default="", help="別扱いの台帳(data/summary/weekly/unreachable.json)。届かなかった自治体の行は『無くなった』から分ける(D-209)")
+    ap.add_argument("--unreachable", default="", help="別扱いの台帳(data/summary/weekly/unreachable.json)。届かなかった自治体の行は『無くなった』から分ける(D-212)")
     ap.add_argument("--keyword", default="grandgolf", help="grandgolf 以外は、ワード調査だけの追加のワード(D-189)")
     a = ap.parse_args()
     text = build(Path(a.prev), Path(a.new), Path(a.out), a.keyword, load_unreachable(a.unreachable))

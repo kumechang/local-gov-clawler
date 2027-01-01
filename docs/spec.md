@@ -16,6 +16,8 @@ robots.txt遵守、1ホスト1req/秒以下、UAに連絡先、自治体単位�
 ## 入力
 `data/input/municipalities_master.csv`(1,918行 = 市区町村1,747 + 政令市の区171)。主な列: 地方公共団体コード、名称、`official_website_url`、`xml_sitemap_url` / `xml_sitemap_candidate_url`。
 
+`data/input/prefectures_master.csv`(都道府県の台帳。D-201。パイロット3行。列は同じで `record_scope=prefecture`、コードは下3桁000の5桁)。市区町村の台帳とは別ファイルで、`--master` で指したときだけ使う(`prefecture-sites.yml`)。
+
 ## 1自治体の処理(`pipeline.analyze`)
 1. robots.txt取得・解釈 → 2. トップページ取得(リダイレクト先・ステータス・所要時間) → 3. JS描画要否判定(本文もリンクも少なく画像も少ない場合のみ) → 4. 同一サイトのリンク抽出(文言・URL・領域。画像のみのリンクはファイル名を仮ラベルに) + メニュー区分の検出 → 5. サイトマップ(robots記載 → CSVの候補 → /sitemap.xml の順に最大3件試行、indexは子5件まで)→ 件数・lastmod分布・トップレベルパス別件数 → 6. CMS推定(generator/HTML/URL形式のシグネチャ) → 7. ハブ探索 → 8. 判定。
 
@@ -121,6 +123,7 @@ GitHub Actions: `crawl` ワークフローを手動実行(`.github/workflows/cra
   - 項目: `keyword`・`label`・`enabled`・`stages`(今は `survey` だけ)・`route_prefix`(例 `weekly_ult_`。保存先は `data/survey/<keyword>/<route_prefix><県>/`)・`prefectures`(slugの一覧、または `"all"`)・`max_pages`・`read_pdf`・`ocr_pdf`・`follow_external`・`save_text`・`max_pdfs`。
   - 出力: CSV `data/export/weekly/<keyword>/<keyword>_{places,events,others,pages,pdfs}.csv`、差分 `data/summary/weekly/diff_<keyword>.md`、レポート `latest.md` の『追加のワード』の節。
   - 追加のワードの失敗は、主のワードの結果・コミットを止めない。止めるには `enabled` を false にする。現在の追加のワード: `ultimate`(アルティメット。パイロット福井・愛知・東京から。D-190)。
+- ワード設定の `categories`(D-199): `[{name, label, patterns}]`。区分の語は、そのまま探す語になる(`patterns` は使わない)。ページ・PDFの記録に `categories`、`survey-export` のCSVに `category` 列(複数は `|`)を足す。無指定(グラウンドゴルフ)は出力が変わらない。区分つきの全件CSV: `scripts/export_keyword_all.py --keyword K --routes R... --out DIR` → `K_all.csv`(ページ・PDF単位)・`K_municipalities.csv`(自治体ごと)。現在 `ultimate` は `ultimate`(アルティメット)/`other_disc`(アルティメット以外のディスク競技)。
 - ワード設定の `exclude_patterns`・`exclude_window`(D-189): 別の意味で使われる語を捨てる正規表現。**一致と重なるときだけ**捨てる(近くに別の語があるだけでは捨てない)。省略すると何も捨てない(grandgolf.json)。
 - 主のワードを別のワードに置き換えるときは `keyword` を変える(route名は同じなので、前のワードの結果は `data/*/<旧keyword>/` に残る)。
 
@@ -148,7 +151,7 @@ GitHub Actions: `crawl` ワークフローを手動実行(`.github/workflows/cra
 - **週次バッチへの組み込み**(D-195): `weekly-batch.yml` の `facility_sites` の段が、県ごとの調査・詳細がすべて終わったあとに `facility-sites.yml` を呼ぶ(全国・台帳の作り直しつき・12シャード)。`config/weekly_batch.json` の `facility_sites.enabled` で切り替える(既定は false)。route=`weekly_facility_sites`(`data/facility_sites/weekly_facility_sites/`)。
 - **時間の上限**(D-196): 1リクエストの合計120秒(`Fetcher.max_seconds`。以前のhttpxのタイムアウトは1回の読み取りごと)、1ホスト600秒(`SiteConfig.max_seconds_per_host`)、続けて6回応答が無いホストは止める(`DEAD_LIMIT`)。1ホストの例外はそのホストの記録(`outcome=error`)に残して先へ進む。
 
-## 届かない自治体の別扱い(D-209)
+## 届かない自治体の別扱い(D-212)
 
 - 定義: ロボットファイルに届かず(`failure_class=robots_unreachable`)、施設側・イベント探索側のどちらのrouteでも調べられなかった自治体。片方だけなら別扱いにしない。
 - 除外はしない(毎週また試す)。レポート `latest.md` の頭に『届かない自治体(別扱い)』の節、ワード調査の『調査できた』は含める数と除く数の両方を出す。

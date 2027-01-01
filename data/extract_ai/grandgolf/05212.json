@@ -50,6 +50,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-12874",
+      "title": "【6月6日(土曜日)開催!】てくてくウォーキング inおおた",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-5320",
+      "title": "スポーツ振興関連団体の紹介について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-14287",
+      "title": "「大曲の花火」公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.omagari-sports-club.jp/event.html",
+      "title": "大曲スポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-746",
+      "title": "道の駅協和 四季の森 - 観光施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -155,6 +190,39 @@
       "gg_evidence": "西仙北緑地運動広場",
       "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "秋田太田奥羽グラウンド・ゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "てくてくウォーキング inおおた(6月6日)の受付・集合場所として駐車場が使われる。ウォーキング自体はグラウンドゴルフの行事ではない",
+      "gg_evidence": "秋田太田奥羽グラウンド・ゴルフ場駐車場(午前8時50分~9時20分)",
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-12874",
+      "confidence": "low"
+    },
+    {
+      "facility_name": "「大曲の花火」公園 グラウンドゴルフ場",
+      "address": "〒014-0031 大仙市大曲字船場町 ほか",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフ場",
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-14287",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "道の駅協和 四季の森 グラウンドゴルフ場",
+      "address": "大仙市協和荒川字新田表15-2",
+      "phone": "018-881-6646",
+      "inquiry_dept": "",
+      "inquiry_phone": "018-881-6646",
+      "usage_note": "道の駅の営業時間: 5月~10月 9時00分~18時00分、11月~4月 9時00分~17時00分。年中無休",
+      "gg_evidence": "施設内には、芝生公園やレストラン、グラウンドゴルフ場もあり、ゆったりと過ごせます。",
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-746",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -178,13 +246,60 @@
       "pdf_url": "https://www.city.daisen.lg.jp/archive/p20261001132415",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "event_name": "交流会(ラージボール卓球・ゴルフ・グラウンドゴルフ)",
+      "event_kind": "交流会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "大曲スポーツクラブ",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "イベント | 交流会(ラージボール卓球・ゴルフ・グラウンドゴルフ)",
+      "pdf_url": "http://www.omagari-sports-club.jp/event.html",
+      "confidence": "medium"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "大仙市グラウンド・ゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "大仙市グラウンド・ゴルフ連盟",
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-5320",
+      "confidence": "high"
+    },
+    {
+      "org_name": "大曲スポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "定期事業にグラウンドゴルフ(日時の記載なし)",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "定期事業 | グラウンドゴルフ 成人3B教室 ラージボール卓球 ミニテニス 円熟教室 初心者バドミントン教室 スポレク健康教室",
+      "pdf_url": "http://www.omagari-sports-club.jp/event.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.daisen.lg.jp/genre/facilities",
       "note": "中川原運動公園・西仙北緑地運動広場は、スポーツ施設の『グラウンドゴルフ』見出し下の一覧に名前があるだけ(括弧書きのGG場の表記なし)。区分見出しに基づくためconfidence=medium"
+    },
+    {
+      "pdf_url": "https://www.city.daisen.lg.jp/archive/contents-14287",
+      "note": "運動施設の一覧に「※1.2の施設のご利用は要予約」とあるが、番号と施設の対応が本文から確定できないため、予約の要否は書かない。グラウンドゴルフ場の所在地も公園全体の所在地のみ"
     }
   ]
 }

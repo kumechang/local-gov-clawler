@@ -36,6 +36,27 @@
       "relevant": false,
       "skip_reason": "整備構想の想定規模に、人工芝フィールドでグラウンドゴルフ等に使用可能との将来の想定があるだけ(現状の施設・大会ではない)",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.kasugai.lg.jp/bunka/sports/1011995/1030201.html",
+      "title": "学校区スポーツ振興会交流大会|春日井市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.kasugai.lg.jp/shisei/shisetsu/sports/1010076/1010082.html",
+      "title": "施設案内 中央公園グラウンド|春日井市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kasugai.lg.jp/bunka/sports/taiikukyoukai.html",
+      "title": "春日井市スポーツ協会|春日井市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -206,12 +227,49 @@
       "confidence": "high"
     }
   ],
-  "events": [],
-  "organizations": [],
+  "events": [
+    {
+      "event_name": "第45回学校区スポーツ振興会交流大会",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年12月13日(日曜日)",
+      "date_start": "2026-12-13",
+      "date_end": "2026-12-13",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "総合体育館(第1競技場・運動広場)",
+      "organizer": "",
+      "target": "市内の学校区スポーツ振興会",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "いきがい創生部 文化スポーツ振興課",
+      "contact_phone": "0568-84-7117",
+      "evidence": "各振興会がソフトバレーボールとグラウンド・ゴルフを競い合い、総合優勝を目指します!",
+      "pdf_url": "https://www.city.kasugai.lg.jp/bunka/sports/1011995/1030201.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "武術太極拳協会、グラウンド・ゴルフ協会、空手道連盟",
+      "pdf_url": "https://www.city.kasugai.lg.jp/bunka/sports/taiikukyoukai.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.city.kasugai.lg.jp/shisei/shisetsu/sports/1010076/1010077.html",
       "note": "熊野グラウンド・上条グラウンド・高蔵寺運動広場(河川敷グラウンド)は令和8年9月8日の冠水被害で当面利用休止。松河戸グラウンドは利用種目に軟式野球のみでGGなし"
+    },
+    {
+      "pdf_url": "https://www.city.kasugai.lg.jp/bunka/sports/taiikukyoukai.html",
+      "note": "グラウンド・ゴルフ協会は春日井市スポーツ協会の加盟団体として名前が並ぶだけで、活動場所・連絡先は本文にない(ページ内の電話はスポーツ協会事務局のもの)。"
     }
   ]
 }

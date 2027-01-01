@@ -1,0 +1,30 @@
+{
+ "municipality_code": "08220",
+ "municipality_name": "つくば市",
+ "documents": [
+  {
+   "pdf_url": "https://tsukuba-wp.com/standard/facility/",
+   "title": "つくばウェルネスパーク » 施設 施設案内",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "つくばウェルネスパーク エリアC スポーツフィールド(多目的広場)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "サッカー及びグラウンドゴルフなどに使用できる天然芝の多目的広場。9:00〜17:00。休場日: 月曜・火曜(祝日除く)・雨天・年末年始・冬季の平日(12〜2月)",
+   "gg_evidence": "サッカー及びグラウンドゴルフなどに使用できる天然芝の多目的広場です。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://tsukuba-wp.com/standard/facility/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}
