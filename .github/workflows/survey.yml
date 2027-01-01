@@ -72,6 +72,15 @@ on:
       ocr_pdf:
         description: 空でなければ、画像だけのPDFをOCRで読む(D-149。read_pdf が前提)
         default: ""
+      follow_external:
+        description: 空でなければ、スポーツ関連のページからリンクされた外部サイトを少し見る(D-161)
+        default: ""
+      save_text:
+        description: 空でなければ、ワードがあったページ・PDFの本文を保存する(D-156・D-164)
+        default: ""
+      max_pdfs:
+        description: 1自治体で読むPDFの数(週次の追加のワードは40)
+        default: "20"
       commit_results:
         description: 結果とサマリをこのブランチへコミットする
         type: boolean
