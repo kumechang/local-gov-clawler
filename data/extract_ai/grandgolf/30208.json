@@ -8,9 +8,60 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "公園整備事業の個別対話回答。備品の言及のみ"
+    },
+    {
+      "pdf_url": "https://www.city.kinokawa.lg.jp/045/2025-1024-1131-103.html",
+      "title": "令和8年度 紀の川市スポーツ賞の受賞者・受賞団体|紀の川市",
+      "relevant": false,
+      "skip_reason": "個人の受賞者一覧に競技種目として出るのみ(場所・大会・団体の記述なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kinokawa.lg.jp/045/01/uchitawakamono.html",
+      "title": "打田若もの広場|紀の川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kinokawa.lg.jp/045/01/atagoikekouen.html",
+      "title": "愛宕池公園|紀の川市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kinokawa.lg.jp/045/01/2014-0307-1415-59.html",
+      "title": "愛宕池公園(多目的グラウンド・テニスコート・ゲートボール場)|紀の川市 愛宕池公園(多目的グラウンド)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "打田若もの広場",
+      "address": "紀の川市花野604番地",
+      "phone": "",
+      "inquiry_dept": "紀の川市 教育委員会(教育部) 生涯スポーツ課",
+      "inquiry_phone": "0736-77-2511",
+      "usage_note": "利用時間 午前9時から午後6時まで。利用料金(1面1時間あたり) 全面 市内1,100円・市外2,200円、2分の1面 市内550円・市外1,100円。休館日 毎月第4月曜日(祝日の場合は次の平日)、年末年始",
+      "gg_evidence": "少年野球、ソフトボール、サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.kinokawa.lg.jp/045/01/uchitawakamono.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "愛宕池公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "紀の川市 教育委員会(教育部) 生涯スポーツ課",
+      "inquiry_phone": "0736-77-2511",
+      "usage_note": "開園時間 午前9時~午後5時。休園日 毎週月曜日、年末年始。多目的グラウンド 1面1時間 市内550円・市外1,100円。使用日の1ヶ月前から3日前までに申請",
+      "gg_evidence": "高齢者も楽しむこともできるグランドゴルフなどにも利用いただけます",
+      "pdf_url": "https://www.city.kinokawa.lg.jp/045/01/atagoikekouen.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

@@ -1,0 +1,67 @@
+{
+ "municipality_code": "15205",
+ "municipality_name": "柏崎市",
+ "documents": [
+  {
+   "pdf_url": "https://www.ksz.or.jp/soutai/event",
+   "title": "イベント | 柏崎市総合体育館",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.ksz.or.jp/soutai/category/event-info/",
+   "title": "イベント関連 | 柏崎市総合体育館",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "室内グラウンドゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "2027年2月17日",
+   "date_start": "2027-02-17",
+   "date_end": "",
+   "venue": "柏崎市総合体育館(推定)",
+   "organizer": "かしわざき振興財団(柏崎市総合体育館)",
+   "target": "",
+   "fee": "",
+   "entry": "2027年1月12日から申込開始",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "2027年2月17日 | 室内グラウンドゴルフ大会【1/12~申込開始】",
+   "confidence": "medium",
+   "note": "イベント一覧(柏崎市総合体育館)の見出し。会場はサイト名からの推定(要確認)",
+   "pdf_url": "https://www.ksz.or.jp/soutai/event",
+   "period": "期間内",
+   "fiscal_year": 2026
+  },
+  {
+   "event_name": "第18回室内グラウンドゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "2020年2月(記事は2019年12月24日付で「来年2月に開催」)",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "柏崎市総合体育館",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "第18回室内グラウンドゴルフ大会開催のご案内",
+   "confidence": "medium",
+   "note": "2019年12月の古い案内(期間外)。日付(日)は本文に無い。大会は毎年恒例とされ、2027年2月17日にも同名の大会がある",
+   "pdf_url": "https://www.ksz.or.jp/soutai/category/event-info/",
+   "period": "日付不明",
+   "fiscal_year": ""
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

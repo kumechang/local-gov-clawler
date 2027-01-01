@@ -1,0 +1,17 @@
+{
+  "municipality_code": "47348",
+  "municipality_name": "与那原町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yonabaru.okinawa.jp/soshiki/17/11222.html",
+      "title": "令和8年度御万人すりてぃクリーン・グリーン・グレイシャス(CGG)運動 - 与那原町ホームページ",
+      "relevant": false,
+      "skip_reason": "交流行事の例の一覧の中の一言(「…クリスマス会、花の植栽、グランドゴルフ大会など」)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

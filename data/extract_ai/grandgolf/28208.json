@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.aioi.lg.jp/soshiki/taiikushinko/tsurukame.html",
+      "title": "鶴亀グラウンドのご案内 - 相生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.aioi.lg.jp/soshiki/taiikushinko/festival.html",
+      "title": "スポーツフェスティバル2026‘’AIOI‘’ 10月11日 日曜日 開催します - 相生市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -21,6 +35,17 @@
       "gg_evidence": "JAあいおいカップ相生市民夏季グラウンドゴルフ大会 | 5月14日 (木曜日) 9時00分~ ※雨天順延 (翌日) | 相生スポーツセンター",
       "pdf_url": "https://www.city.aioi.lg.jp/soshiki/taiikushinko/nennkan2026.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "鶴亀グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会体育振興課 体育施設係",
+      "inquiry_phone": "0791-23-7170",
+      "usage_note": "大会使用については、市民体育館までお問い合わせください。(使用料は無料)",
+      "gg_evidence": "グラウンドゴルフ16ホール",
+      "pdf_url": "https://www.city.aioi.lg.jp/soshiki/taiikushinko/tsurukame.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -123,6 +148,26 @@
       "evidence": "JAあいおいカップ相生市民春季グラウンドゴルフ選手権大会 | 3月2日(火曜日) 9時00分~",
       "pdf_url": "https://www.city.aioi.lg.jp/soshiki/taiikushinko/nennkan2026.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "スポーツフェスティバル2026 AIOI(GGホールインワン競争を含む)",
+      "event_kind": "複数競技の大会",
+      "date_text": "10月11日 日曜日",
+      "date_start": "2026-10-11",
+      "date_end": "2026-10-11",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "相生スポーツセンター",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "9月7日(月曜日)まで",
+      "contact_dept": "教育委員会体育振興課 体育振興係",
+      "contact_phone": "0791-23-7170",
+      "evidence": "風船割り競争・GG(グラウンドゴルフ)ホールインワン競争 [PDFファイル/65KB]",
+      "pdf_url": "https://www.city.aioi.lg.jp/soshiki/taiikushinko/festival.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],

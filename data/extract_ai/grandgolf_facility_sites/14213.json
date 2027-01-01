@@ -1,0 +1,83 @@
+{
+ "municipality_code": "14213",
+ "municipality_name": "大和市",
+ "documents": [
+  {
+   "pdf_url": "https://www.yamato-zaidan.or.jp/z_new/zaidan_sonota_facility.html",
+   "title": "三機MIRAIスポーツセンター大和(大和スポーツセンター)",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "http://yamato-gg.blogspot.com/2018/11/ygga245.html",
+   "title": "大和市グラウンド・ゴルフ協会 2018: YGGAお知らせ第245号",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "http://yamato-gg.blogspot.com/2018/11/ygga244.html",
+   "title": "大和市グラウンド・ゴルフ協会 2018: YGGAお知らせ第244号",
+   "relevant": false,
+   "skip_reason": "k=226と同じ大和市GG協会のブログ(お知らせ第244号)",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "http://yamato-gg.blogspot.com/2018/11/ygga243.html",
+   "title": "大和市グラウンド・ゴルフ協会 2018: YGGAお知らせ第243号",
+   "relevant": false,
+   "skip_reason": "k=226と同じ(お知らせ第243号)",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "http://yamato-gg.blogspot.com/2018/10/ygga242.html",
+   "title": "大和市グラウンド・ゴルフ協会 2018: YGGAお知らせ242号",
+   "relevant": false,
+   "skip_reason": "k=226と同じ(お知らせ242号)",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "深見歴史の森スポーツ広場",
+   "address": "",
+   "phone": "046-261-6200",
+   "inquiry_dept": "三機MIRAIスポーツセンター大和(大和スポーツセンター)",
+   "inquiry_phone": "046-261-6200",
+   "usage_note": "利用競技: 少年野球(公式戦不可)・ソフトボール(公式戦不可)・グラウンドゴルフ・ゲートボール。9:00〜17:00(6/15〜9/15は18:00まで)。利用登録・団体登録が必要",
+   "gg_evidence": "利用競技 | 少年野球(公式戦不可) ※少年野球は小学生以下の団体に限ります。 ソフトボール(公式戦不可) グラウンドゴルフ、ゲートボール",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.yamato-zaidan.or.jp/z_new/zaidan_sonota_facility.html"
+  },
+  {
+   "facility_name": "下福田スポーツ広場",
+   "address": "",
+   "phone": "046-261-6200",
+   "inquiry_dept": "三機MIRAIスポーツセンター大和(大和スポーツセンター)",
+   "inquiry_phone": "046-261-6200",
+   "usage_note": "大和ゆとりの森の南側。メイングランド(有料)・あそびの広場・ふれあいの広場(無料)。利用競技: 少年サッカー・少年野球・ソフトボール・グラウンドゴルフ。グラウンド面積13,648.5m2",
+   "gg_evidence": "利用競技 | 少年サッカー 少年野球 ソフトボール グラウンドゴルフ ※少年サッカー・少年野球は小学生以下の団体に限ります。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.yamato-zaidan.or.jp/z_new/zaidan_sonota_facility.html"
+  }
+ ],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "大和市グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "「YGGAお知らせ」(会員向け広報)を月次で発行",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "YGGAお知らせ第245号が完成しました。",
+   "confidence": "medium",
+   "note": "協会のブログ(2018年10〜11月の投稿)。お知らせ本体はリンク先で、本文に日付・会場は無い。YGGA=Yamato GG Association",
+   "pdf_url": "http://yamato-gg.blogspot.com/2018/11/ygga245.html"
+  }
+ ],
+ "unsure": []
+}

@@ -29,6 +29,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/sportsshinkoka/gyomuannai/1/23444.html",
+      "title": "令和8年度スポーツイベント情報/金沢市公式ホームページ いいね金沢",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www4.city.kanazawa.lg.jp/bunka_sports_kanko/shizen_koen_seibutsu/2/17260.html",
+      "title": "公園を使いたい。何か手続きが必要ですか。/金沢市公式ホームページ いいね金沢",
+      "relevant": false,
+      "skip_reason": "公園の行為申請の一般説明で、グラウンドゴルフは団体利用の例示のみ(特定の施設なし)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [
@@ -76,6 +90,26 @@
       "contact_phone": "",
       "evidence": "6 15 (日) 第33回公民館対抗市民グラウンド・ゴルフ大会 大和町広場",
       "pdf_url": "https://www4.city.kanazawa.lg.jp/material/files/group/25/R7keikaku.pdf",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第34回公民館対抗市民グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "6月20日 (土曜日)",
+      "date_start": "2026-06-20",
+      "date_end": "2026-06-20",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "大和町広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "076-220-2443",
+      "evidence": "6月20日 (土曜日) | 第34回公民館対抗市民 グラウンド・ゴルフ大会 | 大和町広場",
+      "pdf_url": "https://www4.city.kanazawa.lg.jp/soshikikarasagasu/sportsshinkoka/gyomuannai/1/23444.html",
       "confidence": "high"
     }
   ],

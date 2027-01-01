@@ -8,9 +8,39 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.nogi.lg.jp/kosodate_kyouiku/syougaigakusyu/page000466.html",
+      "title": "スポーツ施設の紹介・使用申し込みについて | 野木町公式ホームページ 野木町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "あじさい公園運動場",
+      "address": "野木町大字友沼5332",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 スポーツ振興係",
+      "inquiry_phone": "0280-57-4187",
+      "usage_note": "開館時間 9時~17時。使用申込は公民館事務室の使用許可申請書、または野木町公共予約システム(使用1か月前から8日前まで)",
+      "gg_evidence": "あじさい公園運動場\n野木町大字友沼5332\n多目的広場\nソフトボール・学童野球 2面\nグラウンドゴルフ等",
+      "pdf_url": "https://www.town.nogi.lg.jp/kosodate_kyouiku/syougaigakusyu/page000466.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "丸林中央公園運動場",
+      "address": "野木町大字丸林577",
+      "phone": "",
+      "inquiry_dept": "生涯学習課 スポーツ振興係",
+      "inquiry_phone": "0280-57-4187",
+      "usage_note": "開館時間 9時~17時。使用申込は公民館事務室の使用許可申請書、または野木町公共予約システム(使用1か月前から8日前まで)",
+      "gg_evidence": "丸林中央公園運動場\n野木町大字丸林577\n多目的広場\nソフトボール・学童野球 1面\nグラウンドゴルフ等",
+      "pdf_url": "https://www.town.nogi.lg.jp/kosodate_kyouiku/syougaigakusyu/page000466.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "のぎスポレクフェスタ2026 グラウンド・ゴルフ大会",

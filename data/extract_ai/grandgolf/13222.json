@@ -1,0 +1,29 @@
+{
+  "municipality_code": "13222",
+  "municipality_name": "東久留米市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.higashikurume.lg.jp/shisetsu/sports/hiroba/1003067.html",
+      "title": "南町運動広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "南町運動広場",
+      "address": "東久留米市南町1-8",
+      "phone": "042-470-7900",
+      "inquiry_dept": "東京ドームスポーツセンター東久留米",
+      "inquiry_phone": "042-470-7900",
+      "usage_note": "利用時間 4月~9月は午前9時~午後6時、10月~3月は午前9時~午後5時、休業日 12月25日~1月5日、使用料 1時間 1面 300円、団体登録が必要",
+      "gg_evidence": "小学生のサッカーと野球、ゲートボール、グラウンドゴルフ、ターゲットバードゴルフ、ソフトボール",
+      "pdf_url": "https://www.city.higashikurume.lg.jp/shisetsu/sports/hiroba/1003067.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

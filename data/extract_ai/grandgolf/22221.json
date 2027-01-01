@@ -29,6 +29,20 @@
       "relevant": false,
       "skip_reason": "2022年度の活動計画・2021年度実績のみで過去資料(2024年以前)",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/kanko_bunka_sports/sportsG/9732.html",
+      "title": "スポーツ協会/湖西市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/soshikiichiran/shogaigakushu/sports/2364.html",
+      "title": "スポーツ協会/湖西市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -74,7 +88,20 @@
       "confidence": "low"
     }
   ],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "NPO法人湖西市スポーツ協会(グラウンドゴルフ)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "湖西市スポーツ協会事務局",
+      "contact_phone": "053-576-1124",
+      "evidence": "グラウンドゴルフがあり、それぞれの部に個人や団体がたくさん加盟しています。",
+      "pdf_url": "https://www.city.kosai.shizuoka.jp/kanko_bunka_sports/sportsG/9732.html",
+      "confidence": "medium",
+      "note": "スポーツ協会の加盟競技の一つとしてグラウンドゴルフが記載。独立したグラウンドゴルフ団体名は無い。同内容の別URL(2364)あり"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://kosai-taikyo.or.jp/event/general.html",

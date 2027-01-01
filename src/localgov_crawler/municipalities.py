@@ -7,6 +7,9 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 DEFAULT_MASTER = Path("data/input/municipalities_master.csv")
+# 都道府県の台帳(D-201)。市区町村の台帳とは別のファイルにして、既存の市区町村の実行(週次バッチなど)の対象に混ざらないようにする。
+# 列は同じ。record_scope=prefecture、コードは団体コードの下3桁を000にした5桁(例 福井県 18000)。使うときは --master で指す。
+PREFECTURE_MASTER = Path("data/input/prefectures_master.csv")
 
 
 @dataclass(frozen=True)
@@ -66,7 +69,7 @@ def select(
     scope: str | None = None,
 ) -> list[Municipality]:
     """prefectureは名称('奈良県')または2桁コード('29')。shardは(index, total)。
-    scopeは 'municipality'(政令市の区を除く1,747件)または 'designated_city_ward'(区のみ)。"""
+    scopeは 'municipality'(政令市の区を除く1,747件)・'designated_city_ward'(区のみ)・'prefecture'(都道府県の台帳 PREFECTURE_MASTER の行)。"""
     if scope:
         items = [m for m in items if m.scope == scope]
     if prefecture:

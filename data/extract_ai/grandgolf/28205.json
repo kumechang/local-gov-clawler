@@ -15,15 +15,38 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "予約状況表。施設の正式名が無く、⛳がどの列か確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.sumoto.lg.jp/soshiki/16/8982.html",
+      "title": "城戸アグリ公園について - 洲本市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "城戸アグリ公園(多目的グラウンド)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "農政課",
+      "inquiry_phone": "",
+      "usage_note": "禁止事項のゴルフからグラウンドゴルフは除かれている。多目的グラウンド・ふれあい広場の使用料は無料(表の『-』)。土日祝は1団体あたりの申込み上限は月5日まで",
+      "gg_evidence": "ゴルフ(グラウンドゴルフは除く)",
+      "pdf_url": "https://www.city.sumoto.lg.jp/soshiki/16/8982.html",
+      "confidence": "low"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.sumoto.lg.jp/uploaded/attachment/22677.pdf",
       "note": "『※⛳はグラウンドゴルフを表しており、一般のゴルフは禁止です。』とあり、研修棟・多目的グラウンドの予約状況表(令和8年12月、令和9年1月)に⛳が並ぶ。施設名(親施設)と⛳の列が確定できないため行にしない。多目的グラウンドのGG利用の可能性あり"
+    },
+    {
+      "pdf_url": "https://www.city.sumoto.lg.jp/soshiki/16/8982.html",
+      "note": "本文が途中からの抜粋で、グラウンドゴルフができる区画(多目的グラウンドかふれあい広場か)は禁止事項の例外記述からは確定できない。使用料の『-』は無料の意味と推定"
     }
   ]
 }

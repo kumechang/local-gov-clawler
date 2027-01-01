@@ -1,0 +1,59 @@
+{
+ "municipality_code": "23203",
+ "municipality_name": "一宮市",
+ "documents": [
+  {
+   "pdf_url": "https://itinomiya.sports.coocan.jp/jigyou/jigyouitiran.html",
+   "title": "",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "その他"
+  },
+  {
+   "pdf_url": "https://itinomiya.sports.coocan.jp/rikuzyou/rikuzyounew.htm",
+   "title": "一宮総合運動場陸上競技場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "一宮総合運動場 陸上競技場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "陸上競技場(トラックを除く)をグラウンドゴルフなどのニュースポーツで利用可。専用利用がない場合に団体・個人利用",
+   "gg_evidence": "3陸上競技場(トラックを除く)をグラウンドゴルフなどの「ニュースポーツ」でご利用いただけます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://itinomiya.sports.coocan.jp/rikuzyou/rikuzyounew.htm"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "第9回いちい信金杯 グラウンド・ゴルフ大会",
+   "event_kind": "大会",
+   "date_text": "10月16日(金) 予備日10月23(金)",
+   "date_start": "2026-10-16",
+   "date_end": "",
+   "venue": "",
+   "organizer": "",
+   "target": "一般",
+   "fee": "500円",
+   "entry": "募集要項あり。定員160人",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "日(火) 予備日2月16日(火) | 32組 | 12月24日(木)10:00~ | 1組 3,000円 | 募集要項 第9回いちい信金杯 グラウンド・ゴルフ大会 | 一般 | 10月16日(金) 予備日10月23(金) | 160人 | 9月1日(火)~ | 500円 | 募集要項 第2回一宮総合運動場長杯 ティーボール大会 | 小学生及び チームに所属する 一般女性 | 5月",
+   "confidence": "high",
+   "note": "一宮総合運動場の事業一覧(令和8年1月〜12月の事業)。申込開始は9月1日(火)から。会場は表に無い",
+   "pdf_url": "https://itinomiya.sports.coocan.jp/jigyou/jigyouitiran.html",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

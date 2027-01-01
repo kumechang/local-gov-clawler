@@ -8,10 +8,41 @@
       "relevant": false,
       "skip_reason": "愛育健康づくり推進協議会の組織図に団体名があるだけで、場所・日が無い",
       "doc_kind": "名簿"
+    },
+    {
+      "pdf_url": "https://www.town.kusu.oita.jp/choseijoho/machinoshisetsuichiran/5/1741.html",
+      "title": "多目的グラウンド/玖珠町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kusu.oita.jp/soshiki/shakaikyoikuka/sports/3/1328.html",
+      "title": "多目的グラウンド/玖珠町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "社会教育課(玖珠町B&G海洋センター)",
+      "inquiry_phone": "0973-72-6880",
+      "usage_note": "有機質混合土舗装、面積8,306平方メートル。バックネット、倉庫、観覧席(約130名収容)",
+      "gg_evidence": "ゲートボール、グラウンドゴルフ等の試合や練習に利用",
+      "pdf_url": "https://www.town.kusu.oita.jp/choseijoho/machinoshisetsuichiran/5/1741.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kusu.oita.jp/choseijoho/machinoshisetsuichiran/5/1741.html",
+      "note": "施設の所在地が書かれていないため address は空(〒879-4401 は問い合わせ先の住所)。同内容の別URL(1328.html)は1行にまとめた"
+    }
+  ]
 }

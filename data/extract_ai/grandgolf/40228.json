@@ -1,0 +1,62 @@
+{
+  "municipality_code": "40228",
+  "municipality_name": "朝倉市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.asakura.lg.jp/soshiki/33/2598.html",
+      "title": "【朝倉市体育協会】加盟団体の紹介 - 朝倉市(文化・生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.asakura.lg.jp/soshiki/list5-6.html",
+      "title": "イベント - 朝倉市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "朝倉市長杯グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年5月1日更新朝倉市長杯グラウンドゴルフ大会",
+      "pdf_url": "https://www.city.asakura.lg.jp/soshiki/list5-6.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "朝倉市グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育部文化・生涯学習課生涯学習・スポーツ係(朝倉市体育協会の担当)",
+      "contact_phone": "0946-22-2348",
+      "evidence": "・グラウンドゴルフ協会",
+      "pdf_url": "https://www.city.asakura.lg.jp/soshiki/33/2598.html",
+      "confidence": "high"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.asakura.lg.jp/soshiki/list5-6.html",
+      "note": "朝倉市長杯グラウンドゴルフ大会の開催日・会場は一覧に書かれていない(2026年5月1日は一覧の更新日)"
+    }
+  ]
+}

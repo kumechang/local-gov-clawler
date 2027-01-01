@@ -1,0 +1,30 @@
+{
+ "municipality_code": "28216",
+ "municipality_name": "高砂市",
+ "documents": [
+  {
+   "pdf_url": "https://www.csg-zaidan.or.jp/taiiku/sub-ground/",
+   "title": "サブグラウンド - 公益財団法人 結のたかさご",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "高砂市 サブグラウンド(結のたかさご)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "公益財団法人 結のたかさご",
+   "inquiry_phone": "",
+   "usage_note": "75m×70m 2面のクレーグラウンド。少年野球、女子ソフトボール、ゲートボール、グラウンドゴルフ等に利用可(大人の野球は不可)。休場日 第2月曜・年末年始",
+   "gg_evidence": "少年野球、女子ソフトボール、ゲートボール、グラウンドゴルフ等スポーツ全般に利用できます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.csg-zaidan.or.jp/taiiku/sub-ground/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

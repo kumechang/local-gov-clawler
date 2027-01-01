@@ -43,6 +43,41 @@
       "relevant": false,
       "skip_reason": "整備基本構想(案)。ゾーンの施設例に名が出るだけ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "http://ys-park.jp/act-school/",
+      "title": "スクールで学ぼう | 柳島スポーツ公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.chigasaki.kanagawa.jp/sports/1054233/index.html",
+      "title": "ニュースポーツの紹介~誰でもできるやさしいスポーツ~|茅ヶ崎市",
+      "relevant": false,
+      "skip_reason": "ニュースポーツの一覧に競技名が並ぶのみで、場所・大会・団体の記載なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/about_us/member_organization/soft-tennis/",
+      "title": "ソフトテニス協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "他競技(ソフトテニス)の団体ページ。加盟団体一覧のナビに競技名があるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/about_us/member_organization/table-tennis/",
+      "title": "卓球協会 | スポーツ協会概要 | 茅ヶ崎市スポーツ協会",
+      "relevant": false,
+      "skip_reason": "他競技(卓球)の団体ページ。加盟団体一覧のナビに競技名があるだけ",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/",
+      "title": "茅ヶ崎市スポーツ協会",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [
@@ -68,9 +103,41 @@
       "gg_evidence": "ゲートボール、グラウンドゴルフ等の軽易な球技で管理上支障のない",
       "confidence": "high",
       "pdf_url": "https://www.city.chigasaki.kanagawa.jp/_res/projects/default_project/_page_/001/053/426/riyouannai.pdf"
+    },
+    {
+      "facility_name": "柳島スポーツ公園(総合競技場 人工芝ピッチ)",
+      "address": "",
+      "phone": "0467-73-8632",
+      "inquiry_dept": "柳島スポーツ公園",
+      "inquiry_phone": "0467-73-8632",
+      "usage_note": "グラウンドゴルフプログラム 毎週火曜日 8:45~10:15、500円/回、貸出用具あり",
+      "gg_evidence": "人工芝ピッチにグラウンドゴルフのコースを設置します。",
+      "pdf_url": "http://ys-park.jp/act-school/",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフプログラム",
+      "event_kind": "その他",
+      "date_text": "毎週火曜日 8:45~10:15",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "総合競技場 人工芝ピッチ",
+      "organizer": "",
+      "target": "中高齢者、一般",
+      "fee": "500円/回",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "柳島スポーツ公園",
+      "contact_phone": "0467-73-8632",
+      "evidence": "【グラウンドゴルフプログラム】",
+      "pdf_url": "http://ys-park.jp/act-school/",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "茅ヶ崎グラウンド・ゴルフ協会",
@@ -88,6 +155,10 @@
     {
       "pdf_url": "http://c-taikyo.org/about_us/member-organization/ground-golf/",
       "note": "会員数は平成29年6月時点の古い情報。連絡先は個人名・個人の電話のため省略。"
+    },
+    {
+      "pdf_url": "http://c-taikyo.org/",
+      "note": "加盟団体一覧のナビに『グラウンド/ゴルフ/Ground golf』とあるだけで、団体名・連絡先・活動内容は本文に無い"
     }
   ]
 }

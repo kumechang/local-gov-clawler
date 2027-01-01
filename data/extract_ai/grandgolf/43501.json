@@ -36,6 +36,27 @@
       "relevant": false,
       "skip_reason": "年間予定表の列が分かれて並び、GG大会の日付が行と確定できない(令和8年度版にある)",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=184",
+      "title": "スポーツ / 錦町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/default.html",
+      "title": "錦町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/list00184.html",
+      "title": "スポーツ / 錦町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -100,6 +121,26 @@
       "contact_phone": "",
       "evidence": "第12回分館対抗グラウンド・ゴルフ大会",
       "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/kiji0031163/3_1163_up_0vud3wdz.pdf",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "第12回分館対抗グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "第12回分館対抗グラウンド・ゴルフ大会の開催について",
+      "pdf_url": "https://www.town.kumamoto-nishiki.lg.jp/dynamic/hpkiji/pub/List.aspx?c_id=3&class_set_id=1&class_id=184",
       "confidence": "medium"
     }
   ],

@@ -8,9 +8,89 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/35.html",
+      "title": "飯南そまびとグラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/48.html",
+      "title": "嬉野グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/46.html",
+      "title": "松阪市山村広場(飯南グラウンド)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/50.html",
+      "title": "総合型地域スポーツクラブの紹介",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/23.html",
+      "title": "阪内川スポーツ公園多目的グラウンド",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "松阪市飯南そまびとグラウンド",
+      "address": "松阪市飯南町横野839番地",
+      "phone": "0598-32-2300",
+      "inquiry_dept": "西部教育事務所",
+      "inquiry_phone": "0598-32-2300",
+      "usage_note": "利用時間 午前9時~午後5時、定休日なし、使用料 9時から12時まで620円・13時から17時まで660円",
+      "gg_evidence": "ゲートボール場4面、グラウンドゴルフ場",
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/35.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "嬉野グラウンド",
+      "address": "松阪市嬉野権現前町423番地3",
+      "phone": "0598-42-5527",
+      "inquiry_dept": "嬉野体育センター",
+      "inquiry_phone": "0598-42-5527",
+      "usage_note": "利用時間 午前8時30分~午後9時30分、定休日 月曜日・12月28日から翌年1月5日まで、グラウンド利用料金 3,300円(午前8時30分から午後0時30分まで)ほか",
+      "gg_evidence": "軟式野球、ソフトボール、グラウンドゴルフ、運動会など多目的にご利用いただけます。",
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/48.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "松阪市山村広場(飯南グラウンド)",
+      "address": "松阪市飯南町粥見5480番地1",
+      "phone": "0598-32-2300",
+      "inquiry_dept": "西部教育事務所",
+      "inquiry_phone": "0598-32-2300",
+      "usage_note": "利用時間 午前8時から午後10時まで、年中無休、利用者登録が必要、使用料 8時から12時まで1,110円ほか",
+      "gg_evidence": "野球、ソフトボール、グラウンドゴルフ、少年サッカー他",
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/46.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "阪内川スポーツ公園多目的グラウンド",
+      "address": "松阪市阿形町819番地",
+      "phone": "0598-26-2303",
+      "inquiry_dept": "武道館管理事務所",
+      "inquiry_phone": "0598-26-2303",
+      "usage_note": "利用時間 午前9時から午後5時まで、定休日 月曜日(祝日の場合は翌日)・12月29日から翌年1月3日まで、使用料 平日2,640円・土日祝3,160円(午前9時から午後1時まで、午後1時から午後5時まで各)",
+      "gg_evidence": "可能競技 軟式野球、ソフトボール、グラウンド・ゴルフ等(硬式野球不可)",
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/23.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "第22回松阪市長杯グラウンド・ゴルフ大会",
@@ -34,6 +114,23 @@
       "note": "雨のため中止(当日6時発表)"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "NPO法人 うれしのスポーツクラブAFLEC",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "0598-42-5527",
+      "evidence": "太極拳、よさこい、バランスボール、バドミントン、卓球、グラウンドゴルフ、カローリングなどの軽スポーツの活動をしています。",
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/50.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.matsusaka.mie.jp/site/sports/50.html",
+      "note": "総合型クラブで、グラウンドゴルフは活動種目の一つ。ページ更新日は2020年12月11日で、現在の活動状況は不明。メールアドレスは載っているが連絡先として入れていない"
+    }
+  ]
 }

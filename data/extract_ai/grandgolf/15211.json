@@ -1,0 +1,29 @@
+{
+  "municipality_code": "15211",
+  "municipality_name": "見附市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.mitsuke.niigata.jp/soshiki/4/2516.html",
+      "title": "見附市スポーツ協会 - 見附市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "まちづくり課スポーツ係",
+      "contact_phone": "0258-62-7801",
+      "evidence": "テニス協会、ボウリング協会、グラウンドゴルフ協会、居合道協会、ゲートボール協会",
+      "pdf_url": "https://www.city.mitsuke.niigata.jp/soshiki/4/2516.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

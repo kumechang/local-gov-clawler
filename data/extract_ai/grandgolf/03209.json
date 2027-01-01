@@ -35,9 +35,28 @@
       "title": "令和8年12月分スポーツカレンダー(東山・室根・川崎・藤沢地域)",
       "relevant": true,
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.ichinoseki.iwate.jp/archive/contents-101645",
+      "title": "藤沢地域のスポーツ施設 | 一関市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "藤沢スポーツプラザ",
+      "address": "一関市藤沢町藤沢字仁郷12",
+      "phone": "0191-63-5551",
+      "inquiry_dept": "",
+      "inquiry_phone": "0191-63-5551",
+      "usage_note": "室内運動場(クレーコート)704平方メートル。利用期間 1月4日~12月28日、午前8時30分から午後10時まで。利用料金はスポーツ施設の利用時間・料金のページで確認",
+      "gg_evidence": "野球、ソフトボール、グラウンド・ゴルフなどの雨天練習場としても利用できます。",
+      "pdf_url": "https://www.city.ichinoseki.iwate.jp/archive/contents-101645",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "岩手日日グループ杯グラウンドゴルフ交歓大会",

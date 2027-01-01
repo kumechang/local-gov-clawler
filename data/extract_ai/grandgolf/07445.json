@@ -1,0 +1,34 @@
+{
+  "municipality_code": "07445",
+  "municipality_name": "金山町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kaneyama.fukushima.jp/soshiki/32/taiiku-shisetsu.html",
+      "title": "社会体育施設 - 福島県金山町公式ホームページ 自然の恵みと笑顔あふれる かねやま",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "金山町営グラウンド・ゴルフ場",
+      "address": "大塩字宮ノ下地内",
+      "phone": "",
+      "inquiry_dept": "教育係",
+      "inquiry_phone": "0241-54-5333",
+      "usage_note": "規模 グラウンド・ゴルフ2コース",
+      "gg_evidence": "金山町営グラウンド・ゴルフ場 | 大塩字宮ノ下地内 | グラウンド・ゴルフ2コース",
+      "pdf_url": "https://www.town.kaneyama.fukushima.jp/soshiki/32/taiiku-shisetsu.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kaneyama.fukushima.jp/soshiki/32/taiiku-shisetsu.html",
+      "note": "ページの更新日が2023年4月1日のため、現在も利用できるかは本文から確認できない"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "municipality_code": "24303",
+  "municipality_name": "木曽岬町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kisosaki.lg.jp/0000003058.html",
+      "title": "令和8年度 木曽川グラウンド利用状況 | 木曽岬町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "木曽川グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年9月の利用状況にグラウンドゴルフ大会(前日準備を含む)が入っている",
+      "gg_evidence": "グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.kisosaki.lg.jp/0000003058.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年9月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "木曽川グラウンド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.kisosaki.lg.jp/0000003058.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kisosaki.lg.jp/0000003058.html",
+      "note": "カレンダーの表が崩れており、グラウンドゴルフ大会が9月の何日か(27日の可能性)を確定できないため date_start は空。会場は題名の木曽川グラウンドによる。"
+    }
+  ]
+}

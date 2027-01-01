@@ -1,0 +1,29 @@
+{
+  "municipality_code": "20321",
+  "municipality_name": "軽井沢町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.karuizawa.lg.jp/page/22577.html",
+      "title": "軽井沢町スポーツ協会 - 軽井沢町公式ホームページ(観光経済課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ(軽井沢町スポーツ協会加盟競技団体)",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "観光経済課スポーツ推進係(スポーツ協会事務局)",
+      "contact_phone": "0267-45-8579",
+      "evidence": "18 | グラウンドゴルフ",
+      "pdf_url": "https://www.town.karuizawa.lg.jp/page/22577.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": []
+}

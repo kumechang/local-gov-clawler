@@ -15,9 +15,35 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.ohi.fukui.jp/1003/63/p13426.html",
+      "title": "おおい町総合運動公園「球技場」 | おおい町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.ohi.fukui.jp/calendar/lecture/index.html",
+      "title": "講座・教室 | おおい町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "おおい町総合運動公園「球技場」(みどりの広場)",
+      "address": "福井県大飯郡おおい町成和2-1-1",
+      "phone": "0770-77-2811",
+      "inquiry_dept": "社会教育課",
+      "inquiry_phone": "0770-77-1150",
+      "usage_note": "グランドゴルフは天然芝16ホール",
+      "gg_evidence": "グランドゴルフ (天然芝16ホール)",
+      "pdf_url": "https://www.town.ohi.fukui.jp/1003/63/p13426.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "大島公民館 グラウンドゴルフ教室",
@@ -38,8 +64,33 @@
       "evidence": "大島公民館の「グラウンドゴルフ教室」が",
       "pdf_url": "https://www.town.ohi.fukui.jp/object/object13/p25970.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "グラウンドゴルフ教室",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "大島公民館",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【大島公民館】グラウンドゴルフ教室の開催について",
+      "pdf_url": "https://www.town.ohi.fukui.jp/calendar/lecture/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.ohi.fukui.jp/calendar/lecture/index.html",
+      "note": "グラウンドゴルフ教室の行にある『令和8年12月8日』は記事の掲載日で、開催日が確定できない。fiscal_yearは掲載日から2026とした"
+    }
+  ]
 }

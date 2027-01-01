@@ -15,9 +15,49 @@
       "relevant": false,
       "doc_kind": "施設案内",
       "skip_reason": "スポーツ施設一覧の表が崩れ、『グランドゴルフ・ゲートボール』の利用可能種目がどの施設のものか確定できない"
+    },
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/kanko_bunka_sports/tonoshomachinoshisetsu/2105.html",
+      "title": "東庄町スポーツ広場/東庄町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/soshiki/machikominkan/gyomu/tonoshomachinoshisetsu/710.html",
+      "title": "東庄町スポーツ広場/東庄町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/kanko_bunka_sports/sports/1888.html",
+      "title": "スポーツの振興/東庄町",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ用具の貸出の記載のみで、場所・大会・団体の記述がない",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/soshiki/machikominkan/gyomu/sports/595.html",
+      "title": "スポーツの振興/東庄町",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフ用具の貸出の記載のみで、場所・大会・団体の記述がない(上のページと同内容)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "東庄町スポーツ広場",
+      "address": "千葉県香取郡東庄町笹川ろ1071番地",
+      "phone": "",
+      "inquiry_dept": "東庄町公民館",
+      "inquiry_phone": "0478-86-1221",
+      "usage_note": "グラウンドゴルフ8ホール、夜間照明なし。利用時間 午前6時から日没まで。休場日 年末年始(12月28日〜1月4日)。使用料は無料、利用できるのは町内在住・在勤の方に限る。使用にあたっては事前に許可が必要(手続きは町公民館へ)。同内容のページが2つあるため1行にまとめた",
+      "gg_evidence": "グラウンドゴルフ8ホール",
+      "pdf_url": "https://www.town.tohnosho.chiba.jp/kanko_bunka_sports/tonoshomachinoshisetsu/2105.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

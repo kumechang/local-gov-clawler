@@ -1,0 +1,29 @@
+{
+  "municipality_code": "25442",
+  "municipality_name": "甲良町",
+  "documents": [
+    {
+      "pdf_url": "https://www.kouratown.jp/shisetsuwosagasu/kouenkanren/2038.html",
+      "title": "甲良町総合公園について/甲良町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "甲良町総合公園 グラウンドゴルフ場",
+      "address": "甲良町大字池寺1232番地2",
+      "phone": "0749-38-5068",
+      "inquiry_dept": "建設水道課都市計画係",
+      "inquiry_phone": "0749-38-5068",
+      "usage_note": "使用料 1時間当たり無料。10名以上で利用する場合は申請が必要",
+      "gg_evidence": "無料 (注意)グラウンドゴルフ場を10名以上で利用する場合は申請が必要です。",
+      "pdf_url": "https://www.kouratown.jp/shisetsuwosagasu/kouenkanren/2038.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

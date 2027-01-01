@@ -1,0 +1,48 @@
+{
+  "municipality_code": "04208",
+  "municipality_name": "角田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/site/kokokakuda/1183.html",
+      "title": "多目的運動場・多目的芝生広場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/soshiki/12/17072.html",
+      "title": "健康ポイント事業 - 角田市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "ポイント事業の対象事業の説明の中で「グランドゴルフ大会」と一言触れるのみ(名称・日付・場所なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/site/kokokakuda/1006.html",
+      "title": "角田のスポーツ~運動施設などの情報 - 角田市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的運動場・多目的芝生広場",
+      "address": "宮城県角田市枝野字青木155-31",
+      "phone": "0224-63-3771",
+      "inquiry_dept": "(公財)角田市地域振興公社",
+      "inquiry_phone": "0224-63-3771",
+      "usage_note": "全日 使用料:無料",
+      "gg_evidence": "野球やソフトボール、サッカー、グラウンド・ゴルフなど様々な屋外競技で利用されています。",
+      "pdf_url": "https://www.city.kakuda.lg.jp/site/kokokakuda/1183.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kakuda.lg.jp/soshiki/12/17072.html",
+      "note": "「自治センター等運動教室」の例として「グランドゴルフ大会」とあるが、大会名・日付・場所は本文に無いため行にしない"
+    }
+  ]
+}

@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.ami.lg.jp/0000017025.html",
+      "title": "あみスポーツフェスタ2026 | 茨城県阿見町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.ami.lg.jp/0000010508.html",
+      "title": "あみスポーツフェスタ | 茨城県阿見町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -31,6 +45,26 @@
       "evidence": "1 人3球でグラウンドゴルフのホールインワンを目指そう!",
       "pdf_url": "https://www.town.ami.lg.jp/cmsfiles/contents/0000017/17025/amisportsrun2026.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "あみスポーツフェスタ グラウンドゴルフ(ホールインワンチャレンジ)",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "多目的広場",
+      "organizer": "阿見町シルバークラブ連合会",
+      "target": "全年齢",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ(ホールインワンチャレンジ)(対象:全年齢)",
+      "pdf_url": "https://www.town.ami.lg.jp/0000010508.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -38,6 +72,10 @@
     {
       "pdf_url": "https://www.town.ami.lg.jp/cmsfiles/contents/0000017/17025/amisportsrun2026.pdf",
       "note": "GGブースが総合運動公園内のどの場所(多目的広場の可能性)かは、崩れた会場図・タイムスケジュールから確定できないため、venueは公園名のみ。定員300名、スポーツフェスタは11:00~14:00(別ブースの記述と混ざるため列には入れていない)"
+    },
+    {
+      "pdf_url": "https://www.town.ami.lg.jp/0000010508.html",
+      "note": "本文の抜粋に開催年・日付が無い(「2024年の様子」の掲載があるため2025年以降の回とみられるが確定できない)ので日付不明とした"
     }
   ]
 }

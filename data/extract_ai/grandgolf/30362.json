@@ -1,0 +1,38 @@
+{
+  "municipality_code": "30362",
+  "municipality_name": "広川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.hirogawa.wakayama.jp/kyouiku/sportcompetition.html",
+      "title": "広川町スポーツ大会|広川町 和歌山県 広川町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "広川町スポーツ大会 グラウンドゴルフ",
+      "event_kind": "大会",
+      "date_text": "10月13日",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "広川町教育委員会",
+      "contact_phone": "0737-23-7795",
+      "evidence": "グラウンドゴルフ(10月13日)",
+      "pdf_url": "https://www.town.hirogawa.wakayama.jp/kyouiku/sportcompetition.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

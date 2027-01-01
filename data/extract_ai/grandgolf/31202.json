@@ -20,6 +20,20 @@
       "relevant": false,
       "doc_kind": "年間予定",
       "skip_reason": "過去(令和5年度=2023年度)の行事予定表"
+    },
+    {
+      "pdf_url": "https://www.city.yonago.lg.jp/28927.htm",
+      "title": "令和3年度米子市スポーツ協会スポーツ表彰受賞者の紹介/米子市ホームページ",
+      "relevant": false,
+      "skip_reason": "お知らせ一覧の見出しに用品貸出の題名があるだけ(場所・大会・団体の記述なし)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.yonago.lg.jp/49608.htm",
+      "title": "第725回「米子市体力づくり歩け歩け大会」(11月8日)を開催しました/米子市ホームページ",
+      "relevant": false,
+      "skip_reason": "ウォーキング大会の報告で、立ち寄り先の施設に一言触れているだけ",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -885,6 +899,10 @@
     {
       "pdf_url": "https://www.city.yonago.lg.jp/secure/62482/13gyoujiyoteimatome.pdf",
       "note": "会場の文字は表が崩れて行事名の次の行に並ぶ(『ど ら ド ラ パ ー ク 米 子 / ス ポ ー ツ 広 場』など)。行事名の直下の行を会場とした。"
+    },
+    {
+      "pdf_url": "https://www.city.yonago.lg.jp/49608.htm",
+      "note": "中山温泉の項に『お食事処やグランドゴルフ場など多目的な施設があります』とあるが、グランドゴルフ場の施設名・所在が本文から確定できないため行にしない"
     }
   ]
 }

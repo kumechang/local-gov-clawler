@@ -28,6 +28,41 @@
       "title": "第37回市民レクスポ祭チラシ",
       "relevant": true,
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2027&month=1&day=23",
+      "title": "イベントカレンダー | 静岡県富士宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/1030300000/shisetsu/p000084.html",
+      "title": "白糸自然公園 | 静岡県富士宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/1030300000/shisetsu/p000089.html",
+      "title": "宝町公園 | 静岡県富士宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/3010500000/p001969.html",
+      "title": "外神スポーツ広場の開場時間延長について | 静岡県富士宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/3010500000/p001979.html",
+      "title": "富士宮市民スポーツ祭 | 静岡県富士宮市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -41,6 +76,28 @@
       "gg_evidence": "グラウンド・ゴルフ 団体(区) 11/14(予備11/15) 外神スポーツ広場",
       "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/1804/300.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "白糸自然公園スポーツ広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "市民体育館(団体登録・予約の受付)",
+      "inquiry_phone": "0544-58-6111",
+      "usage_note": "休園日以外の午前9時から午後4時まで貸切使用ができる。貸切使用には事前に団体登録と予約が必要",
+      "gg_evidence": "全面人工芝の多目的広場となっており、グラウンドゴルフやフットサルなどに利用いただけます",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/1030300000/shisetsu/p000084.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "宝町公園(多目的広場)",
+      "address": "〒418-0055 静岡県富士宮市宝町760",
+      "phone": "0544-22-1168",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフなどに利用できる多目的広場",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/1030300000/shisetsu/p000089.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -104,6 +161,47 @@
       "evidence": "・グラウンド・ゴルフ",
       "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/8529/tirashi.pdf",
       "confidence": "low"
+    },
+    {
+      "event_name": "みんなでグラウンド・ゴルフ",
+      "event_kind": "その他",
+      "date_text": "2027年1月23日(土曜日) 10時 ~ 2027年1月23日(土曜日) 12時",
+      "date_start": "2027-01-23",
+      "date_end": "2027-01-23",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "みんなでグラウンド・ゴルフ 2027年1月23日(土曜日) 10時 ~ 2027年1月23日(土曜日) 12時",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/cgi-bin/event_cal_multi/calendar.cgi?type=3&year=2027&month=1&day=23",
+      "confidence": "high"
+    },
+    {
+      "event_name": "第47回富士宮市民スポーツ祭(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "富士宮市、富士宮市教育委員会、NPO法人富士宮市スポーツ協会(主管: 種目別競技団体)",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ振興課振興係",
+      "contact_phone": "0544-22-1190",
+      "evidence": "スキー、スケート、ペーパーホッケー、ゴルフ、インディアカ、グラウンド・ゴルフ、ハンドボール、",
+      "note": "グラウンド・ゴルフの日程・会場は実施要項PDFにあり、このページには無い。総合開会式は令和8年5月9日(土曜日)",
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/3010500000/p001979.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -115,6 +213,10 @@
     {
       "pdf_url": "https://www.city.fujinomiya.lg.jp/documents/8529/tirashi.pdf",
       "note": "年の記載がなく、11/21が土曜になるのは近年では2026年のみのため2026-11-21と補った(要確認)。GG体験コーナーが市民体育館か外神スポーツ広場かは、略図では外神スポーツ広場側に見えるが、本文のコーナー一覧からは確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.fujinomiya.lg.jp/3010500000/p001979.html",
+      "note": "グラウンド・ゴルフ大会の日付・会場は実施要項PDFの中で、本文に無い"
     }
   ]
 }

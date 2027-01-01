@@ -15,9 +15,67 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "審議会の議事録での一言の言及"
+    },
+    {
+      "pdf_url": "https://www.city.ushiku.lg.jp/kanko-bunka-sports/sports/sportsjigyo-torikumi/shinai-sports-dantai/page011429.html",
+      "title": "総合型地域スポーツクラブ 岡田地区スポーツ交流会 | 牛久市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "総合型クラブの紹介で、行うスポーツの1つとしてグラウンドゴルフに一言触れるだけ(グラウンドゴルフの団体・行事の記述なし)",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.ushiku.lg.jp/kanko-bunka-sports/sports/sports-shisetsu/undohiroba/page000580.html",
+      "title": "女化運動広場 | 牛久市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ushiku.lg.jp/kanko-bunka-sports/sports/sports-shisetsu/undohiroba/page000579.html",
+      "title": "栄町運動広場 | 牛久市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.ushiku.lg.jp/kanko-bunka-sports/sports/sportsjigyo-torikumi/page011384.html",
+      "title": "市内スポーツ団体からのお知らせ | 牛久市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフのメンバー&体験会募集は2023年8月更新の過去の告知で、日付・場所・団体の詳細の記述なし",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.ushiku.lg.jp/kanko-bunka-sports/sports/sportsjigyo-torikumi/shinai-sports-dantai/page012804.html",
+      "title": "総合型地域スポーツクラブ 牛久地区生涯スポーツ推進委員会 | 牛久市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "総合型クラブの紹介で、行うスポーツの1つとしてグラウンドゴルフに一言触れるだけ(グラウンドゴルフの団体・行事の記述なし)",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "女化運動広場",
+      "address": "300-1214 茨城県牛久市さくら台4丁目36番地1",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課",
+      "inquiry_phone": "029-873-2486",
+      "usage_note": "料金は無料。電話での予約は不可。利用申請は茨城トヨタ スポーツパークうしく(牛久運動公園)で9時から17時。市内在住・在勤・在学の方に限る。使用時間 9:00-17:00。休場日 1月1日~4日および12月28日~31日",
+      "gg_evidence": "サッカー、グラウンドゴルフなどのプレイが可能なグラウンドです。",
+      "pdf_url": "https://www.city.ushiku.lg.jp/kanko-bunka-sports/sports/sports-shisetsu/undohiroba/page000580.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "栄町運動広場",
+      "address": "〒300-1233茨城県牛久市栄町4丁目196番地",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課 施設グループ",
+      "inquiry_phone": "029-873-2486",
+      "usage_note": "料金は無料。電話での予約は不可。毎月1日(1月は4日)に翌月末日までの使用申請の受付を8時から茨城トヨタ スポーツパークうしくで開始。市内在住・在勤・在学の方に限る。使用時間 9:00-17:00。休場日 1月1日~4日および12月28日~31日",
+      "gg_evidence": "栄町運動広場は、野球・ソフトボール・グラウンドゴルフなどにご使用いただける多目的広場です。",
+      "pdf_url": "https://www.city.ushiku.lg.jp/kanko-bunka-sports/sports/sports-shisetsu/undohiroba/page000579.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

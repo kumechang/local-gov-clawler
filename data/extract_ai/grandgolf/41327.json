@@ -1,0 +1,17 @@
+{
+  "municipality_code": "41327",
+  "municipality_name": "吉野ヶ里町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yoshinogari.lg.jp/lifeinfo/shisetsu/968.html",
+      "title": "スポーツを楽しむなら/吉野ヶ里町",
+      "relevant": false,
+      "skip_reason": "備品貸出の品目に『グランドゴルフ』があるだけで、施設・大会・団体の記述がない(更新日2020年)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

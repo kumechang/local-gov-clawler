@@ -1,0 +1,60 @@
+{
+ "municipality_code": "32201",
+ "municipality_name": "松江市",
+ "documents": [
+  {
+   "pdf_url": "https://www.matsue-sposhin.jp/business/sports/games",
+   "title": "市民体育祭松江市ニュースポーツ大会(隔年)|スポーツ振興受託事業|主な事業|松江市スポーツ・文化振興財団 公益財団法人 ",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "第21回市民体育祭 松江市ニュースポーツ大会(グラウンド・ゴルフ・ペタンク)",
+   "event_kind": "大会",
+   "date_text": "令和7年10月5日(日)",
+   "date_start": "2025-10-05",
+   "date_end": "",
+   "venue": "",
+   "organizer": "松江市スポーツ・文化振興財団",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "令和7年10月5日(日)に第21回市民体育祭松江市ニュースポーツ大会を開催しました。",
+   "confidence": "high",
+   "note": "隔年開催。種目はグラウンド・ゴルフとペタンク。会場は本文に無い。GGの1位 玉湯スポーツ協会",
+   "pdf_url": "https://www.matsue-sposhin.jp/business/sports/games",
+   "period": "期間内",
+   "fiscal_year": 2025
+  },
+  {
+   "event_name": "第20回市民体育祭 松江市ニュースポーツ大会(グラウンド・ゴルフ・ペタンク)",
+   "event_kind": "大会",
+   "date_text": "令和5年10月1日(日)",
+   "date_start": "2023-10-01",
+   "date_end": "",
+   "venue": "",
+   "organizer": "松江市スポーツ・文化振興財団",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "令和5年10月1日(日)に市民体育祭第20回松江市ニュースポーツ大会を開催しました。",
+   "confidence": "high",
+   "note": "隔年開催。期間外。GGの1位 八雲体育協会",
+   "pdf_url": "https://www.matsue-sposhin.jp/business/sports/games",
+   "period": "期間外",
+   "fiscal_year": 2023
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "補助金案内だが施設一覧表にGG場の所在地・電話あり",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kouho/event/2026/kibaimonso/11.html",
+      "title": "きばいもんそ運動教室|鹿児島県日置市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/sposhin/shishetsusshiyouryou.html",
+      "title": "社会体育施設使用料|鹿児島県日置市",
+      "relevant": false,
+      "skip_reason": "料金表PDFへのリンク一覧で、グラウンドゴルフ場の施設名・内容が本文にない",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/sposhin/shisetsu/taiku/higashiichikikaiyoucenter.html",
+      "title": "日置市B&G東市来海洋センター|鹿児島県日置市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -99,9 +120,25 @@
       "gg_evidence": "弓道場、相撲場、グラウンドゴルフ、ゲートボール場、クロスカントリー) | 899-3301 | 日置市吹上町中原1353-5 | 099-296-3077",
       "pdf_url": "https://www.city.hioki.kagoshima.jp/kanko/kankou/sports/gasshukuyuchi.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "日置市B&G東市来海洋センター 庭球場(グラウンドゴルフ)",
+      "address": "日置市東市来町湯田3465-1",
+      "phone": "099-274-2401",
+      "inquiry_dept": "教育委員会社会教育課スポーツ振興係",
+      "inquiry_phone": "099-248-9434",
+      "usage_note": "施設利用時間 体育館:8時30分~22時 プール:10時~21時30分。休日 月曜日、年末年始(12月28日~1月4日)。",
+      "gg_evidence": "庭球場 ・テニスコート:3面 ・グラウンドゴルフ",
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/sposhin/shisetsu/taiku/higashiichikikaiyoucenter.html",
+      "confidence": "medium"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.hioki.kagoshima.jp/kouho/event/2026/kibaimonso/11.html",
+      "note": "きばいもんそ運動教室がグラウンドゴルフの教室かどうかは本文から確定できないため、イベント行にしていない。会場の吹上浜公園グラウンドゴルフ場のみ施設の行にした。"
+    }
+  ]
 }

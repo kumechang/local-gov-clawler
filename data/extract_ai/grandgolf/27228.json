@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.sennan.lg.jp/kanko/events/index.html",
+      "title": "イベント/泉南市ウェブサイトにようこそ!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sennan.lg.jp/kakuka/kyouiku/shogaigakushu/shogaigakushusuishin/supotu/sportssuisinn/sportssuishiniinn_pastevents/index.html",
+      "title": "過去のイベント(スポーツ推進委員協議会)/泉南市ウェブサイトにようこそ!",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -53,8 +67,33 @@
       "pdf_url": "https://www.city.sennan.lg.jp/kanko/events/11285.html",
       "confidence": "high",
       "note": "ライフスポーツ財団の親子GG大会"
+    },
+    {
+      "event_name": "ライフ親子グラウンド・ゴルフ大会in泉南",
+      "event_kind": "大会",
+      "date_text": "2025年10月",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "スポーツ推進委員協議会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2025年10月 ライフ親子グラウンド・ゴルフ大会in泉南",
+      "pdf_url": "https://www.city.sennan.lg.jp/kanko/events/index.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sennan.lg.jp/kakuka/kyouiku/shogaigakushu/shogaigakushusuishin/supotu/sportssuisinn/sportssuishiniinn_pastevents/index.html",
+      "note": "過去のイベント一覧に2026年10月のグラウンド・ゴルフ大会が載るが、日(実施日)が無く、実施済みか予定かも確定できない。会場・申込は本文に無い"
+    }
+  ]
 }

@@ -28,6 +28,13 @@
       "title": "開催要項",
       "relevant": true,
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kanegasaki.iwate.jp/docs/2017111400023/",
+      "title": "友好都市・姉妹都市交流 | 金ケ崎町役場",
+      "relevant": false,
+      "skip_reason": "2017年更新の古いページで、日付のない事業名の一覧のみ",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

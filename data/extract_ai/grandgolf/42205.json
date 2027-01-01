@@ -22,6 +22,34 @@
       "relevant": false,
       "skip_reason": "2024年の大会(過去)",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsjigyo/kyoiku/sport/event/shiminsports/2026sportstaikaikekka.html",
+      "title": "大村市/第60回大村市民スポーツ大会各競技結果(令和8年度開催)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsjigyo/kyoiku/sport/event/shiminsports/2024sportstaikaikekka.html",
+      "title": "大村市/第58回大村市民スポーツ大会各競技結果(令和6年度開催)",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.omura.nagasaki.jp/sportsjigyo/kyoiku/sport/event/shiminsports/2025sportstaikaikekka.html",
+      "title": "大村市/第59回大村市民スポーツ大会各競技結果(令和7年度開催)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.omura.nagasaki.jp/kouhou/shise/shokai/shisetsu/bunka/27.html",
+      "title": "大村市/大村市総合運動公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -35,6 +63,17 @@
       "gg_evidence": "グラウンド・ゴルフ:市陸上競技場(玖島1丁目15番地)",
       "pdf_url": "https://www.city.omura.nagasaki.jp/sportsshisetsu/kyoiku/sport/event/shiminsports/2026shiminsportstaikai.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "大村市総合運動公園 グラウンドゴルフ場",
+      "address": "大村市黒丸町5番1",
+      "phone": "0957-20-7200",
+      "inquiry_dept": "都市整備部河川公園課公園緑地グループ",
+      "inquiry_phone": "0957-53-4111(内線:434)",
+      "usage_note": "利用時間 3月~8月:7時~19時、9月~2月:7時~18時。使用料 1面30分につき500円。砂入り人工芝2面(予約専用)、夜間照明なし、スパイク使用不可。市外の人は2倍の使用料。予約等は(一般財団法人)大村市文化・スポーツ振興財団へ",
+      "gg_evidence": "(2)グラウンドゴルフ場 (利用時間) 3月~8月:7時~19時 9月~2月:7時~18時",
+      "pdf_url": "https://www.city.omura.nagasaki.jp/kouhou/shise/shokai/shisetsu/bunka/27.html",
+      "confidence": "high"
     }
   ],
   "events": [

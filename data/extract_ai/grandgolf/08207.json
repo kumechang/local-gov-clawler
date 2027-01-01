@@ -14,6 +14,20 @@
       "title": "鹿窪総合運動公園 指定管理仕様書",
       "relevant": true,
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yuki.lg.jp/kosodate-kyouiku/sports/kanakubo/page000982.html",
+      "title": "施設案内 | 結城市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://information.konamisportsclub.jp/trust/kanakubo/facility/",
+      "title": "施設案内 結城市鹿窪運動公園・かなくぼ総合体育館",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -47,6 +61,10 @@
     {
       "pdf_url": "https://www.city.yuki.lg.jp/data/doc/1718351003_doc_114_0.pdf",
       "note": "指定管理者向け仕様書の記載で、料金は条例の範囲内で設定とあり、現行の実額かは未確認"
+    },
+    {
+      "pdf_url": "https://information.konamisportsclub.jp/trust/kanakubo/facility/",
+      "note": "『パークゴルフ9ホール、グラウンドゴルフ、ターゲットバードゴルフ』の行は、見出しが無く(おそらくニュースポーツ広場)対応が確定できないため、市のページの行を根拠にした"
     }
   ]
 }

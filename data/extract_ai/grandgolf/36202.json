@@ -50,9 +50,35 @@
       "relevant": false,
       "skip_reason": "計画(案)。加盟団体一覧に出るだけ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://narutosc.jp/facility/",
+      "title": "スポーツ施設 | NARUTOスポーツコミッション",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.naruto.lg.jp/soshiki/sangyoshinkobu/sportssuishinka/",
+      "title": "スポーツ推進課 | 鳴門市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "鳴門市総合運動場",
+      "address": "〒772-0002 徳島県鳴門市撫養町斎田字大池76番地",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 8時30分~21時30分。面積 22,145m2。駐車場 50台",
+      "gg_evidence": "設備:軟式野球1面、ソフトボール2面、サッカーコート(一般用)1面、グラウンドゴルフ、ゲートボール",
+      "pdf_url": "https://narutosc.jp/facility/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "令和8年度 ライフ親子グラウンド・ゴルフ大会in 鳴門",
@@ -93,6 +119,27 @@
       "evidence": "令和8年度 ライフ親子グラウンド・ゴルフ大会 in 鳴門",
       "confidence": "high",
       "pdf_url": "https://www.city.naruto.lg.jp/news/2026120300033/file_contents/02.pdf"
+    },
+    {
+      "event_name": "ライフ親子グラウンド・ゴルフ大会 in 鳴門",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "「ライフ親子グラウンド・ゴルフ大会 in 鳴門」に参加しよう!",
+      "pdf_url": "https://www.city.naruto.lg.jp/soshiki/sangyoshinkobu/sportssuishinka/",
+      "confidence": "medium",
+      "note": "新着情報の見出しのみ。見出しの前の2026年12月18日は掲載日で、開催日は本文に無い"
     }
   ],
   "organizations": [],

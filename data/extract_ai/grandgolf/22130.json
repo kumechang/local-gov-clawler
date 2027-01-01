@@ -15,6 +15,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "http://www.yuto-park.jp/facilities/",
+      "title": "施設案内 | 雄踏総合公園",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/n-machi/k-mikkabi_g_price_list.html",
+      "title": "三ヶ日運動場の料金について/浜松市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/w-machi/n-yuto_g_price_list.html",
+      "title": "雄踏グラウンドの料金/浜松市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/w-machi/n-maisakaotome_g_price_list.html",
+      "title": "舞阪乙女園グラウンドの料金/浜松市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/tn-machi/t-funagira_p_price_list.html",
+      "title": "船明ダム運動公園の料金/浜松市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "料金表"
     }
   ],
   "facilities": [
@@ -29,6 +64,50 @@
       "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/documents/164026/mikkabiground_price_list.pdf",
       "confidence": "low",
       "note": ""
+    },
+    {
+      "facility_name": "雄踏総合公園 ゲートボール場",
+      "address": "浜松市中央区雄踏町宇布見9984-1",
+      "phone": "053-596-1894",
+      "inquiry_dept": "浜松市雄踏総合公園",
+      "inquiry_phone": "053-596-1894",
+      "usage_note": "ゲートボール場(4面)。利用時間 午前9時~午後5時 [5/1~8/31までは午後7時まで]。料金 1面1時間:310円 [中学生以下の利用は半額、60歳以上の利用は無料]。インターネット予約は不可で、利用予定日の2か月前の1日朝9時から窓口にて予約(抽選の場合あり)",
+      "gg_evidence": "ゲートボール場(4面)\nグランドゴルフにもご利用頂けます。",
+      "pdf_url": "http://www.yuto-park.jp/facilities/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "雄踏グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "浜松市役所中央区西行政センター (まちづくり推進担当)",
+      "inquiry_phone": "053-597-1117",
+      "usage_note": "夜間照明設備のご利用も可能。利用料金のお支払い、器具庫・夜間照明設備のカギの貸し出しは雄踏総合体育館事務室。予約は「まつぼっくり」。料金は料金表(PDF)",
+      "gg_evidence": "野球や少年サッカー、グラウンドゴルフなどの種目でご利用いただけます。",
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/w-machi/n-yuto_g_price_list.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "舞阪乙女園グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "浜松市役所中央区西行政センター (まちづくり推進担当)",
+      "inquiry_phone": "053-597-1117",
+      "usage_note": "外野は天然芝で運動会も可能。利用料金のお支払い、器具庫のカギの貸し出しは舞阪総合体育館事務室。予約は「まつぼっくり」。料金は料金表(PDF)",
+      "gg_evidence": "軟式野球をはじめ、サッカーやソフトボール、グラウンドゴルフなどでご利用できます。",
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/w-machi/n-maisakaotome_g_price_list.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "船明ダム運動公園 運動広場",
+      "address": "浜松市天竜区船明2649",
+      "phone": "053-925-8061",
+      "inquiry_dept": "船明ダム運動公園",
+      "inquiry_phone": "053-925-8061",
+      "usage_note": "予約は窓口で2ヶ月前の初日から当日まで(システムは空き情報のみ確認可)。料金は料金表(PDF)",
+      "gg_evidence": "運動広場は、陸上競技をはじめ、野球、ソフトボール、サッカー、グラウンドゴルフ等の競技に幅広く利用できます。",
+      "pdf_url": "https://www.city.hamamatsu.shizuoka.jp/tn-machi/t-funagira_p_price_list.html",
+      "confidence": "high"
     }
   ],
   "events": [

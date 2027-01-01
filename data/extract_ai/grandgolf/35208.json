@@ -43,6 +43,13 @@
       "relevant": false,
       "skip_reason": "2019年1月発行の広報。パター・de・ビンゴ(GGクラブ使用のニュースポーツ)の紹介のみで過去・GGそのものの大会ではない",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.iwakuni.lg.jp/life/4/27/188/",
+      "title": "運動施設 - 岩国市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

@@ -1,0 +1,30 @@
+{
+ "municipality_code": "40230",
+ "municipality_name": "糸島市",
+ "documents": [
+  {
+   "pdf_url": "https://itoshimashisportspark.jp/facility",
+   "title": "スポーツ施設 – 糸島市運動公園 人とまちを豊かにする運動施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "糸島市運動公園 運動広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "土のグラウンド舗装(外周に高さ5mの防球ネット)。競技面7,500m2(104m×72m)。少年サッカー、グラウンドゴルフなど",
+   "gg_evidence": "競技面 | 7,500m2(104m×72m) 少年サッカー、グラウンドゴルフなど",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://itoshimashisportspark.jp/facility"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

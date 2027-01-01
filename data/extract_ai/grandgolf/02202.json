@@ -15,10 +15,38 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "健康づくり活動の事例に資料配布先として一言あるだけ・2022年度"
+    },
+    {
+      "pdf_url": "https://www.hirosaki-shakyo.jp/",
+      "title": "社会福祉法人 弘前市社会福祉協議会 社会福祉法人 弘前市社会福祉協議会 ふれあいネットワーク",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
-  "events": [],
+  "events": [
+    {
+      "event_name": "令和8年度ふれあいグラウンド・ゴルフ親善大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "令和8年度ふれあいグラウンド・ゴルフ親善大会の開催について2026/11/18",
+      "pdf_url": "https://www.hirosaki-shakyo.jp/",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [
     {
       "org_name": "弘前グラウンドゴルフ協会",
@@ -37,6 +65,10 @@
     {
       "pdf_url": "https://www.city.hirosaki.aomori.jp/fukushi/sports/2607_HP_sportskyoshitsu.pdf",
       "note": "『令和8年度市民グラウンド・ゴルフ初心者教室』の日時・会場が、複数の教室が並ぶ表の崩れで確定できない(『とき 7月12日・26日(日)』が別の教室の可能性)"
+    },
+    {
+      "pdf_url": "https://www.hirosaki-shakyo.jp/",
+      "note": "お知らせの見出し(2026/11/18掲載)のみで、開催日・会場・主催は本文にない。"
     }
   ]
 }

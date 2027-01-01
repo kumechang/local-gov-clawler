@@ -1,0 +1,30 @@
+{
+ "municipality_code": "23238",
+ "municipality_name": "長久手市",
+ "documents": [
+  {
+   "pdf_url": "https://www.nagakute-sport.com",
+   "title": "長久手市スポーツ協会 | 長久手市 | 愛知県長久手市",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "長久手市グラウンド・ゴルフ連盟",
+   "org_kind": "連盟",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンド・ゴルフ連盟",
+   "confidence": "high",
+   "note": "長久手市スポーツ協会の加盟団体の一覧に掲載(名称は「グラウンド・ゴルフ連盟」)",
+   "pdf_url": "https://www.nagakute-sport.com"
+  }
+ ],
+ "unsure": []
+}

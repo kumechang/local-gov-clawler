@@ -1,0 +1,17 @@
+{
+  "municipality_code": "13211",
+  "municipality_name": "小平市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kodaira.tokyo.jp/kurashi/130/130979.html",
+      "title": "全国健康福祉祭東京大会 ねんりんピックchoju東京2028|東京都小平市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "グラウンドゴルフは東京大会の種目一覧に並ぶ一言のみ。小平市の開催種目はバウンドテニスで、グラウンドゴルフの会場・日程の記述なし",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

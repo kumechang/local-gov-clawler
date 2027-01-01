@@ -1,0 +1,30 @@
+{
+ "municipality_code": "42321",
+ "municipality_name": "東彼杵町",
+ "documents": [
+  {
+   "pdf_url": "https://www.kyoui.higashisonogi.jp/facility/facility-04/index.html",
+   "title": "スポーツ施設 - 東彼杵町教育委員会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "新港グラウンド",
+   "address": "長崎県東彼杵郡東彼杵町蔵本郷1708番地9",
+   "phone": "",
+   "inquiry_dept": "東彼杵町教育委員会",
+   "inquiry_phone": "",
+   "usage_note": "ゲートボールコート3面・グラウンドゴルフコート2面。付帯施設: 事務室、トイレ、倉庫",
+   "gg_evidence": "施設概要 | ゲートボールコート 3面 グラウンドゴルフコート 2面",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.kyoui.higashisonogi.jp/facility/facility-04/index.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

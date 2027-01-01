@@ -1,0 +1,24 @@
+{
+  "municipality_code": "08210",
+  "municipality_name": "下妻市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.shimotsuma.lg.jp/shogaigakushu-bunka-sports/park/page008919.html",
+      "title": "公園の利用について(イベント等を行いたい場合) | 下妻市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "都市公園の行為許可手続きの一般説明で、グラウンドゴルフは許可が必要な行為の例示のみ(特定の施設・大会・団体なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shimotsuma.lg.jp/shogaigakushu-bunka-sports/park/guide/page008882.html",
+      "title": "公園の利用について(イベント等を行いたい場合) | 下妻市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "上記と同内容の別URL。公園の行為許可手続きの一般説明で、特定の施設・大会・団体なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

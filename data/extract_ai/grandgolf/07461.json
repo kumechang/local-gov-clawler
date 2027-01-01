@@ -1,0 +1,71 @@
+{
+  "municipality_code": "07461",
+  "municipality_name": "西郷村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/sisetuannai/4794.html",
+      "title": "西郷村多目的運動広場/西郷村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/soshiki/bunkasportska/sportsshisetsuriyoannai/4793.html",
+      "title": "西郷村多目的運動広場/西郷村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/1925.html",
+      "title": "西郷村スポーツ協会/西郷村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/4950.html",
+      "title": "スポーツに参加したい・学びたい(団体・クラブ・サークル活動)/西郷村",
+      "relevant": false,
+      "skip_reason": "他競技と並ぶ一覧の一言のみ。グラウンド・ゴルフの団体名・場所の記載なし",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "西郷村多目的運動広場",
+      "address": "西郷村大字熊倉字下山8(米小学校ウラ)",
+      "phone": "",
+      "inquiry_dept": "文化スポーツ課",
+      "inquiry_phone": "0248-25-2371",
+      "usage_note": "表層は土。利用時間 平日・日曜・休日とも午前5時~午後9時。休場日は年末年始休日(12月29日~1月3日)。照明なし。器具庫・トイレ・水飲み場あり",
+      "gg_evidence": "実施可能種目\n野球(2面)\nソフトボール(4面)\nサッカー(一般大人用1面)\nグラウンド・ゴルフ",
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/sisetuannai/4794.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "西郷村グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "文化スポーツ課スポーツ振興グループ",
+      "contact_phone": "0248-25-2371",
+      "evidence": "西郷村グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/1925.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/1925.html",
+      "note": "各団体の事務局連絡先は文化スポーツ課から案内とあり、グラウンド・ゴルフ協会個別の連絡先は本文にない。contact は課の代表連絡先(協会全体の入会案内先)"
+    },
+    {
+      "pdf_url": "https://www.vill.nishigo.fukushima.jp/kanko_bunka_sports/sports/4950.html",
+      "note": "「一般の方を対象としたもの」の一覧にグラウンド・ゴルフとあるが、団体名・活動場所が確定できない"
+    }
+  ]
+}

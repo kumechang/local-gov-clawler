@@ -1,0 +1,30 @@
+{
+ "municipality_code": "12224",
+ "municipality_name": "鎌ケ谷市",
+ "documents": [
+  {
+   "pdf_url": "https://kamagaya.kbm.cc/guide/11.html",
+   "title": "鎌ケ谷市多目的グラウンド | 施設一覧 - 鎌ケ谷市スポーツ施設",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "鎌ケ谷市軽井沢多目的グラウンド",
+   "address": "鎌ケ谷市軽井沢1987-3",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "利用種目: 少年野球、ソフトボール、少年サッカー、軽スポーツ(グラウンドゴルフ等)。平日は軽スポーツ等を優先予約。9:00〜17:00・1面3時間以内。利用料金無料",
+   "gg_evidence": "谷市軽井沢多目的グラウンド 所在地 | 鎌ケ谷市軽井沢1987-3 利用種目 | 少年野球、ソフトボール、少年サッカー、軽スポーツ(グラウンドゴルフ等)等 ※原則として、土・日・祝日は少年野球、ソフトボール、少年サッカー、平日は軽スポーツ等を優先的に予約できます。 なお当日、施設の予約がない場合には、上記の種目に限り利用できます。 利用時間 | 9:00~17:00まで",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://kamagaya.kbm.cc/guide/11.html"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

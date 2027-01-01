@@ -1,0 +1,17 @@
+{
+  "municipality_code": "40216",
+  "municipality_name": "小郡市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.ogori.fukuoka.jp/197/797/2204",
+      "title": "公園管理 :: 小郡市役所",
+      "relevant": false,
+      "skip_reason": "公園全般の団体利用の手続きで例示として触れるのみ。特定の施設・大会・団体の記述なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

@@ -8,9 +8,28 @@
       "relevant": false,
       "doc_kind": "施設案内",
       "skip_reason": "歴史公園の利用上の注意で、場所を占有する例にグランドゴルフがあるだけ(専用コース・利用種目の記載なし)・2016年版"
+    },
+    {
+      "pdf_url": "https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/shiwajou/1009509.html",
+      "title": "園内案内 志波城跡・志波城古代公園|盛岡市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "志波城古代公園",
+      "address": "",
+      "phone": "019-658-1710",
+      "inquiry_dept": "古代公園案内所",
+      "inquiry_phone": "019-658-1710",
+      "usage_note": "園内利用は古代公園案内所または教育委員会歴史文化課(019-639-9067)に相談。開所時間は9時から17時まで",
+      "gg_evidence": "球技大会、ゲートボール、グラウンドゴルフ、ウォーキング大会、マラソン大会",
+      "pdf_url": "https://www.city.morioka.iwate.jp/kanko_sports_bunka/rkeishi_bunkazai/shiwajou/1009509.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": []

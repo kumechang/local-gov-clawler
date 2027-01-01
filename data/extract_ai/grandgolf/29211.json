@@ -1,0 +1,29 @@
+{
+  "municipality_code": "29211",
+  "municipality_name": "葛城市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.katsuragi.nara.jp/kanko_bunka_sports/sports/5796.html",
+      "title": "屋敷山公園内 体育施設情報/葛城市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "新庄第2健民運動場",
+      "address": "葛城市南藤井25番地",
+      "phone": "",
+      "inquiry_dept": "中央公民館",
+      "inquiry_phone": "0745-69-5131",
+      "usage_note": "使用料 午前・午後・夜間とも2,000円(夜間照明は別途1回2,200円、夜間利用は3月1日から11月30日)。使用日の1ヶ月前(市民は2ヵ月前)から予約、中央公民館の受付で申請",
+      "gg_evidence": "野球場1面(ソフトボール、少年野球またはグラウンドゴルフに限る)",
+      "pdf_url": "https://www.city.katsuragi.nara.jp/kanko_bunka_sports/sports/5796.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

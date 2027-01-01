@@ -1,0 +1,34 @@
+{
+  "municipality_code": "21506",
+  "municipality_name": "白川町",
+  "documents": [
+    {
+      "pdf_url": "https://www.link-shirakawa.or.jp/activity/",
+      "title": "スポーツ活動のご案内 | 一般社団法人スポーツリンク白川",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "一般社団法人スポーツリンク白川",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "ソフトバレーボール/テニス/グランドゴルフ/ゲートボール/ゴルフ/卓球/クレー射撃",
+      "pdf_url": "https://www.link-shirakawa.or.jp/activity/",
+      "confidence": "low"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.link-shirakawa.or.jp/activity/",
+      "note": "総合型のスポーツ団体で、活動種目の一つにグランドゴルフがある。実施スケジュール・会場はパンフレット(PDF)にあり本文にない。"
+    }
+  ]
+}

@@ -8,6 +8,20 @@
       "relevant": false,
       "skip_reason": "ルール解説のみ・令和2年度版(施設・日時・団体なし)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hitachinaka.lg.jp/machizukuri/parks/1007200/1004803.html",
+      "title": "近くの公園を管理していただけるグループを募集します!|ひたちなか市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "公園管理グループの募集。グラウンドゴルフ利用者グループが登録できるという一言のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.hitachinaka.lg.jp/machizukuri/parks/1004799/1011765.html",
+      "title": "公園の利用について|ひたちなか市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "都市公園の行為許可の一般説明で、特定の施設・場所の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

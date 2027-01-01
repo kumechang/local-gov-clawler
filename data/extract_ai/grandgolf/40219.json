@@ -1,0 +1,30 @@
+{
+  "municipality_code": "40219",
+  "municipality_name": "大野城市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.onojo.fukuoka.jp/kiji0036571/index.html",
+      "title": "スポーツ・レクリエーション関係団体 / 大野城市役所公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "グラウンドゴルフ協会(大野城市体育協会 競技団体)",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ協会",
+      "note": "競技団体一覧表(令和元年度、ページ更新日2019年7月24日)の1項目。現在も存続するかは本文から不明",
+      "pdf_url": "https://www.city.onojo.fukuoka.jp/kiji0036571/index.html",
+      "confidence": "low"
+    }
+  ],
+  "unsure": []
+}

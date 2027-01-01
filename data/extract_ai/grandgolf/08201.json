@@ -8,6 +8,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.mito.lg.jp/site/spo-jyo/77776.html",
+      "title": "水戸市スポーツ協会 - スポーツ情報サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.mito.lg.jp/page/3976.html",
+      "title": "水戸市のスポーツ施設一覧(体育施設整備課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.mito.lg.jp/site/spo-jyo/5957.html",
+      "title": "体育祭市民競技大会 - スポーツ情報サイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -24,7 +45,40 @@
       "note": ""
     }
   ],
-  "events": [],
-  "organizations": [],
+  "events": [
+    {
+      "event_name": "水戸市体育祭市民競技大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "スポーツ課市民スポーツ係",
+      "contact_phone": "029-306-8136",
+      "evidence": "グラウンド・ゴルフ開催要項 [PDFファイル/128KB]",
+      "pdf_url": "https://www.city.mito.lg.jp/site/spo-jyo/5957.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "水戸市グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "スポーツ課市民スポーツ係",
+      "contact_phone": "029-306-8136",
+      "evidence": "水戸市グラウンド・ゴルフ協会 水戸市ゲートボール連盟",
+      "pdf_url": "https://www.city.mito.lg.jp/site/spo-jyo/77776.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": []
 }

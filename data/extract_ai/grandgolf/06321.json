@@ -1,0 +1,29 @@
+{
+  "municipality_code": "06321",
+  "municipality_name": "河北町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kahoku.yamagata.jp/kankou_bunka_supo-tu/kouminkan_tyouminsisetu/2487.html",
+      "title": "河北町交流館遊蔵(ゆっくら)/雛とべに花の里・河北町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "河北町交流館遊蔵(ゆっくら)屋内運動場",
+      "address": "山形県西村山郡河北町谷地甲2325-2",
+      "phone": "0237-73-4522",
+      "inquiry_dept": "河北町交流館遊蔵(ゆっくら)",
+      "inquiry_phone": "0237-73-4522",
+      "usage_note": "屋内運動場 午前9時~午後9時。使用料・入館料 無料。団体、個人ともに最長2時間まで。休館日 水曜日(祝祭日の場合は翌平日)及び12月29日から翌年の1月3日。町内の方は使用月の2ヶ月前の月から、町外の方は1ヶ月前の月から受付",
+      "gg_evidence": "ゲートボールやグランドゴルフ、フットサルをはじめとするスポーツの練習会場",
+      "pdf_url": "https://www.town.kahoku.yamagata.jp/kankou_bunka_supo-tu/kouminkan_tyouminsisetu/2487.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

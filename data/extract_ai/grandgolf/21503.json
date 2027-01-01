@@ -1,0 +1,17 @@
+{
+  "municipality_code": "21503",
+  "municipality_name": "川辺町",
+  "documents": [
+    {
+      "pdf_url": "https://www.kawabe-gifu.jp/?page_id=51512",
+      "title": "公園紹介サイト – 川辺町ホームページ",
+      "relevant": false,
+      "skip_reason": "公園全般のよくある質問での一言のみ(特定の施設・大会・団体の記載なし)",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

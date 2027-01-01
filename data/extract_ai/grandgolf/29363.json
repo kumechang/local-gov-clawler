@@ -22,6 +22,27 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "申込書様式。大会日・会場の記載なし"
+    },
+    {
+      "pdf_url": "https://www.town.tawaramoto.nara.jp/event/18877.html",
+      "title": "令和8年度田原本町総合競技大会について/田原本町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.tawaramoto.nara.jp/gyosei/shisetsu/sport/index.html",
+      "title": "スポーツ施設/田原本町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.tawaramoto.nara.jp/gyosei/shisetsu/index.html",
+      "title": "公共施設/田原本町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -71,6 +92,27 @@
       "pdf_url": "https://www.town.tawaramoto.nara.jp/material/files/group/44/R8youkou-10gatu.pdf",
       "confidence": "medium",
       "note": "2つの日付(9月8日と9月11日)のうち、どちらが予備日かは本文だけでは確定できない"
+    },
+    {
+      "event_name": "令和8年度田原本町総合競技大会(グラウンドゴルフ)",
+      "event_kind": "大会",
+      "date_text": "9月以降に開催される総合競技大会",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "町内在住・在勤・在学者",
+      "fee": "",
+      "entry": "競技に参加される方は、申込用紙に必要事項を記入して申し込む",
+      "deadline": "",
+      "contact_dept": "文化振興課スポーツ振興係",
+      "contact_phone": "0744-33-5882",
+      "evidence": "競技:グラウンドゴルフ・サッカー・ソフトバレーボール",
+      "pdf_url": "https://www.town.tawaramoto.nara.jp/event/18877.html",
+      "confidence": "medium",
+      "note": "年度は令和の年度表記のみ(日付なし)"
     }
   ],
   "organizations": [],

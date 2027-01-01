@@ -50,6 +50,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.hagi.lg.jp/soshiki/25/h72963.html",
+      "title": "ニュースポーツ出前講座 参加団体募集中! - 萩市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -133,6 +140,26 @@
       "evidence": "□ふれあいグランドゴルフ大会 川上公民館 館長 9:00~ 川上中学校",
       "confidence": "medium",
       "pdf_url": "https://www.city.hagi.lg.jp/uploaded/attachment/20750.pdf"
+    },
+    {
+      "event_name": "ニュースポーツ出前講座(グラウンド・ゴルフ)",
+      "event_kind": "体験会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "ご希望の日時・場所へお伺いします(会場の確保、予約は申請者側)",
+      "organizer": "萩市教育委員会事務局 スポーツ振興課",
+      "target": "市内で活動する団体やグループ(おおむね5名以上)",
+      "fee": "指導者派遣料、用具レンタル料は無料(0円)",
+      "entry": "所定の申込書を窓口・Fax・メールのいずれかにて提出",
+      "deadline": "開催希望日の1カ月前まで",
+      "contact_dept": "スポーツ振興課",
+      "contact_phone": "0838-25-7311",
+      "evidence": "・グラウンド・ゴルフ",
+      "pdf_url": "https://www.city.hagi.lg.jp/soshiki/25/h72963.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],

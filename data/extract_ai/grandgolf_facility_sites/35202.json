@@ -1,0 +1,30 @@
+{
+ "municipality_code": "35202",
+ "municipality_name": "宇部市",
+ "documents": [
+  {
+   "pdf_url": "https://ube-taikyou.or.jp/member-organizations/",
+   "title": "加盟団体一覧 | 宇部市スポーツ協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "宇部グラウンド・ゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "宇部グラウンド・ゴルフ協会",
+   "confidence": "high",
+   "note": "宇部市スポーツ協会の加盟団体一覧。代表者の氏名・電話・メールは省略",
+   "pdf_url": "https://ube-taikyou.or.jp/member-organizations/"
+  }
+ ],
+ "unsure": []
+}

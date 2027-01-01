@@ -8,6 +8,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.city.odate.lg.jp/city/soshiki/sportskouryu/p8850",
+      "title": "第35回大館市スポーツ・レクリエーション祭を開催します | 大館市公式サイト|観光・市政・暮らし情報|大館というところ。",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -32,8 +39,33 @@
       "pdf_url": "https://www.city.odate.lg.jp/city/soshiki/sportskouryu/p10326",
       "confidence": "medium",
       "note": "開催後の報告ページ。試合結果はPDFで掲載"
+    },
+    {
+      "event_name": "第35回大館市スポーツ・レクリエーション祭(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "9月6日(日)",
+      "date_start": "2026-09-06",
+      "date_end": "2026-09-06",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "二井田陸上競技場",
+      "organizer": "",
+      "target": "18歳以上(男子個人戦・女子個人戦)",
+      "fee": "",
+      "entry": "申込用紙に必要事項を記載のうえ、申込先(各地区体育・スポーツ振興会事務局、またはスポーツ振興課)へFAX、メール、持参などで提出",
+      "deadline": "8月7日(金)",
+      "contact_dept": "観光交流スポーツ部 スポーツ振興課 スポーツ交流推進係",
+      "contact_phone": "0186-43-7148",
+      "evidence": "グラウンド・ゴルフ | 男子個人戦 女子個人戦 | 二井田陸上競技場 | 18歳以上",
+      "pdf_url": "https://www.city.odate.lg.jp/city/soshiki/sportskouryu/p8850",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.odate.lg.jp/city/soshiki/sportskouryu/p8850",
+      "note": "ページに年の記載がない。9月6日が日曜・8月7日が金曜となる2026年と判断して補った(曜日一致)。"
+    }
+  ]
 }

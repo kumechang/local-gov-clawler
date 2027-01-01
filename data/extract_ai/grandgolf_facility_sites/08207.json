@@ -1,0 +1,30 @@
+{
+ "municipality_code": "08207",
+ "municipality_name": "結城市",
+ "documents": [
+  {
+   "pdf_url": "https://information.konamisportsclub.jp/trust/kanakubo/newhiroba/",
+   "title": "ニュースポーツ広場 結城市鹿窪運動公園",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "結城市鹿窪運動公園 ニュースポーツ広場",
+   "address": "茨城県結城市大字鹿窪1番地",
+   "phone": "",
+   "inquiry_dept": "コナミスポーツクラブ(指定管理者)",
+   "inquiry_phone": "",
+   "usage_note": "利用料金 市内の者 午前・午後 各110円、1日220円(市外160円・320円)。曜日ごとに種目が分かれる(月曜午後・水曜午前・土曜午後がグラウンドゴルフ、火曜休園)。小学生は保護者同伴",
+   "gg_evidence": "パークゴルフ、グラウンド・ゴルフ、 ターゲット・バードゴルフ等での利用料金 | 午前 9:00~13:00 | 午後 13:00~17:00 | 1日 9:00~17:00",
+   "confidence": "high",
+   "note": "この表はコナミスポーツクラブの結城市分のページ。サイトは複数の自治体(龍ケ崎市・中野区・堺市など)を共有するため、自治体は結城市の記載に基づく",
+   "pdf_url": "https://information.konamisportsclub.jp/trust/kanakubo/newhiroba/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

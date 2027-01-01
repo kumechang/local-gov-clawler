@@ -8,6 +8,55 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/545.html",
+      "title": "北甘木公園 - 公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/543.html",
+      "title": "上川原公園 - 公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/542.html",
+      "title": "下仲間公園 - 公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/546.html",
+      "title": "上仲間公園 - 公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/547.html",
+      "title": "金畑公園 - 公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/538.html",
+      "title": "宮ノ前公園 - 公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/540.html",
+      "title": "高田みんなの広場公園 - 公園|嘉島町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -21,6 +70,72 @@
       "gg_evidence": "緑川河川敷の蓍町橋下流にあり、芝生に覆われた公園です。多目的広場、グラウンドゴルフ場(8ホール×3",
       "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/list/253.html",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "北甘木公園",
+      "address": "嘉島町北甘木771番地",
+      "phone": "",
+      "inquiry_dept": "嘉島町役場 都市計画課",
+      "inquiry_phone": "096-237-2597",
+      "usage_note": "駐車場5台、トイレなし",
+      "gg_evidence": "ゲートボールやグラウンドゴルフを楽しむお年寄りや走りまわる子どもたち",
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/545.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上川原公園",
+      "address": "嘉島町上仲間817番地2",
+      "phone": "",
+      "inquiry_dept": "嘉島町役場 都市計画課",
+      "inquiry_phone": "096-237-2597",
+      "usage_note": "駐車場なし、トイレなし",
+      "gg_evidence": "ゲートボールやグラウンドゴルフを楽しむお年寄りや走りまわる子どもたち",
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/543.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "下仲間公園",
+      "address": "嘉島町下仲間954番地2",
+      "phone": "",
+      "inquiry_dept": "嘉島町役場 都市計画課",
+      "inquiry_phone": "096-237-2597",
+      "usage_note": "駐車場13台、トイレなし",
+      "gg_evidence": "ゲートボールやグラウンドゴルフを楽しむお年寄りや走りまわる子どもたち",
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/542.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "上仲間公園",
+      "address": "嘉島町上仲間1189番地1",
+      "phone": "",
+      "inquiry_dept": "嘉島町役場 都市計画課",
+      "inquiry_phone": "096-237-2597",
+      "usage_note": "駐車場5台、トイレなし",
+      "gg_evidence": "ゲートボールやグラウンドゴルフを楽しむお年寄りや走りまわる子どもたち",
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/546.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "金畑公園",
+      "address": "嘉島町上六嘉2399番地1",
+      "phone": "",
+      "inquiry_dept": "嘉島町役場 都市計画課",
+      "inquiry_phone": "096-237-2597",
+      "usage_note": "駐車場なし、トイレなし",
+      "gg_evidence": "ゲートボールやグラウンドゴルフを楽しむお年寄りや走りまわる子どもたち",
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/547.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "宮ノ前公園",
+      "address": "嘉島町上島2718番地",
+      "phone": "",
+      "inquiry_dept": "嘉島町役場 都市計画課",
+      "inquiry_phone": "096-237-2597",
+      "usage_note": "駐車場なし、トイレなし。九州自動車道御船ICから車で約5分、熊本バス上島病院前バス停から約徒歩5分",
+      "gg_evidence": "ゲートボールやグラウンドゴルフを楽しむお年寄りや走りまわる子どもたち",
+      "pdf_url": "https://www.town.kumamoto-kashima.lg.jp/q/aview/253/538.html",
+      "confidence": "high"
     }
   ],
   "events": [],

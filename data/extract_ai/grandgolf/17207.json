@@ -8,6 +8,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/6/5147.html",
+      "title": "【休館】羽咋市余喜スポーツセンター/羽咋市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "2024年1月の地震で当面使用できない旨の2024年の資料(今は使えない)",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/7/4089.html",
+      "title": "羽咋市の公園案内/羽咋市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/7/4123.html",
+      "title": "眉丈台地自然緑地公園 OUTDOOR RESORT 891/羽咋市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakui.lg.jp/shiseijouhou/kakuka_shisetsu/6/4149.html",
+      "title": "眉丈台地スポーツ広場/羽咋市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.hakui.lg.jp/soshiki/kyouikuiinkai/8/sports_sisetu/2478.html",
+      "title": "眉丈台地スポーツ広場/羽咋市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.city.hakui.lg.jp/kyouiku_bunka_sports/sports/7997.html",
+      "title": "スポーツ用具(ニュースポーツ用具)の貸し出し/羽咋市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "用具の貸し出しの一覧(室内グランドゴルフ用具)のみで、場所・大会・団体の記述なし",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [

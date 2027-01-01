@@ -35,6 +35,34 @@
       "title": "熊取町スポーツ協会連盟員募集チラシ(令和8年度)",
       "relevant": true,
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/soshiki/shogaigakushu/gyomu/shisetsu/taiikukan/shisetsu_annai/15283.html",
+      "title": "町民グラウンド・町民グラウンドテニスコート/熊取町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/bunka_sports/sports/taiikugroup/7017.html",
+      "title": "熊取町スポーツ協会/熊取町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/bunka_sports/15525.html",
+      "title": "熊取町町民スポーツ大会を開催します!/熊取町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/bunka_sports/sports/15526.html",
+      "title": "熊取町町民スポーツ大会を開催します!/熊取町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [
@@ -113,6 +141,26 @@
       "evidence": "グラウンドゴルフ競技の部",
       "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/R8chuuijikou.pdf",
       "confidence": "high"
+    },
+    {
+      "event_name": "熊取町町民スポーツ大会(グラウンドゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和8年8月23日(日曜日)から令和9年1月16日(土曜日)まで(各種目による)",
+      "date_start": "2026-08-23",
+      "date_end": "2027-01-16",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "すまいるズ ひまわりドームまたはすまいるズ 煉瓦館窓口へお申し込み(開催要項内の申込書または参加申込書)",
+      "deadline": "",
+      "contact_dept": "生涯学習推進課(スポーツ振興グループ)",
+      "contact_phone": "072-453-0391",
+      "evidence": "バスケットボール、グラウンドゴルフ、サッカー、トランポリン",
+      "pdf_url": "https://www.town.kumatori.lg.jp/bunka_sports/15525.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -147,6 +195,10 @@
     {
       "pdf_url": "https://www.town.kumatori.lg.jp/material/files/group/32/8supokyou1.pdf",
       "note": "表が崩れており、練習場所「中央公園 多目的広場」と曜日(○印)がグラウンドゴルフ連盟の行のものか順序からの判断。会長の連絡先は個人のため省略"
+    },
+    {
+      "pdf_url": "https://www.town.kumatori.lg.jp/bunka_sports/15525.html",
+      "note": "グラウンドゴルフ単独の実施日・会場は本文になく(各種目による・会場は開催要項)、日付は大会全体の期間"
     }
   ]
 }

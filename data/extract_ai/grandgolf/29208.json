@@ -8,10 +8,58 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "複数競技の体験種目にグラウンド・ゴルフが並ぶのみ。日付・会場がポスターの文字化けで確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.gose.nara.jp/0000000378.html",
+      "title": "老人福祉センター 施設の概要 | 御所市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.gose.nara.jp/0000003746.html",
+      "title": "御所スポーツフェスティバル2026 | 御所市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "御所市老人福祉センター スポーツ広場",
+      "address": "",
+      "phone": "0745-62-2441",
+      "inquiry_dept": "御所市健康福祉部老人福祉センター",
+      "inquiry_phone": "0745-62-2441",
+      "usage_note": "",
+      "gg_evidence": "グラウンドゴルフ・ゲートボール等戸外でのスポーツを楽しんでいただけます。",
+      "pdf_url": "https://www.city.gose.nara.jp/0000000378.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "御所スポーツフェスティバル2026 グラウンド・ゴルフ体験",
+      "event_kind": "体験会",
+      "date_text": "令和8年11月15日(日)12時から16時",
+      "date_start": "2026-11-15",
+      "date_end": "2026-11-15",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "御所市民運動公園(御所市朝町1337番地)",
+      "organizer": "",
+      "target": "どなたでも参加できます",
+      "fee": "無料",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "御所市教育委員会事務局生涯学習課",
+      "contact_phone": "0745-62-3001",
+      "evidence": "キックターゲット、グラウンド・ゴルフ、フライトドローン、ヨガ(内容は変更になる場合があります。)",
+      "pdf_url": "https://www.city.gose.nara.jp/0000003746.html",
+      "confidence": "high",
+      "note": "ニュースポーツ体験コーナーの種目の一つ"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {

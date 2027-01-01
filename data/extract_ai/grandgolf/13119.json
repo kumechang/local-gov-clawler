@@ -15,9 +15,67 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1066959/1067005/1067014/1067021.html",
+      "title": "陸上競技場|板橋区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067119/index.html",
+      "title": "大会|板橋区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067121/1051260.html",
+      "title": "【終了】令和8年度 高齢者スポーツ大学|板橋区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/kenko/shien/1021911.html",
+      "title": "大人の活動 インタビュー(学ぶ・スポーツを楽しむ)|板橋区公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/kenko/shien/1019493/1019498.html",
+      "title": "4 学ぶ・スポーツを楽しむ|板橋区公式ホームページ",
+      "relevant": false,
+      "skip_reason": "高齢者スポーツ大学の一般的な案内(日付なし)。令和8年度の日程は別ページで行にした",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "多目的運動場(荒川戸田橋陸上競技場内)",
+      "address": "板橋区舟渡4丁目7番先",
+      "phone": "",
+      "inquiry_dept": "区民文化部 スポーツ振興課",
+      "inquiry_phone": "03-3579-2651",
+      "usage_note": "休場日 年末年始(12月29日から1月4日まで)",
+      "gg_evidence": "サッカー、フットサル、ラグビー(※1)、ゲートボール、グラウンドゴルフ他",
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1066959/1067005/1067014/1067021.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "小豆沢野球場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和8年度高齢者スポーツ大学のグラウンド・ゴルフの会場",
+      "gg_evidence": "7 | グラウンド・ゴルフ | 5月26日(火曜日) | 午後1時30分から午後3時30分 | 小豆沢野球場",
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067121/1051260.html",
+      "confidence": "medium"
+    }
+  ],
   "events": [
     {
       "event_name": "令和8年度シニアグラウンド・ゴルフ大会(板橋区)",
@@ -59,8 +117,65 @@
       "evidence": "10月20日(火曜日)に令和8年度シニアグラウンド・ゴルフ大会を開催し、熱戦が繰り広げられました。",
       "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067119/1054490.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "令和8年度シニアグラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "【終了】令和8年度シニアグラウンド・ゴルフ大会",
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067119/index.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "令和8年度(第34期)高齢者スポーツ大学 第7回 グラウンド・ゴルフ",
+      "event_kind": "教室",
+      "date_text": "5月26日(火曜日) 午後1時30分から午後3時30分(雨天の場合は6月2日(火曜日)午後1時30分から午後3時30分に延期)",
+      "date_start": "2026-05-26",
+      "date_end": "2026-05-26",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "小豆沢野球場",
+      "organizer": "",
+      "target": "区内在住の65歳以上で、全日程参加でき、医師から運動を止められていない方",
+      "fee": "2,200円(保険料込み。高齢者スポーツ大学全体の費用)",
+      "entry": "Eメールまたは往復はがき(令和8年度の申込は終了)",
+      "deadline": "令和8年3月23日(月曜日)必着",
+      "contact_dept": "板橋区役所スポーツ振興課事業推進係",
+      "contact_phone": "3579-2652",
+      "evidence": "7 | グラウンド・ゴルフ | 5月26日(火曜日) | 午後1時30分から午後3時30分 | 小豆沢野球場",
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/bunka/1067058/jigyo/1067121/1051260.html",
+      "confidence": "high"
     }
   ],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "高齢者スポーツ大学同窓会 グラウンド・ゴルフ部",
+      "org_kind": "クラブ",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "吹き矢部や卓球部、ハイキング部、グラウンド・ゴルフ部があり",
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/kenko/shien/1021911.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.itabashi.tokyo.jp/kenko/shien/1021911.html",
+      "note": "同窓会のグラウンド・ゴルフ部は令和5年度当時のインタビューでの記述(「注:内容はインタビュー当時(令和5年度)のもの」)。現在の活動状況は本文から確定できない"
+    }
+  ]
 }

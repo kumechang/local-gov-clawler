@@ -8,11 +8,30 @@
       "relevant": false,
       "doc_kind": "計画",
       "skip_reason": "計画の一言の言及のみ"
+    },
+    {
+      "pdf_url": "https://www.town.shikama.miyagi.jp/kyoiku_bunka/sports/2/1505.html",
+      "title": "色麻町体育協会/色麻町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "色麻町体育協会 グラウンド・ゴルフ部会",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "色麻町体育協会事務局",
+      "contact_phone": "0229-65-3110",
+      "evidence": "パークゴルフ、グラウンド・ゴルフ、ゲートボール",
+      "pdf_url": "https://www.town.shikama.miyagi.jp/kyoiku_bunka/sports/2/1505.html",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.shikama.miyagi.jp/material/files/group/19/1.pdf",

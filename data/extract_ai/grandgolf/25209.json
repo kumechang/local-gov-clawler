@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koka.lg.jp/3931.htm",
+      "title": "水口スポーツの森 多目的グラウンド/甲賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koka.lg.jp/3912.htm",
+      "title": "杣川運動公園/甲賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.koka.lg.jp/5215.htm",
+      "title": "体育館等/甲賀市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -50,9 +71,36 @@
       "gg_evidence": "グラウンドゴルフコース2コース 16ホール",
       "pdf_url": "https://www.city.koka.lg.jp/5214.htm",
       "confidence": "high"
+    },
+    {
+      "facility_name": "水口スポーツの森 多目的グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "建設管理課",
+      "inquiry_phone": "",
+      "usage_note": "利用時間 午前8時30分から午後10時まで。芝を痛めない競技に限る(ピンを差し込んだり、打撃するような競技は不可)",
+      "gg_evidence": "サッカー、フットサル、グラウンドゴルフ等グラウンドでする種目",
+      "pdf_url": "https://www.city.koka.lg.jp/3931.htm",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "土山室内運動場",
+      "address": "土山町北土山414番地2",
+      "phone": "0748-66-0091",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "開館時間 8時30分~22時00分。休館日 月曜日、12月29日~1月3日。アリーナ1面 市内500円・市外1,000円(1時間)",
+      "gg_evidence": "ゲートボール2面、グラウンドゴルフ、フットサル1面 ※砂入り人工芝",
+      "pdf_url": "https://www.city.koka.lg.jp/5215.htm",
+      "confidence": "high"
     }
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.koka.lg.jp/3931.htm",
+      "note": "野洲川児童公園(野洲川グラウンドゴルフ場等)は公園一覧のリンク名のみで、詳細は本文にない"
+    }
+  ]
 }

@@ -1,0 +1,29 @@
+{
+  "municipality_code": "40522",
+  "municipality_name": "大木町",
+  "documents": [
+    {
+      "pdf_url": "http://www.town.ooki.lg.jp/soshiki/chiiki/kyoudou/sisetu/sisetu/shisetu/4555.html",
+      "title": "大木町みんなの広場/大木町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大木町みんなの広場",
+      "address": "大木町大字大角632-1(イオンスーパーセンター大木店東側)",
+      "phone": "",
+      "inquiry_dept": "地域づくり課 協働推進係",
+      "inquiry_phone": "0944-32-1047",
+      "usage_note": "営業時間 午前8時30分~午後8時30分。休館日 年末年始。ナイター設備あり。ボールなど空中を浮く競技などにおいて、試合形式で行う利用は禁止",
+      "gg_evidence": "ランニング、ジョギング、グラウンドゴルフなど(ナイター設備あり)",
+      "pdf_url": "http://www.town.ooki.lg.jp/soshiki/chiiki/kyoudou/sisetu/sisetu/shisetu/4555.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}
