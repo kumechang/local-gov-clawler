@@ -330,3 +330,6 @@
 - [ ] PR・マージ(ユーザーの指示待ち): 修正+記録+最後のコミットで `facility_sites.enabled=true`。次の金曜(12/25)20:37 JST の週次から体育施設サイトの段が回る
 - [ ] 次の週次で確認: 体育施設サイトの段の所要時間・失敗したシャードの有無・`robots_error` の内訳・`www.m-ecokosha.or.jp` の結果
 - [ ] ユーザー確認待ち: `data/facility_sites/national_rebuild/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
+- [x] 都道府県の公式サイトの巡回(パイロット3県。D-201・D-202): 県の台帳 `data/input/prefectures_master.csv`(別ファイル)・`--scope prefecture`・手動実行の `prefecture-sites.yml`・テスト(`tests/test_prefecture_sites.py`、モック)。今夜(12/18)の週次バッチには入れない。
+- [ ] PRのマージ後、`prefecture-sites` を手動で1回(パイロット3県・`commit_results=true`)実行し、`docs/reports/weekly-batch-plan.md` の『県サイトのパイロットの事前基準』で判定して報告(県のURLの確認、入口の判定、ワードがあったページ、所要時間)
+- [ ] 基準を満たしたら、別のPRで: 週次への組み込み(`enabled=false`の段として)・残り44県の台帳への追加(ユーザーの判断後)
