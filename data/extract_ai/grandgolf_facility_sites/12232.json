@@ -1,0 +1,30 @@
+{
+ "municipality_code": "12232",
+ "municipality_name": "白井市",
+ "documents": [
+  {
+   "pdf_url": "https://shiroi-sportspark-pool.jp/park/facility/",
+   "title": "各施設一覧 | 白井運動公園・市民プール",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "白井運動公園 競技広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "軟式野球場を始めソフトボール・サッカー・グランドゴルフなど様々なスポーツに利用可",
+   "gg_evidence": "軟式野球場を始めソフトボール・サッカー・グランドゴルフなど様々なスポーツに、ご利用いただけます。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://shiroi-sportspark-pool.jp/park/facility/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

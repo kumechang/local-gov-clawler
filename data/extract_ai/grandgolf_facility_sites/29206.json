@@ -1,0 +1,30 @@
+{
+ "municipality_code": "29206",
+ "municipality_name": "桜井市",
+ "documents": [
+  {
+   "pdf_url": "http://www.net-taikyo.com/kamei.html",
+   "title": "加盟団体 | 公益財団法人桜井市体育協会",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [
+  {
+   "org_name": "桜井市グラウンドゴルフ協会",
+   "org_kind": "協会",
+   "activity_place": "",
+   "activity_schedule": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンドゴルフ協会",
+   "confidence": "high",
+   "note": "桜井市体育協会の加盟団体(競技団体)の一覧(名称は「グラウンドゴルフ協会」)",
+   "pdf_url": "http://www.net-taikyo.com/kamei.html"
+  }
+ ],
+ "unsure": []
+}

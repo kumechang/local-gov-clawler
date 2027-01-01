@@ -1,0 +1,17 @@
+{
+ "municipality_code": "08202",
+ "municipality_name": "日立市",
+ "documents": [
+  {
+   "pdf_url": "https://www.hasa.or.jp/viewer/info.html?id=21",
+   "title": "レクリエーション物品・備品の貸出 | 公益財団法人 日立市スポーツ協会 ぷら・スポひたち",
+   "relevant": false,
+   "skip_reason": "レクリエーション用品の貸出一覧にGG用具が出るだけ(貸出用具)",
+   "doc_kind": "貸出用具"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

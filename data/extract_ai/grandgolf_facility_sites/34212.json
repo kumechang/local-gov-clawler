@@ -1,0 +1,107 @@
+{
+ "municipality_code": "34212",
+ "municipality_name": "東広島市",
+ "documents": [
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/howto",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 広島県東広島市のスポーツ拠点、東広島運動公園です。 | 広島県東広",
+   "relevant": false,
+   "skip_reason": "k=22と同じ(howto)。k=22で行にした",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/news",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 広島県東広島市のスポーツ拠点、東広島運動公園です。 | 広島県東広",
+   "relevant": false,
+   "skip_reason": "お知らせ一覧(見出しのみ)",
+   "doc_kind": ""
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/howto/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 広島県東広島市のスポーツ拠点、東広島運動公園です。 | 広島県東広",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/news/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 広島県東広島市のスポーツ拠点、東広島運動公園です。 | 広島県東広",
+   "relevant": false,
+   "skip_reason": "お知らせ一覧(見出しのみ)",
+   "doc_kind": ""
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/%e5%b9%b4%e6%9c%ab%e5%b9%b4%e5%a7%8b%e4%bc%91%e5%9c%92%e6%97%a5%e3%81%ae%e3%81%8a%e7%9f%a5%e3%82%89%e3%81%9b/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 年末年始休園日のお知らせ | 東広島運動公園の年末年始休園日のお知",
+   "relevant": false,
+   "skip_reason": "年末年始の休園のお知らせ(GGの語は前後の記事のリンクのみ)",
+   "doc_kind": ""
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/%e3%83%88%e3%83%ac%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e5%ae%a4-1%e6%9c%88%e3%82%b9%e3%82%b1%e3%82%b8%e3%83%a5%e3%83%bc%e3%83%ab/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 【トレーニング室】1月営業日のご案内 | 1月営業日についてご案内",
+   "relevant": false,
+   "skip_reason": "トレーニング室の案内(GGの語は前後の記事のリンクのみ)",
+   "doc_kind": ""
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/%e2%80%bb%e9%9a%9c%e3%81%8c%e3%81%84%e3%82%92%e3%81%8a%e6%8c%81%e3%81%a1%e3%81%ae%e6%96%b9%e3%81%b8%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85%e2%80%bb/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | ※障がいをお持ちの方へのご案内※ | ※障がいをお持ちの方へのご案",
+   "relevant": false,
+   "skip_reason": "障がい者向け案内(GGの語は前後の記事のリンクのみ)",
+   "doc_kind": ""
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/%e3%82%b0%e3%83%a9%e3%82%a6%e3%83%b3%e3%83%89%e3%82%b4%e3%83%ab%e3%83%95-10%e6%9c%88%e3%82%b9%e3%82%b1%e3%82%b8%e3%83%a5%e3%83%bc%e3%83%ab/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 【グラウンドゴルフ】10月利用スケジュールのご案内 | グラウンド",
+   "relevant": false,
+   "skip_reason": "「グラウンドゴルフ10月利用スケジュール」の案内。日程はPDF画像のリンクで本文に無い(行にできない)",
+   "doc_kind": "開放日"
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/groundgolf_202607-2/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 【グラウンドゴルフ】7月利用スケジュールのご案内 | グラウンドゴ",
+   "relevant": false,
+   "skip_reason": "「グラウンドゴルフ7月利用スケジュール」の案内。日程はPDFのリンクで本文に無い",
+   "doc_kind": "開放日"
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/groundgolf_202605-4/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 【グラウンドゴルフ】6月利用スケジュールのご案内 | グラウンドゴ",
+   "relevant": false,
+   "skip_reason": "「グラウンドゴルフ6月利用スケジュール」の案内。日程はリンク先で本文に無い",
+   "doc_kind": "開放日"
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/%e3%80%90%e8%a1%8c%e4%ba%8b%e4%ba%88%e5%ae%9a%e3%80%912026%e5%b9%b410%e6%9c%88-12%e6%9c%88%e3%81%ae%e8%a1%8c%e4%ba%8b%e4%ba%88%e5%ae%9a/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 【行事予定】10月-12月行事予定のご案内 | 東広島運動公園 1",
+   "relevant": false,
+   "skip_reason": "行事予定(10〜12月)の案内。GGの語は前後の記事のリンクのみ",
+   "doc_kind": ""
+  },
+  {
+   "pdf_url": "https://higashihiroshima-sp.com/sportsschool202605-5/",
+   "title": "2026 アクアパーク東広島スポーツパートナーズ | 【スポーツ&カルチャー教室】体験イベント開催のご案内 | はじめて",
+   "relevant": false,
+   "skip_reason": "スポーツ&カルチャー教室の体験イベント(GGの語は前後の記事のリンクのみ)",
+   "doc_kind": ""
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "東広島運動公園 グラウンドゴルフ場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "個人利用 1回あたり 一般400円(市外520円)・中高生200円(市外260円)。貸出備品(クラブ・ボール・マーカー)は個人利用では無料。専用利用は半面15,000円・全面30,000円(1日)",
+   "gg_evidence": "グラウンドゴルフ場 (1回あたり)",
+   "confidence": "high",
+   "note": "指定管理者: アクアパーク東広島スポーツパートナーズ。月ごとに「グラウンドゴルフ利用スケジュール」(PDF)を掲載",
+   "pdf_url": "https://higashihiroshima-sp.com/howto/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

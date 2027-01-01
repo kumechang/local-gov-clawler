@@ -1,0 +1,66 @@
+{
+ "municipality_code": "27205",
+ "municipality_name": "吹田市",
+ "documents": [
+  {
+   "pdf_url": "https://playground.suita-shisetsu.com/school/",
+   "title": "スクール - 吹田市立総合運動場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://playground.suita-shisetsu.com/",
+   "title": "吹田市立総合運動場",
+   "relevant": false,
+   "skip_reason": "k=78・80と同じ施設(トップページ。GG月例競技会の見出しのみ)",
+   "doc_kind": "施設案内"
+  },
+  {
+   "pdf_url": "https://playground.suita-shisetsu.com/facility/",
+   "title": "施設案内 - 吹田市立総合運動場",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "吹田市立総合運動場 トラック&フィールド",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "主な利用種目: 陸上競技・サッカー・ラグビー・グラウンドゴルフ。全天候ウレタン舗装 400m×6レーン、フィールド105m×68m",
+   "gg_evidence": "主な利用種目:陸上競技・サッカー・ラグビー・グラウンドゴルフ",
+   "confidence": "high",
+   "note": "同施設のスクールで毎月のグラウンド・ゴルフ月例競技会を実施",
+   "pdf_url": "https://playground.suita-shisetsu.com/facility/"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "グラウンド・ゴルフ月例競技会(吹田市立総合運動場スクール)",
+   "event_kind": "月例会",
+   "date_text": "令和8年4月17日(金)~令和9年3月19日(金) 毎月第3金曜日 全11回(8月を除く)",
+   "date_start": "2026-04-17",
+   "date_end": "2027-03-19",
+   "venue": "吹田市立総合運動場",
+   "organizer": "吹田市立総合運動場(スクール)",
+   "target": "グラウンド・ゴルフ愛好者(先着96名)",
+   "fee": "受講費用 5,000円/年",
+   "entry": "募集要項PDFあり(午前9時〜11時)",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "グラウンド・ゴルフのマナー・エチケット・ルール解釈の向上を目指す愛好者のための企画です。",
+   "confidence": "high",
+   "note": "毎月第3金曜 午前9時〜11時。会場名は施設のスクールのページから(会場の詳細は募集要項PDFにあると思われる)",
+   "pdf_url": "https://playground.suita-shisetsu.com/school/",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

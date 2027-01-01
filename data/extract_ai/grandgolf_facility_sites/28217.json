@@ -1,0 +1,121 @@
+{
+ "municipality_code": "28217",
+ "municipality_name": "川西市",
+ "documents": [
+  {
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/74.html",
+   "title": "大会予定4月/(公財)川西市文化・スポーツ振興財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/79.html",
+   "title": "大会予定9月/(公財)川西市文化・スポーツ振興財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  },
+  {
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/69.html",
+   "title": "大会予定10月/(公財)川西市文化・スポーツ振興財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "イベント"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "川西市東久代運動公園 球技場A",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "公益財団法人 川西市文化・スポーツ振興財団",
+   "inquiry_phone": "",
+   "usage_note": "春季・秋季オープン大会(グラウンド・ゴルフ協会)の会場(大会予定表)",
+   "gg_evidence": "18日 | 土曜日 | 川西市東久代運動公園 球技場A 「春季オープン大会(グラウンド・ゴルフ協会)」 8時~17時",
+   "confidence": "medium",
+   "note": "大会予定表で会場として予約されている。専用GG場ではなく球技場(共用)",
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/74.html"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "春季オープン大会(グラウンド・ゴルフ協会)",
+   "event_kind": "大会",
+   "date_text": "4月18日(土) 8時〜17時",
+   "date_start": "2026-04-18",
+   "date_end": "",
+   "venue": "川西市東久代運動公園 球技場A",
+   "organizer": "グラウンド・ゴルフ協会(川西市)",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "18日 | 土曜日 | 川西市東久代運動公園 球技場A 「春季オープン大会(グラウンド・ゴルフ協会)」 8時~17時",
+   "confidence": "medium",
+   "note": "同じ4月に4月27日(月)9時〜17時の同大会の枠もある(予備日とみられるが本文に明記なし)。年は曜日(4/18=土・4/27=月)から2026年と判断",
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/74.html",
+   "period": "期間内",
+   "fiscal_year": 2026
+  },
+  {
+   "event_name": "秋季オープン大会(グラウンド・ゴルフ協会)",
+   "event_kind": "大会",
+   "date_text": "9月26日(土) 8時〜17時",
+   "date_start": "2026-09-26",
+   "date_end": "",
+   "venue": "川西市東久代運動公園 球技場A",
+   "organizer": "グラウンド・ゴルフ協会(川西市)",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "26日 | 土曜日 | 川西市東久代運動公園 球技場A 「秋季オープン大会(グラウンド・ゴルフ協会)」 8時~17時",
+   "confidence": "medium",
+   "note": "10月にも10月5日(月)8時〜17時の同大会の枠(予備日とみられる)。年は曜日(9/26=土)から2026年と判断",
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/79.html",
+   "period": "期間内",
+   "fiscal_year": 2026
+  },
+  {
+   "event_name": "秋季オープン大会(10月5日の枠)",
+   "event_kind": "大会",
+   "date_text": "10月5日(月) 8時〜17時",
+   "date_start": "2026-10-05",
+   "date_end": "",
+   "venue": "川西市東久代運動公園 球技場A",
+   "organizer": "グラウンド・ゴルフ協会(川西市)",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "5日 | 月曜日 | 川西市東久代運動公園 球技場A 「秋季オープン大会(グラウンド・ゴルフ協会)」 8時~17時",
+   "confidence": "low",
+   "note": "9月26日(土)の枠の予備日の可能性(本文に明記なし)。年は曜日(10/5=月)から2026年と判断",
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/69.html",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [
+  {
+   "org_name": "グラウンド・ゴルフ協会(川西市)",
+   "org_kind": "協会",
+   "activity_place": "川西市東久代運動公園 球技場A",
+   "activity_schedule": "春季・秋季オープン大会(年2回、東久代運動公園で開催)",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "18日 | 土曜日 | 川西市東久代運動公園 球技場A 「春季オープン大会(グラウンド・ゴルフ協会)」 8時~17時",
+   "confidence": "medium",
+   "note": "川西市文化・スポーツ振興財団の大会予定表の主催欄から。名称は「グラウンド・ゴルフ協会」のみ",
+   "pdf_url": "https://www.kawanishi-bunka-sports.com/sports/event/74.html"
+  }
+ ],
+ "unsure": []
+}

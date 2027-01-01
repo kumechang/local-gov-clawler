@@ -1,0 +1,29 @@
+{
+ "municipality_code": "47214",
+ "municipality_name": "宮古島市",
+ "documents": [
+  {
+   "pdf_url": "https://www.okinawakentaikyo.com/user.php?CMD=115402200000000",
+   "title": "加盟団体広場 |公益財団法人沖縄県スポーツ協会ホームページです。",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://okinawakentaikyo.com/user.php?CMD=115402200000000",
+   "title": "加盟団体広場 |公益財団法人沖縄県スポーツ協会ホームページです。",
+   "relevant": false,
+   "skip_reason": "k=74と同じ(県の団体の一覧)",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": [
+  {
+   "pdf_url": "https://www.okinawakentaikyo.com/user.php?CMD=115402200000000",
+   "note": "沖縄県スポーツ協会の加盟団体一覧。沖縄県グラウンド・ゴルフ協会(宜野湾市)は県の団体で、宮古島市の団体ではないため行にしない"
+  }
+ ]
+}

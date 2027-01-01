@@ -1,0 +1,17 @@
+{
+ "municipality_code": "16201",
+ "municipality_name": "富山市",
+ "documents": [
+  {
+   "pdf_url": "https://www.taikyou-toyama.or.jp/aboutus-group/",
+   "title": "加盟団体|公益財団法人 富山市スポーツ協会 富山市スポーツ協会について",
+   "relevant": false,
+   "skip_reason": "加盟団体の一覧(本文にGGの語なし。題名のみ)",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

@@ -1,0 +1,46 @@
+{
+ "municipality_code": "13107",
+ "municipality_name": "墨田区",
+ "documents": [
+  {
+   "pdf_url": "https://sumida-sports.gr.jp/club-search",
+   "title": "クラブ・団体検索|すみスポ|あなたのマイスポーツが見つかるポータルサイト",
+   "relevant": false,
+   "skip_reason": "クラブ・団体検索の種目一覧(種目名のみ)",
+   "doc_kind": "団体"
+  },
+  {
+   "pdf_url": "https://sumida-sports.gr.jp/facility/facility-1478/",
+   "title": "屋外スポーツ施設|すみスポ|あなたのマイスポーツが見つかるポータルサイト",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "区民スポーツ大会「グラウンド・ゴルフ大会」",
+   "event_kind": "大会",
+   "date_text": "2026年04月09日 09:30~",
+   "date_start": "2026-04-09",
+   "date_end": "",
+   "venue": "屋外スポーツ施設(墨田区。施設ページのイベント欄に掲載)",
+   "organizer": "墨田区(区民スポーツ大会)",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "屋外スポーツ施設",
+   "contact_phone": "03-5608-6588",
+   "evidence": "区民スポーツ大会「グラウンド・ゴルフ大会」",
+   "confidence": "medium",
+   "note": "すみスポの施設ページ「屋外スポーツ施設」のイベント一覧の見出し。会場の施設名はページ上の題名のみ(野球場・テニスコート・球技場・競技場の総称)で、GG大会の会場は確定できない",
+   "pdf_url": "https://sumida-sports.gr.jp/facility/facility-1478/",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

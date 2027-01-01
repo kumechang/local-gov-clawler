@@ -1,0 +1,52 @@
+{
+ "municipality_code": "28301",
+ "municipality_name": "猪名川町",
+ "documents": [
+  {
+   "pdf_url": "https://inagawa-sports.jp/project/index.html",
+   "title": "年間行事 |猪名川町スポーツ協会ホームページです。",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "団体"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "つつじが丘多目的広場",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "年間行事のGG交流会(4月18日)の会場",
+   "gg_evidence": "レクリエーション協会 | レクリエーション協会事業(グラウンドゴルフ交流会) | 4月18日 | つつじが丘多目的広場",
+   "confidence": "medium",
+   "note": "行事の会場として記載(専用GG場かは不明)",
+   "pdf_url": "https://inagawa-sports.jp/project/index.html"
+  }
+ ],
+ "events": [
+  {
+   "event_name": "レクリエーション協会事業(グラウンドゴルフ交流会)",
+   "event_kind": "交流会",
+   "date_text": "4月18日",
+   "date_start": "2026-04-18",
+   "date_end": "",
+   "venue": "つつじが丘多目的広場",
+   "organizer": "猪名川町スポーツ協会 レクリエーション協会",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "レクリエーション協会 | レクリエーション協会事業(グラウンドゴルフ交流会) | 4月18日 | つつじが丘多目的広場",
+   "confidence": "high",
+   "note": "年間行事表(R8年度)。年は表の「R9 1月31日」などから令和8年度と判断し、曜日(4/18=土)も一致",
+   "pdf_url": "https://inagawa-sports.jp/project/index.html",
+   "period": "期間内",
+   "fiscal_year": 2026
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

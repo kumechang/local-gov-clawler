@@ -1,0 +1,30 @@
+{
+ "municipality_code": "14215",
+ "municipality_name": "海老名市",
+ "documents": [
+  {
+   "pdf_url": "https://www.ebinasportspark.jp/facility/detail/id=114",
+   "title": "冒険広場-各広場案内 海老名運動公園は総合体育館・屋内プール・陸上競技場・野球場・テニスコート・大型複合遊具を整備し皆様",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "海老名運動公園 疎林広場(えびなポニー広場)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "",
+   "inquiry_phone": "",
+   "usage_note": "約3,300m2の広場。グランドゴルフやターゲットバードゴルフの利用に適する。全面利用は利用者カードで予約(通常時は一般開放)",
+   "gg_evidence": "スポーツではグランドゴルフやターゲットバードゴルフの利用が適しています。",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.ebinasportspark.jp/facility/detail/id=114"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}

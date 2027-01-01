@@ -1,0 +1,39 @@
+{
+ "municipality_code": "34369",
+ "municipality_name": "北広島町",
+ "documents": [
+  {
+   "pdf_url": "http://kh-donguri.or.jp/results/",
+   "title": "業務実績 | 一般財団法人 どんぐり財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "その他"
+  }
+ ],
+ "facilities": [],
+ "events": [
+  {
+   "event_name": "豊平グラウンド・ゴルフ大会(運営受託)",
+   "event_kind": "大会",
+   "date_text": "",
+   "date_start": "",
+   "date_end": "",
+   "venue": "",
+   "organizer": "一般財団法人 どんぐり財団(運営受託)",
+   "target": "",
+   "fee": "",
+   "entry": "",
+   "deadline": "",
+   "contact_dept": "",
+   "contact_phone": "",
+   "evidence": "豊平グラウンド・ゴルフ大会運営受託",
+   "confidence": "low",
+   "note": "どんぐり財団の業務実績の一覧に「豊平グラウンド・ゴルフ大会運営受託」とあるだけ。日付・会場は本文に無い",
+   "pdf_url": "http://kh-donguri.or.jp/results/",
+   "period": "日付不明",
+   "fiscal_year": ""
+  }
+ ],
+ "organizations": [],
+ "unsure": []
+}

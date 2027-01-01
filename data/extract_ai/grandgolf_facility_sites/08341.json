@@ -1,0 +1,30 @@
+{
+ "municipality_code": "08341",
+ "municipality_name": "東海村",
+ "documents": [
+  {
+   "pdf_url": "https://www.tokai-cs.or.jp/sports-facilities/playground/",
+   "title": "久慈川河川敷運動場|東海村文化スポーツ振興財団",
+   "relevant": true,
+   "skip_reason": "",
+   "doc_kind": "施設案内"
+  }
+ ],
+ "facilities": [
+  {
+   "facility_name": "久慈川河川敷運動場 多目的グランド(石神外宿グランド)",
+   "address": "",
+   "phone": "",
+   "inquiry_dept": "東海村文化スポーツ振興財団",
+   "inquiry_phone": "",
+   "usage_note": "石神外宿グランド: ソフトボール5面、多目的グランド2面(各60m×30m)。多目的グランドはニュースポーツやグランドゴルフの練習等に利用可。受付8:30〜17:15。使用許可の申請は総合体育館",
+   "gg_evidence": "施設内容 | 石神外宿グランド: ソフトボール5面 (50.034m2)、多目的グランド2面(各面幅60m×奥行き30m) 石神内宿グランド: サッカー場4面(一般用2面/子ども用2面)(33.841m2) ※多目的グランドはニュースポーツやグランドゴルフの練習等にご利用いただけます。 (利用方法の詳細はお問い合わせください。)",
+   "confidence": "high",
+   "note": "",
+   "pdf_url": "https://www.tokai-cs.or.jp/sports-facilities/playground/"
+  }
+ ],
+ "events": [],
+ "organizations": [],
+ "unsure": []
+}
