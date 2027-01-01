@@ -150,3 +150,10 @@ GitHub Actions: `crawl` ワークフローを手動実行(`.github/workflows/cra
 - 実行: `.github/workflows/facility-sites.yml`(手動だけ。パイロットは東京都、route=`pilot_tokyo`)。事前基準は `docs/reports/facility-sites-plan.md`。
 - **週次バッチへの組み込み**(D-195): `weekly-batch.yml` の `facility_sites` の段が、県ごとの調査・詳細がすべて終わったあとに `facility-sites.yml` を呼ぶ(全国・台帳の作り直しつき・12シャード)。`config/weekly_batch.json` の `facility_sites.enabled` で切り替える(既定は false)。route=`weekly_facility_sites`(`data/facility_sites/weekly_facility_sites/`)。
 - **時間の上限**(D-196): 1リクエストの合計120秒(`Fetcher.max_seconds`。以前のhttpxのタイムアウトは1回の読み取りごと)、1ホスト600秒(`SiteConfig.max_seconds_per_host`)、続けて6回応答が無いホストは止める(`DEAD_LIMIT`)。1ホストの例外はそのホストの記録(`outcome=error`)に残して先へ進む。
+
+## 届かない自治体の別扱い(D-212)
+
+- 定義: ロボットファイルに届かず(`failure_class=robots_unreachable`)、施設側・イベント探索側のどちらのrouteでも調べられなかった自治体。片方だけなら別扱いにしない。
+- 除外はしない(毎週また試す)。レポート `latest.md` の頭に『届かない自治体(別扱い)』の節、ワード調査の『調査できた』は含める数と除く数の両方を出す。
+- 台帳 `data/summary/weekly/unreachable.json`(週次レポートの段が更新): `items`(今届かない自治体。原因・`first_week`・`consecutive`)、`recovered`(届くようになった自治体)。結果が無い自治体は `carried_over` で持ち越す。
+- `weekly_diff.py --unreachable <台帳>`: 届かなかった自治体の行は、差分の『無くなった』から分けて『届かず確認できない』に出す。

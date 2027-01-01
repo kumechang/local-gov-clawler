@@ -473,3 +473,87 @@ def test_export_keyword_all_adds_categories_from_saved_text_or_snippet():
     assert rows["https://x.jp/c"]["category"] == "ultimate"  # リンク文言だけで当たった
     muni = ex.municipality_rows(list(rows.values()))
     assert muni == [{"prefecture": "東京都", "municipality_code": "13210", "municipality_name": "福生市", "categories": "ultimate|other_disc", "ultimate_pages": 3, "other_disc_pages": 1, "pages": 3, "page_kinds": "event|facility|other", "first_url": "https://x.jp/a"}]
+
+
+# --- 届かない自治体の別扱い(D-212) ---
+
+def _survey(code, name, failure="", error="", outcome=None, pref="熊本県"):
+    s = {"municipality": {"code": code, "name": name, "prefecture": pref}, "found": False, "pages": [], "nav_hits": [], "pdf_link_hits": [], "hit_roles": [], "outcome": outcome or ("fetch_failed" if failure else "surveyed"), "failure_class": failure}
+    if error:
+        s["robots_error"] = error
+    return s
+
+
+def test_unreachable_needs_every_route_to_fail():
+    """別扱いにするのは、施設側・イベント探索側のどちらでも届かなかった自治体だけ。片方だけなら参考(一時的な不通)。"""
+    U = "robots_unreachable"
+    surveys = [_survey("1", "A町", U, "tls"), _survey("1", "A町", U, "tls"),
+               _survey("2", "B村", U, "dns"), _survey("2", "B村"),
+               _survey("3", "C市")]
+    un = report_mod.unreachable_of(surveys)
+    assert list(un) == ["1"] and un["1"] == {"name": "A町", "prefecture": "熊本県", "cause": "tls"}
+    assert report_mod.partly_unreachable_of(surveys, un) == {"2": "B村"}
+
+
+def test_unreachable_ledger_counts_weeks_recovers_and_is_idempotent():
+    cur = {"1": {"name": "A町", "prefecture": "熊本県", "cause": "tls"}}
+    l1 = report_mod.update_ledger({}, cur, "2027-01-01", {"1", "2", "3"})
+    assert l1["items"]["1"]["consecutive"] == 1 and l1["items"]["1"]["first_week"] == "2027-01-01"
+    # 同じ週をもう一度実行しても増えない
+    assert report_mod.update_ledger(l1, cur, "2027-01-01", {"1"})["items"]["1"]["consecutive"] == 1
+    l2 = report_mod.update_ledger(l1, cur, "2027-01-08", {"1", "2"})
+    assert l2["items"]["1"]["consecutive"] == 2 and l2["items"]["1"]["first_week"] == "2027-01-01"
+    # 結果が無い週(段階の失敗)は持ち越し。届いたとは言わない
+    l3 = report_mod.update_ledger(l2, {}, "2027-01-15", {"2"})
+    assert l3["items"]["1"]["carried_over"] and l3["items"]["1"]["consecutive"] == 2 and l3["recovered"] == {}
+    # 届くようになったら台帳から外して recovered に
+    l4 = report_mod.update_ledger(l2, {}, "2027-01-15", {"1", "2"})
+    assert l4["items"] == {} and l4["recovered"]["1"]["recovered_week"] == "2027-01-15"
+
+
+def test_survey_section_shows_rate_with_and_without_unreachable():
+    U = "robots_unreachable"
+    surveys = [_survey("1", "A町", U, "tls"), _survey("2", "B村"), _survey("3", "C市"), _survey("4", "D市", "no_seeds", outcome="no_entrance")]
+    un = report_mod.unreachable_of(surveys)
+    text = "\n".join(report_mod.survey_section("t", surveys, "grandgolf", 4, un))
+    assert "調査できた: 2 (50.0%)、**届かない自治体 1 を除くと 2 / 3 (66.7%)**" in text
+    assert "届かない自治体" not in "\n".join(report_mod.survey_section("t", surveys, "grandgolf", 4))
+
+
+def test_weekly_diff_separates_rows_lost_to_unreachable(tmp_path):
+    """届かなかった自治体の行が『無くなった』のは、ページが消えたのではなく調べられなかったため。数を分ける。"""
+    import csv
+    d = load("weekly_diff")
+    prev, new = tmp_path / "prev", tmp_path / "new"
+    prev.mkdir(), new.mkdir()
+    r = lambda code, url, name: {"prefecture": "熊本県", "municipality_code": code, "municipality_name": name, "page_url": url}
+    for dd, rows in ((prev, [r("1", "u1", "A町"), r("2", "u2", "B村")]), (new, [r("2", "u2", "B村")])):
+        with open(dd / "grandgolf_places.csv", "w", encoding="utf-8-sig", newline="") as f:
+            cw = csv.DictWriter(f, fieldnames=list(rows[0].keys()))
+            cw.writeheader()
+            cw.writerows(rows)
+    text = d.build(prev, new, tmp_path / "o1")
+    assert "新しく 0、無くなった 1)" in text and "届かず確認できない" not in text
+    text = d.build(prev, new, tmp_path / "o2", unreachable={"1"})
+    assert "無くなった 0、届かず確認できない 1" in text and "(うち届かない自治体 1)" in text and "熊本県A町" in text
+    assert "届かず確認できない,ワードのあったページ(場所)" in (tmp_path / "o2/grandgolf_diff_all.csv").read_text(encoding="utf-8-sig")
+    led = tmp_path / "u.json"
+    led.write_text(json.dumps({"items": {"1": {}}}), encoding="utf-8")
+    assert d.load_unreachable(str(led)) == {"1"} and d.load_unreachable("") == set() and d.load_unreachable(str(tmp_path / "none.json")) == set()
+
+
+def test_report_builds_unreachable_section_and_ledger(tmp_path, monkeypatch):
+    """レポートの頭に『届かない自治体(別扱い)』の節が出て、台帳が更新される。除外ではない(調査の対象は変わらない)。"""
+    from localgov_crawler import survey as sv
+    U = "robots_unreachable"
+    ss = [{**_survey("43423", "南小国町", U, "dns"), "run": {"route": "weekly_pdf_kumamoto"}}, {**_survey("43423", "南小国町", U, "dns"), "run": {"route": "weekly_ev_kumamoto"}}]
+    monkeypatch.setattr(sv, "load_surveys", lambda root, kw, route: [s for s in ss if s["run"]["route"] == route])
+    monkeypatch.setattr(sv, "stats_of", lambda s: {"pdf_pages": 0, "ocr_pages": 0, "external_pages": 0, "external_hosts": []})
+    monkeypatch.setattr(sv, "compliance", lambda surveys: {"requests": 0, "untimed_requests": 0, "interval_violations": 0, "timed_pairs": 0, "worst_gap": None, "reservation_fetched": 0, "robots_skipped": 0})
+    cfg = {**CFG, "extra_keywords": []}
+    ledger = {}
+    text = report_mod.build(cfg, "2027-01-01", tmp_path, ledger_out=ledger)
+    assert text.index("## 届かない自治体(別扱い)") < text.index("## ワード調査")
+    assert "熊本県南小国町 | dns | 1週 | 2027-01-01" in text and "届かない自治体: **1**" in text
+    assert ledger["items"]["43423"]["consecutive"] == 1
+    assert "--unreachable data/summary/weekly/unreachable.json" in (ROOT / ".github/workflows/weekly-batch.yml").read_text(encoding="utf-8")
