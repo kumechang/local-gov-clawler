@@ -1,0 +1,43 @@
+{
+  "municipality_code": "23235",
+  "municipality_name": "弥富市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yatomi.lg.jp/kurashi/1000296/1000305/1003639.html",
+      "title": "市スポーツ大会・教室|弥富市公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月6日 予備日:3月13日",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "日付不明",
+      "venue": "子宝グランド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "申込期間 1月20日から 2月17日まで",
+      "deadline": "2月17日",
+      "contact_dept": "総合社会教育センター内生涯学習課",
+      "contact_phone": "",
+      "evidence": "グラウンドゴルフ大会 | 3月6日 予備日:3月13日 | 子宝グランド | 1月20日から 2月17日まで",
+      "pdf_url": "https://www.city.yatomi.lg.jp/kurashi/1000296/1000305/1003639.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yatomi.lg.jp/kurashi/1000296/1000305/1003639.html",
+      "note": "大会表は途中からの抜粋で表の見出し(年度)が本文に含まれず、曜日の記載もないため年が確定できない。同ページの教室は令和8年度。date_startは空にした"
+    }
+  ]
+}

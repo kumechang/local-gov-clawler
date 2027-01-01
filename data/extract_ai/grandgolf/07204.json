@@ -1,0 +1,17 @@
+{
+  "municipality_code": "07204",
+  "municipality_name": "いわき市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.iwaki.lg.jp/www/contents/1592441487803/index.html",
+      "title": "ニュースポーツ用具の貸出しについて|いわき市役所",
+      "relevant": false,
+      "skip_reason": "用具貸出の一覧(場所・大会・団体の記述なし、2023年更新)",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

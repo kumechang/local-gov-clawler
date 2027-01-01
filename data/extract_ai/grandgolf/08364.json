@@ -1,0 +1,34 @@
+{
+  "municipality_code": "08364",
+  "municipality_name": "大子町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.daigo.ibaraki.jp/page/page004670.html",
+      "title": "【4/4更新】公共施設や観光施設の利用について | 大子町公式ホームページ 大子町ホームページ くらし・行政",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "町営宿泊施設やみぞ",
+      "address": "",
+      "phone": "0295-72-1511",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "令和4年3月22日(火)から通常利用再開(2022年4月4日更新のページ)",
+      "gg_evidence": "〇体育館・グラウンドゴルフ・日帰り入浴",
+      "pdf_url": "https://www.town.daigo.ibaraki.jp/page/page004670.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.daigo.ibaraki.jp/page/page004670.html",
+      "note": "2022年4月更新の利用再開のお知らせで、現在の利用可否・場所は本文からは確認できない"
+    }
+  ]
+}

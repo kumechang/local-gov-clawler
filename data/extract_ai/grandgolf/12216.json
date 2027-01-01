@@ -8,6 +8,20 @@
       "relevant": false,
       "skip_reason": "競技の説明と貸出セットの一覧のみ。場所・日時・団体の記載がない",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.narashino.lg.jp/kurashi/sports/shisetsu_kashidashi/640220150108140433756.html",
+      "title": "ニュースポーツ用具を貸し出しします!/習志野市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具の貸出のみで、場所・大会・団体の記述なし(更新日2023年)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.narashino.lg.jp/soshiki/shogai_supotsu/gyomu/newsportskashidashi/640220150108140433756.html",
+      "title": "ニュースポーツ用具を貸し出しします!/習志野市ホームページ",
+      "relevant": false,
+      "skip_reason": "用具の貸出のみで、場所・大会・団体の記述なし(更新日2023年。同内容の別URL)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

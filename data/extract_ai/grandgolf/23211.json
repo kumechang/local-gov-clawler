@@ -1,0 +1,38 @@
+{
+  "municipality_code": "23211",
+  "municipality_name": "豊田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.toyota.aichi.jp/kenkoiryo/shogai/1073402/1021207.html",
+      "title": "障がい者教養・スポーツ教室|豊田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "障がい者スポーツ教室 グラウンドゴルフ(東山グラウンド)",
+      "event_kind": "教室",
+      "date_text": "第1水曜日 午後1時~(12回)",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "東山グラウンド",
+      "organizer": "",
+      "target": "市内在住・在勤・在学の障がい者",
+      "fee": "",
+      "entry": "豊田市身障協会(随時)",
+      "deadline": "",
+      "contact_dept": "豊田市身障協会",
+      "contact_phone": "0565-31-2941",
+      "evidence": "グラウンドゴルフ | 東山グラウンド | 第1水曜日 午後1時~ | 12",
+      "pdf_url": "https://www.city.toyota.aichi.jp/kenkoiryo/shogai/1073402/1021207.html",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

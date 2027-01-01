@@ -8,11 +8,67 @@
       "relevant": false,
       "skip_reason": "小学校区スポーツクラブの種目一覧に名前が出るだけで、場所・日時が無い",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000004931.html",
+      "title": "福崎町スポーツ協会 | 福崎町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000002830.html",
+      "title": "ソフトボール場 | 福崎町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000004823.html",
+      "title": "さるびあドーム | 福崎町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "ソフトボール場",
+      "address": "福崎町福田1094番地48",
+      "phone": "0790-22-1153",
+      "inquiry_dept": "福崎町教育委員会 社会教育課 体育館",
+      "inquiry_phone": "0790-22-1153",
+      "usage_note": "利用時間8:30~22:00、休業日12月29日~1月3日。予約は第1体育館で受付(月曜休館)。使用料 半日1,100円・1日2,200円・夜間1,100円、照明全面1時間1,100円",
+      "gg_evidence": "ソフトボール場 | ソフトボール・グラウンドゴルフ等",
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000002830.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "さるびあドーム",
+      "address": "兵庫県神崎郡福崎町西治284番地3",
+      "phone": "0790-22-1153",
+      "inquiry_dept": "福崎町教育委員会 社会教育課 体育館",
+      "inquiry_phone": "0790-22-1153",
+      "usage_note": "利用時間 8:30~22:00(10月から5月)、7時30分~22時0分(6月から9月)、休業日12月29日~1月3日。予約は第1体育館で受付(月曜休館)。使用料(10月から5月)1日2,200円・8時30分~12時30分1,100円・夜間1,100円、照明 半面1時間550円/全面1時間1,100円",
+      "gg_evidence": "さるびあドーム | グラウンドゴルフ・サッカー・フットサルなど(照明設備有)",
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000004823.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "福崎町グラウンドゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "福崎町教育委員会 社会教育課 体育館(ページ末尾の問い合わせ先)",
+      "contact_phone": "0790-22-1153",
+      "evidence": "グラウンドゴルフ協会\n平成12年度に加入した協会で、年齢を問わず生涯スポーツとしてお互いの親睦と融和を図り健康づくりを目的としています。",
+      "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000004931.html",
+      "confidence": "high"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.fukusaki.hyogo.jp/sports/0000002954.html",

@@ -1,0 +1,22 @@
+{
+  "municipality_code": "19442",
+  "municipality_name": "小菅村",
+  "documents": [
+    {
+      "pdf_url": "http://www.vill.kosuge.yamanashi.jp/kouhou/index.html",
+      "title": "小菅村ホームページ 広報こすげ",
+      "relevant": false,
+      "skip_reason": "広報の目次(広報9月号の見出しに「第12回村長杯グラウンドゴルフ大会」とあるのみ)",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "http://www.vill.kosuge.yamanashi.jp/kouhou/index.html",
+      "note": "広報9月号(広報559号)の目次に「第12回村長杯グラウンドゴルフ大会」があるが、日時・会場などは本文(PDF)になく行にできない。"
+    }
+  ]
+}

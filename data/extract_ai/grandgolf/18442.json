@@ -8,6 +8,20 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": ""
+    },
+    {
+      "pdf_url": "https://www.town.fukui-mihama.lg.jp/soshiki/44/",
+      "title": "西郷健康ひろば - 福井県美浜町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.fukui-mihama.lg.jp/soshiki/list8-19.html",
+      "title": "お知らせ - 福井県美浜町",
+      "relevant": false,
+      "skip_reason": "お知らせ一覧の見出しのみ(2022年5月更新、施設は別ページ)",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [

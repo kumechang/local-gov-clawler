@@ -1,0 +1,36 @@
+{
+  "municipality_code": "04401",
+  "municipality_name": "松島町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.miyagi-matsushima.lg.jp/page/1298.html",
+      "title": "松島運動公園 - 松島町ホームページ(生涯学習班)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.miyagi-matsushima.lg.jp/page/1479.html",
+      "title": "中央公民館施設 - 松島町ホームページ(中央公民館)",
+      "relevant": false,
+      "skip_reason": "公民館分館の活動紹介の中の一言で、行事名・日付・会場なし",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "松島運動公園",
+      "address": "",
+      "phone": "022-781-6320",
+      "inquiry_dept": "教育委員会 教育課生涯学習班",
+      "inquiry_phone": "022-354-5714",
+      "usage_note": "利用・予約等の問合先は運動公園管理棟(022-781-6320)",
+      "gg_evidence": "多目的運動広場(サッカー・フットサルコートなど)、野球場、テニスコート、グラウンドゴルフ場、管理棟(会議室)",
+      "pdf_url": "https://www.town.miyagi-matsushima.lg.jp/page/1298.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

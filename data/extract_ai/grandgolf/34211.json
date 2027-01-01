@@ -1,0 +1,43 @@
+{
+  "municipality_code": "34211",
+  "municipality_name": "大竹市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.otake.hiroshima.jp/soshiki/kyoikuiinkai/shogai/1/6477.html",
+      "title": "スポーツ推進委員~スポーツでまちを盛り上げる!~/大竹市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "市民グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "生涯学習課施設スポーツ係",
+      "contact_phone": "(0827)53-6677",
+      "evidence": "市民ラージボール卓球大会、市民グラウンドゴルフ大会、市民インドアモルック大会",
+      "pdf_url": "https://www.city.otake.hiroshima.jp/soshiki/kyoikuiinkai/shogai/1/6477.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.otake.hiroshima.jp/soshiki/kyoikuiinkai/shogai/1/6477.html",
+      "note": "市民グラウンドゴルフ大会はスポーツ推進委員協議会の「主な協力行事」として名前のみ。開催日・会場・主催は本文に無い"
+    }
+  ]
+}

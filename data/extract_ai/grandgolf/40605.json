@@ -29,6 +29,13 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "2020年の町勢要覧。表が崩れ、『グラウンドゴルフ場』がどの施設の項目か確定できない"
+    },
+    {
+      "pdf_url": "https://www.town-kawasaki.com/machiannai/shisetsu/771",
+      "title": "川崎町三井運動公園 | ReBorn!KAWASAKIMACHI:福岡県田川郡川崎町 川崎町のご案内",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -53,6 +60,17 @@
       "usage_note": "申込み 川崎町B&G海洋センター(受付 9時~19時30分、休館日 月曜日(祝日の場合はその翌日)・年末年始)。使用料 6時~19時30分 無料",
       "gg_evidence": "大島グラウンドゴルフ場 | 6時~19時30分 | 無料",
       "pdf_url": "https://www.town-kawasaki.com/machiannai/shisetsu/773",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "川崎町三井運動公園(三井多目的グラウンド)",
+      "address": "川崎町大字田原115番地の1",
+      "phone": "",
+      "inquiry_dept": "川崎町役場 コミュニティセンター 社会教育課社会体育係",
+      "inquiry_phone": "0947-72-3000",
+      "usage_note": "設備: 多目的グラウンド。申込み: 川崎町B&G海洋センター(受付時間 9時~19時30分、休館日 月曜日(祝日の場合はその翌日)、年末年始)。三井多目的グラウンド 6時~19時30分 無料",
+      "gg_evidence": "野球・ソフトボール・グラウンドゴルフなど",
+      "pdf_url": "https://www.town-kawasaki.com/machiannai/shisetsu/771",
       "confidence": "high"
     }
   ],

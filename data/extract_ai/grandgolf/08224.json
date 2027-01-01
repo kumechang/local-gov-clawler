@@ -29,6 +29,13 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.moriya.ibaraki.jp/bunka_sports_shiminkatsudou/sports/1008050/index.html",
+      "title": "スポーツ大会|守谷市公式サイト|Moriya City",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
     }
   ],
   "facilities": [],
@@ -73,6 +80,27 @@
       "evidence": "本日開催を予定しておりました、守谷市グラウンドゴルフ大会は、雨天のため中止となります。",
       "pdf_url": "https://sports-moriya.com/information/20260928/2302/",
       "confidence": "medium"
+    },
+    {
+      "event_name": "守谷市グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "参加者募集中",
+      "deadline": "8月28日〆切",
+      "contact_dept": "教育委員会 生涯学習課",
+      "contact_phone": "0297-45-1111",
+      "evidence": "守谷市グラウンドゴルフ大会 参加者募集中!(8月28日〆切)",
+      "note": "開催日・年が本文に無い。締切の年も不明",
+      "pdf_url": "https://www.city.moriya.ibaraki.jp/bunka_sports_shiminkatsudou/sports/1008050/index.html",
+      "confidence": "high"
     }
   ],
   "organizations": [],

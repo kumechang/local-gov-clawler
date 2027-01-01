@@ -1,0 +1,34 @@
+{
+  "municipality_code": "07208",
+  "municipality_name": "喜多方市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kitakata.fukushima.jp/soshiki/syougaku/1028.html",
+      "title": "やまとスポーツクラブ - 喜多方市ホームページ(生涯学習課)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "やまとスポーツクラブ",
+      "org_kind": "クラブ",
+      "activity_place": "山都町内(クラブハウス:山都公民館 内)",
+      "activity_schedule": "",
+      "contact_dept": "山都公民館",
+      "contact_phone": "0241-38-2053",
+      "evidence": "活動種目 | バウンドテニス教室 ランニング教室 グラウンドゴルフ教室 スポーツウェルネス吹矢教室 卓球教室 バドミントン教室",
+      "pdf_url": "https://www.city.kitakata.fukushima.jp/soshiki/syougaku/1028.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.kitakata.fukushima.jp/soshiki/syougaku/1028.html",
+      "note": "複数種目の総合型スポーツクラブで、グラウンドゴルフは活動種目の1つ(教室)。開催日・場所の記載なし。ページは2022年6月更新"
+    }
+  ]
+}

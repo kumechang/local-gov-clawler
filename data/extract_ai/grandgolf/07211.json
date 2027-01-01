@@ -1,0 +1,29 @@
+{
+  "municipality_code": "07211",
+  "municipality_name": "田村市",
+  "documents": [
+    {
+      "pdf_url": "https://tamura-sportspark.com/facility",
+      "title": "施設案内 - 田村市運動公園内体育施設等",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "田村市運動公園 多目的運動広場",
+      "address": "福島県田村市船引町船引字遠表400番地",
+      "phone": "0247-82-0039",
+      "inquiry_dept": "総合体育館",
+      "inquiry_phone": "",
+      "usage_note": "8:00~日没まで(夜間照明はありません)。休園日:毎週月曜日(祝祭日の場合は翌日)、年末年始(12月29日から翌年1月3日)。全面クレイの広場。指定管理者:フクシ・ルネサンス・山峡園グループ",
+      "gg_evidence": "全面クレイの広場で、サッカー、ソフトボール、ゲートボール、グラウンドゴルフなど多種目に使用できます。",
+      "pdf_url": "https://tamura-sportspark.com/facility",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

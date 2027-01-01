@@ -1,0 +1,29 @@
+{
+  "municipality_code": "04424",
+  "municipality_name": "大衡村",
+  "documents": [
+    {
+      "pdf_url": "https://www.village.ohira.miyagi.jp/4/2/1/1364.html",
+      "title": "多目的運動広場/大衡村公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的運動広場",
+      "address": "",
+      "phone": "022-347-2188",
+      "inquiry_dept": "社会教育課 社会教育係",
+      "inquiry_phone": "022-345-2197",
+      "usage_note": "芝生(72メートル×116メートル)。利用申請は利用する2ヶ月前から4日前まで(株式会社万葉まちづくりセンター、平日 午前8時30分〜午後5時30分)。利用時間 午前9時〜午後9時。1月~2月は利用できません。サッカー,フットサル,ラグビー等には使用できません",
+      "gg_evidence": "ゲートボールコート(10面),グラウンドゴルフ,その他レクリエーションなどに使用できます。夜の利用もできます。",
+      "pdf_url": "https://www.village.ohira.miyagi.jp/4/2/1/1364.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

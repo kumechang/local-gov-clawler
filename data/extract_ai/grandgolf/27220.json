@@ -1,0 +1,17 @@
+{
+  "municipality_code": "27220",
+  "municipality_name": "箕面市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.minoh.lg.jp/sports/sports_promotion/plan.html",
+      "title": "箕面市スポーツ振興計画/箕面市",
+      "relevant": false,
+      "skip_reason": "計画(過去に教室を実施したという記述のみ。2000年代の計画)",
+      "doc_kind": "計画"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

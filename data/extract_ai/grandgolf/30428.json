@@ -7,6 +7,13 @@
       "title": "PDF (478KB)",
       "relevant": true,
       "doc_kind": "料金表"
+    },
+    {
+      "pdf_url": "https://www.town.kushimoto.wakayama.jp/kosodate/sports/wakamono-hiroba.html",
+      "title": "田原若者広場|串本町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -19,6 +26,17 @@
       "usage_note": "グラウンドゴルフ大会で使用する場合は1人1回220円。練習は無料。令和7年4月1日現在の料金",
       "gg_evidence": "イベント広場をグラウンドゴルフ大会で使用する",
       "pdf_url": "https://www.town.kushimoto.wakayama.jp/kosodate/sports/files/youkinR70401.pdf",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "田原若者広場",
+      "address": "和歌山県東牟婁郡串本町田原2776",
+      "phone": "0735-67-7260",
+      "inquiry_dept": "串本町役場 教育課",
+      "inquiry_phone": "0735-67-7260",
+      "usage_note": "グラウンドゴルフ専用。利用時間 午前8時~午後5時。休場日 月曜日・年末年始。施設使用料 町内は無料、町外は2,090円(午前9時から正午まで・午後1時から午後5時まで)",
+      "gg_evidence": "グラウンドゴルフ専用です。",
+      "pdf_url": "https://www.town.kushimoto.wakayama.jp/kosodate/sports/wakamono-hiroba.html",
       "confidence": "high"
     }
   ],

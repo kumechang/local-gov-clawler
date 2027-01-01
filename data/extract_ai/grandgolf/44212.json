@@ -1,0 +1,46 @@
+{
+  "municipality_code": "44212",
+  "municipality_name": "豊後大野市",
+  "documents": [
+    {
+      "pdf_url": "https://www.bungo-ohno.jp/article/2023082900134/",
+      "title": "第76回大分県民スポーツ大会 豊後大野市 躍進1位!! | 豊後大野市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.bungo-ohno.jp/docs/2025021200015/",
+      "title": "(競技記録掲載)第79回大分県民スポーツ大会 豊後大野市総合11位C部2位(総合得点170点) | 豊後大野市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "第79回大分県民スポーツ大会 グラウンド・ゴルフ",
+      "event_kind": "複数競技の大会",
+      "date_text": "9月12日(土)",
+      "date_start": "2026-09-12",
+      "date_end": "2026-09-12",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "佐伯中央病院陸上競技場・多目的広場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "社会教育課 スポーツ推進係",
+      "contact_phone": "0974-22-1001",
+      "evidence": "グラウンド・ゴルフ\n日時:9月12日(土)\n会場:佐伯中央病院陸上競技場・多目的広場",
+      "pdf_url": "https://www.bungo-ohno.jp/docs/2025021200015/",
+      "confidence": "medium",
+      "note": "年は本文の『9月12日(土)から14日(月)』と2026年9月公開から補った(9月12日は土曜)"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

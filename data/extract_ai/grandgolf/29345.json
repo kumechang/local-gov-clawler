@@ -1,0 +1,17 @@
+{
+  "municipality_code": "29345",
+  "municipality_name": "安堵町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ando.nara.jp/0000002906.html",
+      "title": "安堵町スポーツ協会秋季大会の中止について | 安堵町役場",
+      "relevant": false,
+      "skip_reason": "2024年以前(2021年の大会中止のお知らせ)",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

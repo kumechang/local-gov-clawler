@@ -57,6 +57,13 @@
       "relevant": false,
       "skip_reason": "スポーツ推進計画。競技別会員数の表のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/index.html",
+      "title": "スポーツ広報(山鹿市スポーツ推進委員協議会) / 山鹿市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -135,6 +142,26 @@
       "evidence": "共催で『米田グラウンドゴルフ大会』",
       "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_10893_up_3ry15kij.pdf",
       "confidence": "medium"
+    },
+    {
+      "event_name": "三岳地区グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "山鹿市スポーツ推進委員協議会事務局",
+      "contact_phone": "",
+      "evidence": "スポーツ広報vol.6 三岳地区グラウンドゴルフ大会、ウォーキング大会(PDF:713.3キロバイト)",
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/index.html",
+      "confidence": "low"
     }
   ],
   "organizations": [],
@@ -150,6 +177,10 @@
     {
       "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/3_2525_10893_up_3ry15kij.pdf",
       "note": "米田グラウンドゴルフ大会の会場は本文に書かれていない(米田公民館と共催とのみ)"
+    },
+    {
+      "pdf_url": "https://www.city.yamaga.kumamoto.jp/kiji0032525/index.html",
+      "note": "三岳地区グラウンドゴルフ大会の開催日はスポーツ広報vol.6(PDF)の中身にあり、このページの本文からは確定できない(2026年2月25日更新の掲載)"
     }
   ]
 }

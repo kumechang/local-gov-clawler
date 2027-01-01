@@ -8,15 +8,38 @@
       "relevant": false,
       "doc_kind": "年間予定",
       "skip_reason": "青森県の国スポ競技日程で六戸町の行事ではなく、GGの会場が表の崩れで確定できない"
+    },
+    {
+      "pdf_url": "https://www.town.rokunohe.aomori.jp/docs/2023080800001/",
+      "title": "六戸町スポーツ協会 | 六戸町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "六戸町グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "六戸町スポーツ協会事務局(総合体育館内)",
+      "contact_phone": "0176-55-3988",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.town.rokunohe.aomori.jp/docs/2023080800001/",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.rokunohe.aomori.jp/docs/2025061700018/file_contents/kokuspo-kaiki20250604.pdf",
       "note": "公開競技『グラウンド・ゴルフ 9月26日(土) ~ 9月27日(日)』(青の煌めきあおもり国スポ、2026年)。会場は表が崩れて確定できない(平川市の行が並ぶが対応不明)。平川市(02210)の資料と合わせて見る"
+    },
+    {
+      "pdf_url": "https://www.town.rokunohe.aomori.jp/docs/2023080800001/",
+      "note": "加入協会一覧は令和5年4月1日現在。活動場所(総合体育館・総合運動公園など)は全協会共通の記述で、グラウンド・ゴルフ協会の場所とは確定できない"
     }
   ]
 }

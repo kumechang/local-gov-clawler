@@ -1,0 +1,17 @@
+{
+  "municipality_code": "33212",
+  "municipality_name": "瀬戸内市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.setouchi.lg.jp/soshiki/38/1542.html",
+      "title": "ニュースポーツ出前講座について - 瀬戸内市公式ホームページ",
+      "relevant": false,
+      "skip_reason": "他のニュースポーツと並ぶ出前講座の種目一覧の一項目(グラウンドゴルフ単独の日時・場所の記載なし)。更新日2024年",
+      "doc_kind": "その他"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

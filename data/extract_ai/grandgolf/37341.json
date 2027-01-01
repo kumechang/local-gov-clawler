@@ -1,0 +1,29 @@
+{
+  "municipality_code": "37341",
+  "municipality_name": "三木町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=1267",
+      "title": "三木町スポーツ協会|三木町役場",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [],
+  "organizations": [
+    {
+      "org_name": "三木町スポーツ協会 グラウンド・ゴルフ部",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "三木町教育委員会生涯学習課(事務局)",
+      "contact_phone": "087-891-3314",
+      "evidence": "11 | グラウンド・ゴルフ部",
+      "pdf_url": "https://www.town.miki.lg.jp/life/dtl.php?hdnKey=1267",
+      "confidence": "high"
+    }
+  ],
+  "unsure": []
+}

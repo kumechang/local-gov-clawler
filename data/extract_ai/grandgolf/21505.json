@@ -1,0 +1,29 @@
+{
+  "municipality_code": "21505",
+  "municipality_name": "八百津町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.yaotsu.lg.jp/1504.htm",
+      "title": "蘇水公園/八百津町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "蘇水公園多目的グラウンド",
+      "address": "岐阜県加茂郡八百津町伊岐津志",
+      "phone": "0574-43-0390",
+      "inquiry_dept": "教育課 社会教育係",
+      "inquiry_phone": "0574-43-0390",
+      "usage_note": "使用時間 午前8時00分~午後9時30分。休場日 年末年始。ロングパイル人工芝、照明あり",
+      "gg_evidence": "※サッカーをはじめ、グラウンドゴルフやソフトボールなど地域行事や各種イベントにご利用ください。",
+      "pdf_url": "https://www.town.yaotsu.lg.jp/1504.htm",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

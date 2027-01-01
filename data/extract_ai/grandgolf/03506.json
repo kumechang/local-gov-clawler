@@ -1,0 +1,34 @@
+{
+  "municipality_code": "03506",
+  "municipality_name": "九戸村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.kunohe.iwate.jp/docs/221.html",
+      "title": "九戸村総合運動場 - 九戸村",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "九戸村総合運動場 多目的運動広場",
+      "address": "九戸村大字伊保内1-61",
+      "phone": "",
+      "inquiry_dept": "九戸村体育センター",
+      "inquiry_phone": "0195-42-2177",
+      "usage_note": "利用期間 4月~10月、利用時間 午前8時~午後9時",
+      "gg_evidence": "※グラウンドゴルフ場として使用していますが、その他屋外での運動にも使用できます。",
+      "pdf_url": "https://www.vill.kunohe.iwate.jp/docs/221.html",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.vill.kunohe.iwate.jp/docs/221.html",
+      "note": "所在地・利用期間・利用時間は運動場全体の記載で、多目的運動広場だけのものか本文から確定できない"
+    }
+  ]
+}

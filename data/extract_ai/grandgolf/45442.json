@@ -1,0 +1,65 @@
+{
+  "municipality_code": "45442",
+  "municipality_name": "日之影町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300088/",
+      "title": "日之影中学校体育館 | 日之影町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300118/",
+      "title": "癒しの森運動公園 | 日之影町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300101/",
+      "title": "八戸いこいの広場 | 日之影町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "日之影中学校体育館",
+      "address": "日之影町大字岩井川1952番地",
+      "phone": "",
+      "inquiry_dept": "教育委員会",
+      "inquiry_phone": "(0982)87-3807",
+      "usage_note": "使用時間 平日:20:00~22:00 休日:8:30~22:00。グラウンド 夜間照明 町内者 1時間 6,290円、町外者 1時間 9,440円",
+      "gg_evidence": "グラウンド 野球/ソフトボール/ゲートボール/グラウンドゴルフ/サッカー等",
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300088/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "癒しの森運動公園",
+      "address": "日之影町大字七折12125番地",
+      "phone": "",
+      "inquiry_dept": "教育委員会",
+      "inquiry_phone": "(0982)87-3807",
+      "usage_note": "使用時間 8:30~22:00 ※休館日なし。グラウンド 町内者 1時間 無料、町外者 1時間 800円",
+      "gg_evidence": "種目 | 野球/ソフトボール/ゲートボール/グラウンドゴルフ/サッカー等",
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300118/",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "八戸いこいの広場",
+      "address": "日之影町大字七折1946番地2",
+      "phone": "",
+      "inquiry_dept": "教育委員会",
+      "inquiry_phone": "(0982)87-3807",
+      "usage_note": "使用時間 8:30~22:00 休館日なし。利用料金: 町内者 1時間 無料、町外者 1時間 800円",
+      "gg_evidence": "種目 | 野球/ソフトボール/ゲートボール/グラウンドゴルフ/サッカー等",
+      "pdf_url": "https://www.town.hinokage.lg.jp/docs/2016022300101/",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

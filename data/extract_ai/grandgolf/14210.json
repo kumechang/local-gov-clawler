@@ -15,15 +15,66 @@
       "relevant": false,
       "skip_reason": "各競技大会の問い合わせ先一覧。日付・会場なし、個人携帯番号を含む",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.miura.kanagawa.jp/kanko_bunka_sports/leisure_sports/1/6204.html",
+      "title": "第72回三浦市総合体育大会開催のお知らせ/三浦市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.miura.kanagawa.jp/kanko_bunka_sports/shizen_koen_seibutsu/1/8033.html",
+      "title": "公園内でのボール遊びについて/三浦市",
+      "relevant": false,
+      "skip_reason": "公園全般のボール遊びのルール(特定の施設の記載なし)",
+      "doc_kind": "その他"
     }
   ],
-  "facilities": [],
-  "events": [],
+  "facilities": [
+    {
+      "facility_name": "潮風スポーツ公園",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "三浦市役所 市民部 文化スポーツ課(スポーツ担当)",
+      "inquiry_phone": "046-882-1111(内線402・403)",
+      "usage_note": "第72回三浦市総合体育大会グラウンド・ゴルフ大会の会場(令和8年11月18日)",
+      "gg_evidence": "グラウンド・ゴルフ大会(会場:潮風スポーツ公園)",
+      "pdf_url": "https://www.city.miura.kanagawa.jp/kanko_bunka_sports/leisure_sports/1/6204.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "第72回三浦市総合体育大会 グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年11月18日(水曜日)9時30分~",
+      "date_start": "2026-11-18",
+      "date_end": "",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "潮風スポーツ公園",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "2026-10-20",
+      "contact_dept": "三浦市役所 市民部 文化スポーツ課(スポーツ担当)",
+      "contact_phone": "046-882-1111(内線402・403)",
+      "evidence": "グラウンド・ゴルフ大会(会場:潮風スポーツ公園)",
+      "pdf_url": "https://www.city.miura.kanagawa.jp/kanko_bunka_sports/leisure_sports/1/6204.html",
+      "confidence": "high"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.miura.kanagawa.jp/material/files/group/17/72shisoutai2.pdf",
       "note": "第72回三浦市総合体育大会の競技にグラウンド・ゴルフがあるが、日程の表が別PDF・本文の崩れで確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.miura.kanagawa.jp/kanko_bunka_sports/shizen_koen_seibutsu/1/8033.html",
+      "note": "公園内でグラウンドゴルフも可能との一般的な記述のみで、対象の公園名が特定できないため行にしない"
     }
   ]
 }

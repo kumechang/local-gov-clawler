@@ -1,0 +1,43 @@
+{
+  "municipality_code": "04100",
+  "municipality_name": "仙台市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.sendai.jp/sports-kikaku/community-sports-leaders/sports-suishin.html",
+      "title": "仙台市スポーツ推進委員協議会|仙台市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "5種目大会(グラウンド・ゴルフ)",
+      "event_kind": "複数競技の大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "仙台市学区民体育振興会連合会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "文化観光局スポーツ振興課",
+      "contact_phone": "022-214-8889",
+      "evidence": "「家庭バレーボール」「ソフトボール」「バドミントン」「卓球」「グラウンド・ゴルフ」の5種目大会に、審判や記録測定員として協力を行っています。",
+      "pdf_url": "https://www.city.sendai.jp/sports-kikaku/community-sports-leaders/sports-suishin.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.sendai.jp/sports-kikaku/community-sports-leaders/sports-suishin.html",
+      "note": "5種目大会の開催日・会場が本文に無い(スポーツ推進委員の協力内容の説明のみ)"
+    }
+  ]
+}

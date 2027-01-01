@@ -15,9 +15,39 @@
       "relevant": false,
       "doc_kind": "その他",
       "skip_reason": "スポーツ協会の沿革・加盟団体名の列挙のみ(活動場所・日なし)"
+    },
+    {
+      "pdf_url": "https://www.city.miki.lg.jp/soshiki/38/8445.html",
+      "title": "三木市有料スポーツ施設について",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "吉川総合公園 多目的グラウンド",
+      "address": "",
+      "phone": "0794-73-1155",
+      "inquiry_dept": "都市政策課 公園緑地係",
+      "inquiry_phone": "0794-89-2366",
+      "usage_note": "400mトラック、ナイター照明あり。指定管理者は神姫SFMパートナーズ",
+      "gg_evidence": "・多目的グラウンド(400mトラック、陸上・野球・サッカー・グラウンドゴルフ、ナイター照明あり)",
+      "pdf_url": "https://www.city.miki.lg.jp/soshiki/38/8445.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "三木グリーンパーク 屋内ゲートボール場",
+      "address": "",
+      "phone": "0794-83-0488",
+      "inquiry_dept": "都市政策課 公園緑地係",
+      "inquiry_phone": "0794-89-2366",
+      "usage_note": "真砂土舗装。指定管理者は神姫SFMパートナーズ",
+      "gg_evidence": "・屋内ゲートボール場(グラウンドゴルフ、ゲートボール等、真砂土舗装)",
+      "pdf_url": "https://www.city.miki.lg.jp/soshiki/38/8445.html",
+      "confidence": "high"
+    }
+  ],
   "events": [],
   "organizations": [],
   "unsure": [

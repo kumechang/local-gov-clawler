@@ -1,0 +1,40 @@
+{
+  "municipality_code": "27231",
+  "municipality_name": "大阪狭山市",
+  "documents": [
+    {
+      "pdf_url": "https://www.ssksports.com/shisetsu/sayama/about",
+      "title": "施設情報 - 大阪狭山市体育施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "大阪狭山市立市民総合グラウンド",
+      "address": "大阪府大阪狭山市山本東433番地",
+      "phone": "072-367-3937",
+      "inquiry_dept": "大阪狭山市立市民総合グラウンド",
+      "inquiry_phone": "072-367-3937",
+      "usage_note": "開館時間 9:00〜21:00。休館日 年末年始12月29日から1月4日。軟式野球での使用時はゲージの設置が必要。軟式野球、ソフトボールでは夜間(17:00以降)の利用はできない",
+      "gg_evidence": "利用種目:サッカー、グラウンド・ゴルフ、ゲートボール、ソフトボール等。",
+      "pdf_url": "https://www.ssksports.com/shisetsu/sayama/about",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大阪狭山市立ふれあいスポーツ広場",
+      "address": "大阪府大阪狭山市茱萸木四丁目88番地の315",
+      "phone": "072-368-2081",
+      "inquiry_dept": "大阪狭山市立ふれあいスポーツ広場",
+      "inquiry_phone": "072-368-2081",
+      "usage_note": "屋根付き多目的スポーツ広場。開館時間 9:00〜21:00。休館日 年末年始12月29日から1月4日",
+      "gg_evidence": "ゲートボールコートが2面取れるほか、グラウンドゴルフ、フットサル(ミニサッカー)、",
+      "pdf_url": "https://www.ssksports.com/shisetsu/sayama/about",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

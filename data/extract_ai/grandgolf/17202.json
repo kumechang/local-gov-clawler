@@ -1,0 +1,40 @@
+{
+  "municipality_code": "17202",
+  "municipality_name": "七尾市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.nanao.lg.jp/sportsbunka/kanko/shisetsu/sports/index.html",
+      "title": "スポーツ施設/七尾市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "七尾市中島集いの広場",
+      "address": "七尾市中島町中島甲部80番地",
+      "phone": "",
+      "inquiry_dept": "七尾市中島体育館",
+      "inquiry_phone": "0767-66-1212",
+      "usage_note": "ソフトボール1面、夜間照明、グラウンドゴルフ1面。駐車場160台(他施設と共用)",
+      "gg_evidence": "七尾市中島集いの広場 | ソフトボール1面、夜間照明、グラウンドゴルフ1面",
+      "pdf_url": "https://www.city.nanao.lg.jp/sportsbunka/kanko/shisetsu/sports/index.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "七尾フラワーパークのと蘭ノ国",
+      "address": "七尾市細口町渡リスイ153",
+      "phone": "",
+      "inquiry_dept": "七尾フラワーパークのと蘭ノ国",
+      "inquiry_phone": "0767-54-0300",
+      "usage_note": "グラウンドゴルフコース9ホール。駐車場は大型バス10、普通車210",
+      "gg_evidence": "七尾フラワーパークのと蘭ノ国 (外部サイト) | グラウンドゴルフコース9ホール、パークゴルフ、マレットゴルフ36ホール",
+      "pdf_url": "https://www.city.nanao.lg.jp/sportsbunka/kanko/shisetsu/sports/index.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

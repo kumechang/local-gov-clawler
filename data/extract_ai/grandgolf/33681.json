@@ -15,6 +15,27 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.kibichuo.lg.jp/soshiki/list5-1.html",
+      "title": "募集情報 - 吉備中央町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.kibichuo.lg.jp/soshiki/27/17950.html",
+      "title": "ニュースポーツ用品の貸出について - 吉備中央町ホームページ",
+      "relevant": false,
+      "skip_reason": "用品貸出の種目紹介の一つのみ(場所・大会・団体の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.kibichuo.lg.jp/soshiki/list1-5.html",
+      "title": "新着更新情報 - 吉備中央町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -56,5 +77,10 @@
   ],
   "events": [],
   "organizations": [],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.kibichuo.lg.jp/soshiki/list5-1.html",
+      "note": "グラウンドゴルフ場の所在地・料金は記事の題名のみで本文にない。list1-5.htmlにも同じ題名が載るため1行にまとめた"
+    }
+  ]
 }

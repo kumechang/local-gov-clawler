@@ -15,9 +15,42 @@
       "relevant": false,
       "skip_reason": "スポーツ協会の会則。加盟団体名(グラウンドゴルフ連盟)が出るだけ",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/sports/miyoshi-taikyou.html",
+      "title": "三芳町スポーツ協会|埼玉県三芳町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/shogaishakai/hokago-kidsclub.html",
+      "title": "三芳町放課後子ども教室参加者募集|埼玉県三芳町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://miyoshi-sports.com/facility/",
+      "title": "スポーツ(屋外)施設 | 三芳町体育施設",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "運動公園(グラウンド)",
+      "address": "埼玉県入間郡三芳町藤久保1118番地1",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用時間7:00~21:00。施設利用料 2時間・全面 大人5,230円・小中学生2,610円、半面 大人2,610円・小中学生1,300円。使用資格: 三芳町内に在住・在勤するもので組織する10名以上の団体で、成人の使用責任者がいる団体(教育委員会に登録・許可を受けた団体)。オンライン予約あり",
+      "gg_evidence": "グラウンドゴルフ(2面)",
+      "pdf_url": "https://miyoshi-sports.com/facility/",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "春季グラウンドゴルフ大会",
@@ -39,6 +72,46 @@
       "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/sports/documents/r8sportsas.soukai.pdf",
       "confidence": "medium",
       "note": "総会資料の事業報告(令和7年度)。令和8年の見出しの下の3月19日。秋季大会(10月16日)は雨天のため予備日とも中止との記載"
+    },
+    {
+      "event_name": "放課後子ども教室(唐沢小学校)外遊び(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "11月2日(月曜日)",
+      "date_start": "2026-11-02",
+      "date_end": "2026-11-02",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "唐沢小学校",
+      "organizer": "三芳町教育委員会社会教育課(事務局)",
+      "target": "各校に在籍している1年生から6年生 令和8年度は学童保育室に入っていない児童が対象となります。",
+      "fee": "参加は無料ですが、材料費をいただく場合があります。登録時に保険料500円を納入",
+      "entry": "申込みフォーム(電子申請)から申し込み",
+      "deadline": "",
+      "contact_dept": "社会教育課",
+      "contact_phone": "049-258-0019(内線:542・543)",
+      "evidence": "11月2日(月曜日) 外遊び (グラウンドゴルフ)",
+      "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/shogaishakai/hokago-kidsclub.html",
+      "confidence": "medium"
+    },
+    {
+      "event_name": "放課後子ども教室(竹間沢小学校)グラウンドゴルフ",
+      "event_kind": "教室",
+      "date_text": "11月30日(月曜日)",
+      "date_start": "2026-11-30",
+      "date_end": "2026-11-30",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "竹間沢小学校",
+      "organizer": "三芳町教育委員会社会教育課(事務局)",
+      "target": "各校に在籍している1年生から6年生 令和8年度は学童保育室に入っていない児童が対象となります。",
+      "fee": "参加は無料ですが、材料費をいただく場合があります。登録時に保険料500円を納入",
+      "entry": "申込みフォーム(電子申請)から申し込み",
+      "deadline": "",
+      "contact_dept": "社会教育課",
+      "contact_phone": "049-258-0019(内線:542・543)",
+      "evidence": "11月30日(月曜日) グラウンドゴルフ",
+      "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/shogaishakai/hokago-kidsclub.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [
@@ -55,5 +128,14 @@
       "note": "三芳町スポーツ協会の加盟団体。会長は個人名のため省略"
     }
   ],
-  "unsure": []
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/shogaishakai/hokago-kidsclub.html",
+      "note": "二学期の活動予定表は列見出し(三芳小|藤久保小|上富小|唐沢小|竹間沢小)の位置で学校を判断した(第8回の行は4列のみ)。各行はGGの行が5列そろっているので学校は対応するが、活動の場所(校庭か教室か)は本文に無い。"
+    },
+    {
+      "pdf_url": "https://www.town.saitama-miyoshi.lg.jp/study/sports/miyoshi-taikyou.html",
+      "note": "グラウンドゴルフ連盟は加盟団体一覧の1行のみ。活動場所・連絡先は不明。"
+    }
+  ]
 }

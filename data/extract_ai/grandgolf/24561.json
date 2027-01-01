@@ -1,0 +1,34 @@
+{
+  "municipality_code": "24561",
+  "municipality_name": "御浜町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.mihama.mie.jp/kanko_bunka_sports/bunka_sports/595.html",
+      "title": "体育施設の利用について/御浜町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "寺谷総合公園 グラウンドゴルフ場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "教育委員会 生涯学習係 中央公民館",
+      "inquiry_phone": "05979-2-3151",
+      "usage_note": "グラウンドゴルフ16コース。多目的グラウンド・テニスコートは使用料あり(グラウンドゴルフ場の料金の記載なし)",
+      "gg_evidence": "グラウンドゴルフ場グラウンドゴルフ16コース",
+      "pdf_url": "https://www.town.mihama.mie.jp/kanko_bunka_sports/bunka_sports/595.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.town.mihama.mie.jp/kanko_bunka_sports/bunka_sports/595.html",
+      "note": "グラウンドゴルフ場の予約要否・使用料は、前後の『上記以外の施設の利用は、自由(申請不要)』『電話にて予約してください』がどの施設を指すか確定できないため空にした。施設の所在地も記載なし"
+    }
+  ]
+}

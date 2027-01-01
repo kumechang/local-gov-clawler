@@ -36,6 +36,34 @@
       "relevant": false,
       "skip_reason": "貸出用品一覧にグラウンドゴルフがあるだけ(貸出用具)",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shunan.lg.jp/soshiki/16/145269.html",
+      "title": "「レイズネクスト周南総合競技場」リニューアルオープン - 山口県周南市",
+      "relevant": false,
+      "skip_reason": "オープニングイベントの様子で多種目の一つとして言及のみ(施設の利用種目の記述ではない)",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.shunan.lg.jp/soshiki/42/149134.html",
+      "title": "公園のルールとマナーについて - 山口県周南市",
+      "relevant": false,
+      "skip_reason": "公園の禁止行為の例外(グラウンド・ゴルフは除く)としての言及のみ",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.shunan.lg.jp/soshiki/42/148975.html",
+      "title": "都市公園内行為許可申請書 - 山口県周南市",
+      "relevant": false,
+      "skip_reason": "申請事例の具体例として一言あるのみ(特定の施設なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.ssf.or.jp/thinktank/sports_life/datalist/2022/index.html",
+      "title": "スポーツライフ・データ 2022 コロナ禍を経験した「スポーツライフ」の現状と今後 - 調査・研究 - 笹川スポーツ財団",
+      "relevant": false,
+      "skip_reason": "全国調査の実施率表(周南市の施設・大会・団体の記述なし。2022年)",
+      "doc_kind": "その他"
     }
   ],
   "facilities": [],

@@ -190,6 +190,41 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/31934.pdf",
+      "title": "かかし 令和7年5月号(浅羽野地域交流センターだより)",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/49/56617.html",
+      "title": "坂戸市都市公園等運動施設利用案内 - 坂戸市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/38/37208.html",
+      "title": "公園利用のルールとマナー - 坂戸市ホームページ",
+      "relevant": false,
+      "skip_reason": "公園利用のマナーの中の言及のみ(施設名・場所の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/56/",
+      "title": "浅羽野地域交流センター - 坂戸市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "年間予定"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/38/1273.html",
+      "title": "野外活動施設 - 坂戸市ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -259,6 +294,17 @@
       "gg_evidence": "10 月 25 日(土)、高麗川ふるさと広場で「千年杉グラウンド・ゴルフ大会」が開催さ",
       "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/33813.pdf",
       "confidence": "high"
+    },
+    {
+      "facility_name": "野外活動施設",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "維持管理課公園係",
+      "inquiry_phone": "049-283-1331",
+      "usage_note": "グラウンドゴルフ練習用地は2・3コース程度とする注意事項あり",
+      "gg_evidence": "グラウンドゴルフ練習用地は2・3コース程度とし、ほかの利用者の迷惑にならない場所を利用してください。",
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/38/1273.html",
+      "confidence": "medium"
     }
   ],
   "events": [
@@ -688,6 +734,27 @@
       "evidence": "翌日は、グラウンドゴルフで更に交流を深め、その後はタイムカプセルの埋設を行う",
       "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/32937.pdf",
       "confidence": "low"
+    },
+    {
+      "event_name": "第45回浅羽野地区グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "3月14日(土)",
+      "date_start": "2026-03-14",
+      "date_end": "",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "",
+      "organizer": "",
+      "target": "成人一般",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "3月14日(土) 第45回浅羽野地区グラウンド・ゴルフ大会 成人一般",
+      "confidence": "medium",
+      "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/31934.pdf",
+      "note": "令和7年度の事業予定表(開催日は予定)。3月は2026年で、3月14日が土曜日と合う。同じ大会が別の資料(35194.pdf)では2026-03-07とあり、日程が変わった可能性がある(既存の行は変えない)。主催は表の見出しとの対応が崩れており確定できず空"
     }
   ],
   "organizations": [],
@@ -719,6 +786,14 @@
     {
       "pdf_url": "https://www.city.sakado.lg.jp/uploaded/attachment/35440.pdf",
       "note": "第46回グラウンド・ゴルフ大会(3月13日)の会場は本文に書かれていない。表の見出し(体協浅羽野支部事業)との対応が紙面の崩れで確定できず主催は空"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/56/",
+      "note": "本文の冒頭が欠けており表の見出し・年度が見えない。同じ表の曜日(6月3日=水、1月24日=日、3月13日=土)と「令和8年度」の記載から2026年度(2027-03-13)と判断したが、年の明記はない。主催・参加費も確定できない"
+    },
+    {
+      "pdf_url": "https://www.city.sakado.lg.jp/soshiki/38/1273.html",
+      "note": "本文の冒頭が欠けており、グラウンドゴルフ練習用地が野外活動施設のどの場所かは本文から分からない(所在地・利用時間も不明)。問合せの内線番号は途中で切れている"
     }
   ]
 }

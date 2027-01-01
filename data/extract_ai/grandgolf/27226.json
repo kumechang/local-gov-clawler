@@ -1,0 +1,29 @@
+{
+  "municipality_code": "27226",
+  "municipality_name": "藤井寺市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.fujiidera.lg.jp/shisetsuannaibasu/supotsu/1387252652372.html",
+      "title": "グラウンド/藤井寺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "青少年運動広場Bグラウンド",
+      "address": "藤井寺市大井1丁目433番地の2",
+      "phone": "",
+      "inquiry_dept": "教育委員会事務局教育部 スポーツ振興課",
+      "inquiry_phone": "072-939-1141",
+      "usage_note": "施設内容:グラウンド 1面。貸出時間:午前7時から午後5時まで(5月から9月は午後7時まで)。定休日:毎週火曜日と年末年始。使用料:930円[1単位(2時間)]。2時間を1単位として貸出し、市内に居住・在勤・在学の10名以上の団体が利用可",
+      "gg_evidence": "主な種目:サッカー、グラウンドゴルフなど",
+      "pdf_url": "https://www.city.fujiidera.lg.jp/shisetsuannaibasu/supotsu/1387252652372.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

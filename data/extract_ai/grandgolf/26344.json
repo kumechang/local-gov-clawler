@@ -1,0 +1,29 @@
+{
+  "municipality_code": "26344",
+  "municipality_name": "宇治田原町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.ujitawara.kyoto.jp/kanko_bunka_sports/bunka_sports/sports/1/1321.html",
+      "title": "住民グラウンド/宇治田原町",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "住民グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "社会教育課 住民体育館",
+      "inquiry_phone": "0774-88-4567",
+      "usage_note": "休場日: 毎週火曜日、12月28日から1月4日。供用時間: 午前9時から午後10時まで",
+      "gg_evidence": "軟式野球、サッカー、グラウンドゴルフなど、幅広くご利用いただけます。",
+      "pdf_url": "https://www.town.ujitawara.kyoto.jp/kanko_bunka_sports/bunka_sports/sports/1/1321.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

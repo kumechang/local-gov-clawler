@@ -29,6 +29,27 @@
       "relevant": true,
       "skip_reason": "同内容の別版。行は代表URLに集約",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008255/1008256.html",
+      "title": "しながわ中央公園多目的広場|品川区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/bunka/sports/1009525/1003650.html",
+      "title": "地域でのスポーツ教室|品川区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008222/1008223/1010864.html",
+      "title": "こみゅにてぃぷらざ八潮 施設案内|品川区公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -76,14 +97,72 @@
       "gg_evidence": "鮫洲運動公園 ― ― ○ ― ○ グラウンド・ゴルフ",
       "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
       "confidence": "medium"
+    },
+    {
+      "facility_name": "しながわ中央公園多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "スポーツ推進課地域スポーツ推進係",
+      "inquiry_phone": "",
+      "usage_note": "団体登録(区内団体は最低6名)のうえ、品川区施設予約システムで抽選申込。団体登録受付窓口はスポーツ推進課地域スポーツ推進係(品川区広町2-1-36 品川区役所第2庁舎6階)ほか",
+      "gg_evidence": "※利用可能種目:フットサル、ミニサッカー、陸上競技、グラウンド・ゴルフ 等",
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008243/1008255/1008256.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "明晴学園 校庭",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "地域でのスポーツ教室(フリースポーツ)のグラウンド・ゴルフの会場。毎月第1土曜日(1月のみ第2土曜日)午後1時から4時まで、雨天中止、クラブ貸出あり",
+      "gg_evidence": "グラウンド・ゴルフ (フリースポーツ) | 明晴学園 校庭 | 4月から2月までの毎月第1土曜日(1月のみ第2土曜日)",
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/bunka/sports/1009525/1003650.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "こみゅにてぃぷらざ八潮 グラウンド",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "「スポーツ室・グラウンド」の申込開始日: 社会教育関係団体・高齢者福祉団体・障害者福祉団体は使用月1カ月前の1~9日に開催する調整会議に参加。調整会議不参加・一般利用の団体等は使用月1カ月前の10日から",
+      "gg_evidence": "サッカー・テニス・グラウンドゴルフ等に利用できます。",
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/shisetsu/bunkasportsshisetsu/1008222/1008223/1010864.html",
+      "confidence": "high"
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "event_name": "グラウンド・ゴルフ (フリースポーツ)",
+      "event_kind": "教室",
+      "date_text": "4月から2月までの毎月第1土曜日(1月のみ第2土曜日) 午後1時から4時まで",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "明晴学園 校庭",
+      "organizer": "",
+      "target": "小学生以上の方 小学生は保護者同伴",
+      "fee": "200円 (※中学生以下・70歳以上は100円)",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ (フリースポーツ) | 明晴学園 校庭 | 4月から2月までの毎月第1土曜日(1月のみ第2土曜日)",
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/bunka/sports/1009525/1003650.html",
+      "confidence": "medium"
+    }
+  ],
   "organizations": [],
   "unsure": [
     {
       "pdf_url": "https://www.city.shinagawa.tokyo.jp/_res/projects/default_project/_page_/001/008/254/hpg000006486_5.pdf",
       "note": "施設案内MAPの住所・電話が施設名と対応できないため address/phone は空。品川南ふ頭公園の行の近くに『グラウンド・ゴルフ』の語があるが、野球場の記載のみで対応が確定できないため行にしていない。ガイドブックの版(令和6年度版)の有効期間は本文から不明。"
+    },
+    {
+      "pdf_url": "https://www.city.shinagawa.tokyo.jp/bunka/sports/1009525/1003650.html",
+      "note": "本文の抜粋に年度の記載がなく、毎月開催の教室のため具体的な日付(date_start)は確定できない。申込方法・問い合わせ先は抜粋に含まれない。"
     }
   ]
 }

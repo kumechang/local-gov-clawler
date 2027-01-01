@@ -64,6 +64,13 @@
       "relevant": false,
       "skip_reason": "平成30年度(2018年)の成績表で過去資料、会場・日付の記載なし",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.hotpark.jp/shisetsu_parkgolf.htm",
+      "title": "パークゴルフ/ほっとパーク鉾田 パークゴルフ ご家族、友達、誰とでもで楽しめるコミュニケーションスポーツ",
+      "relevant": false,
+      "skip_reason": "パークゴルフの案内で、グランドゴルフは由来の説明に出るだけ",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [

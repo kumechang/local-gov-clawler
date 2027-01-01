@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "協会報。GG協会・クラブの紹介記事があるが、紙面の文字が逆順に崩れ、活動場所・日時が確定できない(unsureに記載)",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.shiraoka.lg.jp/soshiki/seikatsukeizaibu/bunkasports/40/5025.html",
+      "title": "白岡市スポーツ協会加盟団体 及び 団体問合せ先一覧/白岡市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
@@ -74,6 +81,18 @@
       "pdf_url": "https://www.city.shiraoka.lg.jp/material/files/group/45/2026sportskawaraban.pdf",
       "confidence": "high",
       "note": "会長の氏名・携帯電話番号は個人の連絡先のため省略"
+    },
+    {
+      "org_name": "グラウンド・ゴルフ連盟",
+      "org_kind": "連盟",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ連盟",
+      "pdf_url": "https://www.city.shiraoka.lg.jp/soshiki/seikatsukeizaibu/bunkasports/40/5025.html",
+      "confidence": "medium",
+      "note": "白岡市スポーツ協会加盟団体。個人の連絡先のため省略。ページ更新日は2024年07月07日"
     }
   ],
   "unsure": [

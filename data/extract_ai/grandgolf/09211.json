@@ -29,6 +29,34 @@
       "relevant": false,
       "skip_reason": "平成14年版の古い案内で、備品にグランドゴルフセットとあるだけ",
       "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yaita.tochigi.jp/soshiki/kokutai-sports/kataokaplayground.html",
+      "title": "片岡運動場・片岡運動広場 - 栃木県矢板市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yaita.tochigi.jp/soshiki/kokutai-sports/izumig.html",
+      "title": "泉グラウンド - 栃木県矢板市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.yaita.tochigi.jp/soshiki/kokutai-sports/nisshin-taiikukan.html",
+      "title": "日新体育館・日新多目的グラウンド - 栃木県矢板市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://sports-spot-yaita.com/shisetu.php",
+      "title": "スポーツ施設情報|矢板スポーツコミッション",
+      "relevant": false,
+      "skip_reason": "種目の絞り込み欄に語があるだけで、施設との対応が本文から確定できない",
+      "doc_kind": "施設案内"
     }
   ],
   "facilities": [
@@ -55,6 +83,17 @@
       "pdf_url": "https://www.city.yaita.tochigi.jp/site/kenkou/yaita-athletic-facilities.html",
       "confidence": "high",
       "note": ""
+    },
+    {
+      "facility_name": "片岡運動場・片岡運動広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "片岡トレーニングセンター",
+      "inquiry_phone": "0287-48-0680",
+      "usage_note": "片岡運動場: 利用時間 8時00分~21時30分、部分使用 1時間500円、専用使用 1時間900円、夜間照明 1時間2,400円。片岡運動広場: 利用時間 8時00分~17時00分、専用使用 1時間100円。申請は片岡トレーニングセンター窓口",
+      "gg_evidence": "野球・ソフトボール・サッカー・グラウンドゴルフなどに利用できます。",
+      "pdf_url": "https://www.city.yaita.tochigi.jp/soshiki/kokutai-sports/kataokaplayground.html",
+      "confidence": "high"
     }
   ],
   "events": [

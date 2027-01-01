@@ -15,11 +15,30 @@
       "relevant": false,
       "skip_reason": "同上(同じ内容の別URL)。2023年と読める過去の開催報告",
       "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.yoshida.shizuoka.jp/7610.htm",
+      "title": "吉田町体育協会/ようこそ吉田町へ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
+  "organizations": [
+    {
+      "org_name": "吉田町体育協会 グラウンドゴルフ部",
+      "org_kind": "その他",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "生涯学習課(教育委員会事務局)(吉田町体育協会のお問合せ先)",
+      "contact_phone": "0548-33-2152",
+      "evidence": "14 | グラウンドゴルフ部",
+      "pdf_url": "https://www.town.yoshida.shizuoka.jp/7610.htm",
+      "confidence": "medium"
+    }
+  ],
   "unsure": [
     {
       "pdf_url": "https://www.town.yoshida.shizuoka.jp/item/14334.htm",

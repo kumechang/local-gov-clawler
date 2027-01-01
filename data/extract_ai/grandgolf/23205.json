@@ -36,6 +36,48 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002846.html",
+      "title": "半田北部グラウンド|半田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002831/1002836.html",
+      "title": "多目的グラウンド|半田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/machi/koen/1003356.html",
+      "title": "公園使用の許可|半田市公式ウェブサイト",
+      "relevant": false,
+      "skip_reason": "公園使用許可の手続きの例示に出るのみ(場所・大会の記述なし)",
+      "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002787/1002792/1002793.html",
+      "title": "サマーニュースポーツフェスティバル|半田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002831/1002832.html",
+      "title": "半田ぴよログスポーツパークの概要|半田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002787/1002788/1006437.html",
+      "title": "半田市スポーツ推進委員の活動について|半田市公式ウェブサイト",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [
@@ -137,6 +179,39 @@
       "gg_evidence": "乙川中学校グラウンド | 半田市大池町3-1 | 野球・ソフトボール・サッカー・グラウンドゴルフ等",
       "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002852.html",
       "confidence": "high"
+    },
+    {
+      "facility_name": "半田北部グラウンド(多目的グラウンド)",
+      "address": "半田市石塚町3-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部 スポーツ課施設担当(半田ぴよログスポーツパーク)",
+      "inquiry_phone": "0569-27-6663",
+      "usage_note": "休設日12月29日~1月3日。使用時間9時00分~17時00分。多目的グラウンド1時間520円。予約システム、またはスポーツ課の窓口・電話で申込",
+      "gg_evidence": "【多目的グラウンド(1万平方メートル)】サッカー1面、グラウンドゴルフ、ソフトボール、少年野球など",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002846.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "半田ぴよログスポーツパーク 多目的グラウンド",
+      "address": "半田市池田町3-1-1",
+      "phone": "0569-27-6663",
+      "inquiry_dept": "教育委員会教育部 スポーツ課施設担当(半田ぴよログスポーツパーク)",
+      "inquiry_phone": "0569-27-6663",
+      "usage_note": "利用時間9時00分~日没。休設日は年末年始(12月29日から1月3日)。全面1時間1,040円、半面1時間520円。予約システムで申込",
+      "gg_evidence": "軟式野球(2面)、ソフトボール(2面・最大4面)、サッカー(2面)、グラウンドゴルフ等",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002831/1002836.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "半田ぴよログスポーツパーク(半田運動公園) 芝生広場のグラウンドゴルフコース",
+      "address": "半田市池田町3-1-1",
+      "phone": "",
+      "inquiry_dept": "教育委員会教育部 スポーツ課施設担当(半田ぴよログスポーツパーク)",
+      "inquiry_phone": "0569-27-6663",
+      "usage_note": "春・夏休みを除く平日の午前9時から午後5時まで常設。無料。テニスコート管理棟で受付。春休み3月20日から4月10日まで、夏休7月20日から8月31日までは除く",
+      "gg_evidence": "春・夏休みを除く平日の午前9時から午後5時までグラウンドゴルフコースを常設しています。",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002825/1002831/1002832.html",
+      "confidence": "high"
     }
   ],
   "events": [
@@ -160,6 +235,26 @@
       "pdf_url": "https://www.city.handa.lg.jp/_res/projects/default_project/_page_/001/002/793/chirasi2.pdf",
       "confidence": "medium",
       "note": "年は書かれていない。7月25日が土曜日になる直近の年(2026年)とした。予備日 7月26日"
+    },
+    {
+      "event_name": "サマーナイトフェスティバル",
+      "event_kind": "複数競技の大会",
+      "date_text": "令和7年8月30日(土曜日) 18時~21時",
+      "date_start": "2025-08-30",
+      "date_end": "2025-08-30",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "成岩中学校グラウンド",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "種目はグラウンド・ゴルフ、ストラックアウト、モルック、ペタンク、バッゴーです。",
+      "pdf_url": "https://www.city.handa.lg.jp/bunka/sports/1002787/1002788/1006437.html",
+      "confidence": "high"
     }
   ],
   "organizations": [

@@ -1,0 +1,49 @@
+{
+  "municipality_code": "27321",
+  "municipality_name": "豊能町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.toyono.osaka.jp/kankou-bunka-sports/sports/fureai-hiroba/page007252.html",
+      "title": "豊能町立ふれあい広場について | 豊能町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "http://www.npo-viento.or.jp/sports-square/",
+      "title": "NPO法人ヴィエントとよの|「豊能町立スポーツ広場」施設予約",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "豊能町立ふれあい広場 運動広場",
+      "address": "〒563-0103 大阪府豊能郡豊能町東ときわ台2-1-1",
+      "phone": "",
+      "inquiry_dept": "生涯学習課",
+      "inquiry_phone": "072-738-4628",
+      "usage_note": "運動広場(40m×80m)土の広場。開場時間 3月~10月 9:00~17:00、11月~2月 9:00~16:00。休場日 毎週月曜日(祝休日を除く)および年末年始。運動広場の料金 町内在住者 1,000円(9:00~11:00、11:00~13:00、13:00~15:00の各枠)、町外在住者は2倍。",
+      "note": "施設の電話番号は携帯番号(080)のため個人の連絡先として省略",
+      "gg_evidence": "運動広場(40m×80m) 土の広場 ・・・グラウンドゴルフや遊び場としてご利用いただけます。",
+      "pdf_url": "https://www.town.toyono.osaka.jp/kankou-bunka-sports/sports/fureai-hiroba/page007252.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "豊能町立スポーツ広場 運動広場A・B",
+      "address": "〒563-0214 大阪府豊能郡豊能町希望ケ丘2-38-1",
+      "phone": "",
+      "inquiry_dept": "NPO法人ヴィエントとよの",
+      "inquiry_phone": "",
+      "usage_note": "運動広場A・B(土のグラウンド、各60m×30m)。運動広場A・B 各600円(9:00~11:00、11:00~13:00、13:00~15:00、15:00~17:00の各枠、豊能町居住者の料金。町外居住者は2倍)。延長1時間300円。管理はNPO法人ヴィエントとよの(受託期間 2021年4月~2024年3月と記載)。",
+      "note": "施設の電話番号は携帯番号(080)のため個人の連絡先として省略。ページは2021年の記載で管理委託期間が2024年3月までのため現在の状況は未確認",
+      "gg_evidence": "サッカー(少年)・グランドゴルフ等にご利用いただけます。",
+      "pdf_url": "http://www.npo-viento.or.jp/sports-square/",
+      "confidence": "medium"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

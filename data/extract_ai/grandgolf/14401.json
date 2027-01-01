@@ -106,9 +106,91 @@
       "relevant": true,
       "skip_reason": "",
       "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/shisetsu/sports/6818.html",
+      "title": "中津工業団地第1号公園/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/1422273320378.html",
+      "title": "愛川町スポーツ協会・愛川町スポーツ少年団について/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/6638.html",
+      "title": "愛川町スポーツ協会・愛川町スポーツ少年団について/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/12122.html",
+      "title": "9月25日、スポーツ・文化芸能全国大会等出場奨励金を交付しました/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/12394.html",
+      "title": "9月25日、スポーツ・文化芸能全国大会等出場奨励金を交付しました/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/12122.html",
+      "title": "9月25日、スポーツ・文化芸能全国大会等出場奨励金を交付しました/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/1422273321111.html",
+      "title": "スポーツ施設の利用案内/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/sports_bunka/sports/6639.html",
+      "title": "スポーツ施設の利用案内/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/1goukoen/1422273329811.html",
+      "title": "中津工業団地第1号公園/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/saposen/member/4/index.html",
+      "title": "04.文化・スポーツ/愛川町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
-  "facilities": [],
+  "facilities": [
+    {
+      "facility_name": "中津工業団地第1号公園 多目的広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "専用使用の利用予約は使用する月の前月20日で締め切り。毎月第2・第4土曜日、第1日曜日の午前9時~午後5時は専用使用ができない。専用使用料 2時間あたり1,500円、照明 1時間あたり2,500円。人工芝",
+      "gg_evidence": "少年サッカーやフットサル、ハンドボール、グラウンド・ゴルフ等の利用を想定",
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/shisetsu/sports/6818.html",
+      "confidence": "high"
+    }
+  ],
   "events": [
     {
       "event_name": "グラウンド・ゴルフを楽しもう(2026あいかわスポーツ・レクリエーション・フェスティバルの体験種目)",
@@ -149,6 +231,48 @@
       "evidence": "16.グラウンド・ゴルフを楽しもう",
       "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/info/sports/sports_event/16941.html",
       "confidence": "high"
+    },
+    {
+      "event_name": "ねんりんピック岐阜2025(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "2025年10月19日(日曜日)~20日(月曜日)",
+      "date_start": "2025-10-19",
+      "date_end": "2025-10-20",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "岐阜県羽島郡笠松町 笠松多目的運動場",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "大会名 ねんりんピック岐阜2025(グラウンド・ゴルフ)",
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/12122.html",
+      "confidence": "high",
+      "note": "全国大会出場奨励金の交付記事に載った全国大会。出場者名は省略"
+    },
+    {
+      "event_name": "第79回 国民スポーツ大会(グラウンド・ゴルフ)",
+      "event_kind": "大会",
+      "date_text": "2025年9月13日~14日",
+      "date_start": "2025-09-13",
+      "date_end": "2025-09-14",
+      "fiscal_year": "2025",
+      "period": "期間内",
+      "venue": "滋賀県甲賀市 水口スポーツの森",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "大会名 第79回 国民スポーツ大会(グラウンド・ゴルフ)",
+      "pdf_url": "https://www.town.aikawa.kanagawa.jp/soshiki/kyouikuiinkai/spobun/spobun/event/12122.html",
+      "confidence": "high",
+      "note": "全国大会出場奨励金の交付記事に載った全国大会。出場者名は省略"
     }
   ],
   "organizations": [

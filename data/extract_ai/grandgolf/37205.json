@@ -1,0 +1,58 @@
+{
+  "municipality_code": "37205",
+  "municipality_name": "観音寺市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.kanonji.kagawa.jp/soshiki/31/68663.html",
+      "title": "なぎせ公園 - 観音寺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.kanonji.kagawa.jp/soshiki/31/13373.html",
+      "title": "観音寺市総合運動公園 - 観音寺市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "なぎせ公園 多目的グラウンド",
+      "address": "観音寺市凪瀬町22番地",
+      "phone": "0875-82-7770",
+      "inquiry_dept": "なぎせ公園管理事務所",
+      "inquiry_phone": "0875-82-7770",
+      "usage_note": "施設のご利用は有料。有料施設利用可能時間 午前9時~午後5時、休場日 月曜日(月曜日が祝日の場合はその翌日)。予約は利用日の2ヶ月前の1日から",
+      "gg_evidence": "全面人工芝張 サッカー・グラウンドゴルフ等の利用が可能です。",
+      "pdf_url": "https://www.city.kanonji.kagawa.jp/soshiki/31/68663.html",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "観音寺市総合運動公園 陸上競技場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "施設等の利用は有料",
+      "gg_evidence": "フィールド全面芝張 サッカー ・ラクロス・ グラウンドゴルフ等の利用が可能です。",
+      "pdf_url": "https://www.city.kanonji.kagawa.jp/soshiki/31/13373.html",
+      "confidence": "medium"
+    },
+    {
+      "facility_name": "観音寺市総合運動公園 芝生広場",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "利用は無料。譲り合ってご利用ください",
+      "gg_evidence": "グラウンドゴルフやゲートボールの利用が可能です。",
+      "pdf_url": "https://www.city.kanonji.kagawa.jp/soshiki/31/13373.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

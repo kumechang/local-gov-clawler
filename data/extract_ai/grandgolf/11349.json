@@ -1,0 +1,38 @@
+{
+  "municipality_code": "11349",
+  "municipality_name": "ときがわ町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.tokigawa.lg.jp/Info/2778",
+      "title": "- 埼玉県ときがわ町 -ときがわスポーツフェスタ2026について - 埼玉県ときがわ町 -",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "大会要項"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "ときがわスポーツフェスタ2026(グラウンドゴルフ種目)",
+      "event_kind": "体験会",
+      "date_text": "令和8年10月4日(日)",
+      "date_start": "2026-10-04",
+      "date_end": "2026-10-04",
+      "fiscal_year": "2026",
+      "period": "期間内",
+      "venue": "玉川運動場",
+      "organizer": "",
+      "target": "子どもから大人までどなたでも参加できる",
+      "fee": "入場料:無料",
+      "entry": "申込:不要",
+      "deadline": "",
+      "contact_dept": "生涯学習課",
+      "contact_phone": "0493-65-2656",
+      "evidence": "専用のクラブでボールを打ち、ホールポストを目指して楽しむグラウンドゴルフに挑戦!",
+      "pdf_url": "https://www.town.tokigawa.lg.jp/Info/2778",
+      "confidence": "high"
+    }
+  ],
+  "organizations": [],
+  "unsure": []
+}

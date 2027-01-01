@@ -1,0 +1,62 @@
+{
+  "municipality_code": "29202",
+  "municipality_name": "大和高田市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.yamatotakada.nara.jp/kankos/sports/9872.html",
+      "title": "スポーツイベント・教室/大和高田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://sports.belegend.jp/yamatotakada/facility/",
+      "title": "施設利用 - 大和高田市総合公園│ビーレジェンドスポーツクラブ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的グラウンド(大和高田市総合公園)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "",
+      "inquiry_phone": "",
+      "usage_note": "ナイター設備付き。料金 9:00~12:00 2,080円/13:00~17:00 3,130円/9:00~17:00 5,220円/18:00~21:00 2,080円、ナイター照明3,660円(1時間)(税込)。市内在住の方は使用日の2ヶ月前から、それ以外は1ヶ月前から予約可。電話での予約はできない(受付で申請書)。ボール等の用具の貸し出しなし。",
+      "gg_evidence": "ナイター設備付き多目的グラウンドでは、サッカーや軟式野球、グランドゴルフ、ソフトボールなど多目的にご利用いただけます。",
+      "pdf_url": "https://sports.belegend.jp/yamatotakada/facility/",
+      "confidence": "high"
+    }
+  ],
+  "events": [
+    {
+      "event_name": "大和高田市体育協会主催スポーツ教室(グラウンドゴルフ)",
+      "event_kind": "教室",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "大和高田市体育協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育委員会事務局教育部 スポーツ・文化振興課 スポーツ振興担当",
+      "contact_phone": "0745-22-8862",
+      "evidence": "ソフトボール・グラウンドゴルフ・テニス・合気道・ペタンク",
+      "pdf_url": "https://www.city.yamatotakada.nara.jp/kankos/sports/9872.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.yamatotakada.nara.jp/kankos/sports/9872.html",
+      "note": "グラウンドゴルフ教室の開催日・会場・申込方法は本文に無い(教室の種類の一覧のみ)"
+    }
+  ]
+}

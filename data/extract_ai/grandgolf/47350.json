@@ -15,6 +15,13 @@
       "relevant": false,
       "skip_reason": "過去(平成27年5月15日=2015年)の大会結果報告",
       "doc_kind": "その他"
+    },
+    {
+      "pdf_url": "https://www.town.haebaru.lg.jp/soshiki/list1-11.html",
+      "title": "新着更新情報 - 南風原町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
     }
   ],
   "facilities": [],
@@ -39,6 +46,26 @@
       "pdf_url": "https://www.town.haebaru.lg.jp/site/haetopi/15924.html",
       "confidence": "high",
       "note": "開催報告。学校支援金の寄贈を目的とするチャリティー大会"
+    },
+    {
+      "event_name": "南風原中学校同窓会グラウンドゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "2026年2月19日更新「はえトピ」南風原中学校同窓会グラウンドゴルフ大会",
+      "pdf_url": "https://www.town.haebaru.lg.jp/soshiki/list1-11.html",
+      "confidence": "medium"
     }
   ],
   "organizations": [],
@@ -46,6 +73,10 @@
     {
       "pdf_url": "https://www.town.haebaru.lg.jp/soshiki/17/3358.html",
       "note": "黄金森公園陸上競技場がグランドゴルフ会場だった旨の記載があるが、平成27年(2015年)の大会結果のため施設・イベント行にしていない"
+    },
+    {
+      "pdf_url": "https://www.town.haebaru.lg.jp/soshiki/list1-11.html",
+      "note": "「はえトピ」の見出しのみで、大会の開催日・会場は本文にない(2026年2月19日は記事の更新日)。"
     }
   ]
 }

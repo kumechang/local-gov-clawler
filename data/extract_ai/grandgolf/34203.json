@@ -15,6 +15,20 @@
       "relevant": false,
       "skip_reason": "計画の中の団体取組の一言のみ",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.takehara.lg.jp/kanko_bunka_sports/10/sports/5501.html",
+      "title": "竹原市スポーツ協会/竹原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
+    },
+    {
+      "pdf_url": "https://www.city.takehara.lg.jp/soshikikarasagasu/bunkashogaigakushuka/gyomuannai/1/5490.html",
+      "title": "竹原市スポーツ協会/竹原市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],

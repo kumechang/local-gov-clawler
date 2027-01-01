@@ -15,10 +15,34 @@
       "relevant": false,
       "skip_reason": "会議録。委員発言にグランドゴルフが出るだけで大会・施設・団体の案内なし",
       "doc_kind": "計画"
+    },
+    {
+      "pdf_url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/sports/sports/gyodacitysportskyoukai/2075.html",
+      "title": "行田市スポーツ協会概要/行田市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "団体紹介"
     }
   ],
   "facilities": [],
   "events": [],
-  "organizations": [],
-  "unsure": []
+  "organizations": [
+    {
+      "org_name": "グラウンド・ゴルフ協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "",
+      "contact_phone": "",
+      "evidence": "グラウンド・ゴルフ協会",
+      "pdf_url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/sports/sports/gyodacitysportskyoukai/2075.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.city.gyoda.lg.jp/soshiki/shougaigakusyubu/sports/sports/gyodacitysportskyoukai/2075.html",
+      "note": "行田市スポーツ協会の種目別競技団体の一覧に名前があるだけで、活動場所・連絡先は本文にない。この団体の連絡先は書いていない(ページ末尾の問い合わせ先は行田市スポーツ協会を所管するスポーツ振興課)"
+    }
+  ]
 }

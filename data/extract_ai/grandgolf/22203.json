@@ -1,0 +1,79 @@
+{
+  "municipality_code": "22203",
+  "municipality_name": "沼津市",
+  "documents": [
+    {
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/sports/sports/shimin/shi_sports/77kekka.htm",
+      "title": "第77回沼津市スポーツ祭 大会結果(令和5年度)/沼津市",
+      "relevant": false,
+      "skip_reason": "2024年以前",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/sports/sports/shimin/shi_sports/78kekka.htm",
+      "title": "第78回沼津市スポーツ祭 大会結果(令和6年度)/沼津市",
+      "relevant": false,
+      "skip_reason": "2024年以前(令和6年度)",
+      "doc_kind": "大会要項"
+    },
+    {
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/nakaseshiminundo.htm",
+      "title": "中瀬市民運動場/沼津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/seibushiminundo.htm",
+      "title": "西部市民運動場/沼津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    },
+    {
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/oookakouenundo.htm",
+      "title": "大岡公園内運動場/沼津市",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "中瀬市民運動場",
+      "address": "〒410-0813 沼津市上香貫2399-5",
+      "phone": "",
+      "inquiry_dept": "大岡管理事務所",
+      "inquiry_phone": "055-955-7110",
+      "usage_note": "運動場 8時30分から17時(午前・午後単位)。使用料無料(夜間照明はありません)。防球設備がないため球技は軽スポーツに限る。初回利用時は団体登録が必要。使用する日の2ヶ月前から受付",
+      "gg_evidence": "防球設備がないため、危険防止の観点から球技はグラウンドゴルフやキッズサッカー(小学生以下)などの軽スポーツに限ります。",
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/nakaseshiminundo.htm",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "西部市民運動場",
+      "address": "〒410-0302 沼津市東椎路1749-1",
+      "phone": "",
+      "inquiry_dept": "大岡管理事務所",
+      "inquiry_phone": "055-955-7110",
+      "usage_note": "5月から9月は6時から21時、10月から4月は7時から21時(早朝・午前・午後・夜間単位)。無料(夜間照明を使用する場合は別途使用料が必要)。休所日12月29日~1月3日。初回利用時は団体登録が必要",
+      "gg_evidence": "利用種目\nソフトボール、サッカー、陸上競技、グラウンドゴルフ その他レクリエーション",
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/seibushiminundo.htm",
+      "confidence": "high"
+    },
+    {
+      "facility_name": "大岡公園内運動場",
+      "address": "〒410-0022 沼津市大岡字末広1298-1",
+      "phone": "",
+      "inquiry_dept": "大岡管理事務所",
+      "inquiry_phone": "055-955-7110",
+      "usage_note": "5月から9月は6時から21時、10月から4月は7時から21時(早朝・午前・午後・夜間単位)。無料(夜間照明を使用する場合は別途使用料が必要)。休所日12月29日~1月3日。初回利用時は団体登録が必要",
+      "gg_evidence": "陸上競技、グラウンドゴルフ その他レクリエーション",
+      "pdf_url": "https://www.city.numazu.shizuoka.jp/kurashi/shisetsu/oookakouenundo.htm",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

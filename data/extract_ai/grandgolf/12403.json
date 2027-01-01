@@ -1,0 +1,29 @@
+{
+  "municipality_code": "12403",
+  "municipality_name": "九十九里町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.kujukuri.chiba.jp/0000000042.html",
+      "title": "野球場 | 九十九里町ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "九十九里町野球場",
+      "address": "九十九里町片貝5821番地",
+      "phone": "",
+      "inquiry_dept": "九十九里町教育委員会事務局社会教育係",
+      "inquiry_phone": "0475-70-3193",
+      "usage_note": "使用時間 午前9時から午後5時(1時間単位)。休場日 毎週火曜日、年末年始(12月28日から翌年1月4日)。使用料(野球場・町内在住者等の一般)1時間1,000円、上記以外の者の一般は2,000円。予約はLINE・窓口・ファクス",
+      "gg_evidence": "利用競技\n軟式野球\nソフトボール\nグラウンドゴルフ",
+      "pdf_url": "https://www.town.kujukuri.chiba.jp/0000000042.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}

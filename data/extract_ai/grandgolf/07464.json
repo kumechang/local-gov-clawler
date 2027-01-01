@@ -1,0 +1,62 @@
+{
+  "municipality_code": "07464",
+  "municipality_name": "泉崎村",
+  "documents": [
+    {
+      "pdf_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/news/page002158.html",
+      "title": "令和8年 泉崎村GG協会納会大会 | 泉崎村公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    },
+    {
+      "pdf_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/news/page002159.html",
+      "title": "令和8年 泉崎村GG協会納会大会 | 泉崎村公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "広報誌"
+    }
+  ],
+  "facilities": [],
+  "events": [
+    {
+      "event_name": "令和8年 泉崎村GG協会・納会グラウンド・ゴルフ大会",
+      "event_kind": "大会",
+      "date_text": "令和8年",
+      "date_start": "",
+      "date_end": "",
+      "fiscal_year": "",
+      "period": "日付不明",
+      "venue": "",
+      "organizer": "泉崎村GG協会",
+      "target": "",
+      "fee": "",
+      "entry": "",
+      "deadline": "",
+      "contact_dept": "教育課",
+      "contact_phone": "0248-54-1533",
+      "evidence": "泉崎村GG協会・納会グラウンド・ゴルフ大会が開催されました。",
+      "pdf_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/news/page002158.html",
+      "confidence": "medium"
+    }
+  ],
+  "organizations": [
+    {
+      "org_name": "泉崎村GG協会",
+      "org_kind": "協会",
+      "activity_place": "",
+      "activity_schedule": "",
+      "contact_dept": "教育課",
+      "contact_phone": "0248-54-1533",
+      "evidence": "泉崎村GG協会・納会グラウンド・ゴルフ大会が開催されました。",
+      "pdf_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/news/page002158.html",
+      "confidence": "medium"
+    }
+  ],
+  "unsure": [
+    {
+      "pdf_url": "https://www.vill.izumizaki.fukushima.jp/kyoiku-bunka-sports/news/page002158.html",
+      "note": "開催日(月日)が本文にない。「令和8年」(2026年)とあるが、4月以降かどうか確定できないため period は日付不明。同内容のpage002159も同じ。優勝者名は個人名のため記載しない"
+    }
+  ]
+}

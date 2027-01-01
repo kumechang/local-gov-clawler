@@ -1,0 +1,29 @@
+{
+  "municipality_code": "12441",
+  "municipality_name": "大多喜町",
+  "documents": [
+    {
+      "pdf_url": "https://www.town.otaki.chiba.jp/soshiki/shougaigakusyu/1/1/2/583.html",
+      "title": "大多喜町のスポーツ施設/大多喜町公式ホームページ",
+      "relevant": true,
+      "skip_reason": "",
+      "doc_kind": "施設案内"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_name": "多目的広場(大多喜町B&G海洋センター隣接の屋外スポーツ施設)",
+      "address": "",
+      "phone": "",
+      "inquiry_dept": "生涯学習課スポーツ振興係",
+      "inquiry_phone": "0470-82-3188",
+      "usage_note": "広さ23272.77平方メートルの土のグランド。サッカーゴールは大人用2コート分、少年用2コート分を貸し出し可能",
+      "gg_evidence": "サッカーや少年野球、グラウンドゴルフ、キックベース、運動会など多目的に利用できるグランドです。",
+      "pdf_url": "https://www.town.otaki.chiba.jp/soshiki/shougaigakusyu/1/1/2/583.html",
+      "confidence": "high"
+    }
+  ],
+  "events": [],
+  "organizations": [],
+  "unsure": []
+}
