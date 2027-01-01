@@ -1,11 +1,11 @@
 {
  "interval_violations": 0,
  "municipalities": 33,
- "requests": 2356,
+ "requests": 2470,
  "reservation_fetched": 0,
  "robots_skipped": 2,
- "surveyed_on": "2026-12-25",
- "timed_pairs": 2237,
+ "surveyed_on": "2027-01-01",
+ "timed_pairs": 2349,
  "untimed_requests": 35,
  "worst_gap": null
 }
