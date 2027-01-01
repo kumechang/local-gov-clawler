@@ -146,3 +146,4 @@ GitHub Actions: `crawl` ワークフローを手動実行(`.github/workflows/cra
 - **取得ルール**は役所サイトの調査と同じ(ロボットファイル・1ホスト1リクエスト/秒以下・予約/ログインに入らない・原本を保存しない)。遵守の計測は**ホスト単位**(`facility-compliance`、`data/facility_sites/<route>/compliance.json`)。
 - 実行: `.github/workflows/facility-sites.yml`(手動だけ。パイロットは東京都、route=`pilot_tokyo`)。事前基準は `docs/reports/facility-sites-plan.md`。
 - **週次バッチへの組み込み**(D-195): `weekly-batch.yml` の `facility_sites` の段が、県ごとの調査・詳細がすべて終わったあとに `facility-sites.yml` を呼ぶ(全国・台帳の作り直しつき・12シャード)。`config/weekly_batch.json` の `facility_sites.enabled` で切り替える(既定は false)。route=`weekly_facility_sites`(`data/facility_sites/weekly_facility_sites/`)。
+- **時間の上限**(D-196): 1リクエストの合計120秒(`Fetcher.max_seconds`。以前のhttpxのタイムアウトは1回の読み取りごと)、1ホスト600秒(`SiteConfig.max_seconds_per_host`)、続けて6回応答が無いホストは止める(`DEAD_LIMIT`)。1ホストの例外はそのホストの記録(`outcome=error`)に残して先へ進む。

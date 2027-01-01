@@ -325,3 +325,8 @@
 - [ ] ユーザー確認待ち: `data/facility_sites/national_trial/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
 - [x] ユーザー判断: 12/18後に台帳を直して週次に入れる(D-195)。週次バッチに `facility_sites` の段を実装(enabled=false)。テスト246件通過
 - [ ] 12/18(金)の週次バッチの後(土曜午後以降): `facility-sites` を全国・rebuild_registry つきで手動実行 → 基準を確認 → `config/weekly_batch.json` の `facility_sites.enabled` を true にする小さなPR(マージはユーザーの指示)
+- [x] 12/18後に台帳を作り直し、全国で取り直した(D-196、`docs/reports/facility-sites-national-rebuild-result.md`): 台帳10,104ホスト・巡回対象1,146・ワードがあったページ628・新しいページ493・新しい自治体22。取得ルールの基準は達成
+- [x] シャード4が31分で失敗したのを直した(1リクエスト120秒・1ホスト600秒・応答が続かないホストは停止・1ホストの例外でシャードを落とさない)。テスト249件通過
+- [ ] PR・マージ(ユーザーの指示待ち): 修正+記録+最後のコミットで `facility_sites.enabled=true`。次の金曜(12/25)20:37 JST の週次から体育施設サイトの段が回る
+- [ ] 次の週次で確認: 体育施設サイトの段の所要時間・失敗したシャードの有無・`robots_error` の内訳・`www.m-ecokosha.or.jp` の結果
+- [ ] ユーザー確認待ち: `data/facility_sites/national_rebuild/sites.csv`(体育施設サイトか)とワードがあったページ数件(P-3・P-4b)
