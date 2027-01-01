@@ -12,6 +12,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).parent.parent
+LEDGER = "data/summary/weekly/unreachable.json"  # 届かない自治体の台帳(D-209)。週次バッチが更新してコミットする
 sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -32,7 +33,84 @@ def extra_routes(cfg: dict, ex: dict) -> list[str]:
     return [ex["route_prefix"] + slug for slug in extra_slugs(cfg, ex)]
 
 
-def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int) -> list[str]:
+# 別扱いにする自治体(D-209): ロボットファイルに届かず、調べた全部のroute(施設側・イベント探索側)で1ページも調べられなかった自治体。除外はせず、毎週また試す
+UNREACHABLE_CLASS = "robots_unreachable"
+UNREACHABLE_HINTS = {
+    "dns": "名前が引けない。自治体マスターの official_url が古い(ドメイン変更)可能性。ネットワークに出られる環境で確認して直す",
+    "tls": "TLSの接続に失敗。古い設定・証明書の不備、または実行環境のIPからの接続を遮断している可能性。証明書の検証は外さない",
+    "timeout": "応答なし。実行環境のIPが遮断されている可能性",
+    "http_5xx": "サイト側の過負荷か停止",
+}
+
+
+def unreachable_of(surveys: list[dict]) -> dict[str, dict]:
+    """別扱いにする自治体 {自治体コード: {name, prefecture, cause}}。その自治体の結果がすべて robots_unreachable のもの。
+    片方のrouteだけ届かなかった自治体は含めない(もう片方で調べられている=一時的な不通)。"""
+    by: dict[str, list[dict]] = {}
+    for s_ in surveys:
+        by.setdefault(s_["municipality"]["code"], []).append(s_)
+    out = {}
+    for code, rs in by.items():
+        if all(r.get("failure_class") == UNREACHABLE_CLASS for r in rs):
+            m = rs[0]["municipality"]
+            causes = Counter(r.get("robots_error") or "不明" for r in rs)
+            out[code] = {"name": m.get("name", ""), "prefecture": m.get("prefecture", ""), "cause": causes.most_common(1)[0][0]}
+    return out
+
+
+def partly_unreachable_of(surveys: list[dict], unreachable: dict) -> dict[str, str]:
+    """片方のrouteだけ届かなかった自治体(別扱いにはしない。参考)。{コード: 名前}"""
+    return {s_["municipality"]["code"]: s_["municipality"].get("name", "") for s_ in surveys if s_.get("failure_class") == UNREACHABLE_CLASS and s_["municipality"]["code"] not in unreachable}
+
+
+def update_ledger(prev: dict, current: dict[str, dict], week: str, seen_codes: set[str]) -> dict:
+    """別扱いの台帳(data/summary/weekly/unreachable.json)を更新する。
+    items: 今届かない自治体(first_week=最初に届かなかった週、consecutive=連続の週数)。recovered: 届くようになった自治体。
+    今週の結果が無い自治体(段階の失敗など)は、届いたとも届かないとも言えないので、前回のまま持ち越す。同じ週を2回実行しても数えが増えない。"""
+    prev_items = prev.get("items", {})
+    same_week = prev.get("week") == week
+    items, recovered = {}, dict(prev.get("recovered", {}))
+    for code, info in current.items():
+        old = prev_items.get(code)
+        if old and same_week:
+            consecutive = old.get("consecutive", 1)
+        else:
+            consecutive = (old.get("consecutive", 1) if old else 0) + 1
+        items[code] = {**info, "first_week": old.get("first_week", week) if old else week, "last_week": week, "consecutive": consecutive}
+        recovered.pop(code, None)
+    for code, old in prev_items.items():
+        if code in current:
+            continue
+        if code not in seen_codes:
+            items[code] = {**old, "carried_over": True}  # 今週は結果なし=持ち越し
+        else:
+            recovered[code] = {**old, "recovered_week": week}
+    return {"week": week, "items": dict(sorted(items.items())), "recovered": dict(sorted(recovered.items()))}
+
+
+def unreachable_section(current: dict[str, dict], ledger: dict, partly: dict[str, str], n_target: int) -> list[str]:
+    lines = ["## 届かない自治体(別扱い)", "",
+             "ロボットファイルに届かず、施設側・イベント探索側のどちらでも1ページも調べられなかった自治体。**除外はせず、毎週また試す**(届けば通常の自治体に戻る)。調査率などは、含める数と除く数を並べて出す。", "",
+             f"- 届かない自治体: **{len(current)}** / 対象 {n_target}(片方のrouteだけ届かなかった自治体は別扱いにせず、参考として {len(partly)} 件)"]
+    if current:
+        cause = Counter(v["cause"] for v in current.values())
+        lines.append("- 原因の内訳: " + "、".join(f"{k} {n}" for k, n in cause.most_common()))
+        lines += ["", "| 自治体コード | 自治体 | 原因 | 連続 | 最初の週 |", "|---|---|---|---|---|"]
+        for code, v in sorted(current.items()):
+            it = ledger["items"].get(code, {})
+            lines.append(f"| {code} | {v['prefecture']}{v['name']} | {v['cause']} | {it.get('consecutive', 1)}週 | {it.get('first_week', '')} |")
+        lines += [""] + [f"- {k}: {h}" for k, h in UNREACHABLE_HINTS.items() if k in cause]
+    if ledger.get("recovered"):
+        lines += ["", "- 届くようになった自治体(前回までは届かなかった): " + "、".join(f"{v['prefecture']}{v['name']}" for v in ledger["recovered"].values() if v.get("recovered_week") == ledger["week"]) or "なし"]
+    carried = [v for v in ledger["items"].values() if v.get("carried_over")]
+    if carried:
+        lines.append(f"- 今週は結果が無く、前回のまま持ち越した自治体: {len(carried)}")
+    if partly:
+        lines.append("- 参考(片方のrouteだけ届かなかった): " + "、".join(f"{c} {n}" for c, n in sorted(partly.items())))
+    return lines + [""]
+
+
+def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int, unreachable: dict | None = None) -> list[str]:
     from localgov_crawler import survey as sv
     rows = sv.survey_rows(surveys)
     surveyed = [r for r in rows if r["outcome"] == "surveyed"]
@@ -52,7 +130,10 @@ def survey_section(title: str, surveys: list[dict], keyword: str, n_target: int)
     late_ok = sum(1 for s_ in late_tried if s_.get("outcome") == "surveyed")
     robots_failed = sum(1 for s_ in surveys if s_.get("failure_class") == "robots_unreachable")
     seed_modes = Counter(s_.get("seed_mode", "") for s_ in surveys if s_.get("seed_mode") not in ("normal", "", None))
-    lines = [f"### {title}", "", f"- 結果がある自治体: {len(rows)} / 対象 {n_target}", f"- 調査できた: {len(surveyed)} ({(len(surveyed) / n_target if n_target else 0):.1%})",
+    present = {s_["municipality"]["code"] for s_ in surveys}
+    n_unreach = len(present & set(unreachable or {}))
+    lines = [f"### {title}", "", f"- 結果がある自治体: {len(rows)} / 対象 {n_target}", f"- 調査できた: {len(surveyed)} ({(len(surveyed) / n_target if n_target else 0):.1%})"
+             + (f"、**届かない自治体 {n_unreach} を除くと {len(surveyed)} / {n_target - n_unreach} ({(len(surveyed) / (n_target - n_unreach) if n_target > n_unreach else 0):.1%})**" if n_unreach else ""),
              f"- ワードがあった自治体: {len(found)}", f"- 上限で止まった: {len(capped_all)} ({(len(capped_all) / len(surveyed) if surveyed else 0):.2%})(うち max_pages {len(capped)}、max_requests {stopped.get('max_requests', 0)})", f"- PDFのページ: {pdf_pages}(うちOCRで読んだ {ocr_pages})"]
     if ext_n:
         lines.append(f"- 外部サイトのページ: {ext_n}({len(ext_hosts)}ホスト)、外部サイトにワードがあった自治体: {len(ext_munis)}")
@@ -101,7 +182,7 @@ def compliance_section(c: dict, days: str = "") -> list[str]:
     return lines + [""]
 
 
-def extra_section(cfg: dict, ex: dict, items: list, root: Path) -> list[str]:
+def extra_section(cfg: dict, ex: dict, items: list, root: Path, unreachable: dict | None = None) -> list[str]:
     """追加のワード(D-189)のレポート。調査だけ(施設・イベントの詳細は出さない)。対象の自治体数は、そのワードを回す県のぶんだけ。"""
     from localgov_crawler import survey as sv
     kw = ex["keyword"]
@@ -112,7 +193,7 @@ def extra_section(cfg: dict, ex: dict, items: list, root: Path) -> list[str]:
     surveys = [s for r in rts for s in sv.load_surveys(root / "data/survey", kw, r)]
     label = ex.get("label") or kw
     lines = [f"## 追加のワード: {label} (keyword: {kw})", "", f"- 対象の県: {len(slugs)}県({'、'.join(sorted(names))})。対象の自治体 {n_target}", f"- 調査の内容: ワード調査だけ(PDFを読む={'あり' if ex.get('read_pdf') else 'なし'}、OCR={'あり' if ex.get('ocr_pdf') else 'なし'}、外部サイト={'あり' if ex.get('follow_external') else 'なし'})", ""]
-    lines += survey_section("ワード調査", surveys, kw, n_target)
+    lines += survey_section("ワード調査", surveys, kw, n_target, unreachable)
     rows = sv.survey_rows(surveys)
     by_pref = Counter(r["prefecture"] for r in rows if r["found"])
     keys = Counter(k for s_ in surveys for p in s_["pages"] if p.get("hit") for k in (p.get("keys") or []))
@@ -129,7 +210,8 @@ def extra_slugs_of(cfg: dict, ex: dict) -> list[str]:
     return extra_slugs(cfg, ex)
 
 
-def build(cfg: dict, week: str, root: Path = ROOT) -> str:
+def build(cfg: dict, week: str, root: Path = ROOT, ledger_out: dict | None = None) -> str:
+    """レポート本文を返す。ledger_out に dict を渡すと、別扱いの台帳(update_ledger)の更新結果を入れる(書き出しは呼び出し側)。"""
     from localgov_crawler import events as evm
     from localgov_crawler import extract as ex
     from localgov_crawler import municipalities as mun
@@ -139,9 +221,17 @@ def build(cfg: dict, week: str, root: Path = ROOT) -> str:
     n_target = len(items)
     fac = [s for r in routes(cfg, "facility") for s in sv.load_surveys(root / "data/survey", keyword, r)]
     evs = [s for r in routes(cfg, "event") for s in sv.load_surveys(root / "data/survey", keyword, r)]
-    lines = [f"# 毎週の自動実行のレポート (keyword: {keyword}, 実行: {week})", "", "## ワード調査", ""]
-    lines += survey_section("PDF+OCRつき(施設・PDF)", fac, keyword, n_target)
-    lines += survey_section("イベント専用の探索", evs, keyword, n_target)
+    unreach = unreachable_of(fac + evs)
+    ledger_file = root / LEDGER
+    prev_ledger = json.loads(ledger_file.read_text(encoding="utf-8")) if ledger_file.exists() else {}
+    ledger = update_ledger(prev_ledger, unreach, week, {s_["municipality"]["code"] for s_ in fac + evs})
+    if ledger_out is not None:
+        ledger_out.update(ledger)
+    lines = [f"# 毎週の自動実行のレポート (keyword: {keyword}, 実行: {week})", ""]
+    lines += unreachable_section(unreach, ledger, partly_unreachable_of(fac + evs, unreach), n_target)
+    lines += ["## ワード調査", ""]
+    lines += survey_section("PDF+OCRつき(施設・PDF)", fac, keyword, n_target, unreach)
+    lines += survey_section("イベント専用の探索", evs, keyword, n_target, unreach)
     both = {s["municipality"]["code"] for s in fac + evs if s["found"]}
     ext_only = {s_["municipality"]["code"] for s_ in fac if s_.get("external_found")} - both
     pdf_hit = {s_["municipality"]["code"] for s_ in fac if any(p.get("role") == "pdf" and p.get("hit") for p in s_["pages"])}
@@ -151,7 +241,7 @@ def build(cfg: dict, week: str, root: Path = ROOT) -> str:
     extra_lines = []
     for xk in extra_keywords(cfg):
         try:
-            extra_lines += extra_section(cfg, xk, items, root)
+            extra_lines += extra_section(cfg, xk, items, root, unreach)
         except Exception as e:  # 追加のワードの集計の失敗で、主のワードのレポートを止めない
             extra_lines += [f"## 追加のワード: {xk['keyword']}", "", f"- 集計に失敗した: {type(e).__name__}: {e}", ""]
     drows = [row for r in routes(cfg, "detail") for rec in ex.load_extracts(root / "data/extract", keyword, r) for row in ex.detail_rows(rec)]
@@ -183,8 +273,12 @@ def main() -> int:
     if args.list:
         print(" ".join(routes(cfg, args.list)))
         return 0
-    text = build(cfg, args.week)
+    ledger: dict = {}
+    text = build(cfg, args.week, ledger_out=ledger)
     if args.out:
+        lf = ROOT / LEDGER
+        lf.parent.mkdir(parents=True, exist_ok=True)
+        lf.write_text(json.dumps(ledger, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         Path(args.out).parent.mkdir(parents=True, exist_ok=True)
         Path(args.out).write_text(text, encoding="utf-8")
     print(text)

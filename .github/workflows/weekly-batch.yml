@@ -127,7 +127,7 @@ jobs:
           localgov-crawler pdf-index --keyword grandgolf --routes-file config/survey_sets/weekly_facility.json --out data/export/weekly
           localgov-crawler extract-export --keyword grandgolf --extract-routes $det --out data/export/weekly
           localgov-crawler events-export --keyword grandgolf --events-routes $det --out data/export/weekly
-          python3 scripts/weekly_diff.py --prev prev --new data/export/weekly --out data/export/weekly/diff --md data/summary/weekly/diff.md | tee -a "$GITHUB_STEP_SUMMARY"
+          python3 scripts/weekly_diff.py --prev prev --new data/export/weekly --out data/export/weekly/diff --unreachable data/summary/weekly/unreachable.json --md data/summary/weekly/diff.md | tee -a "$GITHUB_STEP_SUMMARY"
       # 追加のワード(D-189)のCSVと差分。主のワードのレポートより後に別の段階にして、ここが失敗しても主のワードの結果のコミットは止めない
       - name: 追加のワードのCSVと差分を作る
         continue-on-error: true
@@ -139,7 +139,7 @@ jobs:
             localgov-crawler survey-export --keyword "$kw" --routes $routes --out "$out"
             localgov-crawler page-index --keyword "$kw" --routes $routes --out "$out"
             localgov-crawler pdf-index --keyword "$kw" --routes $routes --out "$out"
-            python3 scripts/weekly_diff.py --keyword "$kw" --prev "prev/$kw" --new "$out" --out "$out/diff" --md "data/summary/weekly/diff_$kw.md" | tee -a "$GITHUB_STEP_SUMMARY"
+            python3 scripts/weekly_diff.py --keyword "$kw" --prev "prev/$kw" --new "$out" --out "$out/diff" --unreachable data/summary/weekly/unreachable.json --md "data/summary/weekly/diff_$kw.md" | tee -a "$GITHUB_STEP_SUMMARY"
           done
       - name: commit
         env:
