@@ -1,18 +1,18 @@
 ﻿municipality_code,municipality_name,prefecture,outcome,found,pdf_link_found,hit_pages,hit_kinds,hit_roles,pages_fetched,stopped,nav_hits,pdf_link_hits,first_hit_url,first_hit_role,first_hit_kind,first_hit_title,first_hit_snippet
 18201,福井市,福井県,surveyed,False,False,0,,,200,max_pages,0,0,,,,,
-18202,敦賀市,福井県,surveyed,False,False,0,,,91,exhausted,0,0,,,,,
+18202,敦賀市,福井県,surveyed,True,False,1,event,event,114,exhausted,0,0,https://www.city.tsuruga.lg.jp/page/4134.html,event,event,粟野スポーツフェスタ2024を開催しました - 敦賀市公式ホームページ(粟野コミュニティセンター),した。このほかに、どなたでも参加できる体験種目として輪投げとディスゲッターが行われました。
 18204,小浜市,福井県,surveyed,False,False,0,,,38,exhausted,0,0,,,,,
-18205,大野市,福井県,surveyed,False,False,0,,,102,exhausted,0,0,,,,,
+18205,大野市,福井県,surveyed,False,False,0,,,96,exhausted,0,0,,,,,
 18206,勝山市,福井県,surveyed,False,False,0,,,64,exhausted,0,0,,,,,
-18207,鯖江市,福井県,surveyed,False,False,0,,,78,exhausted,0,0,,,,,
+18207,鯖江市,福井県,surveyed,False,False,0,,,69,exhausted,0,0,,,,,
 18208,あわら市,福井県,surveyed,False,False,0,,,97,exhausted,0,0,,,,,
-18209,越前市,福井県,surveyed,True,True,1,other,facility,83,exhausted,0,1,https://www.city.echizen.lg.jp/office/010/040/sinkou/newsport.html,facility,other,ニュースポーツの紹介 - 越前市 スポーツ振興,アルティメット
-18210,坂井市,福井県,surveyed,False,False,0,,,114,exhausted,0,0,,,,,
-18322,永平寺町,福井県,surveyed,False,False,0,,,29,exhausted,0,0,,,,,
-18382,池田町,福井県,surveyed,False,False,0,,,65,exhausted,0,0,,,,,
+18209,越前市,福井県,surveyed,True,True,1,other,facility,83,exhausted,0,4,https://www.city.echizen.lg.jp/office/010/040/sinkou/newsport.html,facility,other,ニュースポーツの紹介 - 越前市 スポーツ振興,ストラックアウト&ディスゲッター
+18210,坂井市,福井県,surveyed,True,False,10,event|facility|organization|other,event|facility|listing,115,exhausted,0,0,https://www.city.fukui-sakai.lg.jp/kanko-bunka/sports/sports/index.html,listing,other,福井県坂井市/スポーツ,YouTube番組「円盤宙舞の旅 ディスクゴルフのまち坂井市を探る旅バラエティー」
+18322,永平寺町,福井県,surveyed,False,False,0,,,28,exhausted,0,0,,,,,
+18382,池田町,福井県,surveyed,False,False,0,,,66,exhausted,0,0,,,,,
 18404,南越前町,福井県,surveyed,False,False,0,,,37,exhausted,0,0,,,,,
 18423,越前町,福井県,surveyed,False,False,0,,,42,exhausted,0,0,,,,,
 18442,美浜町,福井県,surveyed,False,False,0,,,44,exhausted,0,0,,,,,
-18481,高浜町,福井県,surveyed,False,False,0,,,60,exhausted,0,0,,,,,
-18483,おおい町,福井県,surveyed,False,False,0,,,87,exhausted,0,0,,,,,
+18481,高浜町,福井県,surveyed,False,False,0,,,63,exhausted,0,0,,,,,
+18483,おおい町,福井県,surveyed,True,False,1,event,event,88,exhausted,0,0,https://www.town.ohi.fukui.jp/1201/lifeevent03/p13548.html,event,event,ニュースポーツ出前講座のご案内 | おおい町公式ホームページ,ドッチビー
 18501,若狭町,福井県,surveyed,False,False,0,,,25,exhausted,0,0,,,,,
