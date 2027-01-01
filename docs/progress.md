@@ -333,3 +333,7 @@
 - [x] 都道府県の公式サイトの巡回(パイロット3県。D-201・D-202): 県の台帳 `data/input/prefectures_master.csv`(別ファイル)・`--scope prefecture`・手動実行の `prefecture-sites.yml`・テスト(`tests/test_prefecture_sites.py`、モック)。今夜(12/18)の週次バッチには入れない。
 - [ ] PRのマージ後、`prefecture-sites` を手動で1回(パイロット3県・`commit_results=true`)実行し、`docs/reports/weekly-batch-plan.md` の『県サイトのパイロットの事前基準』で判定して報告(県のURLの確認、入口の判定、ワードがあったページ、所要時間)
 - [ ] 基準を満たしたら、別のPRで: 週次への組み込み(`enabled=false`の段として)・残り44県の台帳への追加(ユーザーの判断後)
+
+- [x] 12/18(金)の週次バッチの差分一覧(D-203、`docs/reports/weekly-compare-2026-12-18.md`、`data/summary/weekly_compare/2026-12-18/`)。8県(秋田・岡山・徳島・鳥取・長崎・熊本・山口・高知)は16ジョブが `actions/checkout` で失敗して一部の段階が12/12のまま=別扱い。アルティメットは初回で差分なし(12/25から)
+- [ ] 12/25の実行で確認: 8県の未更新分が埋まるか、取りこぼしの疑いの4自治体(遠野市・南魚沼市・皆野町・上勝町)が戻るか、新たに届かない4自治体(中頓別町・岩手町・仙北市・玉城町)が続くか、アルティメットの初めての差分(`scripts/weekly_compare.py` で出せる)
+- [ ] 今後: 週次の最後の差分(`weekly_diff.py`)に、失敗した県・段階の注記を足すか(ユーザーの判断待ち)
