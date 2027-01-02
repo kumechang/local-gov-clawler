@@ -89,8 +89,11 @@ def extract_links(soup: BeautifulSoup, page_url: str, site_host: str) -> list[Li
         href = a["href"].strip()
         if not href or href.startswith("#") or href.lower().startswith(_SKIP_SCHEMES):
             continue
-        url, _ = urldefrag(urljoin(page_url, href))
-        if urlsplit(url).scheme not in ("http", "https") or _SKIP_EXT.search(url):
+        try:
+            url, _ = urldefrag(urljoin(page_url, href))
+            if urlsplit(url).scheme not in ("http", "https") or _SKIP_EXT.search(url):
+                continue
+        except ValueError:  # 壊れたリンク(例: `http://[abc/`)は読み飛ばす。1つの壊れたリンクでホスト・自治体の巡回全体を止めない(D-209)
             continue
         text, kind = _link_text(a)
         if not text:
