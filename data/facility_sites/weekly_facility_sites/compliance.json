@@ -1,0 +1,11 @@
+{
+ "hosts": 1153,
+ "interval_violations": 0,
+ "requests": 21192,
+ "reservation_fetched": 0,
+ "robots_skipped": 39,
+ "surveyed_on": "2027-01-02",
+ "timed_pairs": 19914,
+ "untimed_requests": 0,
+ "worst_gap": null
+}
