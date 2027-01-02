@@ -220,3 +220,32 @@ def test_malformed_link_does_not_abort_the_site_survey():
     routes = {"/robots.txt": (404, "text/plain", ""), "/": page("体育館", '<a href="http://[abc/x">壊れたリンク</a><a href="/a">施設案内</a>'), "/a": page("施設案内", "<p>グラウンドゴルフ</p>")}
     out = fv.survey_site(_site(), make_fetcher(routes), [SPEC], fv.SiteConfig(route="t", retry_wait=0))
     assert out["outcome"] == "surveyed" and any(p.get("hit_keywords") for p in out["pages"])
+
+
+def test_survey_command_continues_after_an_exception_in_one_municipality(tmp_path, monkeypatch, capsys):
+    """1自治体の予期しない例外で、同じホストの残りの自治体が調べられず、シャードが落ちていた(D-212。1/1の熊本)。"""
+    import argparse
+
+    from localgov_crawler import cli, store
+
+    a = Municipality("43100", "甲市", "甲市", "43", "熊本県", "city", "municipality", "", "https://www.city.a.example.jp/", "", "")
+    b = Municipality("43101", "乙市", "乙市", "43", "熊本県", "city", "municipality", "", "https://www.city.a.example.jp/b/", "", "")  # 同じホスト=同じ組で順に処理される
+    seen = []
+
+    def fake_survey(m, r, fetcher, spec, cfg):
+        seen.append(m.code)
+        if m.code == "43100":
+            raise ValueError("Invalid IPv6 URL")
+        return {"municipality": {"code": m.code, "name": m.name, "prefecture": m.prefecture_name}, "outcome": "surveyed", "found": False, "failure_class": "", "pages": [], "pages_fetched": 0, "run": {}}
+
+    monkeypatch.setattr(cli, "_select", lambda args: ([], [a, b]))
+    monkeypatch.setattr(store, "load_results", lambda *x, **k: [])
+    monkeypatch.setattr(sv.KeywordSpec, "load", classmethod(lambda cls, p: SPEC))
+    monkeypatch.setattr(sv, "survey_municipality", fake_survey)
+    written = []
+    monkeypatch.setattr(sv, "write_survey", lambda out, res, pref: written.append(res["municipality"]["code"]))
+    args = argparse.Namespace(keywords="k", results=str(tmp_path), from_route="r", use_proxy=False, depth=1, event_focus=False, max_pages=10, read_pdf=False, ocr_pdf=False, follow_external=False, max_pdfs=1, save_text=False,
+                              out=str(tmp_path / "o"), interval=0, headless=False, workers=1, late_retry_wait=-1, route="t")
+    assert cli.cmd_survey(args) == 0
+    assert seen == ["43100", "43101"] and written == ["43101"]  # 例外の自治体は保存しない(前回の結果が残る)。残りは調べる
+    assert "::warning::例外で調べられなかった自治体 1: 43100 甲市" in capsys.readouterr().out

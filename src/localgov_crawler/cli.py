@@ -195,6 +195,7 @@ def cmd_survey(args) -> int:
     lock = threading.Lock()
     counter = [0]
     late: list = []  # robots.txt に届かなかった自治体(実行の最後にもう一度試す。D-177)
+    errors: list = []  # 調査中に例外が出た自治体(コード・名前・例外)。その自治体は保存しない(前回の結果が残る)
 
     def work(group, cfg=cfg):
         f = Fetcher(user_agent=build_user_agent(contact), proxy=proxy, min_interval=args.interval, max_bytes=8_000_000 if args.read_pdf else 5_000_000)
@@ -208,10 +209,16 @@ def cmd_survey(args) -> int:
                     from .headless import HeadlessFetcher, HybridFetcher
                     hl = hl or HeadlessFetcher(build_user_agent(contact), min_interval=args.interval)
                     fetcher, before = HybridFetcher(f, hl), (hl.pages, hl.subrequests)
-                res = sv.survey_municipality(m, r, fetcher, spec, cfg)
-                if fetcher is not f:
-                    res["run"]["headless"] = {"pages": hl.pages - before[0], "subrequests": hl.subrequests - before[1]}
-                sv.write_survey(out, res, m.prefecture_code)
+                try:
+                    res = sv.survey_municipality(m, r, fetcher, spec, cfg)
+                    if fetcher is not f:
+                        res["run"]["headless"] = {"pages": hl.pages - before[0], "subrequests": hl.subrequests - before[1]}
+                    sv.write_survey(out, res, m.prefecture_code)
+                except Exception as exc:  # 1自治体の予期しない例外で、同じホストの残りの自治体と、シャードの終了まで失われないようにする(D-212)。保存済みの前回の結果は残る
+                    with lock:
+                        errors.append((m.code, m.name, f"{type(exc).__name__}: {exc}"[:200]))
+                        print(f"::warning::調査中に例外: {m.code} {m.name}: {type(exc).__name__}: {exc}"[:300], flush=True)
+                    continue
                 with lock:
                     counter[0] += 1
                     if sv.needs_late_retry(res):
@@ -234,6 +241,8 @@ def cmd_survey(args) -> int:
         with ThreadPoolExecutor(max_workers=args.workers) as ex:
             for fut in as_completed([ex.submit(work, g, retry_cfg) for g in group_by_host(todo)]):
                 fut.result()
+    if errors:
+        print(f"::warning::例外で調べられなかった自治体 {len(errors)}: " + ", ".join(f"{c} {n}" for c, n, _ in errors[:20]), flush=True)
     return 0
 
 
