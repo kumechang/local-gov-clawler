@@ -207,3 +207,16 @@ def test_survey_site_stops_after_consecutive_no_response_and_a_crash_is_recorded
     assert out["stopped"] == "unresponsive" and out["outcome"] == "fetch_failed" and out["failure_class"] == "timeout"
     failed = fv.failed_site(site, [SPEC], fv.SiteConfig(route="t"), RuntimeError("boom"))
     assert failed["outcome"] == "error" and "boom" in failed["error"] and failed["pages"] == []
+
+
+def test_malformed_link_does_not_abort_the_site_survey():
+    """`http://[abc/` のような壊れたリンクで ValueError になり、ホスト全体の結果が消えていた(D-212)。"""
+    from bs4 import BeautifulSoup
+
+    from localgov_crawler.nav import extract_links
+
+    soup = BeautifulSoup('<a href="http://[abc/x">壊れたリンク</a><a href="/ok">施設案内</a>', "html.parser")
+    assert [l.url for l in extract_links(soup, "https://gym.example.jp/", "gym.example.jp")] == ["https://gym.example.jp/ok"]
+    routes = {"/robots.txt": (404, "text/plain", ""), "/": page("体育館", '<a href="http://[abc/x">壊れたリンク</a><a href="/a">施設案内</a>'), "/a": page("施設案内", "<p>グラウンドゴルフ</p>")}
+    out = fv.survey_site(_site(), make_fetcher(routes), [SPEC], fv.SiteConfig(route="t", retry_wait=0))
+    assert out["outcome"] == "surveyed" and any(p.get("hit_keywords") for p in out["pages"])
